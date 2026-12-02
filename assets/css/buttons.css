@@ -124,6 +124,8 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
 }
 #title-screen .archerlab-link { left: max(12px, env(safe-area-inset-left)); }
 #title-screen .lang-switcher { right: max(12px, env(safe-area-inset-right)); max-width: calc(100% - 148px); }
+/* Leave room for the account badge and the ARCHERLAB link placed beside it. */
+#title-screen .lang-switcher { max-width: min(calc(100% - 148px), calc(100% - max(12px, env(safe-area-inset-right)) - var(--account-clear-right, 0px))); }
 @media (orientation: portrait) {
   #title-screen .title-char-lineup { height: min(94svh, 1100px); }
   #title-screen .title-content { width: calc(100% - 24px); padding: 0; }

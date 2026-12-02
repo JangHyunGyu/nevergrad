@@ -27,8 +27,9 @@ class GlitchSystem {
     }
 
     _lang() {
-        const lang = document.documentElement.lang || 'ko';
-        return String(lang).toLowerCase().startsWith('pt') ? 'pt' : String(lang).slice(0, 2);
+        const raw = String(document.documentElement.lang || 'ko').trim().toLowerCase().replace(/_/g, '-');
+        if (/^zh-(?:tw|hk|mo|hant)\b/.test(raw)) return 'zh-tw';
+        return raw.startsWith('pt') ? 'pt' : raw.slice(0, 2);
     }
 
     _pickLocalized(map) {

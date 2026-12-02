@@ -1637,7 +1637,8 @@ class GlitchSystemAdvanced {
 
     _lang() { var __oc52, __oc53;
         const lang = (((__oc53 = (__oc52 = this.engine) === null || __oc52 === void 0 ? void 0 : __oc52.i18n) === null || __oc53 === void 0 ? void 0 : __oc53.currentLang)) || document.documentElement.lang || 'ko';
-        const normalized = String(lang).toLowerCase();
+        const normalized = String(lang).trim().toLowerCase().replace(/_/g, '-');
+        if (/^zh-(?:tw|hk|mo|hant)\b/.test(normalized)) return 'zh-tw';
         return normalized.startsWith('pt') ? 'pt' : normalized.slice(0, 2);
     }
 
@@ -2229,7 +2230,7 @@ class GlitchSystemAdvanced {
             continueBtn.appendChild(sub);
 
             // 매우 작은 글씨로 읽히지 않을 정도로
-            const lang = document.documentElement.lang || 'ko';
+            const lang = this._lang();
             const loadSubTexts = {
                 ko: '(죽은 자는 덮어쓸 수 없습니다)',
                 en: '(the dead cannot be overwritten)',
@@ -2726,7 +2727,7 @@ class GlitchSystemAdvanced {
             // 힌트 텍스트
             const hint = document.createElement('div');
             hint.className = 'mirror-swipe-hint';
-            const lang = document.documentElement.lang || 'ko';
+            const lang = this._lang();
             const hintTexts = {
                 ko: '\u2191 \uC704\uC5D0\uC11C \uC544\uB798\uB85C \uB2E6\uC73C\uC138\uC694',
                 en: '\u2191 Swipe down to wipe',
@@ -3177,7 +3178,7 @@ class GlitchSystemAdvanced {
 
         const label = document.createElement('div');
         label.className = 'signature-pad-label';
-        const lang = document.documentElement.lang || 'ko';
+        const lang = this._lang();
         const labels = {
             ko: '서명',
             en: 'Signature',

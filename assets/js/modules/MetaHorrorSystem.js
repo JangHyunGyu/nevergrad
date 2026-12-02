@@ -180,7 +180,9 @@ class MetaHorrorSystem {
 
     _lang() { var __oc0, __oc1;
         const lang = (((__oc1 = (__oc0 = this.engine) === null || __oc0 === void 0 ? void 0 : __oc0.i18n) === null || __oc1 === void 0 ? void 0 : __oc1.currentLang)) || document.documentElement.lang || 'ko';
-        return String(lang).toLowerCase().startsWith('pt') ? 'pt' : String(lang).slice(0, 2);
+        const raw = String(lang).trim().toLowerCase().replace(/_/g, '-');
+        if (/^zh-(?:tw|hk|mo|hant)\b/.test(raw)) return 'zh-tw';
+        return raw.startsWith('pt') ? 'pt' : raw.slice(0, 2);
     }
 
     _pickLocalized(map) {

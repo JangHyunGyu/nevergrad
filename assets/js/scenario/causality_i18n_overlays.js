@@ -5,7 +5,9 @@
 (function () {
   var PACK = {};
   function lang() {
-    return (document.documentElement.lang || 'ko').slice(0, 2);
+    var raw = String(document.documentElement.lang || 'ko').trim().toLowerCase().replace(/_/g, '-');
+    if (/^zh-(?:tw|hk|mo|hant)\b/.test(raw)) return 'zh-tw';
+    return raw.slice(0, 2);
   }
   function applyToManager(mgr) {
     if (!mgr || !mgr.texts) return;

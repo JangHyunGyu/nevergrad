@@ -17,7 +17,8 @@
 
         const label = document.createElement('div');
         label.className = 'signature-pad-label';
-        const lang = (document.documentElement.lang || 'ko').slice(0, 2);
+        const rawLang = String(document.documentElement.lang || 'ko').trim().toLowerCase().replace(/_/g, '-');
+        const lang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.startsWith('pt') ? 'pt' : rawLang.slice(0, 2);
         const labels = {
             ko: '서명',
             en: 'Signature',

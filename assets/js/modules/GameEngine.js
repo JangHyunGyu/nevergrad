@@ -118,8 +118,12 @@ class GameEngine {
             || document.documentElement.lang
             || navigator.language
             || 'ko';
-        const lang = String(requestedLang).toLowerCase().startsWith('pt')
-            ? 'pt' : String(requestedLang).slice(0, 2);
+        const rawLang = String(requestedLang).trim().toLowerCase().replace(/_/g, '-');
+        const lang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLang)
+            ? 'zh-tw'
+            : rawLang.startsWith('pt')
+                ? 'pt'
+                : rawLang.slice(0, 2);
         const supported = Object.keys(I18nManager.LANGUAGES);
         this.i18n.setLanguage(supported.includes(lang) ? lang : 'ko');
 
@@ -153,7 +157,11 @@ class GameEngine {
         const ui = (key) => this.i18n.getUI(key);
 
         // <html lang>
-        document.documentElement.lang = this.i18n.currentLang;
+        document.documentElement.lang = this.i18n.currentLang === 'zh-tw'
+            ? 'zh-TW'
+            : this.i18n.currentLang === 'zh'
+                ? 'zh-CN'
+                : this.i18n.currentLang;
 
         // <title>, <meta description>
         document.title = ui('metaTitle');

@@ -18,7 +18,8 @@
 
             const hint = document.createElement('div');
             hint.className = 'mirror-swipe-hint';
-            const lang = (document.documentElement.lang || 'ko').slice(0, 2);
+            const rawLang = String(document.documentElement.lang || 'ko').trim().toLowerCase().replace(/_/g, '-');
+            const lang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.startsWith('pt') ? 'pt' : rawLang.slice(0, 2);
             const hintTexts = {
                 ko: '손가락이나 마우스로 거울을 닦아 주세요 (어느 방향이든)',
                 en: 'Wipe the fog with finger or mouse (any direction)',

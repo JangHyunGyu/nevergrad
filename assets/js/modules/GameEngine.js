@@ -2677,7 +2677,7 @@ this._handleTimedResult(
                 pt: 'Após treze primaveras suspensas, atravessamos o portão juntos sob o amanhecer.',
                 zh: '经历十三个停滞的春天后，大家一起走出了那扇校门。'
             ,
-                'zh-tw': '經歷十三個停滯的春天后，大家一起走出了那扇校門。'
+                'zh-tw': '經歷十三個停滯的春天後，大家一起走出了那扇校門。'
             },
             'escape': {
                 ko: '빗줄기 너머 낯선 새벽 공기가 폐부 깊숙이 스며든다.',

@@ -231,6 +231,35 @@ var NEVERGRAD_SPEAKER_NAMES = {
         "boy_next_to_me": "邻座的男生",
         "window_girl": "窗边的女生"
     }
+,
+    "zh-tw": {
+        "me": "我",
+        "unknown": NEVERGRAD_TEXT_MARKERS.unknownName("zh"),
+        "school_broadcast": "[校內廣播]",
+        "eunsu_full": "樸恩秀",
+        "eunsu": "恩秀",
+        "riin_full": "姜莉仁",
+        "riin": "莉仁",
+        "sea_full": "韓世雅",
+        "sea": "世雅",
+        "yuna_full": "崔由娜",
+        "yuna": "由娜",
+        "seolhwa_full": "李雪花",
+        "seolhwa": "雪花",
+        "classmate_a": "同學A",
+        "classmate_b": "同學B",
+        "student": "學生",
+        "student_a": "學生A",
+        "student_b": "學生B",
+        "boy": "男生",
+        "girl": "女生",
+        "boy_student": "男生",
+        "girl_student": "女生",
+        "girl_student_a": "女生A",
+        "girl_student_b": "女生B",
+        "boy_next_to_me": "鄰座的男生",
+        "window_girl": "窗邊的女生"
+    }
 };
 
 var SCENARIO_SPEAKERS = {
@@ -2449,6 +2478,7 @@ NEVERGRAD_SPEAKER_NAMES["fr"]["minsu"] = "Minsu";
 NEVERGRAD_SPEAKER_NAMES["de"]["minsu"] = "Minsu";
 NEVERGRAD_SPEAKER_NAMES["pt"]["minsu"] = "Minsu";
 NEVERGRAD_SPEAKER_NAMES["zh"]["minsu"] = "敏秀";
+NEVERGRAD_SPEAKER_NAMES["zh-tw"]["minsu"] = "敏秀";
 
 Object.assign(SCENARIO_SPEAKERS, {
     "day1_lunch_sea_share_1": "sea",
@@ -3457,6 +3487,11 @@ const NEVERGRAD_ARCHIVE_PROTAGONIST_NAMES = {
         "Lee Junho"
     ],
     "zh": [
+        "金泰浩",
+        "李俊浩"
+    ]
+,
+    "zh-tw": [
         "金泰浩",
         "李俊浩"
     ]

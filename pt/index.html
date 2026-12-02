@@ -45,6 +45,7 @@
     <link rel="alternate" hreflang="de" href="https://nevergrad.archerlab.dev/de/">
     <link rel="alternate" hreflang="pt" href="https://nevergrad.archerlab.dev/pt/">
     <link rel="alternate" hreflang="zh-CN" href="https://nevergrad.archerlab.dev/zh/">
+    <link rel="alternate" hreflang="zh-TW" href="https://nevergrad.archerlab.dev/zh-tw/">
     <link rel="alternate" hreflang="x-default" href="https://nevergrad.archerlab.dev/">
 
     <!-- OG Tags -->
@@ -109,16 +110,7 @@
         "price": "0",
         "priceCurrency": "KRW"
       },
-      "inLanguage": [
-        "ko",
-        "en",
-        "ja",
-        "es",
-        "fr",
-        "de",
-        "pt",
-        "zh-CN"
-      ],
+      "inLanguage": ["ko", "en", "ja", "es", "fr", "de", "pt", "zh-CN", "zh-TW"],
       "url": "https://nevergrad.archerlab.dev",
       "image": "https://nevergrad.archerlab.dev/assets/images/social/nevergrad-representative.png",
       "author": {
@@ -145,16 +137,7 @@
           "publisher": {
             "@id": "https://archerlab.dev/#organization"
           },
-          "inLanguage": [
-            "ko",
-            "en",
-            "ja",
-            "es",
-            "fr",
-            "de",
-            "pt",
-            "zh-CN"
-          ]
+          "inLanguage": ["ko", "en", "ja", "es", "fr", "de", "pt", "zh-CN", "zh-TW"]
         },
         {
           "@type": "WebPage",
@@ -184,7 +167,7 @@
   <script src="../assets/js/archerlab-session.js" defer data-archerlab-account></script>
 </head>
 <body>
-<noscript><main style="max-width:720px;margin:0 auto;padding:24px;font-family:sans-serif;line-height:1.7"><h1>Nevergrad: 졸업하지 못한 교실</h1><p>다운로드 없이 브라우저에서 하는 무료 학원 미스터리 비주얼 노벨입니다. 5일 동안의 선택에 따라 결말이 갈립니다. 8개 언어로 플레이할 수 있습니다. 게임 화면은 JavaScript가 켜져 있어야 열립니다.</p><ul><li><a href="/seo/nevergrad-about">Nevergrad 서비스 안내</a></li><li><a href="/en/">English</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="https://archerlab.dev/seo/archerlab-about">ArcherLab 서비스 전체 안내</a></li></ul></main></noscript>
+<noscript><main style="max-width:720px;margin:0 auto;padding:24px;font-family:sans-serif;line-height:1.7"><h1>Nevergrad: 졸업하지 못한 교실</h1><p>다운로드 없이 브라우저에서 하는 무료 학원 미스터리 비주얼 노벨입니다. 5일 동안의 선택에 따라 결말이 갈립니다. 9개 언어로 플레이할 수 있습니다. 게임 화면은 JavaScript가 켜져 있어야 열립니다.</p><ul><li><a href="/seo/nevergrad-about">Nevergrad 서비스 안내</a></li><li><a href="/en/">English</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="https://archerlab.dev/seo/archerlab-about">ArcherLab 서비스 전체 안내</a></li></ul></main></noscript>
     <!-- ===== Title Screen ===== -->
     <div id="title-screen" class="screen active">
         <a href="https://archerlab.dev" rel="noopener noreferrer" class="archerlab-link" aria-label="Página inicial da ArcherLab" title="ArcherLab">ArcherLab</a>
@@ -197,13 +180,14 @@
             <option value="/de/">Deutsch</option>
             <option value="/pt/">Português (Brasil)</option>
             <option value="/zh/">简体中文</option>
+            <option value="/zh-tw/">繁體中文</option>
         </select>
         <script>
             (function(){
                 var s=document.querySelector('.lang-switcher');
                 if(!s)return;
                 var p=location.pathname,c='/';
-                ['/en/','/ja/','/es/','/fr/','/de/','/pt/','/zh/'].forEach(function(x){if(p.indexOf(x)===0)c=x;});
+                ['/en/','/ja/','/es/','/fr/','/de/','/pt/','/zh/','/zh-tw/'].forEach(function(x){if(p.indexOf(x)===0)c=x;});
                 for(var i=0;i<s.options.length;i++)if(s.options[i].value===c){s.selectedIndex=i;break;}
             })();
         </script>

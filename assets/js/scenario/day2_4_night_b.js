@@ -255,6 +255,8 @@ Object.assign(SCENARIO[2], {
                 de: "[Hanul Sicherheits-App] Subjekt #13 Uberwachung - Schlaf erkannt",
                 pt: "[App de Seguranca Hanul] Monitoramento do sujeito #13 - sono detectado",
                 zh: "[哈努尔智慧校园 学生安全App] 受试者 #13 监测中 - 检测到睡眠"
+            ,
+                'zh-tw': "[哈努爾智慧校園 學生安全App] 受試者 #13 監測中 - 檢測到睡眠"
             },
             phoneFlashDuration: 300
         },

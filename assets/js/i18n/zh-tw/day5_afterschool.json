@@ -1,0 +1,361 @@
+{
+    "day5_after_start": {
+        "text": "*放學後。*"
+    },
+    "day5_after_branch": {
+        "text": ""
+    },
+    "day5_after_cage_1": {
+        "text": "你確定嗎？"
+    },
+    "day5_after_cage_2": {
+        "text": "嗯。"
+    },
+    "day5_after_cage_3": {
+        "text": "*恩秀老師合上點名冊最下面那一欄，笑了笑。*"
+    },
+    "day5_after_cage_4": {
+        "text": "那就好。"
+    },
+    "day5_after_cage_5": {
+        "text": "*恩秀老師摟住我的肩把我帶回座位，指尖透著涼意。*"
+    },
+    "day5_after_cage_6": {
+        "text": "*一落座，世雅就走過來把茶杯推到我手邊。莉仁老師和恩秀老師也都在笑著。*\n\n喝茶吧。留在這裡就好，你的座位一直都沒變過呀。"
+    },
+    "day5_after_cage_7": {
+        "text": "{name}，你只要待在這裡就好。就待在點名冊上你的那個座位上。"
+    },
+    "day5_after_cage_8": {
+        "text": "*我喝著茶，把杯子放了下來。水聲之間，我聽見一句“快逃”，隨即又消失了。*"
+    },
+    "day5_after_cage_9": {
+        "text": "*大家幾乎同時笑了起來。明明是陌生的景象，握著杯子的手卻漸漸鬆了力氣。*"
+    },
+    "day5_after_cage_10": {
+        "text": "*我忘了自己想說什麼。點名冊上，有我的名字。*"
+    },
+    "day5_after_caught_1": {
+        "text": "*睜開眼，閃爍的日光燈下是粗糙的水泥天花板——地下室。對面椅子上，還沒醒過來的由奈正被綁在上面。*"
+    },
+    "day5_after_caught_2": {
+        "text": "*我想動手，可手腕上的皮帶讓我無法從椅子上掙脫。*"
+    },
+    "day5_after_caught_3": {
+        "text": "*和夢裡見過的一樣，同樣的椅子、同樣的皮帶、同樣的日光燈。*"
+    },
+    "day5_after_caught_4": {
+        "text": "醒了啊，{name}。"
+    },
+    "day5_after_caught_5": {
+        "text": "你試圖脫離？你知道那有多危險嗎？"
+    },
+    "day5_after_caught_6": {
+        "text": "我來準備最後的檢查。只要抽血再接上輸液就結束了。"
+    },
+    "day5_after_caught_7": {
+        "text": "*莉仁老師消毒我的肘彎。酒精棉冰涼地貼到皮膚上。我繃緊手腕。*\n\n我的檢查？把人綁著做的也叫檢查嗎？"
+    },
+    "day5_after_caught_choice": {
+        "text": "*該怎麼辦？*",
+        "choices": [
+            "反抗",
+            "接受"
+        ]
+    },
+    "day5_after_caught_resist_1": {
+        "text": "*我渾身用力。皮帶勒進手腕。可我還是沒有鬆勁。*"
+    },
+    "day5_after_caught_resist_2": {
+        "text": "放開我！把人綁著算什麼檢查！"
+    },
+    "day5_after_caught_resist_3": {
+        "text": "亂動會有危險的。別動——"
+    },
+    "day5_after_caught_resist_4": {
+        "text": "*停電後，日光燈熄滅了。*"
+    },
+    "day5_after_caught_resist_5": {
+        "text": "*黑暗中，一絲冰涼的觸感掠過手腕。視野裡疊上了雪花的殘影，可摸索著皮質束縛帶的，是我自己的手。*"
+    },
+    "day5_after_caught_resist_6": {
+        "text": "*明明眼前一片漆黑，左手卻先摸到了搭扣。指尖順著從前解開過的步驟，熟練地抽出了鎖舌。*"
+    },
+    "day5_after_caught_resist_7": {
+        "text": "*我在黑暗中奔跑。指尖沿著牆上的刮痕滑過，腳步折向安全出口的方向。*"
+    },
+    "day5_after_caught_submit_1": {
+        "text": "*力氣消失了。皮帶不再疼。頭垂下去，眼睛閉上了。*"
+    },
+    "day5_after_caught_submit_2": {
+        "text": "*注射器碰到了手臂。針頭紮了進去。冰涼的液體順著血管擴散開來。*"
+    },
+    "day5_after_caught_submit_3": {
+        "text": "*體溫升高。思緒變得模糊。*"
+    },
+    "day5_after_caught_submit_4": {
+        "text": "*剛才還在想的那個名字，想不起來了。連第一個音節都沒有留下。*"
+    },
+    "day5_after_confront_1": {
+        "text": "*有人不慌不忙地從後面的樓梯一級一級走上來。*"
+    },
+    "day5_after_confront_2": {
+        "text": "*恩秀老師的皮鞋敲在水泥地上，聲音越來越近。*"
+    },
+    "day5_after_confront_3": {
+        "text": "*皮鞋聲在樓梯盡頭停住了。恩秀老師現身，氣喘吁吁，頭髮凌亂。*\n\n站在那裡。別再靠近了。"
+    },
+    "day5_after_confront_4": {
+        "text": "*站在樓梯轉檯上的恩秀老師喘著氣抬頭看我，臉上的笑意已經一絲不剩。*"
+    },
+    "day5_after_confront_5": {
+        "text": "{name}，在那裡停下。安全出口那邊是封閉區域。"
+    },
+    "day5_after_confront_6": {
+        "text": "*恩秀把針筒換到右手。針尖在應急燈下閃了一下。*\n\n請把那個放下。"
+    },
+    "day5_after_confront_7": {
+        "text": "*恩秀的額頭溼了，眼下一片青黑。安全出口吹進來一陣冷風。*"
+    },
+    "day5_after_confront_8": {
+        "text": "每份記錄表上都有同樣的四欄。脫離。追蹤。回收。初始化。"
+    },
+    "day5_after_confront_9": {
+        "text": "第一次，我很生氣。第二次，我想找出原因。"
+    },
+    "day5_after_confront_10": {
+        "text": "從第三次起，比起你逃走的那天，我更討厭第二天早上。因為你認不出我了。"
+    },
+    "day5_after_confront_11": {
+        "text": "所以我先把門鎖上。派人盯著，讓你裝上App，連上學的路也堵住了。"
+    },
+    "day5_after_confront_12": {
+        "text": "我先去掉了你討厭的聲音。小菜、座位、對話的順序，也都改了。數字變好了。"
+    },
+    "day5_after_confront_13": {
+        "text": "第1天你走進教室的時候，明明是一直在用的表格，我的筆尖卻在紙上卡了兩次。"
+    },
+    "day5_after_confront_14": {
+        "text": "我以為習慣了就好。可每次看你露出不認識我的眼神，我都怎麼也寫不完報告的最後一句。"
+    },
+    "day5_after_confront_15": {
+        "text": "*恩秀老師攥著針筒走近。離緊急出口還有三步。*\n\n您又要抹掉我嗎？"
+    },
+    "day5_after_confront_16": {
+        "text": "*注射器裡的液體在日光燈下閃著光。標籤上用小字寫著'RESET / S-13'。*"
+    },
+    "day5_after_confront_17": {
+        "text": "現在選吧，{name}。只要這一針下去，今天看過的所有檔案都會忘掉，像以前一樣輕鬆。"
+    },
+    "day5_after_confront_18": {
+        "text": "清掉記憶，週一早上就能從轉學第一天重新開始。回到教室來吧。"
+    },
+    "day5_after_confront_19": {
+        "text": "*一滴液體從針尖落到地上。恩秀老師沒有放下手。*\n\n我要從那扇門出去。"
+    },
+    "day5_after_confront_20": {
+        "text": "*針尖上的那滴液體在顫動。風從安全出口那邊吹進來。樓梯下面，雪花一言不發地站著。*"
+    },
+    "day5_after_final_choice": {
+        "text": "*視野邊緣泛起紅色。牆鍾指向 22:58，距離重置只剩兩分鐘。*\n\n*文字糊成一片，唯獨中間那行字跡清晰。*\n\n***'……請把我抹掉。'***\n\n*上下兩行始終模糊。*",
+        "choices": [
+            "不行。我會記住的。",
+            "請把我抹掉。",
+            "一起離開吧，老師。"
+        ]
+    },
+    "day5_after_true_1": {
+        "text": "*恩秀老師失手掉下了注射器，玻璃撞在瓷磚上摔得粉碎。*"
+    },
+    "day5_after_true_2": {
+        "text": "是啊。這一次也是朝門那邊。"
+    },
+    "day5_after_true_3": {
+        "text": "*老師閉上眼，讓開了路。*\n\n由娜，就是現在。往門走，我馬上跟來。"
+    },
+    "day5_after_true_4": {
+        "text": "*我和由娜一起穿過安全出口，來到了舊館後面的緊急樓梯。*"
+    },
+    "day5_after_true_5": {
+        "text": "*深夜的空氣很冷。隔著學校的圍欄，能看到馬路。我回頭看了一眼。*"
+    },
+    "day5_after_true_6": {
+        "text": "*雪花站在安全出口的裡面，沒能走出門外。*\n\n一起來。我拉著你，就能出來嗎？"
+    },
+    "day5_after_true_7": {
+        "text": "雪花——"
+    },
+    "day5_after_true_seolhwa_branch": {
+        "text": "走。"
+    },
+    "day5_after_true_8": {
+        "text": "走。現在。"
+    },
+    "day5_after_true_9": {
+        "text": "*應急燈的光穿過她微笑的臉，一直照到後面的瓷磚上。*"
+    },
+    "day5_after_true_10": {
+        "text": "六次都停在了這裡。今天，直接出去。"
+    },
+    "day5_after_true_11": {
+        "text": "我的記錄到此為止。你越過那扇門去。"
+    },
+    "day5_after_true_11a": {
+        "text": "李雪花。這個名字，我會記住。"
+    },
+    "day5_after_true_12": {
+        "text": "*雪花的身影消散了，雨天的樓梯、溼透的校服袖口、握著我左手的那隻冰涼的手，一下子湧上心頭。*"
+    },
+    "day5_after_forget_1": {
+        "text": "請抹掉吧。"
+    },
+    "day5_after_forget_2": {
+        "text": "你確定？"
+    },
+    "day5_after_forget_3": {
+        "text": "那些空白的欄位，全都是我的記錄，對吧。"
+    },
+    "day5_after_forget_4": {
+        "text": "知道這些之後，我沒有勇氣就這麼活下去。"
+    },
+    "day5_after_forget_5": {
+        "text": "求您了，抹掉吧。讓我把一切都忘掉。"
+    },
+    "day5_after_forget_6": {
+        "text": "*恩秀舉起注射器，湊近我的手臂。*\n\n可以閉上眼睛吧？"
+    },
+    "day5_after_forget_7": {
+        "text": "對不起。"
+    },
+    "day5_after_forget_8": {
+        "text": "*冰涼的針扎進手臂，意識漸漸模糊。*"
+    },
+    "day5_after_forget_9": {
+        "text": "*最後看到的雪花，嘴唇在動，卻聽不到聲音。*"
+    },
+    "day5_after_forget_10": {
+        "text": "*我讀著她的唇形。“別忘了。”*"
+    },
+    "day5_after_forget_11": {
+        "text": "*我忘了。*"
+    },
+    "day5_after_forget_12": {
+        "text": "*只剩下日光燈嗡嗡的聲響。*"
+    },
+    "day5_after_resist_1": {
+        "text": "一起？"
+    },
+    "day5_after_resist_2": {
+        "text": "這恐怕不是您第一次簽字。可是，不能再簽了。"
+    },
+    "day5_after_resist_3": {
+        "text": "*恩秀老師一時什麼話也沒說。*"
+    },
+    "day5_after_resist_4": {
+        "text": "不是的。從第三次開始，就是我自己的選擇。"
+    },
+    "day5_after_resist_5": {
+        "text": "那之後的簽名，全都是我的筆跡，{name}。"
+    },
+    "day5_after_resist_6": {
+        "text": "老師要是留下，又會有別的學生坐到那個位置上。"
+    },
+    "day5_after_resist_7": {
+        "text": "*只有我能看見的雪花，在恩秀老師的肩頭後方與安全出口標誌下交替晃動著。*"
+    },
+    "day5_after_resist_8": {
+        "text": "每換上一塊新名牌，她的笑不就少了一分嗎。"
+    },
+    "day5_after_resist_9": {
+        "text": "*我把雪花低喃的那句話原封不動地說出了口。*\n\n每次換上新名牌時您都會笑，對吧？可越到後來，您就越笑不久了。"
+    },
+    "day5_after_resist_10": {
+        "text": "老師，您也該出去了。"
+    },
+    "day5_after_resist_11": {
+        "text": "*老師把注射器放在地上，站了很久。*\n\n就放著吧。現在用那隻手開門。"
+    },
+    "day5_after_resist_12": {
+        "text": "出去之後，每一份檔案上都會有我的名字。"
+    },
+    "day5_after_resist_13": {
+        "text": "我知道。"
+    },
+    "day5_after_resist_13a": {
+        "text": "你可能會進監獄。"
+    },
+    "day5_after_resist_13b": {
+        "text": "我知道。"
+    },
+    "day5_after_resist_13c": {
+        "text": "第十一個吳泰賢說過，他相信我。說我是老師，所以沒關係。"
+    },
+    "day5_after_resist_13d": {
+        "text": "*恩秀老師沒能把話說完，默默閉上了嘴。*\n\n那時我都說了相信您……可您最後又做了什麼？"
+    },
+    "day5_after_resist_13e": {
+        "text": "那天夜裡，是我把他的記憶擦掉的。第二天早上，他問我：‘老師，您是哪位？’"
+    },
+    "day5_after_resist_13f": {
+        "text": "可我還是簽了字。下一行，再下一行。"
+    },
+    "day5_after_resist_13g": {
+        "text": "我親手把你抹掉了。就算這樣，你還……？"
+    },
+    "day5_after_resist_14": {
+        "text": "*恩秀老師捂著嘴，半天沒再說出話來。*\n\n我都聽見了。至今為止都是您親手乾的，所以親手叫停這件事的也必須是您。"
+    },
+    "day5_after_resist_15": {
+        "text": "帶上由奈一起出去吧。就算出去以後要受懲罰，也比留在這裡繼續寫下一行強得多。"
+    },
+    "day5_after_ghost_1": {
+        "text": "*我想轉身，腳卻動不了。*"
+    },
+    "day5_after_ghost_2": {
+        "text": "*恩秀老師攥著注射器步步逼近。*"
+    },
+    "day5_after_ghost_3": {
+        "text": "我來。"
+    },
+    "day5_after_ghost_4": {
+        "text": "雪花——？"
+    },
+    "day5_after_ghost_5": {
+        "text": "整整六次，你都在這裡停下了。別看恩秀，跟著我的聲音走。"
+    },
+    "day5_after_ghost_6": {
+        "text": "先用左手拉下旁邊的警報拉桿。門一開就立刻跑。"
+    },
+    "day5_after_ghost_7": {
+        "text": "*雪華直直望著我，露出了一張我在任何一張照片裡都未曾見過的神情。*\n\n……別隻想著把我一個人推出去。"
+    },
+    "day5_after_ghost_8": {
+        "text": "跑。現在。"
+    },
+    "day5_after_ghost_9": {
+        "text": "*身體動了。腳尖轉向了安全出口。我拉起由娜的手，跑了起來。*\n\n由娜，別鬆手，快跑！"
+    },
+    "day5_after_ghost_10": {
+        "text": "*我的左手一把拽下牆上的警報拉桿，拉起由娜的手撞開門衝了出去。回頭望去，安全出口門內的殘影裡，雪花正微笑著。*"
+    },
+    "day5_after_ghost_11": {
+        "text": "不會再有下一塊名牌了。"
+    },
+    "day5_after_ghost_12": {
+        "text": "*隨著我拉響的警報鈴震徹走廊，應急燈下晃動的雪花殘影隨之散去。*"
+    },
+    "day5_after_ghost_13": {
+        "text": "*教學樓內警笛、雜沓的腳步和喊聲攪成一片。我催著拿好相機的由奈先跑向車站前的派出所，回頭看去，消防樓梯欄杆外側依然幽幽晃著雪華的身影。*"
+    },
+    "day5_after_end": {
+        "text": "*太陽落山了。*"
+    },
+    "day5_after_confront_observe": {
+        "text": "*風從安全出口的縫隙裡吹進來。教室裡的灰塵味暫時被推開了。*",
+        "choices": [
+            "繼續盯著注射器",
+            "聽恩秀的聲音",
+            "去找雪花"
+        ]
+    }
+}

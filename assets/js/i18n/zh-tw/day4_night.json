@@ -1,0 +1,526 @@
+{
+    "day4_night_start": {
+        "text": "*回到房間。我鎖上門，還掛上了防盜鏈。*"
+    },
+    "day4_night_start_2": {
+        "text": "*掛好鏈子後，我在門前放了一把椅子。椅子腿抵著門，吱呀作響。*"
+    },
+    "day4_night_start_3": {
+        "text": "*玄關上方，門鎖廠商貼紙的下面貼著一個小小的管理編號。入住的時候我沒見過這串數字。*"
+    },
+    "day4_night_phone": {
+        "text": "*手機響了。是世雅。*"
+    },
+    "day4_night_phone_2": {
+        "text": "{name}，你今天突然不見了，我好擔心。"
+    },
+    "day4_night_phone_3": {
+        "text": "明天也一起去吧。"
+    },
+    "day4_night_phone_4": {
+        "text": "說好了哦。"
+    },
+    "day4_night_phone_5": {
+        "text": "*30秒後。世雅*\n\n說好了哦。"
+    },
+    "day4_night_phone_6": {
+        "text": "*15秒後。世雅*\n\n說好了嗎？"
+    },
+    "day4_night_phone_7": {
+        "text": "*震動還沒結束，下一個對話方塊就出現了。*"
+    },
+    "day4_night_phone_8": {
+        "text": "*10秒後。世雅*\n\n你睡了嗎？"
+    },
+    "day4_night_phone_9": {
+        "text": "*5秒後。世雅*\n\n……別睡。再等一會兒。"
+    },
+    "day4_night_phone_10": {
+        "text": "*3秒後。世雅*\n\n拜託了"
+    },
+    "day4_night_phone_11": {
+        "text": "*沒有出現已讀標記。我鎖住了螢幕。*"
+    },
+    "day4_night_phone_eunsu": {
+        "text": "明天能早一點來嗎？我有話要跟你說。"
+    },
+    "day4_night_phone_eunsu_2": {
+        "text": "晚安，{name}。"
+    },
+    "day4_night_phone_eunsu_3": {
+        "text": "*“晚安”。對話方塊下面，學生安全App的圖示也一起浮在那裡。*"
+    },
+    "day4_night_phone_end": {
+        "text": "*我把手機放進抽屜。震動還在繼續。我用毛巾裹住它，把聲音壓下去。*"
+    },
+    "day4_night_save_glitch": {
+        "text": "*用毛巾裹著的手機在抽屜裡自己又震了起來。*"
+    },
+    "day4_night_save_glitch_2": {
+        "text": "*我把它拿出來。螢幕上是學生安全App的通知。*"
+    },
+    "day4_night_save_glitch_3": {
+        "text": "*“受試——”閃了一下。通知變了。“晚上好，{name}！”*"
+    },
+    "day4_night_save_glitch_4": {
+        "text": "*通知記錄裡沒有同一時間的條目。*"
+    },
+    "day4_night_save_glitch_5": {
+        "text": "*我開啟App，出來的不是平時的學生選單，而是黑底白字的管理員面板。*"
+    },
+    "day4_night_save_glitch_6": {
+        "text": "***螢幕頂端：“NEVERGRAD — 受試者管理系統 v4.7”***"
+    },
+    "day4_night_save_glitch_7": {
+        "text": "*列表彈了出來。共13行。\n\n#01 金道鎮 — 終止\n#03 樸瑞鎮 — 終止 / 第4天嘗試從正門脫離\n#07 金泰浩 — ██ 反應 / 外部接觸：李雪花\n#09 韓志浩 — 終止 / 第3天提前暴露\n……\n#13 {name} — 進行中\n\n其餘各行被灰字遮住，收在摺疊選單內。*"
+    },
+    "day4_night_save_glitch_8": {
+        "text": "*我從上到下用手指逐行滑過這十三行，前十二人裡有十一個旁邊都印著“終止”。*"
+    },
+    "day4_night_save_glitch_9": {
+        "text": "*日期的間隔並不一致，3個月、4個月、3個月……但時長全都一樣。**5天。***"
+    },
+    "day4_night_save_glitch_10": {
+        "text": "*只有 #07 不一樣。“異常反應”。外部接觸：李雪花。我的手指在翻到雪花的名字時停住了。*"
+    },
+    "day4_night_save_glitch_11": {
+        "text": "*#09。韓志浩。第3天提前被發現。到第三天就結束了。行尾的處理時間比其他行早了兩天。*"
+    },
+    "day4_night_save_glitch_12": {
+        "text": "*#13。我的名字。“進行中”。*"
+    },
+    "day4_night_save_glitch_13": {
+        "text": "*我往下滑。下面還有更多標籤頁。*"
+    },
+    "day4_night_save_glitch_14": {
+        "text": "*“位置追蹤記錄”。我點了進去。學校平面圖上，一個紅點在移動。那是我過去四天的行動軌跡。*"
+    },
+    "day4_night_save_glitch_15": {
+        "text": "*過去四天的路線以同樣速度重播。校門、樓梯，連久留的樓層都標著數字。*"
+    },
+    "day4_night_save_glitch_16": {
+        "text": "*第2天我點下去的許可權請求提示，還留在眼前。'校內發生緊急情況時，用於確認學生位置所必需'。*"
+    },
+    "day4_night_save_glitch_17": {
+        "text": "*螢幕下方的許可權列表。允許的是 ON，被我攔下的是灰色鎖定。只有位置還開著。*"
+    },
+    "day4_night_save_glitch_18": {
+        "text": "*那天不管點了允許還是拒絕都沒用，這四天的定位記錄一天不落全留著。*"
+    },
+    "day4_night_save_glitch_19": {
+        "text": "*App自己關掉了，回到平時的學生選單。“晚上好，{name}！”*"
+    },
+    "day4_night_save_glitch_20": {
+        "text": "*分明是同一個圖示。白天只是普通的學生證二維碼，到了夜裡卻彈出了13行記錄。*"
+    },
+    "day4_night_mirror": {
+        "text": "*我解開校服襯衫的兩顆釦子，原本扣著領釦的地方在皮膚上泛紅。我走進洗手間，開啟水龍頭，洗了把臉。*"
+    },
+    "day4_night_mirror_2": {
+        "text": "*又潑了兩次冷水，手還是無法鬆開洗手池邊緣。*"
+    },
+    "day4_night_mirror_3": {
+        "text": "*鏡子。蒙著一層霧氣。*"
+    },
+    "day4_night_mirror_4": {
+        "text": "*到現在我一次也沒擦過。沒有一絲手印的霧氣覆在鏡面上。*"
+    },
+    "day4_night_mirror_5": {
+        "text": "*水珠順著霧氣滑落，最先露出來的是與視線齊平的那一塊。*"
+    },
+    "day4_night_mirror_6": {
+        "text": "*……這一次，我必須擦。*"
+    },
+    "day4_night_mirror_7": {
+        "text": "*把手掌放在鏡子前，數到二的過程中，我動彈不得。*"
+    },
+    "day4_night_mirror_8": {
+        "text": "*身後有動靜。我回頭，雪花站在浴室門前。水從溼透的校服袖口往下滴。*\n\n雪花，今天也沒能擦鏡子。"
+    },
+    "day4_night_mirror_9": {
+        "text": "*雪花默默看著我。眼下深深地凹陷著。*\n\n為什麼每次都會在鏡子前停住？"
+    },
+    "day4_night_mirror_10": {
+        "text": "別擦。"
+    },
+    "day4_night_mirror_11": {
+        "text": "現在還別看。"
+    },
+    "day4_night_mirror_12": {
+        "text": "*我又看向鏡子。*"
+    },
+    "day4_night_mirror_swipe": {
+        "text": "*我抬起手，把手掌貼在鏡面上。很涼。*"
+    },
+    "day4_night_mirror_swipe_2": {
+        "text": "*從上往下，擦了一下。*"
+    },
+    "day4_night_mirror_swipe_3": {
+        "text": "*霧氣散開，額頭露了出來。*"
+    },
+    "day4_night_mirror_swipe_4": {
+        "text": "*第二下。眼睛露了出來。*"
+    },
+    "day4_night_mirror_swipe_5": {
+        "text": "*第三下擦過，鼻子、嘴、下巴，我的整張臉都露了出來。*"
+    },
+    "day4_night_mirror_hit1": {
+        "text": "*鏡子裡映出我的身後。*"
+    },
+    "day4_night_mirror_hit1_2": {
+        "text": "*沒有人。*"
+    },
+    "day4_night_mirror_hit1_3": {
+        "text": "*只有雪花剛才站過的位置空著。*"
+    },
+    "day4_night_mirror_hit1_4": {
+        "text": "鏡子裡沒有你。你就在我身後，可為什麼——\n\n*我張開嘴，卻發不出聲音。*"
+    },
+    "day4_night_mirror_hit1_5": {
+        "text": "*我回頭，雪花就在那裡。水從溼發的髮梢滴下來，眼角也溼著。*\n\n明明站在這裡，為什麼鏡子裡沒有你？"
+    },
+    "day4_night_mirror_hit1_6": {
+        "text": "*再看鏡子，只映出我自己和空蕩蕩的浴室。*"
+    },
+    "day4_night_mirror_hit1_7": {
+        "text": "*回頭看，雪花在。看鏡子，她不在。再回頭，她在。鏡子裡還是沒有她。*\n\n先別動。我沒看錯啊。"
+    },
+    "day4_night_mirror_hit1_8": {
+        "text": "*鏡中的日光燈下，只有一片空空的瓷磚延伸開去。*"
+    },
+    "day4_night_mirror_hit1_9": {
+        "text": "*只有雪花站過的位置旁的毛巾架，白白地映在鏡中。*"
+    },
+    "day4_night_mirror_hit1_10": {
+        "text": "*昨晚站在我房間裡的雪花的身影，與應用裡的 #07 記錄連成了一線。*"
+    },
+    "day4_night_mirror_hit1_11": {
+        "text": "*我想起在應用裡看過的#07行。'外部接觸：李雪花'。旁邊的部分被塗黑了。*\n\n雪花，你名字旁邊有一塊被遮住。那裡寫了什麼？"
+    },
+    "day4_night_mirror_hit1_12": {
+        "text": "*鏡子裡的浴室空無一人，視野右端卻晃動著溼漉漉的髮絲。*\n\n別看了。別在鏡子裡找我，看這邊。"
+    },
+    "day4_night_mirror_hit1_13": {
+        "text": "*鏡子和視野的邊緣錯開了一格。*"
+    },
+    "day4_night_mirror_hit1_14": {
+        "text": "對不起。"
+    },
+    "day4_night_mirror_hit1_15": {
+        "text": "雪花，你是在對我說話吧？"
+    },
+    "day4_night_mirror_hit2": {
+        "text": "*我的視線沒有從鏡子上移開。*"
+    },
+    "day4_night_mirror_hit2_2": {
+        "text": "*4天來第一次好好看自己的臉。水珠從下巴尖滴落，脖子上只留著名牌掛繩的印子。*"
+    },
+    "day4_night_mirror_hit2_3": {
+        "text": "*方才在鏡面上掠過的那些名字與照片，此刻和鏡裡的這張臉嚴絲合縫地疊在了一起。*"
+    },
+    "day4_night_mirror_hit2_4": {
+        "text": "*#01，金道真。黑色短髮，連眉骨線條都一樣。*"
+    },
+    "day4_night_mirror_hit2_5": {
+        "text": "*#03，樸瑞鎮。棕色頭髮，嘴角弧度都一樣。*"
+    },
+    "day4_night_mirror_hit2_6": {
+        "text": "*#07，金泰浩。瘦削的臉頰，但五官位置絲毫不差。*"
+    },
+    "day4_night_mirror_hit2_7": {
+        "text": "*髮色不同，名字不同，但眼睛、鼻子、嘴的位置全都一樣。*"
+    },
+    "day4_night_mirror_hit2_8": {
+        "text": "*我的名牌就掛在最後一行。*"
+    },
+    "day4_night_mirror_hit2_9": {
+        "text": "*咖啡口味、便當裡的菜、點名冊上的空格、雪花的記錄，全都整理在我的名字之下。*"
+    },
+    "day4_night_mirror_overlay": {
+        "text": ""
+    },
+    "day4_night_mirror_collapse": {
+        "text": "*我踉蹌後退，後背撞上了牆。*"
+    },
+    "day4_night_mirror_collapse_2": {
+        "text": "*左手食指指節擦破的皮泡了水火辣辣地疼，櫃門和清晨牆上的折筆畫猛地在腦海裡疊成一處。*"
+    },
+    "day4_night_mirror_collapse_3": {
+        "text": "*我順著牆滑坐下去。瓷磚的寒氣滲進膝蓋。*"
+    },
+    "day4_night_mirror_collapse_4": {
+        "text": "*後槽牙咬得太死，下巴一陣痠痛。*"
+    },
+    "day4_night_mirror_collapse_5": {
+        "text": "*很久都沒能開口。*"
+    },
+    "day4_night_mirror_collapse_6": {
+        "text": "*順著洗手池滑下的水流打溼了手背，一路浸到腕口。*"
+    },
+    "day4_night_mirror_collapse_7": {
+        "text": "*浴室外掛鍾秒針的聲音，隔著門也聽得見。*"
+    },
+    "day4_night_mirror_collapse_8": {
+        "text": "*雪花坐在旁邊，鏡子裡仍只有我。*\n\n不用說話，陪在我旁邊就好。"
+    },
+    "day4_night_mirror_collapse_9": {
+        "text": "*我把手按在雪華蹲坐那側的地磚上，比周圍明顯冰涼許多。*\n\n……這裡冷成這樣，卻唯獨摸不到你。"
+    },
+    "day4_night_plan": {
+        "text": "*我坐到膝蓋發麻，才站了起來。*"
+    },
+    "day4_night_plan_2": {
+        "text": "*鏡中的臉，眼睛腫著，鼻頭髮紅。脖子上留著名牌掛繩的痕跡。*"
+    },
+    "day4_night_plan_3": {
+        "text": "*我翻開筆記本，用左手寫字。字跡歪歪扭扭，每一筆都蹭上濃重的石墨。*"
+    },
+    "day4_night_plan_4": {
+        "text": "*一。同一張臉，第十三個名字。前面的十二欄都寫著“終止”。*"
+    },
+    "day4_night_plan_5": {
+        "text": "*二、恩秀老師攥著門鎖，莉仁老師管著藥劑，世雅連我的小習慣都倒背如流。*"
+    },
+    "day4_night_plan_6": {
+        "text": "*三。#07旁邊有雪花的記錄。鏡子裡照不出她，左手上還留著之前寫字蹭下的石墨痕。*"
+    },
+    "day4_night_plan_7": {
+        "text": "*四、教室裡被抹掉的名字和老樓底層，全都連在同一本賬冊上。*"
+    },
+    "day4_night_plan_8": {
+        "text": "*五、前面十二次全部都是在第五天夜裡結束的。明天就是最後一天。*"
+    },
+    "day4_night_plan_9": {
+        "text": "*六、正門那邊一定被堵死了，想逃出去只能走老樓外側。*"
+    },
+    "day4_night_plan_10": {
+        "text": "*寫字的筆尖停在了紙上。我把筆放下。*"
+    },
+    "day4_night_plan_11": {
+        "text": "*七、莉仁老師和恩秀老師各自藏著話，不到最後一刻分不清誰站哪邊。*"
+    },
+    "day4_night_plan_12": {
+        "text": "*八。#03是在正門被終止的。不能走同一條路。*"
+    },
+    "day4_night_plan_13": {
+        "text": "*九、#07在接觸雪華之後跟別的記錄不一樣，突然停擺了。那天晚上究竟發生了什麼還是空白。*"
+    },
+    "day4_night_plan_14": {
+        "text": "*十。#09行動得太早，第三天就被發現了。*"
+    },
+    "day4_night_plan_15": {
+        "text": "*字寫得歪歪扭扭，但我還是寫到了第十條。*"
+    },
+    "day4_night_plan_choice": {
+        "text": "*我在筆記本末尾寫下了三條路。*",
+        "choices": [
+            "離開學校",
+            "把記錄發到外面",
+            "當面對質恩秀老師"
+        ]
+    },
+    "day4_night_plan_escape": {
+        "text": "*正門早就被監視了。我走舊館的安全出口。*"
+    },
+    "day4_night_plan_expose": {
+        "text": "*帶在身上的證據隨時可能被搜走。先把副本傳到外面去。*"
+    },
+    "day4_night_plan_confront": {
+        "text": "*當著恩秀老師的面，親自亮出13號記錄和之前的12起檔案。*"
+    },
+    "day4_night_plan_final": {
+        "text": "*包裡只放了備忘錄、手機和已經拿到的證據。*"
+    },
+    "day4_night_plan_final_2": {
+        "text": "*我在筆記本的最後一行寫道。*"
+    },
+    "day4_night_plan_final_3": {
+        "text": "***“失敗了十二次。下一行不該再有。明晚之前行動。”***"
+    },
+    "day4_night_plan_final_4": {
+        "text": "*定好了鬧鐘。明天是第五天。*"
+    },
+    "day4_night_end": {
+        "text": "*——第4天結束——*"
+    },
+    "day4_night_deduction_hand": {
+        "text": "*攥著擦破皮的左手食指，我把儲物櫃裡那道折筆和早晨牆上的深痕在腦海裡並排描了一遍。*",
+        "choices": [
+            "用左手比畫筆畫",
+            "回想名牌的字型"
+        ]
+    },
+    "day4_night_deduction_hand_match": {
+        "text": "*換左手比畫，收筆就朝同一邊彎了。名字換了，寫字的手卻沒變。*"
+    },
+    "day4_night_deduction_hand_hint": {
+        "text": "*名牌上沒有這樣的筆畫。我攤開左手，食指上仍沾著石墨。我貼著牆比畫那幾個字。*"
+    },
+    "day4_night_deduction_seolhwa": {
+        "text": "*我重新開啟應用裡的 #07 那一行。'外部接觸：李雪花'。抬頭能看見雪花，鏡子裡卻只有毛巾架。*",
+        "choices": [
+            "對照 #07 的接觸記錄和消失的倒影",
+            "確認浴室燈是否熄滅"
+        ]
+    },
+    "day4_night_deduction_record_match": {
+        "text": "*手指點在#07旁邊那個名字上。原來雪華從那時候起就跟“我”纏在一起了——就算眼下看得見，她也不是真的站在這間浴室裡。*"
+    },
+    "day4_night_deduction_record_hint": {
+        "text": "*燈管和毛巾架都映在鏡子裡。只有雪花的位置是空的。我在 #07 旁的名字與眼前的臉之間來回看。*"
+    },
+    "day4_night_truth_sea_1": {
+        "text": "*按日期調出管理員面板裡的附件，掃描件裡世雅的筆記上，同一道菜名被劃掉又反覆寫上。*"
+    },
+    "day4_night_truth_sea_2": {
+        "text": "*我在螢幕上挑出三張寫著同一問題的便條掃描件並排開啟。*",
+        "choices": [
+            "按日期排序",
+            "先看擦掉的答案",
+            "與本週記錄比對"
+        ]
+    },
+    "day4_night_truth_sea_3": {
+        "text": "*我說話前猜對的答案被糾正了12次。還有一個盒子，上面寫著我不知道的內容。*"
+    },
+    "day4_night_truth_sea_4": {
+        "text": "*重新點開安全應用滑到生活記錄最底端，摺疊起來的管理員面板居然還留著只讀許可權。*"
+    },
+    "day4_night_truth_sea_choice": {
+        "text": "*我從記錄中選擇了為什麼世雅知道我的口味。*",
+        "choices": [
+            "只讀取我的手機搜尋歷史記錄",
+            "從一開始，我們的口味就很相似。",
+            "我為之前的每個週期寫下了不同的答案。"
+        ]
+    },
+    "day4_night_truth_sea_right_1": {
+        "text": "*明明是同一個問題，落款年份卻各不相同。從頭到尾整整十二疊。*"
+    },
+    "day4_night_truth_sea_right_2": {
+        "text": "*連剩下來沒吃的配菜都記得密密麻麻。世雅記我討厭什麼，竟比記我喜歡什麼還要仔細。*"
+    },
+    "day4_night_truth_sea_right_3": {
+        "text": "*我把最初記下我不愛吃那天舊日期抄進筆記本，和這次我親口說出來的日期並排寫在一起。*"
+    },
+    "day4_night_truth_sea_wrong_1": {
+        "text": "*食物備忘的日期比搜尋記錄還早。*"
+    },
+    "day4_night_truth_sea_wrong_2": {
+        "text": "*錯誤答案旁邊，還留著修改過十二次的痕跡。*"
+    },
+    "day4_night_truth_riin_1": {
+        "text": "*從第七批開始，用藥記錄數量減少。每個改變容量的空間都有相同的簽名。*"
+    },
+    "day4_night_truth_riin_2": {
+        "text": "*把雪花名字消失的日期和第一次減藥的日期並排放在一起，兩者之間只隔了一天。*"
+    },
+    "day4_night_truth_riin_3": {
+        "text": "*用藥記錄掃描件旁邊還附著一份尚未開啟的附頁檔案。*",
+        "choices": [
+            "核對庫存數量",
+            "比對劑量簽名",
+            "先把當前開啟的畫面截圖"
+        ]
+    },
+    "day4_night_truth_riin_4": {
+        "text": "*回收金額寫在減少的兩側。逃逸的藥物是單獨計算的。*"
+    },
+    "day4_night_truth_riin_choice": {
+        "text": "為什麼第七次後劑量減少了？",
+        "choices": [
+            "因為庫存藥品短缺。",
+            "為了抑制記憶損傷的徵兆。",
+            "實驗接近尾聲所以減少了用量。"
+        ]
+    },
+    "day4_night_truth_riin_right_1": {
+        "text": "*庫存分類賬中還有足夠的數量。然而，這個數字只在我的處方部分減少了。*"
+    },
+    "day4_night_truth_riin_right_2": {
+        "text": "*紙條上寫著：觀察到損壞。被刪除的名字的第一個字母仍保留在其下方。*"
+    },
+    "day4_night_truth_riin_right_3": {
+        "text": "*我在筆記本上把莉仁老師的簽名日期和雪花的日期並排記了下來。*"
+    },
+    "day4_night_truth_riin_wrong_1": {
+        "text": "*記錄當天到達的新安瓿的數量。關於藥品短缺的解釋並不正確。*"
+    },
+    "day4_night_truth_riin_wrong_2": {
+        "text": "*沒有檔案終止實驗。在正在進行的實驗中，有人只改變了劑量。*"
+    },
+    "day4_night_truth_eunsu_1": {
+        "text": "*董事會報告的有效欄有一個圓圈。內部觀察記錄顯示，當天進行了處置審查。*"
+    },
+    "day4_night_truth_eunsu_2": {
+        "text": "*兩份檔案上籤的都是恩秀老師的名字。這根本不是寫錯的草稿，而是看人下菜的雙套報告。*"
+    },
+    "day4_night_truth_eunsu_3": {
+        "text": "*隨著日期過去到十三號，對於下一個週期批准的每個基礎都重複“有效”一詞。*"
+    },
+    "day4_night_truth_eunsu_4": {
+        "text": "*實驗結束就得把我移交去別處，老師一直改寫報告，就是為了拖住這件事。*"
+    },
+    "day4_night_truth_eunsu_choice": {
+        "text": "為什麼老師們發表了不同的報告？",
+        "choices": [
+            "他們繼續實驗並試圖讓我留在教室裡。",
+            "我不知道檔案的內容，因為我只借了我的簽名。",
+            "我試圖獲得從基金會畢業的許可。"
+        ]
+    },
+    "day4_night_truth_eunsu_right_1": {
+        "text": "*畢業批准那一欄十三次全空著。那枚“有效”印章既是留下我性命的保單，也是把我鎖在這所學校的鐐銬。*"
+    },
+    "day4_night_truth_eunsu_right_2": {
+        "text": "*我收起畫面，在筆記本上記下了老師說過的話——讓我直到最後都留在她的班裡。*"
+    },
+    "day4_night_truth_eunsu_right_3": {
+        "text": "*我只留下一塊空白，準備當面向老師問個清楚。*"
+    },
+    "day4_night_truth_eunsu_wrong_1": {
+        "text": "*她不可能不知道內容——給藥日期是她親手改的，簽名下面的備註也是恩秀老師的字跡。*"
+    },
+    "day4_night_truth_eunsu_wrong_2": {
+        "text": "*畢業批准部分從未填寫過。我回去記錄我的內部觀察。*"
+    },
+    "day4_night_truth_result": {
+        "text": ""
+    },
+    "day4_night_truth_complete_1": {
+        "text": "*當三份記錄的日期連成一行時，誰隱藏了同樣的東西，誰稍微改變了它，就一目瞭然了。*"
+    },
+    "day4_night_truth_complete_2": {
+        "text": "*我把明天要問的問題從筆記本上撕下來，按人分開摺好收進兜裡。*"
+    },
+    "day4_night_truth_complete_3": {
+        "text": "*當我用左手寫下最後的日期時，雪花看著我的手背，靜靜地點了點頭。*"
+    },
+    "day4_night_truth_partial_1": {
+        "text": "*不匹配的日期留空。如果我假裝知道，明天我就不能問同樣的問題。*"
+    },
+    "day4_night_truth_partial_2": {
+        "text": "*我先把核實過的筆記本便條摺好收起。其餘部分截了圖，按明天核對的順序整理妥當。*"
+    },
+    "day4_history_callback_34": {
+        "text": "*我在筆記本中找到了直接從 世雅 那裡聽到的內容。我單獨記下來，看看收到通知的人和被更改許可權的人是否是同一個人。*"
+    },
+    "day4_history_callback_35": {
+        "text": "*我畫了一個鑰匙扣，掛在衛生室的口袋裡。我還得檢查那隻被下了藥的手會開啟哪扇門。*"
+    },
+    "day4_history_callback_36": {
+        "text": "*我把記下的鑰匙便條湊到報告螢幕旁比對，又將門從裡面開那句回答連同日期一起留在了筆記本上。*"
+    },
+    "day4_expansion_action_8_a": {
+        "text": "*我放大掃描件對齊紙上的摺痕，發現不管換了哪一年，世雅每一次都是按完全相同的順序在提問。*"
+    },
+    "day4_expansion_action_8_b": {
+        "text": "*最先被擦掉的答案是一句喜歡吃雞蛋。比起寫著正確答案的那一欄，擦改過的周圍留下的鉛筆印要多得多。*"
+    },
+    "day4_expansion_action_9_a": {
+        "text": "*把入庫數量加起來一算，剩餘存量分毫不差。並不是因為庫存緊缺才調低了我的用藥量。*"
+    },
+    "day4_expansion_action_9_b": {
+        "text": "*簽名下方的日期更早一步被改過。莉仁老師比其他負責人提前一天調低了劑量數值。*"
+    }
+}

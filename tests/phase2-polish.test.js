@@ -27,7 +27,7 @@ test('gallery fixed copy covers 14 CGs, 30 tracks, 31 expressions in all eight l
     assert.deepEqual(copy(Gallery.EXPANSION_CG_LABELS.ko), fixed.korean.cg);
     assert.deepEqual(copy(Gallery.BGM_TITLES_KO), fixed.korean.bgm);
     assert.deepEqual(copy(Gallery.EXPRESSION_TITLES_KO), fixed.korean.expressions);
-    for (const lang of ['ko','en','ja','es','fr','de','pt','zh']) {
+    for (const lang of ['ko','en','ja','es','fr','de','pt','zh','zh-tw']) {
         for (const [actual, count] of [[Gallery.EXPANSION_CG_LABELS[lang],14],[Gallery.BGM_TITLES_LOCALIZED[lang],30],[Gallery.EXPRESSION_TITLES_LOCALIZED[lang],31]]) {
             assert.equal(Object.keys(actual).length, count, lang);
             assert.ok(Object.values(actual).flat().every(value => typeof value === 'string' && value.trim()), lang);

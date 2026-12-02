@@ -595,7 +595,8 @@ document.addEventListener('DOMContentLoaded', async () => { var __oc20, __oc21, 
     var p = window.location.pathname;
     var lang = p.includes('/en/') ? 'en' : p.includes('/ja/') ? 'ja'
              : p.includes('/es/') ? 'es' : p.includes('/fr/') ? 'fr'
-             : p.includes('/de/') ? 'de' : p.includes('/pt/') ? 'pt' : p.includes('/zh/') ? 'zh' : 'ko';
+             : p.includes('/de/') ? 'de' : p.includes('/pt/') ? 'pt'
+             : p.includes('/zh-tw/') ? 'zh-tw' : p.includes('/zh/') ? 'zh' : 'ko';
     var APP_ID = lang === 'ko' ? 'nevergrad' : 'nevergrad-' + lang;
     var _lastError = '';
     var _errorCount = 0;

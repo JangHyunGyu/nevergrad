@@ -539,7 +539,8 @@ Object.assign(SCENARIO[3], {
                 fr: "Ne regarde pas encore.",
                 de: "Sieh noch nicht hin.",
                 pt: "Nao olhe ainda.",
-                zh: "现在还不要看。"
+                zh: "现在还不要看。",
+                "zh-tw": "現在還不要看。"
             },
             silence: true,
             panSFX: "sfx_whisper_seolhwa",

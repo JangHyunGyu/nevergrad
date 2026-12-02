@@ -231,7 +231,8 @@ const NEVERGRAD_TEXT_MARKERS = (typeof globalThis !== 'undefined' && globalThis.
             fr: 'Inconnu',
             de: 'Unbekannt',
             pt: 'Desconhecido',
-            zh: '未知'
+            zh: '未知',
+            'zh-tw': '未知'
         };
         return labels[lang] || labels.en;
     },
@@ -245,7 +246,8 @@ const NEVERGRAD_TEXT_MARKERS = (typeof globalThis !== 'undefined' && globalThis.
             fr: 'Verrouillé',
             de: 'Gesperrt',
             pt: 'Bloqueado',
-            zh: '未解锁'
+            zh: '未解锁',
+            'zh-tw': '未解鎖'
         };
         return labels[lang] || labels.en;
     },
@@ -259,7 +261,8 @@ const NEVERGRAD_TEXT_MARKERS = (typeof globalThis !== 'undefined' && globalThis.
             fr: 'Dossier corrompu',
             de: 'Datensatz beschädigt',
             pt: 'Registro corrompido',
-            zh: '记录损坏'
+            zh: '记录损坏',
+            'zh-tw': '紀錄損毀'
         };
         return labels[lang] || labels.en;
     },

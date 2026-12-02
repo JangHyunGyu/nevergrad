@@ -14,7 +14,8 @@ const terms = {
     fr: [/installation provisoire/, /QR/, /avant même l'enregistrement du numéro d'élève/, /module Smart Campus/, /profil masqué/, /main gauche/, /première fois/],
     de: [/vorläufigen Installation/, /QR/, /vor der Registrierung der Schülernummer/, /Smart-Campus-Modul/, /verstecktes Profil/, /linken Hand/, /zum ersten Mal/],
     pt: [/instalação provisória/, /QR/, /antes de cadastrar o número de estudante/, /módulo Smart Campus/, /perfil oculto/, /mão esquerda/, /primeira vez/],
-    zh: [/预安装/, /二维码/, /登记学号前/, /智能校园模块/, /隐藏配置文件/, /左手/, /第一次听见/]
+    zh: [/预安装/, /二维码/, /登记学号前/, /智能校园模块/, /隐藏配置文件/, /左手/, /第一次听见/],
+    'zh-tw': [/預安裝/, /二維碼/, /登記學號前/, /智慧校園模組/, /隱藏配置檔案/, /左手/, /第一次聽見/]
 };
 
 for (const [lang, markers] of Object.entries(terms)) {

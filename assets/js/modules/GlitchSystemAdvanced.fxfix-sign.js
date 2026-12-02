@@ -27,6 +27,8 @@
             de: 'Unterschrift',
             pt: 'Assinatura',
             zh: '签名'
+        ,
+            'zh-tw': '簽名'
         };
         label.textContent = labels[lang] || labels.en;
 
@@ -41,6 +43,8 @@
             de: 'Unterschreiben Sie auf der Linie mit Finger oder Maus',
             pt: 'Assine sobre a linha com o dedo ou o mouse',
             zh: '请用手指或鼠标在下方的线上签名'
+        ,
+            'zh-tw': '請用手指或滑鼠在下方的線上簽名'
         };
         const baseHint = hintTexts[lang] || hintTexts.en;
         hint.textContent = baseHint;
@@ -114,6 +118,8 @@
             de: { signing: (p) => `Unterschreiben… ${p}%`, almost: 'Fast fertig…', ok: 'OK' },
             pt: { signing: (p) => `Assinando… ${p}%`, almost: 'Quase pronto…', ok: 'OK' },
             zh: { signing: (p) => `签名中… ${p}%`, almost: '快完成了…', ok: '确认' }
+        ,
+            'zh-tw': { signing: (p) => `簽名中… ${p}%`, almost: '快完成了…', ok: '確認' }
         };
         const pText = progressTexts[lang] || progressTexts.en;
 

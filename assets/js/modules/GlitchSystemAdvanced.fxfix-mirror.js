@@ -28,6 +28,8 @@
                 de: 'Wischen Sie den Beschlag mit Finger oder Maus (jede Richtung)',
                 pt: 'Limpe o embaçado com o dedo ou o mouse (qualquer direção)',
                 zh: '请用手指或鼠标擦拭镜子（任意方向）'
+            ,
+                'zh-tw': '請用手指或滑鼠擦拭鏡子（任意方向）'
             };
             const baseHint = hintTexts[lang] || hintTexts.en;
             hint.textContent = baseHint;
@@ -113,6 +115,8 @@
                 de: { wiping: (p) => `Wischen… ${p}%`, almost: (p) => `Fast frei… ${p}%`, more: 'Noch ein bisschen…' },
                 pt: { wiping: (p) => `Limpando… ${p}%`, almost: (p) => `Quase limpo… ${p}%`, more: 'Só mais um pouco…' },
                 zh: { wiping: (p) => `擦拭中… ${p}%`, almost: (p) => `快擦干净了… ${p}%`, more: '再擦一下…' }
+            ,
+                'zh-tw': { wiping: (p) => `擦拭中… ${p}%`, almost: (p) => `快擦乾淨了… ${p}%`, more: '再擦一下…' }
             };
             const pText = progressTexts[lang] || progressTexts.en;
 

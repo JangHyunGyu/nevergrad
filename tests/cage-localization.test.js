@@ -7,7 +7,7 @@ const vm=require('node:vm');
 const pools=vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../assets/js/cage_end_pool.js'),'utf8')+'\nCAGE_END_POOL;',{});
 
 test('all localized cage loops retain the 65 source positions and repeated refrain',()=>{
-    for(const lang of ['ko','en','ja','es','fr','de','pt','zh']){
+    for(const lang of ['ko','en','ja','es','fr','de','pt','zh','zh-tw']){
         const pool=pools[lang];
         assert.equal(pool.length,pools.ko.length,lang);
         assert.equal(pool.length,65,lang);

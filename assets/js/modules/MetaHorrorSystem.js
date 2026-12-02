@@ -197,6 +197,8 @@ class MetaHorrorSystem {
             de: ['Wohin gehst du?', '...Ich sehe dich.', '{name}, komm zurück.', 'Du kannst nicht weglaufen.', 'Lass mich nicht hier.', 'Warum siehst du immer wieder weg?'],
             pt: ['Para onde você vai?', '...Estou olhando.', '{name}, volte.', 'Você não pode fugir.', 'Não me deixe aqui.', 'Por que continua olhando para outro lugar?'],
             zh: ['你要去哪儿？', '……我在看着你。', '{name}，回来。', '你跑不掉的。', '别把我一个人丢在这里。', '为什么总是把视线移开？']
+        ,
+            'zh-tw': ['你要去哪裡？', '……我在看著你。', '{name}，回來。', '你跑不掉的。', '別把我一個人丟在這裡。', '為什麼總是把視線移開？']
         });
     }
 
@@ -290,6 +292,19 @@ class MetaHorrorSystem {
                 date: '预定处理日：Day 5 23:00',
                 exit: '\n旧馆三楼。安全出口。……走那条路出去。',
                 remember: '请记住我。'
+            }
+        ,
+            'zh-tw': {
+                title: '無法畢業的教室',
+                watched: '\n……有人正在看著這裡。',
+                run: '……快逃。',
+                leave: '離開這所學校。',
+                days: '五天。',
+                sign: '- 李雪花',
+                protocol: '\n[警告] 受試者 #13 - 記憶重建程式進行中',
+                date: '預定處理日：Day 5 23:00',
+                exit: '\n舊館三樓。安全出口。……走那條路出去。',
+                remember: '請記住我。'
             }
         });
         const titleStyle = day >= 4
@@ -408,6 +423,16 @@ class MetaHorrorSystem {
                 memo2: '你真的想看吗？',
                 memo3: '就算知道了这些，也不一定出得去。'
             }
+        ,
+            'zh-tw': {
+                found: '你找到我了。',
+                exit: '我在舊館三樓，安全出口前等你。',
+                thanks: '謝謝你。一定要出去。',
+                memoTitle: '=== 李雪花的備忘 ===',
+                memo1: '受試者記錄在管理員資料夾裡。',
+                memo2: '你真的想看嗎？',
+                memo3: '就算知道了這些，也不一定出得去。'
+            }
         });
     }
 
@@ -463,6 +488,14 @@ class MetaHorrorSystem {
                 { title: '恩秀老师', body: '还在上课呢。你去哪儿了？' },
                 { title: '哈努尔智慧校园', body: '检测到异常离开。正在确认位置……' }
             ]
+        ,
+            'zh-tw': [
+                { title: '世雅', body: '你要去哪裡？回來。' },
+                { title: '世雅', body: '……我在看著你。' },
+                { title: '世雅', body: '{name}，為什麼不回來？' },
+                { title: '恩秀老師', body: '還在上課呢。你去哪裡了？' },
+                { title: '哈努爾智慧校園', body: '檢測到異常離開。正在確認位置……' }
+            ]
         });
     }
 
@@ -516,6 +549,13 @@ class MetaHorrorSystem {
                 day5_docs: { text: '[禁止外部带出]', blackout: false },
                 complicit_sign: null
             }
+        ,
+            'zh-tw': {
+                save_slot: { text: '[檢測到記錄嘗試] ……你打算給誰看？', blackout: true, blackoutDuration: 500 },
+                mirror_13faces: { text: '拍了也沒用', blackout: true, blackoutDuration: 1000 },
+                day5_docs: { text: '[禁止外部帶出]', blackout: false },
+                complicit_sign: null
+            }
         });
     }
 
@@ -552,6 +592,11 @@ class MetaHorrorSystem {
             zh: {
                 label: '[禁止外部带出]',
                 sub: '回到画面后，内容会重新显示。'
+            }
+        ,
+            'zh-tw': {
+                label: '[禁止外部帶出]',
+                sub: '回到畫面後，內容會重新顯示。'
             }
         });
     }
@@ -629,6 +674,16 @@ class MetaHorrorSystem {
                 appTitle: '学生安全App',
                 ngBody: '检测到受试者 #13 离开。正在追踪位置。',
                 day5Body: '第13周期时间超限。准备重新投入。'
+            }
+        ,
+            'zh-tw': {
+                eunsuTitle: '恩秀老師',
+                eunsuBody: '你去哪裡了？還在上課呢 :)',
+                seaTitle: '世雅',
+                seaBody: '……為什麼不來？',
+                appTitle: '學生安全App',
+                ngBody: '檢測到受試者 #13 離開。正在追蹤位置。',
+                day5Body: '第13週期時間超限。準備重新投入。'
             }
         });
 

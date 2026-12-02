@@ -293,6 +293,12 @@ class DeviceGimmickSystem {
                 medium: `${sec}秒。发呆挺久的嘛。`,
                 short: `刚才愣了一下吧？我都看见了。`
             }
+        ,
+            'zh-tw': {
+                long: `你發了${sec}秒的呆呢。在想什麼？`,
+                medium: `${sec}秒。發呆挺久的嘛。`,
+                short: `剛才愣了一下吧？我都看見了。`
+            }
         });
 
         if (sec >= 10) {
@@ -642,6 +648,16 @@ class DeviceGimmickSystem {
                 high: `电量${level}%。还很充裕。慢慢来也没关系。`,
                 default: `电量${level}%。你手机是什么状态，我都知道。`
             }
+        ,
+            'zh-tw': {
+                critical: `電量${level}%。馬上就要關機了。那我也會消失嗎？`,
+                low: `電量只剩${level}%了。不用趕緊嗎？`,
+                uneasy: `電量${level}%。沒剩多少了。`,
+                mid: `電量${level}%。還有時間。大概吧。`,
+                full: `電量${level}%。你是充好電才來的啊。打算待很久嗎？`,
+                high: `電量${level}%。還很充裕。慢慢來也沒關係。`,
+                default: `電量${level}%。你手機是什麼狀態，我都知道。`
+            }
         });
 
         if (level <= 5) {
@@ -689,7 +705,9 @@ class DeviceGimmickSystem {
                 ? `${hour}時${minute}分`
                 : (lang === 'zh')
                     ? `${hour}点${pad2(minute)}分`
-                    : `${hour}:${pad2(minute)}`;
+                    : (lang === 'zh-tw')
+                        ? `${hour}點${pad2(minute)}分`
+                        : `${hour}:${pad2(minute)}`;
 
         const bucket =
             (hour >= 0 && hour < 4) ? 'lateNight' :
@@ -760,6 +778,8 @@ class DeviceGimmickSystem {
             de: { ios: "Notfallwarnung", android: "Notfallwarnung", now: "jetzt" },
             pt: { ios: "Alerta de emergência", android: "Alerta de emergência", now: "agora" },
             zh: { ios: "紧急通知", android: "紧急警报", now: "现在" }
+        ,
+            'zh-tw': { ios: "緊急通知", android: "緊急警報", now: "現在" }
         });
 
         alert.innerHTML = `
@@ -844,6 +864,8 @@ class DeviceGimmickSystem {
             de: "[Hanul Sicherheits-App wird neu gestartet...]",
             pt: "[Reiniciando App de Seguranca Hanul...]",
             zh: "[学生安全App 重新启动中……]"
+        ,
+            'zh-tw': "[學生安全App 重新啟動中……]"
         });
         overlay.appendChild(killText);
 
@@ -871,6 +893,8 @@ class DeviceGimmickSystem {
             de: "[Hanul Sicherheits-App] Uberwachung aktiv...",
             pt: "[App de Seguranca Hanul] Monitoramento ativo...",
             zh: "[学生安全App] 监测已启动……"
+        ,
+            'zh-tw': "[學生安全App] 監測已啟動……"
         });
         const el = document.createElement('div');
         el.className = 'phone-flash-notification';
@@ -1083,6 +1107,8 @@ class DeviceGimmickSystem {
             de: "Bitte drehe dein Gerat",
             pt: "Gire seu dispositivo",
             zh: "请将屏幕横过来"
+        ,
+            'zh-tw': "請將螢幕橫過來"
         });
 
         const renderPrompt = () => { var __oc9;
@@ -1099,6 +1125,8 @@ class DeviceGimmickSystem {
                 de: "Wohin schaust du?<br>Halte es wieder gerade.",
                 pt: "Para onde voce esta olhando?<br>Segure direito de novo.",
                 zh: "你在看哪儿？<br>重新拿稳。"
+            ,
+                'zh-tw': "你在看哪裡？<br>重新拿穩。"
             });
             const seaText = this._pickLocalized({
                 ko: "\ub3c4\ub9dd\uce58\ub824\uace0?<br>\ub098\ub97c \ub450\uace0?",
@@ -1109,6 +1137,8 @@ class DeviceGimmickSystem {
                 de: "Willst du weglaufen?<br>Ohne mich?",
                 pt: "Tentando fugir?<br>Me deixando para tras?",
                 zh: "想逃？<br>丢下我吗？"
+            ,
+                'zh-tw': "想逃？<br>丟下我嗎？"
             });
 
             prompt.className = 'rotate-prompt';

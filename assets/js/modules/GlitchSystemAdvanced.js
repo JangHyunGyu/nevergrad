@@ -264,6 +264,8 @@ class GlitchSystemAdvanced {
             de: ['#07 / #13 vergleichen', 'Augenwinkel und Nase liegen gleich. Nur Haare und Namensschild unterscheiden sich.'],
             pt: ['Comparar #07 / #13', 'Os cantos dos olhos e o nariz se alinham. Só mudam o cabelo e a identificação.'],
             zh: ['对照 #07 / #13', '眼角和鼻子的位置重合。只有头发和名牌不同。']
+        ,
+            'zh-tw': ['對照 #07 / #13', '眼角和鼻子的位置重合。只有頭髮和名牌不同。']
         };
         const [compare, observation] = copy[this._getLang()] || copy.en;
         return { compare, observation };
@@ -554,6 +556,27 @@ class GlitchSystemAdvanced {
                 cameraFound: '从双层底板里面取出了相机。',
                 lockerComplete: '打开相机'
             }
+        ,
+            'zh-tw': {
+                player: '我',
+                previous: '上一張照片',
+                next: '下一張照片',
+                photo: '照片',
+                photoHint: '點選照片，或左右滑動，全部看一遍。沒看到最後一張之前，放不下相機。',
+                photoDoneHint: '所有照片都看完了。',
+                photoComplete: '放下相機',
+                lockerTitle: '由娜的儲物櫃',
+                lockerHint: '點那些不對勁的地方看看。',
+                dust: '積滿灰塵的儲物櫃',
+                clean: '擦過的儲物櫃',
+                seam: '翹起的底板',
+                camera: '隱藏的相機',
+                dustFound: '旁邊的儲物櫃上，灰塵原封不動。',
+                cleanFound: '只有由娜的儲物櫃，留著最近擦拭的痕跡。',
+                seamFound: '地板的膠合板翹起了一片指甲的厚度。',
+                cameraFound: '從雙層底板裡面取出了相機。',
+                lockerComplete: '開啟相機'
+            }
         };
         return map[lang] || map.en;
     }
@@ -620,6 +643,21 @@ class GlitchSystemAdvanced {
                 9: '韩志浩',
                 10: '宋艺俊',
                 11: '吴泰贤',
+                12: '林瑞律'
+            }
+        ,
+            'zh-tw': {
+                1: '金道鎮',
+                2: '李俊瑞',
+                3: '樸瑞鎮',
+                4: '鄭夏律',
+                5: '姜敏赫',
+                6: '尹宰源',
+                7: '金泰浩',
+                8: '崔時雨',
+                9: '韓志浩',
+                10: '宋藝俊',
+                11: '吳泰賢',
                 12: '林瑞律'
             }
         };
@@ -790,6 +828,28 @@ class GlitchSystemAdvanced {
                     '视线朝向CCTV。',
                     '在笑，手却僵着。',
                     '连校服领子的折痕都一样。'
+                ]
+            }
+        ,
+            'zh-tw': {
+                titleYuna: 'YUNA_CAM / 轉學生',
+                titleDefault: '相機膠捲',
+                gate: '校門',
+                currentTag: '第一天早上 / 校門',
+                currentNote: '正在觀察中。',
+                notes: [
+                    '黑色短髮。新校服。',
+                    '眼鏡。同樣的姿勢。',
+                    '棕色頭髮。同樣的眼睛。',
+                    '只有髮色不一樣。',
+                    '嘴角傷疤的位置一模一樣。',
+                    '只有名牌換了。',
+                    '疲憊的臉。眼瞼下方凹陷。',
+                    '後口袋裡折起來的便條。',
+                    '認出了相機的表情。',
+                    '視線朝向CCTV。',
+                    '在笑，手卻僵著。',
+                    '連校服領子的摺痕都一樣。'
                 ]
             }
         };
@@ -1379,6 +1439,8 @@ class GlitchSystemAdvanced {
                     de: '...Lauf',
                     pt: '...Corra',
                     zh: '快逃。'
+                ,
+                    'zh-tw': '快逃。'
                 }), 20, 15, 2500);
                 await this._sleep(800);
                 this.showGhostText(this._pickLocalized({
@@ -1390,6 +1452,8 @@ class GlitchSystemAdvanced {
                     de: 'Raus hier',
                     pt: 'Saia daqui',
                     zh: '离开这里'
+                ,
+                    'zh-tw': '離開這裡'
                 }), 75, 25, 2000);
                 await this._sleep(1200);
                 this.showGhostText(this._pickLocalized({
@@ -1401,6 +1465,8 @@ class GlitchSystemAdvanced {
                     de: 'Trink es nicht',
                     pt: 'Não beba',
                     zh: '别喝'
+                ,
+                    'zh-tw': '別喝'
                 }), 30, 70, 1800);
 
                 // 노이즈 플래시
@@ -1479,6 +1545,8 @@ class GlitchSystemAdvanced {
                     de: 'Das Klassenzimmer ohne Abschluss',
                     pt: 'A sala sem formatura',
                     zh: '无法毕业的教室'
+                ,
+                    'zh-tw': '無法畢業的教室'
                 }), 50, 20, 4000);
                 this.showGhostText(this._pickLocalized({
                     ko: '도망칠 수 없어',
@@ -1489,6 +1557,8 @@ class GlitchSystemAdvanced {
                     de: 'Du kannst nicht weglaufen',
                     pt: 'Você não pode fugir',
                     zh: '你逃不掉的'
+                ,
+                    'zh-tw': '你逃不掉的'
                 }), 30, 50, 3000);
                 this.showGhostText(this._pickLocalized({
                     ko: '{name}, 돌아와',
@@ -1499,6 +1569,8 @@ class GlitchSystemAdvanced {
                     de: '{name}, komm zurück',
                     pt: '{name}, volte',
                     zh: '{name}，回来'
+                ,
+                    'zh-tw': '{name}，回來'
                 }), 70, 40, 3500);
 
                 await this.showHeavyGlitch(2000);
@@ -1586,6 +1658,8 @@ class GlitchSystemAdvanced {
                 de: 'Zuneigung',
                 pt: 'Afinidade',
                 zh: '好感度'
+            ,
+                'zh-tw': '好感度'
             });
     }
 
@@ -1600,6 +1674,8 @@ class GlitchSystemAdvanced {
                 de: 'Gefahr',
                 pt: 'Perigo',
                 zh: '危险度'
+            ,
+                'zh-tw': '危險度'
             });
     }
 
@@ -1668,6 +1744,21 @@ class GlitchSystemAdvanced {
                 11: '吴泰贤',
                 12: '林瑞律'
             }
+        ,
+            'zh-tw': {
+                1: '金道鎮',
+                2: '李俊瑞',
+                3: '樸瑞鎮',
+                4: '鄭夏律',
+                5: '姜敏赫',
+                6: '尹宰源',
+                7: '金泰浩',
+                8: '崔時雨',
+                9: '韓志浩',
+                10: '宋藝俊',
+                11: '吳泰賢',
+                12: '林瑞律'
+            }
         };
         const names = namesByLang[this._lang()] || namesByLang.en;
         return names[slotId] || fallback;
@@ -1690,6 +1781,8 @@ class GlitchSystemAdvanced {
                 de: 'Abgeschlossen',
                 pt: 'Formado',
                 zh: '已毕业'
+            ,
+                'zh-tw': '已畢業'
             },
             active: {
                 en: 'Active',
@@ -1699,6 +1792,8 @@ class GlitchSystemAdvanced {
                 de: 'Aktiv',
                 pt: 'Em andamento',
                 zh: '进行中'
+            ,
+                'zh-tw': '進行中'
             },
             corrupted: {
                 en: '██ADVERSE██ external contact, escape attempt',
@@ -1708,6 +1803,8 @@ class GlitchSystemAdvanced {
                 de: '██ABWEICHUNG██ externer Kontakt, Fluchtversuch',
                 pt: '██ADVERSO██ contato externo, tentativa de fuga',
                 zh: '██异常██ 外部接触，尝试逃脱'
+            ,
+                'zh-tw': '██異常██ 外部接觸，嘗試逃脫'
             },
             failed9: {
                 en: 'Early detection, forced processing',
@@ -1717,6 +1814,8 @@ class GlitchSystemAdvanced {
                 de: 'Frühe Entdeckung, Zwangsverarbeitung',
                 pt: 'Detecção precoce, processamento forçado',
                 zh: '过早暴露，强制处理'
+            ,
+                'zh-tw': '過早暴露，強制處理'
             },
             failed: {
                 en: 'Escape attempt, failed',
@@ -1726,6 +1825,8 @@ class GlitchSystemAdvanced {
                 de: 'Fluchtversuch, gescheitert',
                 pt: 'Tentativa de fuga, falhou',
                 zh: '尝试逃脱，失败'
+            ,
+                'zh-tw': '嘗試逃脫，失敗'
             },
             processed: {
                 en: 'Processed',
@@ -1735,6 +1836,8 @@ class GlitchSystemAdvanced {
                 de: 'Verarbeitet',
                 pt: 'Processado',
                 zh: '处理完毕'
+            ,
+                'zh-tw': '處理完畢'
             }
         };
         if (statusClass === 'graduated') return this._pickLocalized(status.graduated);
@@ -1760,6 +1863,8 @@ class GlitchSystemAdvanced {
                 de: 'Abweichungsversuch an Tag 4',
                 pt: 'Tentativa de desvio no Dia 4',
                 zh: 'Day 4 偏离尝试'
+            ,
+                'zh-tw': 'Day 4 偏離嘗試'
             });
         }
         if (note.includes('이설화')) {
@@ -1771,6 +1876,8 @@ class GlitchSystemAdvanced {
                 de: 'Externer Kontakt: Lee Seolhwa',
                 pt: 'Contato externo: Lee Seolhwa',
                 zh: '外部接触：李雪花'
+            ,
+                'zh-tw': '外部接觸：李雪花'
             });
         }
         if (note.includes('Day 3')) {
@@ -1782,6 +1889,8 @@ class GlitchSystemAdvanced {
                 de: 'Frühe Entdeckung an Tag 3',
                 pt: 'Detecção precoce no Dia 3',
                 zh: 'Day 3 过早暴露'
+            ,
+                'zh-tw': 'Day 3 過早暴露'
             });
         }
         return note;
@@ -1799,13 +1908,13 @@ class GlitchSystemAdvanced {
 
     _localizedEndingCreditStatus(ending, fallbackSlot) {
         const map = {
-            TRUE: { ko: '졸업 ✓', en: 'Graduated ✓', ja: '卒業 ✓', es: 'Graduado ✓', fr: 'Diplômé ✓', de: 'Abgeschlossen ✓', pt: 'Formado ✓', zh: '毕业 ✓', c: 'graduated' },
-            ESCAPE: { ko: '실종', en: 'Missing', ja: '失踪', es: 'Desaparecido', fr: 'Disparu', de: 'Vermisst', pt: 'Desaparecido', zh: '失踪', c: 'missing' },
-            RESIST: { ko: '동행', en: 'Escaped together', ja: '同行', es: 'Escape conjunto', fr: 'Évadés ensemble', de: 'Gemeinsam entkommen', pt: 'Fuga conjunta', zh: '同行', c: 'escaped' },
-            CAGE: { ko: '잔류', en: 'Contained', ja: '残留', es: 'Contenido', fr: 'Confiné', de: 'Eingeschlossen', pt: 'Contido', zh: '滞留', c: 'contained' },
-            FORGET: { ko: '처리 완료', en: 'Processed', ja: '処理完了', es: 'Procesado', fr: 'Traité', de: 'Verarbeitet', pt: 'Processado', zh: '处理完毕', c: 'terminated' },
-            GHOST: { ko: '소실', en: 'Lost', ja: '消失', es: 'Perdido', fr: 'Perdu', de: 'Verloren', pt: 'Perdido', zh: '消失', c: 'missing' },
-            COMPLICIT: { ko: '담당자로 전환', en: 'Converted - handler', ja: '転換 - 担当者', es: 'Convertido - responsable', fr: 'Converti - responsable', de: 'Umgewandelt - Betreuer', pt: 'Convertido - responsável', zh: '转为负责人', c: 'converted' }
+            TRUE: { ko: '졸업 ✓', en: 'Graduated ✓', ja: '卒業 ✓', es: 'Graduado ✓', fr: 'Diplômé ✓', de: 'Abgeschlossen ✓', pt: 'Formado ✓', zh: '毕业 ✓', 'zh-tw': '畢業 ✓', c: 'graduated' },
+            ESCAPE: { ko: '실종', en: 'Missing', ja: '失踪', es: 'Desaparecido', fr: 'Disparu', de: 'Vermisst', pt: 'Desaparecido', zh: '失踪', 'zh-tw': '失蹤', c: 'missing' },
+            RESIST: { ko: '동행', en: 'Escaped together', ja: '同行', es: 'Escape conjunto', fr: 'Évadés ensemble', de: 'Gemeinsam entkommen', pt: 'Fuga conjunta', zh: '同行', 'zh-tw': '同行', c: 'escaped' },
+            CAGE: { ko: '잔류', en: 'Contained', ja: '残留', es: 'Contenido', fr: 'Confiné', de: 'Eingeschlossen', pt: 'Contido', zh: '滞留', 'zh-tw': '滯留', c: 'contained' },
+            FORGET: { ko: '처리 완료', en: 'Processed', ja: '処理完了', es: 'Procesado', fr: 'Traité', de: 'Verarbeitet', pt: 'Processado', zh: '处理完毕', 'zh-tw': '處理完畢', c: 'terminated' },
+            GHOST: { ko: '소실', en: 'Lost', ja: '消失', es: 'Perdido', fr: 'Perdu', de: 'Verloren', pt: 'Perdido', zh: '消失', 'zh-tw': '消失', c: 'missing' },
+            COMPLICIT: { ko: '담당자로 전환', en: 'Converted - handler', ja: '転換 - 担当者', es: 'Convertido - responsable', fr: 'Converti - responsable', de: 'Umgewandelt - Betreuer', pt: 'Convertido - responsável', zh: '转为负责人', 'zh-tw': '轉為負責人', c: 'converted' }
         };
         const entry = map[ending];
         if (!entry) return { s: fallbackSlot.status, c: fallbackSlot.statusClass };
@@ -1823,6 +1932,8 @@ class GlitchSystemAdvanced {
                 de: 'Diese Daten sind beschädigt.',
                 pt: 'Estes dados estão corrompidos.',
                 zh: '该数据已损坏。'
+            ,
+                'zh-tw': '該資料已損壞。'
             });
         }
         if (slot.statusClass === 'active') {
@@ -1835,6 +1946,8 @@ class GlitchSystemAdvanced {
                 de: 'In Bearbeitung...',
                 pt: 'Em andamento...',
                 zh: '进行中……'
+            ,
+                'zh-tw': '進行中……'
             });
         }
         return this._pickLocalized({
@@ -1846,6 +1959,8 @@ class GlitchSystemAdvanced {
             de: 'Zugriff verweigert.',
             pt: 'Permissão negada.',
             zh: '没有权限。'
+        ,
+            'zh-tw': '沒有許可權。'
         });
     }
 
@@ -2124,6 +2239,8 @@ class GlitchSystemAdvanced {
                 de: '(die Toten k\u00f6nnen nicht \u00fcberschrieben werden)',
                 pt: '(os mortos não podem ser sobrescritos)',
                 zh: '（死者无法被覆盖）'
+            ,
+                'zh-tw': '（死者無法被覆蓋）'
             };
             sub.textContent = loadSubTexts[lang] || loadSubTexts.en;
         }
@@ -2154,6 +2271,8 @@ class GlitchSystemAdvanced {
                 de: '#14 Aufnahme (Load Subject #14)',
                 pt: '#14 Inserção (Load Subject #14)',
                 zh: '#14 受试者投入'
+            ,
+                'zh-tw': '#14 受試者投入'
             }),
             ESCAPE: this._pickLocalized({
                 ko: '\uC544\uBB34\uAC83\uB3C4 \uBC14\uB00C\uC9C0 \uC54A\uC558\uB2E4.',
@@ -2164,6 +2283,8 @@ class GlitchSystemAdvanced {
                 de: '...Nichts hat sich geändert.',
                 pt: '...Nada mudou.',
                 zh: '……什么都没有改变。'
+            ,
+                'zh-tw': '……什麼都沒有改變。'
             }),
             GHOST: this._pickLocalized({
                 ko: '\uC544\uBB34\uAC83\uB3C4 \uBC14\uB00C\uC9C0 \uC54A\uC558\uB2E4.',
@@ -2174,6 +2295,8 @@ class GlitchSystemAdvanced {
                 de: '...Nichts hat sich geändert.',
                 pt: '...Nada mudou.',
                 zh: '……什么都没有改变。'
+            ,
+                'zh-tw': '……什麼都沒有改變。'
             }),
             RESIST: this._pickLocalized({
                 ko: '\uC740\uC218\uB294 \uB5A0\uB0AC\uB2E4. \uC774\uC0AC\uD68C\uB294 \uB0A8\uC558\uB2E4.',
@@ -2184,6 +2307,8 @@ class GlitchSystemAdvanced {
                 de: 'Eunsu ist gegangen. Der Vorstand bleibt.',
                 pt: 'Eunsu foi embora. O conselho permanece.',
                 zh: '恩秀老师离开了。理事会还在。'
+            ,
+                'zh-tw': '恩秀老師離開了。理事會還在。'
             }),
             TRUE: this._pickLocalized({
                 ko: '\uB2E4 \uB05D\uB0AC\uB294\uB370.',
@@ -2194,6 +2319,8 @@ class GlitchSystemAdvanced {
                 de: '...Aber es war vorbei.',
                 pt: '...Mas já tinha acabado.',
                 zh: '明明已经结束了。'
+            ,
+                'zh-tw': '明明已經結束了。'
             }),
             COMPLICIT: this._pickLocalized({
                 ko: `#14 \uD22C\uC785 \uC2B9\uC778 \u2014 \uB2F4\uB2F9: ${playerName}`,
@@ -2204,6 +2331,8 @@ class GlitchSystemAdvanced {
                 de: `#14 Aufnahme genehmigt - Betreuer: ${playerName}`,
                 pt: `#14 Inserção aprovada - responsável: ${playerName}`,
                 zh: `#14 投入批准 — 负责人：${playerName}`
+            ,
+                'zh-tw': `#14 投入批准 — 負責人：${playerName}`
             })
         };
 
@@ -2217,6 +2346,8 @@ class GlitchSystemAdvanced {
             de: 'Der Eintrag ist noch nicht geschlossen.',
             pt: 'O registro ainda não foi encerrado.',
             zh: '记录还没有结束。'
+        ,
+            'zh-tw': '記錄還沒有結束。'
         });
 
         const flickerText = flickerTexts[lastEnding];
@@ -2376,6 +2507,8 @@ class GlitchSystemAdvanced {
                 de: '...Du kennst die Antwort schon.',
                 pt: '...Você já sabe a resposta.',
                 zh: '问多少遍，答案都一样。'
+            ,
+                'zh-tw': '問多少遍，答案都一樣。'
             }),
             'day3_after_riin_choice': this._pickLocalized({
                 ko: '이거 무슨 맛인지 알잖아.',
@@ -2386,6 +2519,8 @@ class GlitchSystemAdvanced {
                 de: 'Du kennst diesen Geschmack.',
                 pt: 'Você sabe que gosto isso tem.',
                 zh: '你知道这是什么味道。'
+            ,
+                'zh-tw': '你知道這是什麼味道。'
             }),
             'day5_morning_proposal_timer': this._pickLocalized({
                 ko: '또?',
@@ -2396,6 +2531,8 @@ class GlitchSystemAdvanced {
                 de: 'Schon wieder?',
                 pt: 'De novo?',
                 zh: '又来？'
+            ,
+                'zh-tw': '又來？'
             })
         };
 
@@ -2440,6 +2577,8 @@ class GlitchSystemAdvanced {
                 de: 'Wieder',
                 pt: 'De novo',
                 zh: '又'
+            ,
+                'zh-tw': '又'
             }),
             'day1_eunsu_2': this._pickLocalized({
                 ko: '또',
@@ -2450,6 +2589,8 @@ class GlitchSystemAdvanced {
                 de: 'Wieder',
                 pt: 'De novo',
                 zh: '又'
+            ,
+                'zh-tw': '又'
             }),
             'day1_choco_1': this._pickLocalized({
                 ko: '이번에도',
@@ -2460,6 +2601,8 @@ class GlitchSystemAdvanced {
                 de: 'Auch diesmal',
                 pt: 'Desta vez também',
                 zh: '这次也是'
+            ,
+                'zh-tw': '這次也是'
             })
         };
 
@@ -2593,6 +2736,8 @@ class GlitchSystemAdvanced {
                 de: '\u2191 Nach unten wischen',
                 pt: '\u2191 Deslize para baixo',
                 zh: '\u2191 请从上往下擦拭'
+            ,
+                'zh-tw': '↑ 請從上往下擦拭'
             };
             hint.textContent = hintTexts[lang] || hintTexts.en;
             container.appendChild(hint);
@@ -2804,6 +2949,8 @@ class GlitchSystemAdvanced {
             de: 'Ich bin die dreizehnte Hülle.',
             pt: 'Eu sou a décima terceira casca.',
             zh: '我是第十三个空壳。'
+        ,
+            'zh-tw': '我是第十三個空殼。'
         });
         overlay.appendChild(finalEl);
 
@@ -2841,6 +2988,8 @@ class GlitchSystemAdvanced {
                 de: '...Ich habe das Gefühl, diesen Weg zu kennen. Warum? Ich bin zum ersten Mal an dieser Schule. ...Ich muss müde sein.',
                 pt: '...Sinto que conheço este caminho. Por quê? É minha primeira vez nesta escola. ...Devo estar cansado.',
                 zh: '明明是第一次来这所学校，这条路怎么会这么眼熟？大概是累了吧。'
+            ,
+                'zh-tw': '明明是第一次來這所學校，這條路怎麼會這麼眼熟？大概是累了吧。'
             }),
             'day1_hallway_1': this._pickLocalized({
                 ko: '저 웃음, 어디서 본 것 같은데. 아닌가.',
@@ -2851,6 +3000,8 @@ class GlitchSystemAdvanced {
                 de: '...Dieses Lächeln. Ich habe es irgendwo schon gesehen. ...Oder vielleicht nicht.',
                 pt: '...Aquele sorriso. Já vi em algum lugar. ...Ou talvez não.',
                 zh: '那个笑容，好像在哪里见过。又好像没有。'
+            ,
+                'zh-tw': '那個笑容，好像在哪裡見過。又好像沒有。'
             }),
             'day2_morning_gate_1': this._pickLocalized({
                 ko: '세아 걷는 게 낯익어. 기분 탓이겠지.',
@@ -2861,6 +3012,8 @@ class GlitchSystemAdvanced {
                 de: '...Wie Sea geht, kommt mir bekannt vor. Ich bilde mir das sicher ein.',
                 pt: '...O jeito da Sea andar parece familiar. Deve ser coisa da minha cabeça.',
                 zh: '世雅走路的样子看着眼熟。大概是错觉吧。'
+            ,
+                'zh-tw': '世雅走路的樣子看著眼熟。大概是錯覺吧。'
             }),
             'day3_after_riin_drink': this._pickLocalized({
                 ko: '이 맛, 익숙한데. 마셔 본 적도 없는데.',
@@ -2871,6 +3024,8 @@ class GlitchSystemAdvanced {
                 de: '...Dieser Geschmack ist mir nicht fremd, obwohl ich es noch nie getrunken habe.',
                 pt: '...Este gosto não é estranho, mesmo eu nunca tendo bebido isto antes.',
                 zh: '……这个味道很熟悉。明明我从来没喝过。'
+            ,
+                'zh-tw': '……這個味道很熟悉。明明我從來沒喝過。'
             })
         };
     }
@@ -2937,6 +3092,8 @@ class GlitchSystemAdvanced {
                 de: 'Es ist das zweite Mal.',
                 pt: 'É a segunda vez.',
                 zh: '\u7b2c\u4e8c\u6b21\u4e86\u3002'
+            ,
+                'zh-tw': '第二次了。'
             });
             signArea.appendChild(ghost);
 
@@ -3030,6 +3187,8 @@ class GlitchSystemAdvanced {
             de: 'Unterschrift',
             pt: 'Assinatura',
             zh: '签名'
+        ,
+            'zh-tw': '簽名'
         };
         label.textContent = labels[lang] || labels.en;
 
@@ -3192,6 +3351,8 @@ class GlitchSystemAdvanced {
                     de: 'Aktueller Name: {name}',
                     pt: 'Nome atual: {name}',
                     zh: '\u5f53\u524d\u540d\u5b57\uff1a{name}'
+                ,
+                    'zh-tw': '當前名字：{name}'
                 }
         );
         const overlayText = overlayTextRaw.replace('{name}', playerName);
@@ -3369,6 +3530,17 @@ class GlitchSystemAdvanced {
                 monitoring: "实时监控",
                 live: "LIVE"
             }
+        ,
+            'zh-tw': {
+                title: "NEVERGRAD - 受試者管理系統",
+                id: "ID",
+                name: "姓名",
+                status: "狀態",
+                note: "備註",
+                tracking: "位置追蹤記錄",
+                monitoring: "即時監控",
+                live: "LIVE"
+            }
         });
         panel.innerHTML = `
             <div class="admin-panel-header">
@@ -3400,7 +3572,7 @@ class GlitchSystemAdvanced {
                 || ['ADVERSE', 'ADVERSO', 'ANOMALIE', 'ABWEICHUNG', '異常'].some(token => localized.status.includes(token));
             const isActive = sub.statusClass === 'active'
                 || rawStatus.includes('진행')
-                || localized.status === this._pickLocalized({ en: 'Active', ja: '進行中', es: 'En curso', fr: 'En cours', de: 'Aktiv', pt: 'Em andamento', zh: '进行中' })
+                || localized.status === this._pickLocalized({ en: 'Active', ja: '進行中', es: 'En curso', fr: 'En cours', de: 'Aktiv', pt: 'Em andamento', zh: '进行中' , 'zh-tw': '進行中' })
                 || isWarning;
             if (isActive) row.classList.add('admin-row-active');
             if (isWarning) row.classList.add('admin-row-warning');

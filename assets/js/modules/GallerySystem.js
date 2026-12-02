@@ -904,6 +904,8 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             de: 'Du hast die Wahrheit erkannt und den Abschluss gewaehlt.',
             pt: 'Voce encarou a verdade e escolheu se formar.',
             zh: '直面真相之后，毕业了。'
+        ,
+            'zh-tw': '直面真相之後，畢業了。'
         },
         'RESIST END': {
             ko: '은수와 함께 교실을 나와 기록을 넘겼다.',
@@ -914,6 +916,8 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             de: 'Du hast mit Frau Eunsu das Klassenzimmer verlassen und die Unterlagen übergeben.',
             pt: 'Você saiu da sala com a professora Eunsu e entregou os registros.',
             zh: '和恩秀老师一起走出教室，交出了记录。'
+        ,
+            'zh-tw': '和恩秀老師一起走出教室，交出了記錄。'
         },
         'FORGET END': {
             ko: '모든 것을 잊고 열네 번째 등교를 시작했다.',
@@ -924,6 +928,8 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             de: 'Du hast alles vergessen und bist in den Alltag zurueckgekehrt.',
             pt: 'Voce esqueceu tudo e voltou aos dias comuns.',
             zh: '忘记了一切，开始了第十四次上学。'
+        ,
+            'zh-tw': '忘記了一切，開始了第十四次上學。'
         },
         'CAGE END': {
             ko: '행복한 교실. 영원히.',
@@ -934,6 +940,8 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             de: 'Ein glueckliches Klassenzimmer. Fuer immer.',
             pt: 'Uma sala de aula feliz. Para sempre.',
             zh: '幸福的教室。永远。'
+        ,
+            'zh-tw': '幸福的教室。永遠。'
         },
         'GHOST END': {
             ko: '학교를 빠져나왔지만 교실에는 무언가 남았다.',
@@ -944,6 +952,8 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             de: 'Du bist gegangen, aber etwas blieb im Klassenzimmer zurueck.',
             pt: 'Voce foi embora, mas algo ficou na sala de aula.',
             zh: '你离开了学校，但教室里留下了什么。'
+        ,
+            'zh-tw': '你離開了學校，但教室裡留下了什麼。'
         },
         'ESCAPE END': {
             ko: '탈출했지만 증거는 충분하지 않았다.',
@@ -954,6 +964,8 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             de: 'Du bist entkommen. Aber es hatte seinen Preis.',
             pt: 'Voce escapou. Mas houve um preco.',
             zh: '逃出来了，但证据并不充分。'
+        ,
+            'zh-tw': '逃出來了，但證據並不充分。'
         },
         'COMPLICIT END': {
             ko: '공범이 되었다.',
@@ -964,6 +976,8 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             de: 'Du wurdest zum Komplizen.',
             pt: 'Voce se tornou cumplice.',
             zh: '你成了共犯。'
+        ,
+            'zh-tw': '你成了共犯。'
         }
     };
 GallerySystem.LABELS = {
@@ -1108,6 +1122,24 @@ GallerySystem.LABELS = {
             artist: 'Nevergrad OST',
             expressions: '表情',
             close: '关闭'
+        }
+    ,
+        'zh-tw': {
+            title: '圖鑑',
+            progress: '解鎖率',
+            back: '返回',
+            tabs: { endings: '結局', cg: '事件CG', music: '音樂', characters: '表情' },
+            locked: '未解鎖',
+            lockedEnding: '尚未抵達的結局',
+            lockedCg: '在遊戲中看到該事件CG後解鎖。',
+            lockedMusic: '在遊戲中播放該BGM後解鎖。',
+            lockedCharacter: '在遊戲中遇到該人物後解鎖。',
+            lockedExpression: '在遊戲中看到該表情後解鎖。',
+            play: '播放',
+            stop: '停止',
+            artist: 'Nevergrad OST',
+            expressions: '表情',
+            close: '關閉'
         }
     };
 GallerySystem.BGM_TITLES = {
@@ -1607,6 +1639,65 @@ GallerySystem.EXPANSION_CG_LABELS = {
                 "灰漆下的十二道凹痕，每第七道刻得更深"
             ]
         }
+    ,
+        "zh-tw": {
+            "cg_cycle07_seolhwa": [
+                "第7次週期：左手",
+                "雨中的逃生門前，始終沒能鬆開的雪花的手"
+            ],
+            "cg_cycle12_yuna": [
+                "第12次週期：暗房",
+                "由娜為下次上學留在顯影液裡的膠片"
+            ],
+            "ending_cage_eunsu": [
+                "CAGE END：恩秀的教室",
+                "銀色手環與被永遠推遲的畢業"
+            ],
+            "ending_complicit_monitors": [
+                "COMPLICIT END：管制室",
+                "下個週期的批准檔案上留下的我的簽名"
+            ],
+            "ending_true": [
+                "TRUE END：第十三次畢業",
+                "左手握著鉛筆，終於敞開的校門外迎來清晨"
+            ],
+            "ending_escape": [
+                "ESCAPE END：雨中的逃生路",
+                "沒有足夠證據，翻越學校圍牆逃出的黎明"
+            ],
+            "ending_cage": [
+                "CAGE END：永恆的教室",
+                "留在永不畢業的教室裡迎來的午後"
+            ],
+            "ending_ghost": [
+                "GHOST END：空座的痕跡",
+                "逃離學校後，窗邊課桌仍殘留的氣息"
+            ],
+            "ending_forget": [
+                "FORGET END：第十四次上學",
+                "清除所有記憶，再次如初次般走過校門"
+            ],
+            "ending_resist": [
+                "RESIST END：逃生門的記錄",
+                "與恩秀一起帶出的十二次實驗記錄"
+            ],
+            "ending_complicit": [
+                "COMPLICIT END：簽署的承諾書",
+                "批准自己成為系統一部分的最後一頁"
+            ],
+            "ending_cage_sea": [
+                "CAGE END：世雅的學生會室",
+                "同樣的便當和歌聲，在放學後無盡重複"
+            ],
+            "closeup_m13_ampoule_tray": [
+                "線索：M-13安瓿托盤",
+                "1至12號都是空的，只剩13號凹槽的金屬託盤"
+            ],
+            "closeup_rooftop_etching": [
+                "線索：天台欄杆的刀痕",
+                "灰漆下的十二道凹痕，每第七道刻得更深"
+            ]
+        }
     };
 GallerySystem.EXPRESSION_TITLES = {
         normal: 'Normal',
@@ -1963,6 +2054,39 @@ GallerySystem.BGM_TITLES_LOCALIZED = {
             "morning_peaceful": "若无其事的早晨",
             "chase": "逃生楼梯追逐"
         }
+    ,
+        "zh-tw": {
+            "cycle07_elegy": "第7次週期：雨中輓歌",
+            "complicit_cold_pulse": "共犯：冰冷的脈搏",
+            "yuna_theme": "由娜的主題：取景器彼端",
+            "spring_bright": "春日校園",
+            "daily_bright": "課間的陽光",
+            "sunset_warm": "放學後的晚霞",
+            "night_calm": "沉睡教室的呼吸",
+            "morning_bright": "第一次上學的早晨",
+            "morning_uneasy": "錯位的早會",
+            "daily_tense": "走廊裡留下的視線",
+            "riin_theme": "莉仁的主題：洋甘菊與消毒水",
+            "sea_theme": "世雅的主題：一邊耳機",
+            "eunsu_theme": "恩秀的主題：班主任的咖啡杯",
+            "tension": "逐漸逼近的腳步",
+            "tension_low": "低低籠罩的寂靜",
+            "wind_ambient": "天台鐵絲網的風",
+            "tension_night": "午夜巡邏燈",
+            "sea_obsession": "鎖住的學生會室",
+            "heartbeat_loop": "第十三次脈搏",
+            "silence_tension": "中斷的廣播",
+            "music_box_broken": "發條失靈的八音盒",
+            "seolhwa_theme_broken": "雪花的主題：被抹去的點名冊",
+            "confrontation": "對面：十三次記錄",
+            "ending_dark": "結局：緊閉的校門",
+            "ending_ghost": "結局：窗邊殘影",
+            "ending_hope": "結局：畢業典禮的清晨",
+            "ending_melancholy": "結局：溼潤的柏油路",
+            "ending_bittersweet": "結局：留下的膠片",
+            "morning_peaceful": "若無其事的早晨",
+            "chase": "逃生樓梯追逐"
+        }
     };
 GallerySystem.EXPRESSION_TITLES_LOCALIZED = {
         "ko": {
@@ -2229,8 +2353,42 @@ GallerySystem.EXPRESSION_TITLES_LOCALIZED = {
             "ghost": "残影",
             "quiet": "沉默"
         }
+    ,
+        "zh-tw": {
+            "normal": "平常",
+            "smile": "微笑",
+            "gentle": "親切",
+            "warm": "溫和",
+            "shy": "害羞",
+            "serious": "認真",
+            "angry": "憤怒",
+            "close": "靠近",
+            "cold": "冷淡",
+            "dark": "陰沉",
+            "obsessed": "執著",
+            "shaking": "顫抖",
+            "crying": "眼淚",
+            "seductive": "低語",
+            "pleased": "滿足",
+            "neutral": "面無表情",
+            "pain": "痛苦",
+            "relief": "安心",
+            "sad": "悲傷",
+            "hurt": "受傷",
+            "cry": "痛哭",
+            "yandere": "瘋狂",
+            "vulnerable": "脆弱",
+            "broken_smile": "破碎的微笑",
+            "scared": "恐懼",
+            "desperate": "急切",
+            "weak": "憔悴",
+            "determined": "決心",
+            "fade": "淡去",
+            "ghost": "殘影",
+            "quiet": "沉默"
+        }
     };
 (function () {
-        const replays = {"ko":"장면 회상","en":"Replay Scene","ja":"シーン回想","es":"Reproducir escena","fr":"Rejouer la scène","de":"Szene wiederholen","pt":"Cena de repetição","zh":"场景回顾"};
+        const replays = {"ko":"장면 회상","en":"Replay Scene","ja":"シーン回想","es":"Reproducir escena","fr":"Rejouer la scène","de":"Szene wiederholen","pt":"Cena de repetição","zh":"场景回顾", "zh-tw":"場景回顧"};
         for (const [lang, label] of Object.entries(replays)) GallerySystem.LABELS[lang].replay = label;
     })();

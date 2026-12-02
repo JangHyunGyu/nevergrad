@@ -1,0 +1,555 @@
+{
+    "day5_lunch_start": {
+        "text": ""
+    },
+    "day5_lunch_chase_1": {
+        "text": "*我跑了起來。一腳踹開教室的門衝了出去。沒有回頭。*"
+    },
+    "day5_lunch_chase_2": {
+        "text": "*日光燈閃爍的走廊裡，我和由娜的腳步聲疊在一起迴響。*"
+    },
+    "day5_lunch_chase_3": {
+        "text": "*由娜喘息粗重，腿總打彎，肩上的重量越來越沉。*\n\n靠著我。我配合你的步子，你先緩口氣。"
+    },
+    "day5_lunch_chase_3a": {
+        "text": "*大概是怕跟丟，我手心裡攥得太重了。由娜皺起了眉。*\n\n學長，手疼。別鬆手，稍微松一點點勁就好。"
+    },
+    "day5_lunch_chase_4": {
+        "text": "不能逃，{name}。"
+    },
+    "day5_lunch_chase_5": {
+        "text": "*恩秀老師的聲音在走廊四面疊著迴響。從牆裡，從天花板上，從腳下。*\n\n別躲在喇叭後面，自己出來！"
+    },
+    "day5_lunch_chase_6": {
+        "text": "門都鎖上了。回來吧。"
+    },
+    "day5_lunch_chase_7": {
+        "text": "*還剩一個地方。雪花反覆指著的那個地方。*"
+    },
+    "day5_lunch_chase_8": {
+        "text": "*被封鎖的走廊。岔路口。左邊是本館，右邊是舊館。*"
+    },
+    "day5_lunch_chase_9": {
+        "text": "學長，快！"
+    },
+    "day5_lunch_chase_10": {
+        "text": "*左邊傳來腳步聲。很快右邊也疊了上來。5秒。兩邊都在逼近。*",
+        "choices": [
+            "往左，去本館",
+            "往右，去舊館"
+        ]
+    },
+    "day5_lunch_left_1": {
+        "text": "*走廊盡頭。世雅站在那裡。*"
+    },
+    "day5_lunch_left_2": {
+        "text": "*世雅張開雙臂攔住了去路。校服的袖子在發抖。紅色的應急燈只照亮了她半邊臉。*"
+    },
+    "day5_lunch_left_3": {
+        "text": "*明明推開她就能衝過去，我的膝蓋卻僵住了。*\n\n為什麼要攔著？讓開吧，世雅。"
+    },
+    "day5_lunch_left_4": {
+        "text": "{name}。"
+    },
+    "day5_lunch_left_5": {
+        "text": "*世雅的聲音沙啞乾裂，袖口早已被淚水浸溼。*"
+    },
+    "day5_lunch_left_5a": {
+        "text": "世雅，讓開。"
+    },
+    "day5_lunch_left_5b": {
+        "text": "*世雅搖了搖頭，死死守在門前不肯讓開。*"
+    },
+    "day5_lunch_left_6": {
+        "text": "我不能讓開。這一次不行。"
+    },
+    "day5_lunch_left_7": {
+        "text": "*世雅雙手攥成拳頭，指關節發白。*\n\n這次打算做什麼？擋住路就能讓我留下？"
+    },
+    "day5_lunch_left_8": {
+        "text": "我自己清楚，我現在在幹什麼。"
+    },
+    "day5_lunch_left_9": {
+        "text": "可是你要是穿過那扇門，第二天站在我面前的，就是一個陌生人。"
+    },
+    "day5_lunch_left_10": {
+        "text": "名牌變了，髮型變了，從第一句問候重新開始。"
+    },
+    "day5_lunch_left_11": {
+        "text": "你第一天說“你好”的時間。每一次都是8點12分。"
+    },
+    "day5_lunch_left_12": {
+        "text": "所以每一次我都在校門口。"
+    },
+    "day5_lunch_left_13": {
+        "text": "*哐。本館一樓鐵門晃動的聲音。有人上來了。腳步聲在樓梯間迴響。*"
+    },
+    "day5_lunch_left_14": {
+        "text": "那不是因為見到你高興才打招呼的。我的記憶被抹掉了，那是第一次見到你啊。"
+    },
+    "day5_lunch_left_15": {
+        "text": "*世雅張了張嘴，又合上了。*\n\n要是你在這裡攔住我，明天我又會把你忘掉。抹除我記憶的人現在正往樓上追過來啊。"
+    },
+    "day5_lunch_left_16": {
+        "text": "我知道。"
+    },
+    "day5_lunch_left_17": {
+        "text": "可是——"
+    },
+    "day5_lunch_left_18": {
+        "text": "*世雅閉上了嘴。*"
+    },
+    "day5_lunch_left_19": {
+        "text": "12次。"
+    },
+    "day5_lunch_left_20": {
+        "text": "那個拐角上有指甲劃的痕跡。十二道。"
+    },
+    "day5_lunch_left_21": {
+        "text": "什麼？"
+    },
+    "day5_lunch_left_22": {
+        "text": "除了我，沒有人數過。"
+    },
+    "day5_lunch_left_23": {
+        "text": "你走過之後，我用袖子去擦。擦掉了，痕跡還是留著。"
+    },
+    "day5_lunch_left_24": {
+        "text": "到了第二天早上，你桌上的名牌就換了。"
+    },
+    "day5_lunch_left_25": {
+        "text": "這一次也要我讓開嗎？"
+    },
+    "day5_lunch_left_choice": {
+        "text": "*咚咚咚。樓梯上的腳步聲越來越近。世雅朝聲音的方向看了一眼，仍然沒有讓開。*\n\n*腦海正中，一句陌生的話先浮了上來。*\n\n***'[滯留批准]'***",
+        "choices": [
+            "就算這樣，我也必須走。",
+            "一起走吧。",
+            "別讓開。我留在這裡。"
+        ]
+    },
+    "day5_lunch_left_c1_1": {
+        "text": "*世雅用袖子按著眼角，讓開了路。*\n\n謝謝。別叫我回來。"
+    },
+    "day5_lunch_left_c1_2": {
+        "text": "這一次我也讓開。"
+    },
+    "day5_lunch_left_c1_3": {
+        "text": "下一扇門前我不會讓了。到那時，我會攔住你。"
+    },
+    "day5_lunch_left_c1_4": {
+        "text": "走吧。快點。"
+    },
+    "day5_lunch_left_c1_5": {
+        "text": "*腳步聲已經到了走廊盡頭。沒有時間回頭了。*"
+    },
+    "day5_lunch_left_c1_6": {
+        "text": "*我從世雅身旁走了過去。*"
+    },
+    "day5_lunch_left_c1_7": {
+        "text": "*背後傳來世雅跌坐下去的聲音，校服下襬掃過地面，緊跟著一聲短促的抽氣。*"
+    },
+    "day5_lunch_left_c1_8": {
+        "text": "一路平安。"
+    },
+    "day5_lunch_left_c2_1": {
+        "text": "一起？"
+    },
+    "day5_lunch_left_c2_2": {
+        "text": "*世雅猛地睜大了眼睛，掌心裡的鑰匙扣頓住了。*\n\n我不會把你丟在這裡。一起出去吧。"
+    },
+    "day5_lunch_left_c2_3": {
+        "text": "就算出去了，你也會記得我的名字嗎？"
+    },
+    "day5_lunch_left_c2_4": {
+        "text": "不會忘的。"
+    },
+    "day5_lunch_left_c2_5": {
+        "text": "外面是什麼樣子，我連想都想不出來。"
+    },
+    "day5_lunch_left_c2_6": {
+        "text": "*世雅低頭飛快地瞥了一眼被鑰匙扣勒出印子的手腕內側。*\n\n不知道就出去一起確認。腳步聲逼近了，快走！"
+    },
+    "day5_lunch_left_c2_7": {
+        "text": "那裡沒有這樣的走廊，對吧？"
+    },
+    "day5_lunch_left_c2_8": {
+        "text": "沒有。"
+    },
+    "day5_lunch_left_c2_9": {
+        "text": "沒法確認啊。不過，我去。"
+    },
+    "day5_lunch_left_c2_10": {
+        "text": "我把樓下的腳步聲引去別的走廊，馬上跟在你們後面出來。圍牆外面見。"
+    },
+    "day5_lunch_left_c3_1": {
+        "text": "*膝蓋一軟，我癱坐在世雅面前。由娜抓著我袖口的手滑落下去，追捕者的腳步聲已從樓梯上方壓了過來。*"
+    },
+    "day5_lunch_left_timeout": {
+        "text": ""
+    },
+    "day5_lunch_right_1": {
+        "text": "*我在舊館走廊裡奔跑，忽然收住了腳步。追趕的聲音，震響樓梯的腳步聲，全都斷了。*"
+    },
+    "day5_lunch_right_2": {
+        "text": "*厚重的防火捲簾落在舊樓和主樓之間。把手上留著抹開的新指紋。捲簾另一邊的警笛聲發悶。*"
+    },
+    "day5_lunch_right_3": {
+        "text": "*我先讓由娜鑽進去，隨後也從捲簾門下擠了進去。站起身時，外面的警笛聲變得沉悶而遙遠。*"
+    },
+    "day5_lunch_right_4": {
+        "text": "*保健室的門開著。日光燈只亮了一盞，其餘的燈座都是空的。*"
+    },
+    "day5_lunch_right_5": {
+        "text": "*我把由娜扶到門邊的椅子上坐好，打量起屋內。莉仁老師沒穿白大褂，一身便裝站在檔案櫃前，包也已經收拾妥當了。*\n\n您把白大褂脫了啊。打算自己一個人走嗎？"
+    },
+    "day5_lunch_right_6": {
+        "text": "*注射器一支支排成一列。標籤：“記憶消除方案 #13”。針尖在日光燈下閃著光。*"
+    },
+    "day5_lunch_right_7": {
+        "text": "你來了。"
+    },
+    "day5_lunch_right_8": {
+        "text": "老師也是來攔我的嗎？"
+    },
+    "day5_lunch_right_9": {
+        "text": "*莉仁拿起針筒。*\n\n把那支針放下。"
+    },
+    "day5_lunch_right_10": {
+        "text": "*我往後退，背撞上門框。已經沒有退路。莉仁老師舉起注射器。針尖落下一滴液體，我的膝蓋失了力。*\n\n別靠近。"
+    },
+    "day5_lunch_right_11": {
+        "text": "冷靜點。"
+    },
+    "day5_lunch_right_12": {
+        "text": "*莉仁老師故意放慢動作，把注射器擱在水槽裡。咔。金屬碰上陶瓷。*\n\n為什麼在這裡等著？"
+    },
+    "day5_lunch_right_13": {
+        "text": "我不是來攔你的。"
+    },
+    "day5_lunch_pills_0": {
+        "text": "來，只挑一個。"
+    },
+    "day5_lunch_pills_1": {
+        "text": "*莉仁老師伸出雙手。一隻手心裡是黑色藥片，另一隻手心裡是粉色藥片。*"
+    },
+    "day5_lunch_pills_ask": {
+        "text": "這是什麼？"
+    },
+    "day5_lunch_pills_2": {
+        "text": "沒時間解釋。粉色會讓你忘掉今天，黑色會把你埋掉的一切重新翻出來。挑一顆吞下去。",
+        "choices": [
+            "粉色藥片",
+            "黑色藥片"
+        ]
+    },
+    "day5_lunch_pills_pink_1": {
+        "text": "*吞下粉紅藥片後，舌尖泛起甜味。莉仁老師把空包裝紙揉皺給我看，說這只是摻了一點鎮靜劑的糖片。*"
+    },
+    "day5_lunch_pills_pink_ask": {
+        "text": "不是消除記憶的藥，對吧？"
+    },
+    "day5_lunch_pills_pink_2": {
+        "text": "*莉仁老師點了點頭。鎮靜藥勁與眩暈重疊在一起，我扶住了櫃子邊緣。就在這時，走廊盡頭的防火捲簾門哐噹一聲被強行抬起。*"
+    },
+    "day5_lunch_pills_pink_3": {
+        "text": "*外面的人衝進來時，莉仁老師假裝按住我的手臂，試圖把一把小鑰匙塞進我的袖口裡。鑰匙滑落到地上，我和由娜就這樣被直接拖出了走廊。*"
+    },
+    "day5_lunch_pills_black_1": {
+        "text": "*黑色藥片嚥下去，喉嚨裡一陣發涼。莉仁老師收回手，轉身朝櫃子走去。*"
+    },
+    "day5_lunch_pills_black_ask": {
+        "text": "櫃子裡有什麼？"
+    },
+    "day5_lunch_right_14": {
+        "text": "*莉仁老師開啟櫃子。藥瓶排成一列。*\n\n先讓我看看瓶子裡是什麼。"
+    },
+    "day5_lunch_right_15": {
+        "text": "*莉仁老師擰開藥瓶聞了聞，直接仰頭嚥了一口。*\n\n……老師，您剛才喝了什麼？"
+    },
+    "day5_lunch_right_16": {
+        "text": "別看標籤，看背面。"
+    },
+    "day5_lunch_right_17": {
+        "text": "*什麼？*"
+    },
+    "day5_lunch_right_18": {
+        "text": "葡萄糖水溶液，加了一點電解質。只是把顏色和黏度調得一樣而已。"
+    },
+    "day5_lunch_right_19": {
+        "text": "什麼？"
+    },
+    "day5_lunch_right_20": {
+        "text": "*她用拇指摩擦藥瓶標籤。加貼的標籤下面，透出了醫院裡常用的普通輸液編碼。*\n\n下面還有標籤。您從一開始就裝了別的東西？"
+    },
+    "day5_lunch_right_21": {
+        "text": "只有標籤上寫著M-13。"
+    },
+    "day5_lunch_right_22": {
+        "text": "從第七次開始。從李雪花消失之後開始的。"
+    },
+    "day5_lunch_right_23": {
+        "text": "記錄表上寫的是正常劑量。瓶子上貼的是輸液編碼。採血單上的數字是我對上的。"
+    },
+    "day5_lunch_right_24": {
+        "text": "S-13那張表裡有效成分欄幾乎全空著，上面的人從來不會查空白項。"
+    },
+    "day5_lunch_right_25": {
+        "text": "為什麼？"
+    },
+    "day5_lunch_right_26": {
+        "text": "第七次的時候，李雪花被拖走了。直到最後，她一直在說同一句話。"
+    },
+    "day5_lunch_right_27": {
+        "text": "不是“救救我”。"
+    },
+    "day5_lunch_right_28": {
+        "text": "“請不要碰那個人。”她只是一遍又一遍地重複這句話。"
+    },
+    "day5_lunch_right_29": {
+        "text": "從那以後，我把記錄表分成了兩份。一份用來提交，一份記真相。"
+    },
+    "day5_lunch_right_30": {
+        "text": "所以你的手才會先找到。走廊、樓梯，還有她的名字。"
+    },
+    "day5_lunch_right_31": {
+        "text": "安全出口的鑰匙。"
+    },
+    "day5_lunch_right_32": {
+        "text": "*莉仁老師從口袋裡掏出一把小小的銀色鑰匙，表面的凹槽已被摩挲得光滑發亮。*"
+    },
+    "day5_lunch_right_33": {
+        "text": "*遞來銀色鑰匙的手沒有抖。*\n\n這是哪扇門的鑰匙？"
+    },
+    "day5_lunch_right_34": {
+        "text": "舊館三樓。雪花找到的那個安全出口。這把鑰匙能開啟。"
+    },
+    "day5_lunch_right_35": {
+        "text": "恩秀不知道這把鑰匙。第七次之後，我換了鎖。"
+    },
+    "day5_lunch_right_36": {
+        "text": "*捲簾門控制箱的螢幕上，'LOCAL OVERRIDE - R.IN'在閃爍。學生安全App的地圖上，只有舊館右側走廊灰著，一片空白。*"
+    },
+    "day5_lunch_right_37": {
+        "text": "*哐！防火捲簾門被猛烈地撞得晃動起來。外面有人在砸門。是恩秀，或者是“管理部”追來了。*"
+    },
+    "day5_lunch_right_38": {
+        "text": "沒時間了。拿著。"
+    },
+    "day5_lunch_right_39": {
+        "text": "*她遞來一把小小的銀色鑰匙。鑰匙在指間輕輕碰響。*\n\n在應急出口開啟之前，我還不能相信您。"
+    },
+    "day5_lunch_right_choice": {
+        "text": "*防火捲簾門又晃了一下。金屬發出刺耳的轟鳴。*",
+        "choices": [
+            "接過鑰匙",
+            "一起走吧。",
+            "這也是流程的一部分嗎？"
+        ]
+    },
+    "day5_lunch_right_c1_1": {
+        "text": "*我接過了鑰匙。小小的，冰涼的銀色鑰匙。鑰匙尖在掌心裡微微顫動。*"
+    },
+    "day5_lunch_right_c2_1": {
+        "text": "*莉仁老師把鑰匙塞進我手裡，拎起了櫃頂的包。她說管道通道太窄，自己會帶著原始病歷從一樓的卸貨口撤出去。*\n\n您一定要逃出來，我們在外面見。"
+    },
+    "day5_lunch_right_c3_1": {
+        "text": "這也是流程的一部分嗎？"
+    },
+    "day5_lunch_right_c3_2": {
+        "text": "*莉仁老師拿起注射器，毫不猶豫地扎進了自己胳膊。*\n\n……您這是在幹什麼？！"
+    },
+    "day5_lunch_right_c3_3": {
+        "text": "你看到標籤背面了吧。確認過了？"
+    },
+    "day5_lunch_right_c3_4": {
+        "text": "懷疑吧。連我也算上。不過鑰匙是真的。走。"
+    },
+    "day5_lunch_right_c3_5": {
+        "text": "*莉仁笑了一下，把鑰匙交給了我。*\n\n鑰匙我收下。等出去再道謝。"
+    },
+    "day5_lunch_right_timeout": {
+        "text": ""
+    },
+    "day5_lunch_seolhwa_1": {
+        "text": "*我扶著由娜走進狹窄的管道通路。身後，敲擊捲簾門的聲音仍未停下。*"
+    },
+    "day5_lunch_seolhwa_2": {
+        "text": "*雪花站在通路盡頭。我沒有放慢腳步。*"
+    },
+    "day5_lunch_seolhwa_3": {
+        "text": "*由娜的相機畫面裡只拍到樓梯。鏡頭之外，雪花就站在我眼前。*"
+    },
+    "day5_lunch_seolhwa_4": {
+        "text": "你走到這裡了。"
+    },
+    "day5_lunch_seolhwa_5": {
+        "text": "相機拍不到你呢。"
+    },
+    "day5_lunch_seolhwa_6": {
+        "text": "*雪花沒有回答。*"
+    },
+    "day5_lunch_seolhwa_7": {
+        "text": "*我用左手扶住管道。剝落的油漆下，一道淺淺的劃痕向前延伸。*"
+    },
+    "day5_lunch_seolhwa_8": {
+        "text": "***“別跑。第二級臺階會滑倒。”***"
+    },
+    "day5_lunch_seolhwa_9": {
+        "text": "*是我的字跡。是第七次試驗時寫下的字。末尾有一顆小小的星號，旁邊是另一個人的筆跡。*"
+    },
+    "day5_lunch_seolhwa_10": {
+        "text": "***“我會接住你的。——雪花”***"
+    },
+    "day5_lunch_seolhwa_11": {
+        "text": "以前，我們就走到過這裡。"
+    },
+    "day5_lunch_seolhwa_12": {
+        "text": "*沿著劃痕往前走，雨中的走廊、冰冷的手、舊樓三層那扇完好的窗戶浮現在腦海中。*"
+    },
+    "day5_lunch_seolhwa_13": {
+        "text": "*我重新托好由娜搭在肩上的手臂。管道末端滴下冷水。*\n\n在浴室裡，你也在我身邊，對吧？"
+    },
+    "day5_lunch_seolhwa_14": {
+        "text": "對不起。"
+    },
+    "day5_lunch_seolhwa_15": {
+        "text": "為什麼道歉？"
+    },
+    "day5_lunch_seolhwa_16": {
+        "text": "每一次，我都像初次見面一樣跟你打招呼。明明你的座位一直空著。"
+    },
+    "day5_lunch_seolhwa_17": {
+        "text": "可你還是留下了字跡啊。"
+    },
+    "day5_lunch_seolhwa_18": {
+        "text": "是你留下的。"
+    },
+    "day5_lunch_seolhwa_19": {
+        "text": "*樓梯間的牆上留著箭頭、數字，還有被刮掉的句子留下的劃痕。一看到，腳就先朝箭頭的方向去了。*"
+    },
+    "day5_lunch_seolhwa_20": {
+        "text": "路，你的手會先找到。"
+    },
+    "day5_lunch_seolhwa_21": {
+        "text": "*一看到牆上的箭頭，腳踝先拐了過去。手掌按在了左邊的牆上。*"
+    },
+    "day5_lunch_seolhwa_22": {
+        "text": "那時我看見自己的左手，也是因為——"
+    },
+    "day5_lunch_seolhwa_23": {
+        "text": "因為你總是扶左邊的欄杆。"
+    },
+    "day5_lunch_seolhwa_24": {
+        "text": "你一直在說的那句話——"
+    },
+    "day5_lunch_seolhwa_25": {
+        "text": "李雪花。只有這個名字，別記錯。"
+    },
+    "day5_lunch_seolhwa_26": {
+        "text": "*日光燈下，雪花的輪廓微微晃動了一下。*\n\n那個名字，我不會再搞錯了。就算走出這扇門也不會忘。"
+    },
+    "day5_lunch_seolhwa_27": {
+        "text": "今天不一樣。你不是一直記到最後了嗎。"
+    },
+    "day5_lunch_seolhwa_28": {
+        "text": "*眨眼的瞬間，樓梯牆面上的劃痕短暫地清晰了起來。*"
+    },
+    "day5_lunch_seolhwa_29": {
+        "text": "這一次，門是開著的。"
+    },
+    "day5_lunch_seolhwa_30": {
+        "text": "*雪花伸出手。那是一隻碰不到的手。*",
+        "choices": [
+            "一起出去吧。",
+            "那你會怎麼樣？"
+        ]
+    },
+    "day5_lunch_seolhwa_c1_1": {
+        "text": "不行。"
+    },
+    "day5_lunch_seolhwa_c1_2": {
+        "text": "我出不了那扇門。"
+    },
+    "day5_lunch_seolhwa_c1_3": {
+        "text": "跨過那扇門，就只剩名字了。"
+    },
+    "day5_lunch_seolhwa_c2_1": {
+        "text": "我啊。"
+    },
+    "day5_lunch_seolhwa_c2_2": {
+        "text": "*雪花低頭看向自己的雙手，指尖模糊不清。*"
+    },
+    "day5_lunch_seolhwa_c2_3": {
+        "text": "你出去之後，留在牆上的箭頭也就不需要了。"
+    },
+    "day5_lunch_seolhwa_c2_4": {
+        "text": "夠了。"
+    },
+    "day5_lunch_seolhwa_c2_5": {
+        "text": "*雪花淺淺地笑了一下。*"
+    },
+    "day5_lunch_seolhwa_c2_6": {
+        "text": "我出不去。至少你，把門開啟。"
+    },
+    "day5_lunch_seolhwa_guide_1": {
+        "text": "左手扶著牆。"
+    },
+    "day5_lunch_seolhwa_guide_2": {
+        "text": "*話還沒說完，我的手就動了，扶上牆。油漆下面有一道極淺的凹槽延伸出去。是隻有指尖才能摸出的路。*\n\n指尖能摸到凹槽。這樣沿著走就行，對吧？"
+    },
+    "day5_lunch_seolhwa_guide_3": {
+        "text": "*穿過舊館昏暗的走廊。指尖沿著牆上的凹槽前行。扶著由娜的那側肩膀發麻。*"
+    },
+    "day5_lunch_seolhwa_guide_4": {
+        "text": "*手機的光掃過昏暗的走廊之後，才看見雪花還站在原地。*"
+    },
+    "day5_lunch_seolhwa_guide_5": {
+        "text": "學長，你在自言自語。"
+    },
+    "day5_lunch_seolhwa_guide_6": {
+        "text": "我認得路。跟上來。"
+    },
+    "day5_lunch_seolhwa_guide_7": {
+        "text": "這裡。"
+    },
+    "day5_lunch_seolhwa_guide_8": {
+        "text": "*把手下面有一個小小的星標。灰塵沾上了指尖。門一開，管道和線管之間露出一道狹窄的樓梯。*"
+    },
+    "day5_lunch_seolhwa_guide_9": {
+        "text": "*一層，兩層往上走，漏水的管子滴下冷水。*"
+    },
+    "day5_lunch_seolhwa_guide_10": {
+        "text": "*三樓。安全出口前。*"
+    },
+    "day5_lunch_seolhwa_guide_11": {
+        "text": "*在門前回過頭。雪花先是臉模糊了，最後徹底看不見了。*"
+    },
+    "day5_lunch_seolhwa_guide_12": {
+        "text": ""
+    },
+    "day5_lunch_seolhwa_guide_13a": {
+        "text": "*插進鑰匙。金屬卡了一下，下一刻鎖開了。*"
+    },
+    "day5_lunch_seolhwa_guide_13b": {
+        "text": "*我用自己的手摸索著雪花剛才站立的那面牆。指尖勾到了油漆下方的面板邊緣，用力掀開便露出鏽蝕的電路；拉下操縱桿的瞬間，電火花迸濺，警報轟然炸響。*"
+    },
+    "day5_lunch_seolhwa_guide_14": {
+        "text": "*門開了，外面冰冷乾燥的空氣猛地灌了進來，黏在喉嚨裡的藥味淡了下去。*"
+    },
+    "day5_lunch_seolhwa_guide_15": {
+        "text": "*由娜相機畫面裡的安全出口空無一人。只有在我眼前，黑褐色的頭髮被風吹動。*"
+    },
+    "day5_lunch_seolhwa_guide_16": {
+        "text": "*背後響起了腳步聲。*"
+    },
+    "day5_lunch_end": {
+        "text": "*午休結束了。*"
+    },
+    "day5_lunch_complicit_1": {
+        "text": "學生名單在下面。你寫在這一欄。"
+    },
+    "day5_lunch_complicit_2": {
+        "text": "*由奈名字前面還寫著“隔離”。我合上了點名冊。*"
+    }
+}

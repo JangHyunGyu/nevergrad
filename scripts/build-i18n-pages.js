@@ -51,13 +51,13 @@ const LANGS = {
         locale: 'ja_JP',
         title: '卒業できない教室',
         metaTitle: 'Nevergrad - 無料ブラウザビジュアルノベル',
-        metaDesc: 'ダウンロード不要でブラウザからすぐ遊べる無料の学園ミステリー・ビジュアルノベル。5日間の選択、5人のヒロイン、7つのエンディング、8言語に対応。',
+        metaDesc: 'ダウンロード不要でブラウザからすぐ遊べる無料の学園ミステリー・ビジュアルノベル。5日間の選択、5人のヒロイン、7つのエンディング、9言語に対応。',
         keywords: '無料ビジュアルノベル, ブラウザ ビジュアルノベル, ダウンロード不要 ノベルゲーム, 学園ミステリー ゲーム, ホラー ビジュアルノベル 無料, 選択肢 ノベルゲーム, マルチエンディング, Nevergrad',
         ogTitle: 'Nevergrad | 無料ブラウザビジュアルノベル',
         twitterTitle: 'Nevergrad: 無料ブラウザビジュアルノベル',
-        twitterDesc: 'ダウンロード不要で遊べる無料の学園ミステリー・ビジュアルノベル。5日間、5人のヒロイン、7つのエンディング。8言語対応。',
+        twitterDesc: 'ダウンロード不要で遊べる無料の学園ミステリー・ビジュアルノベル。5日間、5人のヒロイン、7つのエンディング。9言語対応。',
         schemaName: 'Nevergrad: 卒業できない教室',
-        schemaDesc: 'ダウンロード不要でブラウザからすぐ遊べる無料の学園ミステリー・ビジュアルノベル。5日間の選択、5人のヒロイン、7つのエンディング、8言語に対応。',
+        schemaDesc: 'ダウンロード不要でブラウザからすぐ遊べる無料の学園ミステリー・ビジュアルノベル。5日間の選択、5人のヒロイン、7つのエンディング、9言語に対応。',
         subtitle: '5日間の記録',
         newGame: 'ニューゲーム', continue: 'つづきから', gallery: 'ギャラリー',
         namePrompt: 'あなたの名前は？', namePlaceholder: '名前を入力してください', start: 'スタート',
@@ -203,7 +203,7 @@ const LANGS = {
         htmlLang: 'zh-CN',
         title: '无法毕业的教室',
         metaTitle: 'Nevergrad - 免费网页视觉小说，无需下载',
-        metaDesc: '免费学园悬疑视觉小说《Nevergrad：无法毕业的教室》，打开浏览器即可游玩，无需下载。五天的选择，五位女主角，七种结局，支持简体中文等八种语言。',
+        metaDesc: '免费学园悬疑视觉小说《Nevergrad：无法毕业的教室》，打开浏览器即可游玩，无需下载。五天的选择，五位女主角，七种结局，支持简体中文等九种语言。',
         ogTitle: 'Nevergrad | 免费网页视觉小说',
         subtitle: '五天的记录',
         newGame: '新游戏', continue: '继续', gallery: '图鉴',
@@ -217,7 +217,7 @@ const LANGS = {
         twitterTitle: 'Nevergrad：免费网页视觉小说',
         twitterDesc: '无需下载、浏览器即点即玩的免费学园悬疑视觉小说。五天、五位女主角、七种结局，支持简体中文。',
         schemaName: 'Nevergrad：无法毕业的教室',
-        schemaDesc: '免费学园悬疑视觉小说《Nevergrad：无法毕业的教室》，打开浏览器即可游玩，无需下载。五天的选择，五位女主角，七种结局，支持简体中文等八种语言。',
+        schemaDesc: '免费学园悬疑视觉小说《Nevergrad：无法毕业的教室》，打开浏览器即可游玩，无需下载。五天的选择，五位女主角，七种结局，支持简体中文等九种语言。',
         galleryTitle: '结局图鉴',
         galleryProgress: '达成率',
         galleryBack: '返回',
@@ -231,6 +231,40 @@ const LANGS = {
         qmMenu: '菜单', saveSlotTitle: '存档',
         alternateName: ['无法毕业的教室', 'Nevergrad', '졸업하지 못한 교실', '네버그라드', 'The Classroom That Never Graduates'],
         fontOverride: ":root{--font-main:'PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans KR',sans-serif;}"
+    },
+    'zh-tw': {
+        locale: 'zh_TW',
+        htmlLang: 'zh-TW',
+        title: '無法畢業的教室',
+        metaTitle: 'Nevergrad - 免費網頁視覺小說，無需下載',
+        metaDesc: '免費學園懸疑視覺小說《Nevergrad：無法畢業的教室》，打開瀏覽器即可遊玩，無需下載。五天的選擇，五位女主角，七種結局，支援繁體中文等九種語言。',
+        ogTitle: 'Nevergrad | 免費網頁視覺小說',
+        subtitle: '五天的紀錄',
+        newGame: '新遊戲', continue: '繼續', gallery: '圖鑑',
+        namePrompt: '你的名字是？', namePlaceholder: '請輸入名字', start: '開始',
+        save: '儲存', load: '讀取', settings: '設定', toTitle: '返回標題', resume: '返回遊戲',
+        settingsBgm: 'BGM 音量', settingsSfx: '音效音量', settingsTextSpeed: '文字速度',
+        settingsFullscreen: '全螢幕', settingsReset: '重設', settingsOff: 'OFF',
+        ftPlaceholder: '請輸入對話……', ftSend: '傳送',
+        dayDisplay: '第1天 - 早上',
+        keywords: '免費視覺小說, 網頁視覺小說, 無需下載的視覺小說, 免費學園懸疑遊戲, 心理恐怖視覺小說, 選擇分支劇情遊戲, 多結局遊戲, 線上互動小說, 戀愛養成懸疑, Nevergrad, 無法畢業的教室',
+        twitterTitle: 'Nevergrad：免費網頁視覺小說',
+        twitterDesc: '無需下載、瀏覽器即點即玩的免費學園懸疑視覺小說。五天、五位女主角、七種結局，支援繁體中文。',
+        schemaName: 'Nevergrad：無法畢業的教室',
+        schemaDesc: '免費學園懸疑視覺小說《Nevergrad：無法畢業的教室》，打開瀏覽器即可遊玩，無需下載。五天的選擇，五位女主角，七種結局，支援繁體中文等九種語言。',
+        galleryTitle: '結局圖鑑',
+        galleryProgress: '達成率',
+        galleryBack: '返回',
+        backlogTitle: '對話紀錄',
+        slotTitle: '存檔',
+        loadingText: '載入中……',
+        rotateText: '請將螢幕橫過來',
+        languageLabel: '語言', menuLabel: '選單', closeLabel: '關閉', advanceDialogue: '推進對話',
+        archerlabLabel: 'ArcherLab 首頁',
+        koOptionLabel: '한국어',
+        qmMenu: '選單', saveSlotTitle: '存檔',
+        alternateName: ['無法畢業的教室', 'Nevergrad', '졸업하지 못한 교실', '네버그라드', 'The Classroom That Never Graduates'],
+        fontOverride: ":root{--font-main:'PingFang TC','Microsoft JhengHei','Noto Sans TC','Noto Sans KR',sans-serif;}"
     }
 };
 
@@ -570,7 +604,7 @@ function buildPage(lang, data) {
 // ----- 루트 문서(gzip+base64 로더) 갱신 -----
 const NATIVE_LABEL = {
     ko: '한국어', en: 'English', ja: '日本語', es: 'Español', fr: 'Français',
-    de: 'Deutsch', pt: 'Português (Brasil)', zh: '简体中文'
+    de: 'Deutsch', pt: 'Português (Brasil)', zh: '简体中文', 'zh-tw': '繁體中文'
 };
 
 function transformRootDocument(html) {
@@ -591,7 +625,7 @@ function transformRootDocument(html) {
     );
     // selected-option script
     html = html.replace(
-        /\[('\/[a-z]{2}\/',?)+\]\.forEach/,
+        /\[('\/[a-z-]+\/',?)+\]\.forEach/,
         `[${codes.map(l => `'/${l}/'`).join(',')}].forEach`
     );
     // JSON-LD inLanguage arrays
@@ -677,19 +711,22 @@ ${sitemapXdefault}
 
 const seoSitemapFragment = readSeoSitemapFragment();
 
-// 수작업 가이드 URL 블록(traffic-pages)은 기존 sitemap.xml 에서 보존한다.
+// 수작업 가이드 URL 블록(traffic-pages, about-pages)은 기존 sitemap.xml 에서 보존한다.
 let trafficBlock = '';
+let aboutBlock = '';
 const sitemapPath = path.join(ROOT, 'sitemap.xml');
 if (fs.existsSync(sitemapPath)) {
     const old = fs.readFileSync(sitemapPath, 'utf-8');
     const tm = old.match(/[ \t]*<!-- traffic-pages:start -->[\s\S]*?<!-- traffic-pages:end -->/);
     if (tm) trafficBlock = tm[0];
+    const am = old.match(/[ \t]*<!-- about-pages:start -->[\s\S]*?<!-- about-pages:end -->/);
+    if (am) aboutBlock = am[0];
 }
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${sitemapUrls.join('\n')}${seoSitemapFragment ? `\n${seoSitemapFragment}` : ''}${trafficBlock ? `\n${trafficBlock}` : ''}
+${sitemapUrls.join('\n')}${seoSitemapFragment ? `\n${seoSitemapFragment}` : ''}${trafficBlock ? `\n${trafficBlock}` : ''}${aboutBlock ? `\n${aboutBlock}` : ''}
 </urlset>
 `;
 

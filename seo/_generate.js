@@ -17,12 +17,13 @@ const HOME = {
   fr: '/fr/',
   de: '/de/',
   pt: '/pt/',
-  zh: '/zh/'
+  zh: '/zh/',
+  'zh-tw': '/zh-tw/'
 };
 
 // Internal language code -> BCP 47 tag used for hreflang / <html lang> / JSON-LD inLanguage.
-const LANG_TAGS = { zh: 'zh-CN' };
-const OG_LOCALES = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', es: 'es_ES', fr: 'fr_FR', de: 'de_DE', pt: 'pt_BR', zh: 'zh_CN' };
+const LANG_TAGS = { zh: 'zh-CN', 'zh-tw': 'zh-TW' };
+const OG_LOCALES = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', es: 'es_ES', fr: 'fr_FR', de: 'de_DE', pt: 'pt_BR', zh: 'zh_CN', 'zh-tw': 'zh_TW' };
 const tagOf = lang => LANG_TAGS[lang] || lang;
 
 const LANG = {
@@ -249,6 +250,34 @@ const LANG = {
     ],
     otherLangs: '其他语言',
     footer: 'Nevergrad - 免费网页视觉小说'
+  },
+  'zh-tw': {
+    htmlLang: 'zh-TW',
+    cta: '立即免費遊玩',
+    whyTitle: '為什麼推薦 Nevergrad',
+    why: [
+      '無需安裝，也不用註冊，打開瀏覽器就能直接開始。',
+      '五天裡的每個選擇，都會改變你與五位女主角的關係，以及最終的七種結局。',
+      '從平靜的校園戀愛起步，漸漸滑向懸疑與心理驚悚。',
+      '同一款網頁遊戲，電腦和手機瀏覽器都能玩。'
+    ],
+    featureTitle: '遊戲特色',
+    features: [
+      ['免費遊玩', '不用付費，也不用訂閱，打開就能玩完整主線。'],
+      ['無需下載', '只要打開網址就能開始，存檔儲存在瀏覽器裡。'],
+      ['多結局', '你的選擇和人物關係，會把故事帶向不同的結局。']
+    ],
+    howTitle: '30 秒開始遊戲',
+    how: ['點擊下方的「立即免費遊玩」按鈕。', '輸入名字，開始新遊戲。', '用五天時間做出選擇，看看你會走到哪個結局。'],
+    faqTitle: '常見問題',
+    faqs: [
+      ['真的免費嗎？', '是的。無需付費、訂閱或註冊，直接在瀏覽器裡就能玩。'],
+      ['手機也能玩嗎？', '可以。支援 Chrome、Safari、Edge 等較新的手機瀏覽器。'],
+      ['這是什麼類型的遊戲？', '以校園戀愛開場，逐步轉向懸疑與心理驚悚的選擇分支類劇情遊戲。'],
+      ['進度會儲存嗎？', '會。遊戲進度和存檔儲存在同一個瀏覽器裡。']
+    ],
+    otherLangs: '其他語言',
+    footer: 'Nevergrad - 免費網頁視覺小說'
   }
 };
 
@@ -327,6 +356,15 @@ const CLUSTERS = [
         intro: '想找一款免费的网页视觉小说？最省事的办法，就是挑一个点开链接就能玩的。Nevergrad 直接在浏览器里运行，把五天里的选择织成一个校园悬疑故事。',
         angleTitle: '为什么适合想玩免费网页视觉小说的你',
         angle: ['故事开始前没有任何付费门槛。', '校园、悬疑、选择分支，一次满足。', '电脑与手机浏览器都能顺畅游玩，并提供简体中文界面和剧情。']
+      },
+      'zh-tw': {
+        slug: 'mianfei-wangye-shijue-xiaoshuo-zh-tw',
+        h1: '免費網頁視覺小說 - 線上暢玩 Nevergrad',
+        title: '免費網頁視覺小說 | 線上玩 Nevergrad（繁體中文）',
+        meta: '在瀏覽器裡免費玩視覺小說，無需下載。Nevergrad 是一款校園懸疑選擇類遊戲：五天、五位女主角、七種結局，支援繁體中文。',
+        intro: '想找一款免費的網頁視覺小說？最省事的辦法，就是挑一個點開連結就能玩的。Nevergrad 直接在瀏覽器裡運行，把五天裡的選擇織成一個校園懸疑故事。',
+        angleTitle: '為什麼適合想玩免費網頁視覺小說的你',
+        angle: ['故事開始前沒有任何付費門檻。', '校園、懸疑、選擇分支，一次滿足。', '電腦與手機瀏覽器都能順暢遊玩，並提供繁體中文介面與劇情。']
       }
     }
   },
@@ -404,6 +442,15 @@ const CLUSTERS = [
         intro: '无需下载的视觉小说，不该在开始之前就逼你装安装包、进应用商店或注册账号。Nevergrad 只要一个浏览器链接就能开始，体验轻巧。',
         angleTitle: '为什么说它真的“无需下载”',
         angle: ['不用装应用，也不用桌面客户端。', '进度保存在同一个浏览器里。', '完整的五天剧情和分支结局都在里面。']
+      },
+      'zh-tw': {
+        slug: 'wuxu-xiazai-galgame-zh-tw',
+        h1: '無需下載的 Galgame - 直接線上玩 Nevergrad',
+        title: '無需下載的 Galgame / 視覺小說 | Nevergrad 線上玩（繁體中文）',
+        meta: '想玩無需下載的視覺小說？Nevergrad 是瀏覽器裡直接開玩的免費校園懸疑遊戲，有選項分支與多個結局，支援繁體中文。',
+        intro: '無需下載的視覺小說，不該在開始之前就逼你裝安裝包、進應用程式商店或註冊帳號。Nevergrad 只要一個瀏覽器連結就能開始，體驗輕巧。',
+        angleTitle: '為什麼說它真的「無需下載」',
+        angle: ['不用裝應用程式，也不用桌面用戶端。', '進度儲存在同一個瀏覽器裡。', '完整的五天劇情與分支結局都在裡面。']
       }
     }
   },
@@ -481,6 +528,15 @@ const CLUSTERS = [
         intro: '熟悉的教室里，一条条陌生的规则慢慢浮出水面，校园悬疑才真正有味道。Nevergrad 从转学第一天开始，用五天的选择带你追查学校深处的秘密。',
         angleTitle: '校园悬疑的魅力',
         angle: ['教室、走廊、天台和档案室，都是故事的舞台。', '你的选择会改变人物关系，也决定你离真相有多近。', '随着一周推进，故事从恋爱慢慢转入悬疑。']
+      },
+      'zh-tw': {
+        slug: 'xiaoyuan-xuanyi-youxi-mianfei-zh-tw',
+        h1: '免費校園懸疑遊戲 - Nevergrad',
+        title: '免費校園懸疑遊戲 | Nevergrad 視覺小說（繁體中文）',
+        meta: '在瀏覽器裡免費玩校園懸疑遊戲。Nevergrad 把選擇、女主角、隱藏的紀錄與七種結局融為一體，是一款校園懸疑視覺小說，支援繁體中文。',
+        intro: '熟悉的教室裡，一條條陌生的規則慢慢浮出水面，校園懸疑才真正有味道。Nevergrad 從轉學第一天開始，用五天的選擇帶你追查學校深處的秘密。',
+        angleTitle: '校園懸疑的魅力',
+        angle: ['教室、走廊、頂樓與檔案室，都是故事的舞台。', '你的選擇會改變人物關係，也決定你離真相有多近。', '隨著一週推進，故事從戀愛慢慢轉入懸疑。']
       }
     }
   },
@@ -558,6 +614,15 @@ const CLUSTERS = [
         intro: '好的心理恐怖视觉小说，靠的不只是突然吓你一跳。Nevergrad 从安静的校园恋爱开始，让重复、记忆和被注视的感觉一点点把世界变得不对劲。',
         angleTitle: '为什么它算得上心理恐怖',
         angle: ['开头像一段安全的校园恋爱，不安却在悄悄变浓。', '记忆、重复与观察，构成恐怖的核心。', '恐惧随着选择、记录和校园日常层层累积。']
+      },
+      'zh-tw': {
+        slug: 'xinli-kongbu-shijue-xiaoshuo-zh-tw',
+        h1: '心理恐怖視覺小說 - Nevergrad 免費線上玩',
+        title: '心理恐怖視覺小說 | 免費玩 Nevergrad（繁體中文）',
+        meta: '在瀏覽器裡免費玩心理恐怖視覺小說。Nevergrad 以校園戀愛開場，逐漸轉為懸疑驚悚，支援繁體中文。',
+        intro: '好的心理恐怖視覺小說，靠的不只是突然嚇你一跳。Nevergrad 從安靜的校園戀愛開始，讓重複、記憶與被注視的感覺一點點把世界變得不對勁。',
+        angleTitle: '為什麼它算得上心理恐怖',
+        angle: ['開頭像一段安全的校園戀愛，不安卻在悄悄變濃。', '記憶、重複與觀察，構成恐怖的核心。', '恐懼隨著選擇、紀錄與校園日常層層累積。']
       }
     }
   }
@@ -601,7 +666,7 @@ function faqDetails(faqs) {
 function languageLinks(cluster, currentLang, label) {
   const links = Object.entries(cluster.pages)
     .filter(([lang]) => lang !== currentLang)
-    .map(([lang, page]) => `<a href="/seo/${page.slug}" hreflang="${tagOf(lang)}" lang="${tagOf(lang)}">${lang.toUpperCase()}</a>`);
+    .map(([lang, page]) => `<a href="/seo/${page.slug}" hreflang="${tagOf(lang)}" lang="${tagOf(lang)}">${tagOf(lang).toUpperCase()}</a>`);
   return `<span>${escapeHtml(label)}:</span> ${links.join(' · ')}`;
 }
 
@@ -646,7 +711,7 @@ function renderPage(cluster, lang, page) {
   return `<!DOCTYPE html>
 <html lang="${langData.htmlLang}">
 <head>
-  <script src="../assets/js/error-reporter.js?v=20261105-lifecycle-ensure"></script>
+  <script src="../assets/js/error-reporter.js?v=20261115-script-teardown-guard"></script>
   <script src="../assets/js/browser-check.js?v=20261009-ko" defer></script>
   <meta charset="UTF-8">
   <meta http-equiv="origin-trial" content="${ORIGIN_TRIAL_TOKEN}">
@@ -674,6 +739,7 @@ ${buildAlternates(cluster, lang)}
 html{scroll-behavior:smooth}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"Noto Sans KR","Noto Sans JP","Noto Sans",sans-serif;line-height:1.65;color:#201e2b;background:#fff7fa;min-height:100vh}
 html[lang="zh-CN"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif}
+html[lang="zh-TW"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC","Helvetica Neue",Arial,sans-serif}
 .wrap{max-width:800px;margin:0 auto;padding:34px 20px 84px}
 header{padding:26px 0 12px;text-align:center}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:0;text-transform:uppercase;color:#8d1b43;margin-bottom:10px}

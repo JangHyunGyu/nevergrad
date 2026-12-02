@@ -183,6 +183,8 @@ Object.assign(SCENARIO[1], {
                 de: "Konformität",
                 pt: "Conformidade",
                 zh: "顺应度"
+            ,
+                'zh-tw': "順應度"
             },
             ghostX: 84,
             ghostY: 17,
@@ -334,6 +336,8 @@ Object.assign(SCENARIO[1], {
                 de: "...Das hast du mir beigebracht. Im vorherigen Durchlauf.",
                 pt: "...Voce me ensinou isso. No ciclo anterior.",
                 zh: "上一个周期里，是你教我的呀。"
+            ,
+                'zh-tw': "上一個週期裡，是你教我的呀。"
             },
             ghostDuration: 500
         },

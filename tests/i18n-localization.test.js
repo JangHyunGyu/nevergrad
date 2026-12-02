@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..', 'assets/js/i18n');
-const languages = ['en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+const languages = ['en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
 function readLanguage(lang) {
     return Object.assign({}, ...fs.readdirSync(path.join(root, lang))
         .filter(file => file.endsWith('.json'))
@@ -42,7 +42,7 @@ for (const lang of languages) {
 }
 
 test('Seojin remains the same person in the photo, slip of the tongue and experiment record', () => {
-    const names = { en: 'Seojin', ja: 'ソジン', es: 'Seojin', fr: 'Seojin', de: 'Seojin', pt: 'Seojin', zh: '瑞镇' };
+    const names = { en: 'Seojin', ja: 'ソジン', es: 'Seojin', fr: 'Seojin', de: 'Seojin', pt: 'Seojin', zh: '瑞镇', 'zh-tw': '瑞鎮' };
     const ids = ['day3_lunch_rooftop_8', 'day4_after_sea_12loop_3', 'day4_after_sea_12loop_7', 'day4_night_save_glitch_7', 'day4_night_mirror_hit2_5'];
     for (const lang of languages) {
         for (const id of ids) assert.ok(translations[lang][id].text.includes(names[lang]), `${lang}:${id}: character name`);
@@ -57,7 +57,7 @@ test('the visible visitor and translated clue refer to the same teacher', () => 
 
 test('Seolhwa hair descriptions match her dark brown character art in every language', () => {
     const ids = ['day1_seolhwa_3', 'day3_night_seolhwa_4', 'day5_morning_grad_20', 'day5_lunch_seolhwa_guide_15', 'day5_ending_ghost_18'];
-    const colors = { ko: /흑갈색/, en: /dark[ -]brown/i, ja: /黒褐色/, es: /castaño oscuro/i, fr: /brun foncé/i, de: /dunkelbraun/i, pt: /castanho-escuro/i, zh: /黑褐色/ };
+    const colors = { ko: /흑갈색/, en: /dark[ -]brown/i, ja: /黒褐色/, es: /castaño oscuro/i, fr: /brun foncé/i, de: /dunkelbraun/i, pt: /castanho-escuro/i, zh: /黑褐色/, 'zh-tw': /黑褐色/ };
     for (const [lang, color] of Object.entries(colors)) {
         for (const id of ids) assert.match((lang === 'ko' ? source : translations[lang])[id].text, color, `${lang}:${id}`);
     }

@@ -132,7 +132,8 @@ class I18nManager {
             fr: { msg: 'Une partie du texte n’a pas pu être chargée. Vérifiez votre connexion.', btn: 'Réessayer' },
             de: { msg: 'Einige Texte konnten nicht geladen werden. Prüfe deine Verbindung.', btn: 'Erneut versuchen' },
             pt: { msg: 'Não foi possível carregar parte do texto. Verifique sua conexão.', btn: 'Tentar novamente' },
-            zh: { msg: '部分台词加载失败。请检查网络连接。', btn: '重试' }
+            zh: { msg: '部分台词加载失败。请检查网络连接。', btn: '重试' },
+            'zh-tw': { msg: '部分台詞載入失敗，請檢查網路連線。', btn: '重試' }
         }[this.currentLang] || { msg: 'Some text failed to load.', btn: 'Retry' };
     }
 
@@ -295,7 +296,8 @@ I18nManager.DEFAULT_PLAYER_NAME = {
         ko: "전학생", en: "Transfer Student", ja: "転校生",
         es: "Estudiante", fr: "Nouvel Élève", de: "Schüler",
         pt: "Estudante transferido",
-        zh: "转学生"
+        zh: "转学生",
+        'zh-tw': "轉學生"
     };
 I18nManager.LANGUAGES = {
         ko: { label: "한국어", flag: "🇰🇷" },
@@ -305,7 +307,8 @@ I18nManager.LANGUAGES = {
         fr: { label: "Français", flag: "🇫🇷" },
         de: { label: "Deutsch", flag: "🇩🇪" },
         pt: { label: "Português (Brasil)", flag: "🇧🇷" },
-        zh: { label: "简体中文", flag: "🇨🇳" }
+        zh: { label: "简体中文", flag: "🇨🇳" },
+        'zh-tw': { label: "繁體中文", flag: "🇹🇼" }
     };
 I18nManager.UI = {
         ko: {
@@ -314,7 +317,7 @@ I18nManager.UI = {
             saveFailed: '저장하지 못했어요. 다시 시도해 주세요.',
             title: "졸업하지 못한 교실", subtitle: "5일의 기록",
             metaTitle: "Nevergrad: 졸업하지 못한 교실 | 무료 웹 비주얼 노벨",
-            metaDesc: "다운로드 없이 브라우저에서 바로 하는 무료 학원 미스터리 비주얼 노벨입니다. 5일 동안의 선택에 따라 다섯 히로인과의 관계와 일곱 가지 결말이 갈립니다. 8개 언어로 플레이할 수 있습니다.",
+            metaDesc: "다운로드 없이 브라우저에서 바로 하는 무료 학원 미스터리 비주얼 노벨입니다. 5일 동안의 선택에 따라 다섯 히로인과의 관계와 일곱 가지 결말이 갈립니다. 9개 언어로 플레이할 수 있습니다.",
             newGame: "새 게임", continue: "이어하기", gallery: "갤러리", archiveServer: "연구소 서버",
             namePrompt: "이름은?", namePlaceholder: "이름을 입력하세요", start: "시작",
             save: "저장", load: "불러오기", settings: "설정", toTitle: "타이틀 화면", resume: "게임으로 돌아가기",
@@ -384,7 +387,7 @@ I18nManager.UI = {
             saveFailed: '保存できませんでした。もう一度お試しください。',
             title: "卒業できない教室", subtitle: "5日間の記録",
             metaTitle: "Nevergrad - 無料ブラウザビジュアルノベル",
-            metaDesc: "ダウンロード不要でブラウザからすぐ遊べる無料の学園ミステリー・ビジュアルノベル。5日間の選択、5人のヒロイン、7つのエンディング、8言語に対応。",
+            metaDesc: "ダウンロード不要でブラウザからすぐ遊べる無料の学園ミステリー・ビジュアルノベル。5日間の選択、5人のヒロイン、7つのエンディング、9言語に対応。",
             newGame: "ニューゲーム", continue: "つづきから", gallery: "ギャラリー", archiveServer: "研究所サーバー",
             namePrompt: "あなたの名前は？", namePlaceholder: "名前を入力してください", start: "スタート",
             save: "セーブ", load: "ロード", settings: "設定", toTitle: "タイトルへ", resume: "戻る",
@@ -559,7 +562,7 @@ I18nManager.UI = {
             saveFailed: '无法保存，请重试。',
             title: "无法毕业的教室", subtitle: "五天的记录",
             metaTitle: "Nevergrad - 免费网页视觉小说，无需下载",
-            metaDesc: "免费学园悬疑视觉小说《Nevergrad：无法毕业的教室》，打开浏览器即可游玩，无需下载。五天的选择，五位女主角，七种结局，支持简体中文等八种语言。",
+            metaDesc: "免费学园悬疑视觉小说《Nevergrad：无法毕业的教室》，打开浏览器即可游玩，无需下载。五天的选择，五位女主角，七种结局，支持简体中文等九种语言。",
             newGame: "新游戏", continue: "继续", gallery: "图鉴", archiveServer: "研究所服务器",
             namePrompt: "你的名字是？", namePlaceholder: "请输入名字", start: "开始",
             save: "保存", load: "读取", settings: "设置", toTitle: "返回标题", resume: "返回游戏",
@@ -586,6 +589,41 @@ I18nManager.UI = {
                 sunset:      "{time}。太阳快下山了。你要留在学校吗？",
                 evening:     "{time}。天黑了呢。学校快要安静下来了。",
                 night:       "{time}。很晚了呢。你要一个人留在这里吗？"
+            }
+        },
+        'zh-tw': {
+            invalidPlayerName: "名字不能包含特殊符號或單獨的韓語子音、母音。",
+            saveTemporary: '僅儲存在目前分頁中。重新整理或關閉分頁將遺失這次進度。',
+            saveFailed: '無法儲存，請重試。',
+            title: "無法畢業的教室", subtitle: "五天的紀錄",
+            metaTitle: "Nevergrad - 免費網頁視覺小說，無需下載",
+            metaDesc: "免費學園懸疑視覺小說《Nevergrad：無法畢業的教室》，打開瀏覽器即可遊玩，無需下載。五天的選擇，五位女主角，七種結局，支援繁體中文等九種語言。",
+            newGame: "新遊戲", continue: "繼續", gallery: "圖鑑", archiveServer: "研究所伺服器",
+            namePrompt: "你的名字是？", namePlaceholder: "請輸入名字", start: "開始",
+            save: "儲存", load: "讀取", settings: "設定", toTitle: "返回標題", resume: "返回遊戲",
+            menu: "選單", close: "關閉", advanceDialogue: "推進對話", backlogTitle: "對話紀錄",
+            settingsBgm: "BGM 音量", settingsSfx: "音效音量", settingsTextSpeed: "文字速度",
+            settingsFullscreen: "全螢幕", settingsReset: "重設", settingsOn: "ON", settingsOff: "OFF",
+            ftPlaceholder: "請輸入對話……", ftSend: "傳送",
+            dayFormat: "第{day}天 - {slot}",
+            slots: { morning: "早上", lunch: "午休", afterschool: "放學後", night: "夜晚" },
+            galleryTitle: "結局圖鑑", galleryBack: "返回", galleryProgress: "達成率",
+            saveComplete: "儲存完成", loadFailed: "無法讀取存檔資料。",
+            slotAuto: "AUTO", slotEmpty: "空存檔位", slotOldFormat: "舊存檔",
+            slotOverwrite: "要覆蓋嗎？", slotYes: "是", slotNo: "否",
+            binauralActivated: "🎧 雙耳模式 —— 建議佩戴耳機",
+            latenightAlone: "這個時間還醒著的，只有我嗎。",
+            headphoneHint: "戴上耳機的話，應該能聽得更清楚。",
+            timeDialogue: {
+                lateNight:   "現在是{time}。你到這個時間還醒著？",
+                dawn:        "凌晨{time}。你在這裡待了一整夜？何必做到這一步？",
+                morning:     "{time}。早上了呢。正好是該上課的時間。",
+                lateMorning: "{time}。不是上課時間嗎？你在這裡沒關係嗎？",
+                noon:        "{time}。午休時間了。吃過飯了嗎？",
+                afternoon:   "{time}。下午了呢。離放學沒多久了。",
+                sunset:      "{time}。太陽快下山了。你要留在學校嗎？",
+                evening:     "{time}。天黑了呢。學校快要安靜下來了。",
+                night:       "{time}。很晚了呢。你要一個人留在這裡嗎？"
             }
         }
     };
@@ -661,6 +699,15 @@ I18nManager.CHARACTER_NAMES = {
             seolhwa: "\u674e\u96ea\u82b1",
             me: "\u6211",
             unknown: NEVERGRAD_TEXT_MARKERS.unknownName("zh")
+        },
+        'zh-tw': {
+            eunsu: "班主任",
+            riin: "保健老師",
+            sea: "韓世雅",
+            yuna: "崔由娜",
+            seolhwa: "李雪花",
+            me: "我",
+            unknown: NEVERGRAD_TEXT_MARKERS.unknownName("zh-tw")
         }
     };
 I18nManager.STAT_LABEL_TEXTS = {
@@ -742,6 +789,16 @@ I18nManager.STAT_LABEL_TEXTS = {
                 riin: "\u4fe1\u8d56\u5ea6",
                 yuna: "\u597d\u611f\u5ea6",
                 seolhwa: "\u540c\u6b65\u7387"
+            }
+        },
+        'zh-tw': {
+            romance: "好感度",
+            thriller: {
+                eunsu: "危險度",
+                sea: "執著度",
+                riin: "信賴度",
+                yuna: "好感度",
+                seolhwa: "同步率"
             }
         }
     };

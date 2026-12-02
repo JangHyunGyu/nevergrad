@@ -167,6 +167,8 @@ class GlitchSystem {
             de: 'Gefahr',
             pt: 'Perigo',
             zh: '危险度'
+        ,
+            'zh-tw': '危險度'
         });
         statEl.classList.add('stat-revealed');
     }
@@ -467,6 +469,15 @@ class GlitchSystem {
                 whileUsing: '仅在使用App期间允许',
                 deny: '不允许'
             }
+        ,
+            'zh-tw': {
+                appName: '學生安全',
+                title: '是否允許“{appName}”App訪問此裝置的位置資訊？',
+                desc: '此App在不使用期間也會使用位置資訊。',
+                allow: '始終允許',
+                whileUsing: '僅在使用App期間允許',
+                deny: '不允許'
+            }
         });
         const displayName = appName || copy.appName;
         const modal = document.createElement('div');
@@ -518,6 +529,8 @@ class GlitchSystem {
             de: ['Wohin gehst du?', '...Ich sehe dich.', '{name}, komm zurück.', 'Du kannst nicht weglaufen.', 'Lass mich nicht hier.', 'Warum siehst du immer wieder weg?'],
             pt: ['Para onde você vai?', '...Estou olhando.', '{name}, volte.', 'Você não pode fugir.', 'Não me deixe aqui.', 'Por que continua olhando para outro lugar?'],
             zh: ['你去哪儿？', '……我在看着你。', '{name}，回来。', '你逃不掉的。', '别丢下我。', '为什么总是看别处？']
+        ,
+            'zh-tw': ['你去哪裡？', '……我在看著你。', '{name}，回來。', '你逃不掉的。', '別丟下我。', '為什麼總是看別處？']
         });
         this._tabMsgIndex = 0;
 
@@ -554,6 +567,8 @@ class GlitchSystem {
             de: 'Das Klassenzimmer ohne Abschluss',
             pt: 'A Sala de Aula Sem Formatura',
             zh: '无法毕业的教室'
+        ,
+            'zh-tw': '無法畢業的教室'
         });
         (((__oc13 = (__oc12 = this.tabLifecycle) === null || __oc12 === void 0 ? void 0 : __oc12.dispose) === null || __oc13 === void 0 ? void 0 : __oc13.call(__oc12)));
         this.tabLifecycle = this.lifecycle.createScope('tab');
@@ -732,6 +747,25 @@ class GlitchSystem {
                 date: '预定处理时间：第5天 23:00',
                 exit: '\n旧馆三楼。安全出口。从那条路出去。',
                 remember: '请记住我。'
+            }
+        ,
+            'zh-tw': {
+                title: '無法畢業的教室',
+                watched: '\n有人正在看著這裡。',
+                warningBox: '\n' +
+                    '██████████████████████████████████████\n' +
+                    '█                                    █\n' +
+                    '█   快逃。                            █\n' +
+                    '█   離開這所學校。                     █\n' +
+                    '█   只有五天。                        █\n' +
+                    '█                                    █\n' +
+                    '█               — 李雪花              █\n' +
+                    '█                                    █\n' +
+                    '██████████████████████████████████████',
+                protocol: '\n[警告] 受試者 #13 — 記憶重構程式進行中',
+                date: '預定處理時間：第5天 23:00',
+                exit: '\n舊館三樓。安全出口。從那條路出去。',
+                remember: '請記住我。'
             }
         });
 

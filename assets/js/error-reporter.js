@@ -455,10 +455,13 @@
 
     function detectLanguage() {
         var htmlLang = '';
-        try { htmlLang = String(document.documentElement.lang || '').toLowerCase().split('-')[0]; }
+        try {
+            var raw = String(document.documentElement.lang || '').toLowerCase().replace(/_/g, '-');
+            htmlLang = /^zh-(?:tw|hk|mo|hant)/.test(raw) ? 'zh-tw' : raw.split('-')[0];
+        }
         catch (_) { /* ignore */ }
-        if (/^(en|ja|es|fr|de|pt|zh)$/.test(htmlLang)) return htmlLang;
-        var pathMatch = pagePath.match(/\/(en|ja|es|fr|de|pt|zh)(?:\/|$)/i);
+        if (/^(en|ja|es|fr|de|pt|zh|zh-tw)$/.test(htmlLang)) return htmlLang;
+        var pathMatch = pagePath.match(/\/(en|ja|es|fr|de|pt|zh-tw|zh)(?:\/|$)/i);
         return pathMatch ? pathMatch[1].toLowerCase() : 'ko';
     }
 

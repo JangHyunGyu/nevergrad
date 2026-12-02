@@ -135,7 +135,7 @@ test('expansion targets, explicit fallback thresholds, and localized choice leng
     for (const [id, scene] of Object.entries(scenes)) {
         if (scene.affinityBranches) assert.ok(scene.affinityBranches.some(b => b.minAffinity === -100), id);
     }
-    const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh'];
+    const languages = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'pt', 'zh', 'zh-tw'];
     for (const lang of languages) {
         const strings = Object.assign({}, ...fs.readdirSync(`assets/js/i18n/${lang}`)
             .filter(f => f.endsWith('.json')).map(f => JSON.parse(fs.readFileSync(`assets/js/i18n/${lang}/${f}`, 'utf8'))));

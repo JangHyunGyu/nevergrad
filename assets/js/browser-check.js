@@ -102,12 +102,19 @@
             guide: '请在应用的“更多（⋯）”或“分享”菜单中选择“在浏览器中打开”。如果没有这个选项，请复制链接，粘贴到{browser}的地址栏。',
             open: '在{browser}中打开', copy: '复制链接', stay: '留在这里继续', copied: '链接已复制。请粘贴到{browser}的地址栏。',
             manual: '请长按下方的地址进行复制，然后粘贴到{browser}中。', pending: '如果没有打开新窗口，请在应用菜单中选择“在浏览器中打开”。', browser: '浏览器'
+        },
+        'zh-tw': {
+            title: '請在外部瀏覽器中開啟', intro: '你正在{app}內檢視此頁面。使用外部瀏覽器開啟，體驗會更流暢。',
+            guide: '請在應用程式的「更多（⋯）」或「分享」選單中選擇「在瀏覽器中開啟」。若無此選項，請複製連結並貼到{browser}的網址列。',
+            open: '在{browser}中開啟', copy: '複製連結', stay: '留在這裡繼續', copied: '連結已複製，請貼到{browser}的網址列。',
+            manual: '請長按下方的網址複製，再貼到{browser}中。', pending: '若未開啟新視窗，請在應用程式選單中選擇「在瀏覽器中開啟」。', browser: '瀏覽器'
         }
     };
 
     function showGuide() {
         if (!document.body || document.getElementById('inapp-browser-guide')) return;
-        var lang = (document.documentElement.lang || 'ko').toLowerCase().split('-')[0];
+        var rawLang = (document.documentElement.lang || 'ko').toLowerCase().replace(/_/g, '-');
+        var lang = /^zh-(?:tw|hk|mo|hant)/.test(rawLang) ? 'zh-tw' : rawLang.split('-')[0];
         if (lang === 'jp') lang = 'ja';
         var text = messages[lang] || messages.en;
         var browserName = app[0] === 'line' ? text.browser : (isAndroid ? 'Chrome' : 'Safari');

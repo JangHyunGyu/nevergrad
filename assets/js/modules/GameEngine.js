@@ -346,7 +346,8 @@ class GameEngine {
             fr: '/index-fr',
             de: '/index-de',
             pt: '/index-pt',
-            zh: '/index-zh'
+            zh: '/index-zh',
+            'zh-tw': '/index-zh-tw'
         }[lang] || '/';
         const targetUrl = `https://cupid.archerlab.dev${page}?gate=1`;
         this._stopAuto();
@@ -1452,6 +1453,24 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 saSeaAttachment: '扫描附件 · 世雅的笔记', saEditHistory: '偏好栏位 · 修改 12 次',
                 saUnknownMark: '[未知 / 留空]', saStatusActive: '配置文件已启用'
             }
+        ,
+            'zh-tw': {
+                newsSource: 'NEVERGRAD TIMES', newsMeta: '三個月後 · 社會', live: '快訊',
+                investigation: '深度調查', related: '相關報道', chart: '受害申報趨勢',
+                evidence: '已獲取的證據', witness: '主要舉報人記錄',
+                newsBadges: ['無證設施', '臨床試驗', '記憶障礙'],
+                org: 'EDINA FOUNDATION', stamp: '機密', fileId: 'NVG-13 / FINAL',
+                reportTitle: 'Nevergrad 專案最終報告', sideLabel: '受試者身份資料',
+                note: '正在比對觀察記錄與用藥記錄', footer: '掃描識別可信度',
+                cycle: '週期', subject1: '金道鎮', subject7: '金泰浩', done: '處理完畢',
+                anomaly: '李雪花接觸 / 共謀逃脫', active: '進行中',
+                saAppTitle: '韓蔚智慧校園 · 安全應用', saLogTitle: '通知記錄',
+                saAttendanceCheck: '到校狀態確認', saNoRecord: '該時段無記錄',
+                saHiddenProfile: '隱藏管理員配置檔案', saDeletePrompt: '確定要解除安裝此應用嗎？',
+                saPermissionDenied: '沒有許可權。', saAdminPanel: '管理面板 · 僅限檢視',
+                saSeaAttachment: '掃描附件 · 世雅的筆記', saEditHistory: '偏好欄位 · 修改 12 次',
+                saUnknownMark: '[未知 / 留空]', saStatusActive: '配置檔案已啟用'
+            }
         };
         return copy[lang] || copy.en;
     }
@@ -2046,6 +2065,8 @@ this._handleTimedResult(
             de: 'Beweis gesichert',
             pt: 'Prova assegurada',
             zh: '获得证据'
+        ,
+            'zh-tw': '獲得證據'
         };
         const name = ((evidence === null || evidence === void 0 ? void 0 : evidence.name)) ? `: ${evidence.name}` : '';
         toast.textContent = `${labels[lang] || labels.en}${name}`;
@@ -2647,6 +2668,8 @@ this._handleTimedResult(
                 de: 'Nach dreizehn angehaltenen Frühlingen traten wir gemeinsam durch das Schultor.',
                 pt: 'Após treze primaveras suspensas, atravessamos o portão juntos sob o amanhecer.',
                 zh: '经历十三个停滞的春天后，大家一起走出了那扇校门。'
+            ,
+                'zh-tw': '經歷十三個停滯的春天后，大家一起走出了那扇校門。'
             },
             'escape': {
                 ko: '빗줄기 너머 낯선 새벽 공기가 폐부 깊숙이 스며든다.',
@@ -2657,6 +2680,8 @@ this._handleTimedResult(
                 de: 'Hinter dem Regen strömt zum ersten Mal fremde Morgenluft in die Lungen.',
                 pt: 'Além da chuva, o ar desconhecido da madrugada entra fundo nos pulmões.',
                 zh: '穿过雨幕后，陌生而清冽的黎明空气第一次涌入胸腔。'
+            ,
+                'zh-tw': '穿過雨幕後，陌生而清冽的黎明空氣第一次湧入胸腔。'
             },
             'resist': {
                 ko: '타다 남은 기록 속에서도 끝내 지워지지 않은 이름들이 숨 쉰다.',
@@ -2667,6 +2692,8 @@ this._handleTimedResult(
                 de: 'Selbst in den versengten Akten atmen die getilgten Namen weiter.',
                 pt: 'Mesmo entre os registros chamuscados, os nomes apagados continuam vivos.',
                 zh: '在烧残的档案之间，那些曾被抹去的名字依然没有消失。'
+            ,
+                'zh-tw': '在燒殘的檔案之間，那些曾被抹去的名字依然沒有消失。'
             },
             'cage': {
                 ko: '완벽한 봄날은 창문을 닫아 둔 교실 안에서 영원히 멈춰 있다.',
@@ -2677,6 +2704,8 @@ this._handleTimedResult(
                 de: 'Ein makelloser Frühling bleibt für immer hinter den verschlossenen Klassenfenstern gefangen.',
                 pt: 'Uma primavera perfeita permanece imóvel para sempre atrás das janelas fechadas da sala.',
                 zh: '完美的春日午后，被永远定格在紧闭窗户的教室里。'
+            ,
+                'zh-tw': '完美的春日午後，被永遠定格在緊閉窗戶的教室裡。'
             },
             'forget': {
                 ko: '빈자리의 온기만 희미하게 남은 채, 아무 일도 없었다는 듯 종이 울렸다.',
@@ -2687,6 +2716,8 @@ this._handleTimedResult(
                 de: 'Nur die schwache Wärme eines leeren Platzes bleibt zurück, als die Glocke wieder läutet.',
                 pt: 'Resta apenas o calor tênue de uma carteira vazia enquanto o sinal toca como se nada tivesse acontecido.',
                 zh: '只剩空座上一丝微弱的余温，下课铃却像什么都没发生过一样响了起来。'
+            ,
+                'zh-tw': '只剩空座上一絲微弱的餘溫，下課鈴卻像什麼都沒發生過一樣響了起來。'
             },
             'ghost': {
                 ko: '거울 너머에 남겨진 그림자가 아직도 빈 복도를 서성인다.',
@@ -2697,6 +2728,8 @@ this._handleTimedResult(
                 de: 'Der Schatten hinter dem Spiegel streift noch immer durch den leeren Flur.',
                 pt: 'A sombra deixada atrás do espelho ainda vaga pelo corredor vazio.',
                 zh: '留在镜面彼端的影子，至今仍在空无一人的走廊尽头徘徊。'
+            ,
+                'zh-tw': '留在鏡面彼端的影子，至今仍在空無一人的走廊盡頭徘徊。'
             },
             'complicit': {
                 ko: '모니터 불빛 아래, 다음 전학생의 이름이 명단 맨 아랫줄에 적혔다.',
@@ -2707,6 +2740,8 @@ this._handleTimedResult(
                 de: 'Im Schein der Monitore steht schon der Name des nächsten Neuzugangs in der letzten Zeile.',
                 pt: 'Sob a luz dos monitores, o nome do próximo aluno transferido ocupa a última linha da lista.',
                 zh: '在显示器冷光下，下一名转学生的名字被填进了名单最末一行。'
+            ,
+                'zh-tw': '在顯示器冷光下，下一名轉學生的名字被填進了名單最末一行。'
             }
         };
         const num = indexMap[endingKey] || '';
@@ -2784,6 +2819,10 @@ this._handleTimedResult(
             '姜河俊', '金时温', '朴道允', '徐伊安',
             '尹泰晤', '李贤宇', '郑敏宰', '崔道贤'
         ];
+        const zhTwPool = [
+            '姜河俊', '金時溫', '朴道允', '徐伊安',
+            '尹泰晤', '李賢宇', '鄭敏宰', '崔道賢'
+        ];
         const seedSource = this.state.playerName || 'NEVERGRAD';
         const seed = [...seedSource].reduce((sum, ch) => sum + ch.charCodeAt(0), 0);
         const picked = this.state.getGeneratedName('14th_name', () => koPool[seed % koPool.length]);
@@ -2794,6 +2833,7 @@ this._handleTimedResult(
         if (idx < 0) return picked;
         if (lang === 'ja') return jaPool[idx];
         if (lang === 'zh') return zhPool[idx];
+        if (lang === 'zh-tw') return zhTwPool[idx];
         return enPool[idx];
     }
 
@@ -2834,6 +2874,8 @@ this._handleTimedResult(
             de: { seoyeon: 'Seoyeon', dain: 'Dain', yuna: 'Yuna', teacher: 'Klassenlehrerin', nurse: 'Schulkrankenschwester', haeun: 'Haeun', jiwoo: 'Jiwoo' },
             pt: { seoyeon: 'Seoyeon', dain: 'Dain', yuna: 'Yuna', teacher: 'Professora', nurse: 'Enfermeira escolar', haeun: 'Haeun', jiwoo: 'Jiwoo' },
             zh: { seoyeon: '书妍', dain: '多因', yuna: '由娜', teacher: '班主任', nurse: '保健老师', haeun: '夏恩', jiwoo: '智雨' }
+        ,
+            'zh-tw': { seoyeon: '書妍', dain: '多因', yuna: '由娜', teacher: '班主任', nurse: '保健老師', haeun: '夏恩', jiwoo: '智雨' }
         };
         return (map[lang] || map.en)[heroineId] || heroineId;
     }
@@ -2861,6 +2903,8 @@ this._handleTimedResult(
             de: value ? 'Ja' : 'Nein',
             pt: value ? 'Sim' : 'Não',
             zh: value ? '是' : '否'
+        ,
+            'zh-tw': value ? '是' : '否'
         };
         return labels[lang] || labels.en;
     }
@@ -2876,6 +2920,8 @@ this._handleTimedResult(
             de: value ? 'Gesichert' : 'Nicht gesichert',
             pt: value ? 'Assegurada' : 'Ausente',
             zh: value ? '已确保' : '未确保'
+        ,
+            'zh-tw': value ? '已確保' : '未確保'
         };
         return labels[lang] || labels.en;
     }
@@ -2892,6 +2938,8 @@ this._handleTimedResult(
                 de: 'Kein Eintrag',
                 pt: 'Sem registro',
                 zh: '无记录'
+            ,
+                'zh-tw': '無記錄'
             };
             return empty[lang] || empty.en;
         }
@@ -2908,6 +2956,8 @@ this._handleTimedResult(
                 de: `Zeit abgelaufen (${limitSec}s)`,
                 pt: `Tempo esgotado (${limitSec}s)`,
                 zh: `超时（限时${limitSec}秒）`
+            ,
+                'zh-tw': `超時（限時${limitSec}秒）`
             };
             return timeout[lang] || timeout.en;
         }
@@ -2921,6 +2971,8 @@ this._handleTimedResult(
             de: `${elapsedSec}s / ${limitSec}s`,
             pt: `${elapsedSec}s / ${limitSec}s`,
             zh: `${elapsedSec}秒 / ${limitSec}秒`
+        ,
+            'zh-tw': `${elapsedSec}秒 / ${limitSec}秒`
         };
         return values[lang] || values.en;
     }
@@ -4062,6 +4114,8 @@ this._handleTimedResult(
             es: 'Aula Feliz', fr: 'Classe heureuse', de: 'Glückliches Klassenzimmer',
             pt: 'Sala de Aula Feliz',
             zh: '幸福的教室'
+        ,
+            'zh-tw': '幸福的教室'
         };
         return map[this.i18n.currentLang] || map.en;
     }
@@ -4076,6 +4130,8 @@ this._handleTimedResult(
             de: 'Das Klassenzimmer — Glücklich Jeden Tag',
             pt: 'A Sala de Aula — Feliz Todos os Dias',
             zh: '无法毕业的教室 — 幸福的每一天'
+        ,
+            'zh-tw': '無法畢業的教室 — 幸福的每一天'
         };
         return map[this.i18n.currentLang] || map.en;
     }
@@ -4090,6 +4146,8 @@ this._handleTimedResult(
             de: ['...Geh hier raus.', 'Das ist nicht echt.', 'Erinnere dich. Du bist der 13.', 'Öffne die Augen.', '...Erinnerst du dich an mich?'],
             pt: ['...Saia daqui.', 'Isto não é real.', 'Lembre-se. Você é o 13º.', 'Abra os olhos.', '...Você se lembra de mim?'],
             zh: ['离开这里。', '这不是真的。', '想起来。你是第十三个。', '睁开眼睛。', '你还记得我吗？']
+        ,
+            'zh-tw': ['離開這裡。', '這不是真的。', '想起來。你是第十三個。', '睜開眼睛。', '你還記得我嗎？']
         };
         return map[this.i18n.currentLang] || map.en;
     }
@@ -4104,6 +4162,8 @@ this._handleTimedResult(
             de: '...Schau oben rechts. Ich habe einen Weg geöffnet.',
             pt: '...Olhe no canto superior direito. Eu abri uma saída.',
             zh: '看屏幕右上角。我给你留了一条路。'
+        ,
+            'zh-tw': '看螢幕右上角。我給你留了一條路。'
         };
         return map[this.i18n.currentLang] || map.en;
     }
@@ -4112,6 +4172,7 @@ this._handleTimedResult(
         const map = {
             ko: '나가기', en: 'Exit', ja: '出る',
             es: 'Salir', fr: 'Sortir', de: 'Raus', pt: 'Sair', zh: '离开'
+        , 'zh-tw': '離開'
         };
         return map[this.i18n.currentLang] || map.en;
     }

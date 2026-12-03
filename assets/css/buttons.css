@@ -151,3 +151,33 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
   /* choiceFadeIn is the only rule that raises choice buttons from opacity 0. */
   .choice-btn { opacity: 1; transform: none; pointer-events: auto; }
 }
+
+/* Account trigger matches Nevergrad translucent obsidian glass-frame controls. */
+archerlab-account-badge::part(trigger) {
+  min-height: 44px;
+  padding: 6px 14px 6px 11px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--button-edge);
+  border-image-source: var(--button-frame);
+  border-image-slice: 64 112;
+  border-image-width: 10px 16px;
+  border-image-repeat: stretch;
+  border-radius: 3px;
+  background: linear-gradient(110deg, #29232f70, #29232f4d);
+  color: var(--button-ink);
+  text-shadow: 0 1px 3px #100e19, 0 0 8px #100e1999;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  archerlab-account-badge::part(trigger):hover {
+    background-color: #b4937938;
+    border-color: #f7debea6;
+    filter: brightness(1.08);
+  }
+}
+archerlab-account-badge::part(trigger):active {
+  filter: brightness(.9);
+}

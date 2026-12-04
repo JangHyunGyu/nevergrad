@@ -217,3 +217,60 @@ test('same-origin scripts ignore teardown/offline noise and cap visible script r
     await new Promise((resolve) => setTimeout(resolve, 30));
     assert.equal(sent.length, 3);
 });
+
+test('D1 7204: Maple S3 proxy runtime errors are ignored while genuine nevergrad errors are sent', async () => {
+    const sent = [];
+    const listeners = {};
+    const fullContext = {
+        URL,
+        navigator: { onLine: true, userAgent: 'Mozilla/5.0 Chrome/158.0.0.0', sendBeacon: (_u, body) => { sent.push(JSON.parse(body)); return true; } },
+        document: {
+            visibilityState: 'visible',
+            documentElement: { lang: 'en' },
+            addEventListener() {}
+        },
+        screen: { width: 1384, height: 752 },
+        addEventListener(type, fn) { (listeners[type] ||= []).push(fn); },
+        setTimeout,
+        clearTimeout,
+        fetch: async (_u, init) => { sent.push(JSON.parse(init.body)); return { ok: true }; },
+        console: { error() {}, warn() {}, log() {} },
+        localStorage: { getItem: () => null, setItem() {}, removeItem() {} },
+        sessionStorage: { getItem: () => null, setItem() {}, removeItem() {} }
+    };
+    fullContext.window = Object.assign(fullContext, {
+        location: { href: 'https://nevergrad.archerlab.dev/en/', origin: 'https://nevergrad.archerlab.dev', pathname: '/en/', search: '' },
+        innerWidth: 1384,
+        innerHeight: 752
+    });
+    vm.runInNewContext(reporter, fullContext);
+
+    for (const fn of listeners.error || []) {
+        fn({
+            message: 'ERROR FROM MAPLE INTERNALS e.getFlag is not a function',
+            filename: 'https://s3.amazonaws.com/rooklearn/46bb5b6851.js:18:38498',
+            error: {
+                name: 'TypeError',
+                message: 'ERROR FROM MAPLE INTERNALS e.getFlag is not a function',
+                stack: 'TypeError: e.getFlag is not a function\n    at Object.apply (https://s3.amazonaws.com/rooklearn/46bb5b6851.js:18:38498)\n    at syncEval (https://s3.amazonaws.com/rooklearn/m/ijwjcx5w/v6oa6o2x/https%3A%2F%2Fnevergrad.archerlab.dev%2Fassets%2Fjs%2Fmodules%2FFaviconManager.js:101:17)'
+            }
+        });
+    }
+    await new Promise((resolve) => setTimeout(resolve, 30));
+    assert.equal(sent.length, 0);
+
+    for (const fn of listeners.error || []) {
+        fn({
+            message: "Cannot read properties of undefined (reading 'flag')",
+            filename: 'https://nevergrad.archerlab.dev/assets/js/modules/FaviconManager.js',
+            error: {
+                name: 'TypeError',
+                message: "Cannot read properties of undefined (reading 'flag')",
+                stack: 'TypeError: Cannot read properties of undefined\n    at FaviconManager.sync (https://nevergrad.archerlab.dev/assets/js/modules/FaviconManager.js:15:10)'
+            }
+        });
+    }
+    await new Promise((resolve) => setTimeout(resolve, 30));
+    assert.equal(sent.length, 1);
+    assert.equal(sent[0].appId, 'nevergrad-en');
+});

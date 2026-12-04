@@ -515,6 +515,24 @@
         return context;
     }
 
+    function isS3ProxyUrl(value) {
+        return /^https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(String(value || '').trim());
+    }
+
+    function decodeProxyText(value) {
+        var text = safeString(value);
+        for (var depth = 0; depth < 3; depth += 1) {
+            try {
+                var next = decodeURIComponent(text);
+                if (next === text) break;
+                text = next;
+            } catch (_) {
+                break;
+            }
+        }
+        return text;
+    }
+
     function classifyError(message, stack, source, type) {
         var text = [message, stack, source].filter(Boolean).join('\n');
         if (/chrome-extension:|moz-extension:|safari-web-extension:|webkit-masked-url:\/\/hidden/i.test(text)) {
@@ -522,6 +540,22 @@
         }
         if (/googletagmanager|google-analytics|gtag\/js|cdn\.jsdelivr\.net/i.test(text)) {
             return 'external';
+        }
+        if (/ERROR FROM MAPLE INTERNALS/i.test(String(message || ''))
+            && (/https:\/\/(?:[a-z0-9-]+\.)?s3(?:\.[a-z0-9-]+)?\.amazonaws\.com(?:\/|\?|#|$)/i.test(text)
+                || /\bRawProxy\b|Symbol\(xhr original args\)/i.test(text))) {
+            return 'external';
+        }
+        if (type !== 'ResourceError' && isS3ProxyUrl(source)) {
+            var rawTrace = String(source || '') + '\n' + String(stack || '');
+            var decodedTrace = decodeProxyText(rawTrace);
+            var hasAppFrame = /(?:^|\/)assets\/js\/|modules\/|scenario\//i.test(rawTrace)
+                || /(?:^|\/)assets\/js\/|modules\/|scenario\//i.test(decodedTrace);
+            var stackUrls = String(stack || '').match(/https?:\/\/[^\s)]+/gi) || [];
+            var allS3 = stackUrls.every(isS3ProxyUrl);
+            if (allS3 && !hasAppFrame) {
+                return 'external';
+            }
         }
         if (type === 'ResourceError' || /Loading chunk|dynamically imported module|Failed to fetch/i.test(message)) {
             return 'network';
@@ -643,6 +677,7 @@
             var normalizedStack = safeString(stack || '');
             var normalizedSource = safeString(source || window.location.href);
             var errorClass = classifyError(normalizedMessage, normalizedStack, normalizedSource, type);
+            if (errorClass === 'external' || errorClass === 'noise') return;
             enqueue({
                 appId: appId,
                 userId: '',

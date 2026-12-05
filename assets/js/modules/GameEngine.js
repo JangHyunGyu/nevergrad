@@ -2411,7 +2411,7 @@ this._handleTimedResult(
                 overlayFadeDuration: g.overlayFadeDuration
             })).catch(err => {
                 console.error('[GameEngine] photoOverlay failed:', err);
-            }).finally(() => {
+            }).then(() => {
                 if (this._effectClickLockToken === token) {
                     this._effectClickLockToken = null;
                     this._clickLocked = false;

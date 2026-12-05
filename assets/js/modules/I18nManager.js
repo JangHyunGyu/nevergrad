@@ -105,7 +105,10 @@ class I18nManager {
             return false;
         };
 
-        this._pending[key] = run().finally(() => { delete this._pending[key]; });
+        this._pending[key] = run().then(
+            value => { delete this._pending[key]; return value; },
+            err => { delete this._pending[key]; throw err; }
+        );
         return this._pending[key];
     }
 
@@ -155,7 +158,10 @@ class I18nManager {
         btn.style.cssText = 'padding:.3rem .8rem;border-radius:.3rem;border:1px solid #fff;background:transparent;color:#fff;cursor:pointer;';
         btn.addEventListener('click', () => {
             btn.disabled = true;
-            this.loadAll().finally(() => { btn.disabled = false; });
+            this.loadAll().then(
+                value => { btn.disabled = false; return value; },
+                err => { btn.disabled = false; throw err; }
+            );
         });
         banner.append(span, btn);
         document.body.appendChild(banner);

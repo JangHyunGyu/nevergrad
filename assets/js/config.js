@@ -186,6 +186,14 @@
         }
       });
     });
+    def(Promise.prototype, 'finally', function (onFinally) {
+      var P = this.constructor || Promise;
+      if (typeof onFinally !== 'function') return this.then(onFinally, onFinally);
+      return this.then(
+        function (value) { return P.resolve(onFinally()).then(function () { return value; }); },
+        function (reason) { return P.resolve(onFinally()).then(function () { throw reason; }); }
+      );
+    });
   }
   if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout !== 'function' && typeof AbortController === 'function') {
     def(AbortSignal, 'timeout', function (ms) {

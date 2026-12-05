@@ -130,7 +130,7 @@ Boolean(root.navigator.standalone || (((__oc0 = root.matchMedia) === null || __o
       pending = Promise.resolve(result).then(() => {
         onFullscreenChange();
         return true;
-      }, () => false).finally(() => { pending = null; });
+      }, () => false).then(value => { pending = null; return value; });
       return pending;
     } catch (_) {
       return Promise.resolve(false);

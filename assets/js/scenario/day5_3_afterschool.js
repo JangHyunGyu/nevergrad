@@ -23,7 +23,7 @@ Object.assign(SCENARIO[5], {
     // 진입점
     // ══════════════════════════════════════
     "day5_after_start": {
-        skipTextFlags: ["final_confrontation_pending","route_true","route_escape","route_resist","route_forget","route_ghost","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","forced_forget","ghost_guided"],
+        skipTextFlags: ["final_confrontation_pending","route_true","route_escape","route_resist","route_forget","route_ghost","route_complicit","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","caught_by_riin","stayed_with_sea","forced_forget","ghost_guided"],
         character: null,
         next: "day5_after_branch"
     },
@@ -854,7 +854,7 @@ Object.assign(SCENARIO[5], {
     // 공통 종단: Night 파일로 전환
     // ══════════════════════════════════════
     "day5_after_end": {
-        skipTextFlags: ["final_confrontation_pending","route_true","route_escape","route_resist","route_forget","route_ghost","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","caught_by_riin","forced_forget","ghost_guided"],
+        skipTextFlags: ["final_confrontation_pending","route_true","route_escape","route_resist","route_forget","route_ghost","route_complicit","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","caught_by_riin","stayed_with_sea","forced_forget","ghost_guided"],
         character: null,
         stopSfx: true,
         autoAdvance: true,

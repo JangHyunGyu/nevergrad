@@ -359,7 +359,7 @@ Object.assign(SCENARIO[3], {
         glitch: {
             heavyGlitch: true,
             memoryFlash: {
-                image: "assets/images/background/cg_gate_bloom.jpg",
+                image: "assets/images/background/cg_gate_bloom.webp",
                 duration: 1700
             }
         },
@@ -534,7 +534,7 @@ Object.assign(SCENARIO[3], {
             ghostText: {
                 ko: "\uC544\uC9C1 \uBCF4\uC9C0 \uB9C8",
                 en: "Don't look yet.",
-                ja: "Don't look yet.",
+                ja: "まだ見ないで。",
                 es: "No mires todavia.",
                 fr: "Ne regarde pas encore.",
                 de: "Sieh noch nicht hin.",
@@ -592,6 +592,7 @@ Object.assign(SCENARIO[3], {
     //  최종 선택
     // ══════════════════════════════════════
     "day3_night_choice": {
+        noTimeFilter: true,
         silentStats: true,
         character: null,
         vibrate: "danger",
@@ -611,16 +612,19 @@ Object.assign(SCENARIO[3], {
 
     // 진실을 파헤친다
     "day3_night_investigate": {
+        noTimeFilter: true,
         character: null,
         next: "day3_night_investigate_2"
     },
     "day3_night_investigate_2": {
+        noTimeFilter: true,
         character: null,
-        next: "day3_night_ft_nightmare"
+        next: "day3_night_pressure_branch"
     },
 
     // 모른 척한다
     "day3_night_deny": {
+        noTimeFilter: true,
         character: null,
         next: "day3_night_deny_2"
     },
@@ -638,7 +642,7 @@ Object.assign(SCENARIO[3], {
         character: null,
         glitch: { ghostText: "day3_night_ghost_run", ghostDuration: 1500, ghostDelay: 500 },
         unskippable: true,
-        next: "day3_night_ft_nightmare"
+        next: "day3_night_pressure_branch"
     },
 
     // ══════════════════════════════════════
@@ -705,7 +709,9 @@ Object.assign(SCENARIO[3], {
             "appKillDuration": 1200
         },
         "unskippable": true,
-        "next": "day3_night_pressure_branch"
+        "changeDay": 4,
+        "changeSlot": "morning",
+        "next": "day4_morning_start"
     }
 });
 
@@ -764,9 +770,7 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_seolhwa_6": {
         "background": "room_night",
         "character": null,
-        "changeDay": 4,
-        "changeSlot": "morning",
-        "next": "day4_morning_start"
+        "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_sea_1": {
         "background": "room_night",
@@ -842,9 +846,7 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_sea_12": {
         "background": "room_night",
         "character": null,
-        "changeDay": 4,
-        "changeSlot": "morning",
-        "next": "day4_morning_start"
+        "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_eunsu_1": {
         "background": "room_night",
@@ -917,9 +919,7 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_eunsu_12": {
         "background": "room_night",
         "character": null,
-        "changeDay": 4,
-        "changeSlot": "morning",
-        "next": "day4_morning_start"
+        "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_riin_1": {
         "background": "room_night",
@@ -995,9 +995,7 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_riin_12": {
         "background": "room_night",
         "character": null,
-        "changeDay": 4,
-        "changeSlot": "morning",
-        "next": "day4_morning_start"
+        "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_yuna_1": {
         "background": "room_night",
@@ -1043,9 +1041,7 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_yuna_8": {
         "background": "room_night",
         "character": null,
-        "changeDay": 4,
-        "changeSlot": "morning",
-        "next": "day4_morning_start"
+        "next": "day3_night_ft_nightmare"
     },
     "day3_history_callback_18": {
         "character": null,

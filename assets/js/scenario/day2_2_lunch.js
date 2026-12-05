@@ -221,7 +221,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_lunch_yuna_18"
     },
     "day2_lunch_yuna_18": {
-        character: "yuna_smile",
+        character: "yuna_normal",
         next: "day2_lunch_yuna_19"
     },
     "day2_lunch_yuna_19": {

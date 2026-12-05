@@ -242,7 +242,6 @@ Object.assign(SCENARIO[4], {
     },
     // 전부 같은 속도, 같은 보폭, 같은 각도
     "day4_morning_commute_9": {
-        background: "school_gate",
         character: null,
         glitch: { noise: true, noiseDuration: 200 },
         unskippable: true,
@@ -392,7 +391,7 @@ Object.assign(SCENARIO[4], {
         "character": null,
         "branches": [
             {
-                "condition": "yuna_route_started",
+                "condition": "met_yuna",
                 "next": "day4_morning_classroom_met"
             }
         ],

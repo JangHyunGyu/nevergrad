@@ -468,7 +468,7 @@ Object.assign(SCENARIO[1], {
     },
     // L204: *세아가 멈칫한다. 아주 잠깐...*
     "day1_choco_joke_2": {
-        character: "sea_normal",
+        character: "sea_serious",
         next: "day1_choco_joke_3"
     },
     // L206: 한세아 "아 진짜? ...다음엔 무조건 딸기다. 기억해 둘게."

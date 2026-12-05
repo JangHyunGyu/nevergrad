@@ -75,7 +75,7 @@ test('Day 3 night completes every pressure route before advancing the day and sl
                 engine.currentSceneData = scene;
                 visited.push(id);
             };
-            engine._loadScene('day3_night_end');
+            engine._loadScene('day3_night_pressure_branch');
             for (let step = 0; state.currentDay === 3 && step < 40; step++) engine._advanceScene();
             assert.equal(state.currentScene, 'day4_morning_start');
             assert.deepEqual(days, [4]);

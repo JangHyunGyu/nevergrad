@@ -9,7 +9,7 @@
         "text": "*El pasillo. Las luces fluorescentes parpadean. Pasos resuenan. Los míos. Los de Yuna. Dos pares.*"
     },
     "day5_lunch_chase_3": {
-        "text": "*Jadea y tropieza, cada vez más peso en mi hombro.*\n\nApóyate en mí. Iré a tu paso, primero recupera el aliento."
+        "text": "*La respiración de Yuna se vuelve áspera y sus rodillas flaquean una y otra vez. El peso apoyado en mi hombro aumenta de golpe.*\n\nApóyate en mí. Iré a tu paso, primero recupera el aliento."
     },
     "day5_lunch_chase_3a": {
         "text": "*Por miedo a soltarla, debo de haber apretado demasiado. Yuna frunce el ceño.*\n\nSunbae, me duele la mano. No me sueltes, solo afloja un poco."
@@ -18,7 +18,7 @@
         "text": "...No puedes huir, {name}."
     },
     "day5_lunch_chase_5": {
-        "text": "*La transmisión resuena por el pasillo. La voz de la profesora Eunsu viene de todas partes. De las paredes. Del techo. De debajo de mis pies.*\n\n¡No se esconda detrás de los altavoces, salga usted misma!"
+        "text": "*La voz de la profesora Eunsu resuena superpuesta por cada altavoz del pasillo: desde el techo, desde más allá de las esquinas.*\n\nYuna, no lo escuches y mira solo al frente."
     },
     "day5_lunch_chase_6": {
         "text": "...Todas las puertas están cerradas. Regresar."
@@ -33,7 +33,7 @@
         "text": "¡Sunbae, rápido!"
     },
     "day5_lunch_chase_10": {
-        "text": "*Se oyen pasos desde la izquierda y, pronto, también desde la derecha. Cinco segundos. Ambos lados se acercan.*",
+        "text": "*Se oyen pasos desde la izquierda y, enseguida, se superponen también desde la derecha. No hay tiempo para dudar. Se cierran sobre nosotros desde ambos lados a la vez.*",
         "choices": [
             "Izquierda — edificio principal",
             "Derecha — ala antigua"
@@ -64,7 +64,7 @@
         "text": "No puedo apartarme. Esta vez no."
     },
     "day5_lunch_left_7": {
-        "text": "*Sea aprieta ambos puños. Los nudillos se le ponen blancos.*\n\n¿Qué vas a hacer esta vez? ¿Crees que bloquearme hará que me quede?"
+        "text": "*Sea apretó los puños con fuerza. Sus nudillos quedaron lívidos.*\n\n¿Qué vas a hacer esta vez? ¿Crees que cerrándome el paso me voy a quedar?"
     },
     "day5_lunch_left_8": {
         "text": "Claro que sé lo que estoy haciendo."
@@ -135,7 +135,7 @@
         "text": "... Esta vez también me quitaré del camino."
     },
     "day5_lunch_left_c1_3": {
-        "text": "En la próxima puerta no me apartaré. Ahí sí voy a detenerte."
+        "text": "Si la próxima vez vuelves con otra placa de nombre cambiada, entonces de verdad no me apartaré."
     },
     "day5_lunch_left_c1_4": {
         "text": "...Ve. Rápido."
@@ -156,7 +156,7 @@
         "text": "...¿Juntos?"
     },
     "day5_lunch_left_c2_2": {
-        "text": "*Los ojos de Sea se abren de par en par. El llavero en su palma se detiene en seco.*\n\nNo pienso dejarte aquí. Salgamos juntos."
+        "text": "*Los ojos de Sea se abren de par en par. El llavero que tintineaba en su mano se detiene.*\n\nNo pienso dejarte aquí. Salgamos juntos."
     },
     "day5_lunch_left_c2_3": {
         "text": "¿Incluso cuando salgas te acordarás de mi nombre?"
@@ -180,10 +180,10 @@
         "text": "No hay forma de comprobarlo. Pero iré de todos modos."
     },
     "day5_lunch_left_c2_10": {
-        "text": "Desviaré los pasos de abajo hacia otro pasillo y saldré justo detrás de vosotros. Nos vemos al otro lado del muro."
+        "text": "Desviaré a los de la planta baja hacia el pasillo contrario y saldré justo detrás de vosotros. Nos vemos al otro lado del muro."
     },
     "day5_lunch_left_c3_1": {
-        "text": "*Se me doblan las rodillas y me desplomo frente a Sea. La mano de Yuna resbala de mi manga mientras los pasos de los perseguidores nos alcanzan por la escalera.*"
+        "text": "*Se me doblaron las rodillas y me desplomé delante de Sea. La mano de Yuna resbaló de mi manga y desde el piso inferior de la escalera los pasos de los perseguidores se nos echaron encima de golpe.*"
     },
     "day5_lunch_left_timeout": {
         "text": ""
@@ -201,7 +201,7 @@
         "text": "*La puerta de la enfermería está abierta. Solo hay una luz fluorescente encendida; los demás casquillos están vacíos.*"
     },
     "day5_lunch_right_5": {
-        "text": "*Siento a Yuna en la silla junto a la puerta y examino el interior. La enfermera Riin está frente al armario en ropa de calle en lugar de su bata blanca, con el bolso ya preparado.*\n\nSe ha quitado la bata. ¿Pensaba marcharse sola?"
+        "text": "*Senté a Yuna en la silla junto a la puerta y observé el interior. La enfermera Riin está frente al armario con ropa de calle en vez de su bata blanca, y ya tiene el bolso preparado.*\n\nSe quitó hasta la bata y ya tiene hecha la bolsa. ¿También pensaba marcharse?"
     },
     "day5_lunch_right_6": {
         "text": "*Jeringas alineadas en fila. Etiqueta: 'Protocolo de Borrado de Memoria #13'. Las agujas brillan bajo la luz fluorescente.*"
@@ -265,7 +265,7 @@
         "text": "*Riin abre el armario. Hay frascos de medicamento alineados.*\n\nPrimero muéstreme qué hay en ese frasco."
     },
     "day5_lunch_right_15": {
-        "text": "*La enfermera Riin abre el frasco, huele un instante y traga un sorbo directo.*\n\n…Profesora, ¿qué acaba de beber?"
+        "text": "*La enfermera Riin abrió el frasco y, como haciéndomelo ver a propósito, tragó un sorbo directo.*\n\nProfesora, ¿qué acaba de beber?"
     },
     "day5_lunch_right_16": {
         "text": "No mires la etiqueta. Mira atrás."
@@ -337,7 +337,7 @@
         "text": "...No hay tiempo. Tómala."
     },
     "day5_lunch_right_39": {
-        "text": "*Tiende la pequeña llave plateada. La llave golpea suavemente entre sus dedos.*\n\nNo puedo confiar en usted hasta que se abra la salida de emergencia."
+        "text": "*Me tiende una pequeña llave plateada. La punta metálica destella fría bajo la luz fluorescente.*\n\nNo puedo confiar en usted hasta que se abra la salida de emergencia."
     },
     "day5_lunch_right_choice": {
         "text": "*La persiana cortafuegos tembló de nuevo. El metal chilla.*",
@@ -357,7 +357,7 @@
         "text": "...¿esto también es un procedimiento?"
     },
     "day5_lunch_right_c3_2": {
-        "text": "*La enfermera Riin coge la jeringa y se la clava en el brazo sin dudar.*\n\n…¿Qué está haciendo?!"
+        "text": "*La enfermera Riin cogió la jeringa y se la clavó en el brazo sin dudar.*\n\n¿Qué está haciendo?"
     },
     "day5_lunch_right_c3_3": {
         "text": "...Viste detrás de la etiqueta. ¿Lo confirmaste?"
@@ -372,7 +372,7 @@
         "text": ""
     },
     "day5_lunch_seolhwa_1": {
-        "text": "*Entro en un estrecho pasillo de servicio sosteniendo a Yuna. Detrás siguen golpeando la persiana.*"
+        "text": "*Entré por el estrecho conducto de tuberías sosteniendo a Yuna. Detrás, en el pasillo, seguían resonando golpes apagados contra la puerta metálica.*"
     },
     "day5_lunch_seolhwa_2": {
         "text": "*Seolhwa está al fondo del pasillo. No aflojo el paso.*"

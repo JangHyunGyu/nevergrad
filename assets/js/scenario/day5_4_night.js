@@ -16,7 +16,7 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
 Object.assign(SCENARIO[5], {
 
     "day5_night_start": {
-        skipTextFlags: ["route_true","route_escape","route_resist","route_forget","route_ghost","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","caught_by_riin","forced_forget","ghost_guided"],
+        skipTextFlags: ["route_true","route_escape","route_resist","route_forget","route_ghost","route_complicit","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","caught_by_riin","stayed_with_sea","forced_forget","ghost_guided"],
         background: "black",
         bgm: null,
         character: null,
@@ -1305,7 +1305,7 @@ Object.assign(SCENARIO[5], {
     "day5_ending_forget_sea_3": {
         timeOfDay: "morning",
         character: null,
-        next: "day5_ending_forget_title"
+        next: "day5_ending_forget_epilogue_1"
     },
     "day5_ending_forget_title": {
         timeOfDay: null,
@@ -2714,7 +2714,7 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_ghost_epilogue_12",
         "glitch": {
             "memoryFlash": {
-                "background": "cg_cycle12_yuna",
+                "background": "cg_cycle07_seolhwa",
                 "duration": 450
             }
         }
@@ -4203,7 +4203,7 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_escape_epilogue_18"
     },
     "day5_history_callback_38": {
-        "timeOfDay": "dawn",
+        "timeOfDay": null,
         "character": null,
         "next": "day5_ending_ghost_epilogue_20"
     },

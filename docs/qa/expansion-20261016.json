@@ -1042,6 +1042,7 @@
         },
         {
           "next": "day4_lunch_nurse_ask_yuna",
+          "condition": "met_yuna",
           "stats": {
             "yuna": {
               "affinity": 2
@@ -1058,7 +1059,7 @@
       "setFlags": [
         "found_yuna_camera"
       ],
-      "next": "day4_lunch_darkroom_1"
+      "next": "day4_lunch_yuna_7"
     },
     "day4_lunch_yuna_15": {
       "character": null,
@@ -1071,11 +1072,11 @@
     },
     "day4_lunch_nurse_2": {
       "character": null,
-      "next": "day4_lunch_nurse_tray_1"
+      "next": "day4_lunch_nurse_3"
     },
     "day4_lunch_roof_2": {
       "character": null,
-      "next": "day4_lunch_roof_etch_1"
+      "next": "day4_lunch_roof_3"
     },
     "day3_after_riin_7": {
       "character": "riin_pain",
@@ -1099,39 +1100,29 @@
         "appKillDuration": 1200
       },
       "unskippable": true,
-      "next": "day3_night_pressure_branch"
+      "next": "day4_morning_start"
     },
     "day3_night_pressure_seolhwa_6": {
-      "changeDay": 4,
-      "changeSlot": "morning",
-      "next": "day4_morning_start"
+      "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_sea_12": {
-      "changeDay": 4,
-      "changeSlot": "morning",
-      "next": "day4_morning_start"
+      "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_eunsu_12": {
-      "changeDay": 4,
-      "changeSlot": "morning",
-      "next": "day4_morning_start"
+      "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_riin_12": {
-      "changeDay": 4,
-      "changeSlot": "morning",
-      "next": "day4_morning_start"
+      "next": "day3_night_ft_nightmare"
     },
     "day3_night_pressure_yuna_8": {
-      "changeDay": 4,
-      "changeSlot": "morning",
-      "next": "day4_morning_start"
+      "next": "day3_night_ft_nightmare"
     },
     "day4_morning_classroom": {
       "background": "classroom",
       "character": null,
       "branches": [
         {
-          "condition": "yuna_route_started",
+          "condition": "met_yuna",
           "next": "day4_morning_classroom_met"
         }
       ],

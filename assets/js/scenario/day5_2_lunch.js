@@ -792,7 +792,6 @@ Object.assign(SCENARIO[5], {
     },
     "day5_lunch_right_timeout": {
         character: null,
-        stopSfx: "sfx_scream.mp3",
         setFlags: ["caught_by_riin"],
         next: "day5_lunch_end"
     },
@@ -800,7 +799,6 @@ Object.assign(SCENARIO[5], {
     // ── 선택 1: 열쇠를 받는다 ──
     "day5_lunch_right_c1_1": {
         character: null,
-        stopSfx: "sfx_scream.mp3",
         unskippable: true,
         next: "day5_lunch_seolhwa_1",
         setFlags: ["emergency_key"]
@@ -809,7 +807,6 @@ Object.assign(SCENARIO[5], {
     // ── 선택 2: "같이 가요." ──
     "day5_lunch_right_c2_1": {
         character: "riin_casual_pain",
-        stopSfx: "sfx_scream.mp3",
         unskippable: true,
         next: "day5_lunch_seolhwa_1",
         setFlags: ["emergency_key", "riin_companion"]
@@ -818,7 +815,6 @@ Object.assign(SCENARIO[5], {
     // ── 선택 3: "...이것도 실험인 거 아니에요?" ──
     "day5_lunch_right_c3_1": {
         character: null,
-        stopSfx: "sfx_scream.mp3",
         unskippable: true,
         next: "day5_lunch_right_c3_2"
     },
@@ -1246,7 +1242,7 @@ Object.assign(SCENARIO[5], {
     // 최종 대면은 방과후 파일에서 한 번만 진행한다.
     // ══════════════════════════════════════
     "day5_lunch_end": {
-        skipTextFlags: ["final_confrontation_pending","route_true","route_escape","route_resist","route_forget","route_ghost","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","forced_forget","ghost_guided"],
+        skipTextFlags: ["final_confrontation_pending","route_true","route_escape","route_resist","route_forget","route_ghost","route_complicit","ending_bridge_true_done","ending_bridge_resist_done","ending_bridge_forget_done","ending_bridge_ghost_done","ending_bridge_true_farewell","caught_by_sea","caught_by_riin","stayed_with_sea","forced_forget","ghost_guided"],
         character: null,
         changeSlot: "afterschool",
         next: "day5_after_start"

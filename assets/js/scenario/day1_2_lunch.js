@@ -146,8 +146,7 @@ Object.assign(SCENARIO[1], {
     },
     "day1_lunch_sea_29": {
         character: "sea_normal",
-        next: "day1_lunch_end",
-        glitch: "loop_truth"
+        next: "day1_lunch_end"
     },
 
     // ===== 루트 B: 도서관 — 유나 첫 만남 (yuna_1 ~ yuna_16) =====

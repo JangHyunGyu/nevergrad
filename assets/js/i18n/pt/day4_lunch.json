@@ -35,7 +35,7 @@
         "text": "*A última foto: escadas que levam ao subsolo. No canto, texto manuscrito: **'Aqui embaixo -- Yu'***"
     },
     "day4_lunch_yuna_9": {
-        "text": "*As informações do arquivo mostram que a foto foi tirada ontem à noite, às 22:41. Logo abaixo, bateria restante: 7%.*"
+        "text": "*O horário nas informações do arquivo era ontem à noite às 22:41. Bateria em 7%. No instante em que ia apagar a tela, ouvi um pingo de água caindo lá dentro da câmara escura.*"
     },
     "day4_lunch_yuna_10": {
         "text": "*Fim do corredor do antigo prédio. 'Somente pessoal autorizado.' Uma porta enferrujada.*"
@@ -64,9 +64,9 @@
     "day4_lunch_yuna_18": {
         "text": "*O estalo metálico da chave girando ainda ecoa nos meus ouvidos. Atrás da porta fechada, o ruído mecânico baixo continua.*",
         "choices": [
-            "Procurar a chave esta noite",
+            "Conseguir a chave amanhã",
             "Relembrar o trajeto da professora Riin",
-            "Seguir a pista deixada por Seolhwa"
+            "Lembrar do aviso de Seolhwa"
         ]
     },
     "day4_lunch_yuna_19": {
@@ -79,19 +79,19 @@
         "text": "*Diante do armário de remédios, a enfermeira puxa um líquido transparente para a seringa.*"
     },
     "day4_lunch_nurse_first": {
-        "text": "*A placa de identificação na mesa chama minha atenção primeiro: 'Kang Riin, enfermeira da escola.' Enquanto eu leio, alguém de jaleco branco olha de dentro.*\n\nProfessora, vamos conversar um pouco."
+        "text": "*A placa sobre a mesa chamou atenção primeiro: 'Kang Riin, Enfermeira Escolar'. Espiei pela fresta da porta para dentro.*"
     },
     "day4_lunch_nurse_2": {
         "text": "*Dá para ver o rótulo da ampola. 'M-13'. A fonte é diferente da etiqueta do remédio para gripe no compartimento ao lado.*"
     },
     "day4_lunch_nurse_3": {
-        "text": "*A ponta dos dedos dela hesita ao pegar a seringa da bandeja no instante em que nossos olhares se cruzam.*\n\nO que era aquilo agora há pouco?"
+        "text": "*A ponta dos dedos dela hesitou ao pegar a seringa na bandeja assim que seu olhar cruzou com o meu.*"
     },
     "day4_lunch_nurse_4": {
         "text": "...Você me assustou."
     },
     "day4_lunch_nurse_5": {
-        "text": "*Ela esconde a seringa atrás das costas de leve, mas já deu tempo de ver as marcações antes do jaleco cobrir.*\n\nJá vi tudo. Não adianta esconder agora."
+        "text": "*Disfarçadamente ela escondeu a seringa atrás das costas. Antes de o jaleco cobrir, meus olhos já tinham visto as marcações transparentes.*"
     },
     "day4_lunch_nurse_noyuna": {
         "text": "...O que você estava fazendo agora?"
@@ -100,28 +100,28 @@
         "text": "...Uma dose de vitamina. Você perdeu o check-up do grupo hoje."
     },
     "day4_lunch_nurse_noyuna_3": {
-        "text": "*A mão atrás das costas ainda tampa as medidas da seringa; além dos dedos só aparece metade do rótulo 'M-13'.*\n\nSe é vitamina, por que esconde a graduação? Tira a mão daí."
+        "text": "*A mão levada às costas continuava cobrindo a graduação da seringa. Entre os dedos aparecia apenas metade do rótulo 'M-13'.*"
     },
     "day4_lunch_nurse_6": {
         "text": "Disseram que Yuna mudou de escola de repente. A senhora também sabia?"
     },
     "day4_lunch_nurse_7": {
-        "text": "Se ela mudou de escola, foi pra algum lugar. Sabe onde a Yuna está?\n\n*A enfermeira Riin pressiona mais uma vez a tampa da seringa. Clique. Só então responde.*"
+        "text": "*A professora Riin apertou a tampa da seringa mais uma vez. Clique. Só depois de um breve silêncio começou a falar.*"
     },
     "day4_lunch_nurse_8": {
         "text": "...Por que está me olhando desse jeito? {name}, onde você foi na hora do almoço hoje?"
     },
     "day4_lunch_nurse_9": {
-        "text": "*Sua voz ficou fria por um instante, depois tornou-se gentil novamente.*\n\nNão é sobre meu almoço. Estamos falando da Yuna."
+        "text": "*A voz que esfriara por um instante logo volta ao tom habitual.*\n\nA senhora sabe para onde a Yuna foi?"
     },
     "day4_lunch_nurse_10": {
         "text": "Yuna ficará bem."
     },
     "day4_lunch_nurse_11": {
-        "text": "*Depois de responder, a professora Riin pega o copo e o leva até a torneira da pia.*\n\nDizer que ela vai ficar bem quer dizer que agora ela não está?"
+        "text": "*Vai ficar bem, ela disse. Soou como se agora não estivesse. Na hora em que tentei cobrar uma resposta, a professora Riin abriu a torneira com força para enxaguar o copo, e o barulho da água abafou minha voz.*"
     },
     "day4_lunch_nurse_12": {
-        "text": "*Ela abre a torneira com força para enxaguar um copo, abafando minha pergunta com o barulho da água.*\n\nDeixa eu olhar seu rosto primeiro. Depois a gente conversa."
+        "text": "Deixa eu olhar primeiro para o seu rosto. A gente conversa depois."
     },
     "day4_lunch_nurse_13": {
         "text": "...Você parece cansado. Como se você não tivesse dormido."
@@ -130,7 +130,7 @@
         "text": "Você quer algo que vai ajudar?"
     },
     "day4_lunch_nurse_15": {
-        "text": "*A professora sorri enquanto fala, mas ainda segura a seringa em uma das mãos.*\n\nEspere um pouco. Coloque essa seringa na mesa primeiro para a gente conversar.",
+        "text": "*A professora sorri, mas em uma das mãos ainda segura a seringa.*",
         "choices": [
             "Recusar imediatamente",
             "Perguntar o nome do remédio",
@@ -208,7 +208,7 @@
         "text": "*Ao afastar os prendedores, olho para o chão: há pegadas molhadas no piso junto à porta, onde Yuna deu meia-volta às pressas.*"
     },
     "day4_lunch_darkroom_8": {
-        "text": "*Em vez de levar papel fotográfico comigo, tirei uma foto de tudo com meu telefone e depois tirei outra foto da parte onde minhas mãos se sobrepuseram.*"
+        "text": "*Não levei o papel fotográfico; tirei uma foto de tudo com o celular e mais uma de perto onde as mãos se sobrepunham. Ao lado da bandeja havia um envelope de filme úmido.*"
     },
     "day4_lunch_darkroom_9": {
         "text": "*O saco molhado parecia mudar de forma quando tocado.*",
@@ -225,10 +225,10 @@
         "text": "*Apaguei a luz vermelha e espiei pela fresta da cortina da câmara escura em direção à sala do clube de fotografia.*"
     },
     "day4_lunch_darkroom_12": {
-        "text": "*O corredor ainda estava silencioso. A tela da câmera de Yuna, que eu havia ligado antes, brilhava fracamente em frente aos armários.*"
+        "text": "*O corredor ainda estava silencioso. Guardei a câmera da Yuna na mochila e saí da câmara escura. Agora era hora de ir ao subsolo do prédio antigo.*"
     },
     "day4_lunch_yuna_hide_1": {
-        "text": "*Olho para o armário de limpeza no instante em que um salto escorrega na escada lá em cima.*"
+        "text": "*O único esconderijo possível era o armário de limpeza no canto do corredor.*"
     },
     "day4_lunch_yuna_hide_2": {
         "text": "*Meu sapato escorregou uma vez na escada. O facho da lanterna desceu por baixo da parede.*"
@@ -256,16 +256,16 @@
         "text": "*Um bipe curto encerrou a ligação. O facho da lanterna que passava pela fresta se moveu em direção à porta do porão.*"
     },
     "day4_lunch_yuna_breath_safe_4": {
-        "text": "*O som dos saltos passou pelo armário de limpeza e seguiu até o fim do corredor. Prendendo a respiração, apertei firme o cabo da vassoura.*"
+        "text": "*Segurando firme o cabo da vassoura, prendi a respiração. Os passos que chegaram bem na frente da porta foram se afastando aos poucos.*"
     },
     "day4_lunch_yuna_breath_safe_5": {
         "text": "*Pela fresta estreita das dobradiças, dava para enxergar uma faixa da porta enferrujada no fim do corredor.*"
     },
     "day4_lunch_yuna_breath_fail_1": {
-        "text": "*A maçaneta da porta se moveu primeiro. A ponta do sapato da professora Eunsu parou diante da fresta aberta.*"
+        "text": "*A porta do armário se abriu. Além do feixe de luz, as pontas dos sapatos da professora Eunsu pararam diante de mim.*"
     },
     "day4_lunch_yuna_breath_fail_2": {
-        "text": "Se você se perdeu, devia ter chamado um professor. Alunos não devem descer aqui."
+        "text": "O que está fazendo aqui? O subsolo do prédio antigo não é lugar para aluno descer."
     },
     "day4_lunch_yuna_breath_fail_3": {
         "text": "*Abaixei a cabeça e enfiei meu telefone no bolso. A professora segurou a porta até minha mão sair.*"
@@ -274,7 +274,7 @@
         "text": "Suba para a sala de aula e espere lá. Conversamos de novo depois do almoço."
     },
     "day4_lunch_yuna_breath_fail_5": {
-        "text": "*Fingi caminhar até a escada que a professora apontou, mas me encostei na sombra do canto e prestei atenção ao que vinha atrás de mim.*"
+        "text": "*A professora Eunsu ficou olhando até eu chegar ao fim da escada. Sem escolha, dei meia-volta e subi para o prédio principal.*"
     },
     "day4_lunch_nurse_tray_1": {
         "text": "*Na bandeja, ao lado da ampola 'M-13' que acabei de ver, há outras de vidro com os rótulos arrancados.*"
@@ -301,7 +301,7 @@
         "text": "*O pedaço de papel permaneceu na fenda da gaveta. Antes de me virar, contei o número de grades com os olhos.*"
     },
     "day4_lunch_nurse_key_1": {
-        "text": "Você também não pode sair deste lugar, não é?"
+        "text": "*Há olheiras fundas sob os olhos da professora. A luz vermelha da câmera de segurança ao lado da porta reflete no ombro do jaleco.*\n\nA senhora também não consegue sair daqui, não é?"
     },
     "day4_lunch_nurse_key_2": {
         "text": "*A professora Riin abaixou os dedos apoiados na borda do copo. O vidro tocou a bandeja e tilintou uma vez.*"
@@ -322,7 +322,7 @@
         "text": "*Meus olhos se moveram do bolso para a porta. A professora saiu do caminho para criar uma passagem.*"
     },
     "day4_lunch_nurse_key_8": {
-        "text": "*Saí da sala de saúde sem tocar na chave e apenas lembrando em que bolso ela estava.*"
+        "text": "*Não toquei na chave. Apenas guardei na memória em qual bolso ela estava e segurei a maçaneta.*"
     },
     "day4_lunch_nurse_yuna_1": {
         "text": "*Perguntei quando Yuna tinha passado ali pela última vez. A professora Riin fechou o caderno de registros e amarrou o cordão.*"
@@ -340,7 +340,7 @@
         "text": "*Quando olhei para a gaveta, a professora balançou a cabeça em silêncio e deu um passo em direção à porta.*"
     },
     "day4_lunch_nurse_yuna_6": {
-        "text": "*Do lado de fora da enfermaria tocava a transmissão do almoço. Antes de fechar a porta, ouvi a professora lavando mais um copo.*"
+        "text": "*Do lado de fora da enfermaria tocava o aviso do almoço. De costas para mim, a professora Riin começou a lavar mais um copo.*"
     },
     "day4_lunch_roof_etch_1": {
         "text": "*Quando tirei o pó do concreto exposto sob a tela de arame, surgiram várias linhas profundas.*"
@@ -391,7 +391,7 @@
         "text": "As portas que você vê durante o dia não são as que abrem à noite. Aprendi isso tarde demais, no sétimo ciclo."
     },
     "day4_lunch_roof_fence_4": {
-        "text": "*A franja de Seolhwa se movia com o vento. A outra manga foi dobrada contra a direção do vento.*"
+        "text": "*A franja de Seolhwa esvoaçava ao vento. Mas a ponta caída da manga do uniforme não se mexeu um milímetro.*"
     },
     "day4_lunch_roof_fence_5": {
         "text": "Você pode abrir manualmente a saída de emergência do prédio antigo. Travá-lo do lado de fora não remove a alça interna."
@@ -422,7 +422,7 @@
         "text": "Bom. Você não precisa fingir que lembra apenas para concordar comigo. Leia você mesmo os jornais."
     },
     "day4_lunch_roof_record_2": {
-        "text": "*Peguei meu telefone e tirei uma foto do arranhão. Apenas a tela de arame e os ponteiros permaneceram na tela, e Seolhwa não estava visível.*"
+        "text": "*Peguei o celular e tirei uma foto do local riscado. Na tela apareciam apenas o alambrado e a minha mão; Seolhwa não saía na foto.*"
     },
     "day4_lunch_roof_record_3": {
         "text": "*Depois de salvar a foto, olhei novamente e ouvi o som da porta da escada se fechando.*"
@@ -440,7 +440,7 @@
         "text": "*A foto que recebi no primeiro dia também estava iluminada na mesma direção. Agora posso ver por que Yuna me disse para não dobrar o papel.*"
     },
     "day4_history_callback_29": {
-        "text": "*Medi a distância entre o local onde encontrei a câmera e este envelope. Ambos estavam escondidos do mesmo lado da porta.*"
+        "text": "*O fundo do armário onde a câmera estava escondida e este envelope de filme. Ambos traziam sinais de terem sido escondidos às pressas.*"
     },
     "day4_history_callback_30": {
         "text": "*O formato do pescoço era o mesmo da ampola vista anteriormente. Mesmo que a etiqueta tenha sido removida, mesmo pequenos arranhões no vidro não foram removidos.*"

@@ -16,8 +16,6 @@ Object.assign(SCENARIO[2], {
     "day2_night_phone_1": {
         character: null,
         night: true,
-        sfx: "sfx_phone_vibrate.mp3",
-        vibrate: "notification",
         next: "day2_night_phone_2"
     },
     "day2_night_phone_2": {
@@ -39,6 +37,8 @@ Object.assign(SCENARIO[2], {
     "day2_night_phone_5": {
         character: null,
         night: true,
+        sfx: "sfx_phone_vibrate.mp3",
+        vibrate: "notification",
         next: "day2_night_phone_6"
     },
     "day2_night_phone_6": {
@@ -141,6 +141,7 @@ Object.assign(SCENARIO[2], {
         character: "sea_smile",
         charOpacity: 0.7,
         night: true,
+        sfx: "sfx_phone_vibrate.mp3",
         messengerDelay: 1200,
         next: "day2_night_sea_2"
     },
@@ -217,7 +218,13 @@ Object.assign(SCENARIO[2], {
     "day2_night_drawer_2": {
         "night": true,
         "character": null,
-        "next": "day2_night_drawer_3"
+        "next": "day2_night_drawer_3",
+        "branches": [
+            {
+                "condition": "tested_left_grip",
+                "next": "day2_history_callback_8"
+            }
+        ]
     },
     "day2_night_drawer_3": {
         "night": true,
@@ -232,13 +239,7 @@ Object.assign(SCENARIO[2], {
     "day2_night_drawer_5": {
         "night": true,
         "character": null,
-        "next": "day2_night_drawer_6",
-        "branches": [
-            {
-                "condition": "tested_left_grip",
-                "next": "day2_history_callback_8"
-            }
-        ]
+        "next": "day2_night_drawer_6"
     },
     "day2_night_drawer_6": {
         "night": true,
@@ -429,7 +430,7 @@ Object.assign(SCENARIO[2], {
     "day2_history_callback_8": {
         "night": true,
         "character": null,
-        "next": "day2_night_drawer_6"
+        "next": "day2_night_drawer_3"
     },
     "day2_history_callback_9": {
         "night": true,

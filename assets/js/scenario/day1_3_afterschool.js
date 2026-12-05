@@ -143,27 +143,22 @@ Object.assign(SCENARIO[1], {
     "day1_after_yuna_10": {
         background: "corridor",
         character: "yuna_shy",
-        noTimeFilter: true,
         next: "day1_after_yuna_11"
     },
     "day1_after_yuna_11": {
         character: "yuna_shy",
-        noTimeFilter: true,
         next: "day1_after_yuna_12"
     },
     "day1_after_yuna_12": {
         character: "yuna_shy",
-        noTimeFilter: true,
         next: "day1_after_yuna_13"
     },
     "day1_after_yuna_13": {
         character: "yuna_normal",
-        noTimeFilter: true,
         next: "day1_after_yuna_14"
     },
     "day1_after_yuna_14": {
         character: "yuna_normal",
-        noTimeFilter: true,
         setFlags: ["received_yuna_photo"],
         next: "day1_after_yuna_back_choice"
     },
@@ -329,8 +324,8 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_sea_walk_4"
     },
     "day1_after_sea_walk_4": {
+        background: "school_gate_evening",
         character: "sea_smile",
-        noTimeFilter: true,
         next: "day1_after_home_1"
     },
     "day1_after_eunsu_counsel_1": {
@@ -385,27 +380,26 @@ Object.assign(SCENARIO[1], {
 
     "day1_after_yuna_back_choice": {
         character: "yuna_normal",
-        noTimeFilter: true,
         choices: [
             { next: "day1_after_yuna_back_1", setFlags: ["noticed_polaroid_13"], stats: { yuna: { affinity: 3 }, seolhwa: { affinity: 2 } } },
             { next: "day1_after_yuna_back_8", setFlags: ["heard_yuna_darkroom_keys"], stats: { yuna: { affinity: 3 } } }
         ]
     },
-    "day1_after_yuna_back_1": { character: "yuna_scared", noTimeFilter: true, next: "day1_after_yuna_back_2" },
-    "day1_after_yuna_back_2": { character: "yuna_shy", noTimeFilter: true, next: "day1_after_yuna_back_3" },
-    "day1_after_yuna_back_3": { character: "yuna_shy", noTimeFilter: true, next: "day1_after_yuna_back_4" },
-    "day1_after_yuna_back_4": { character: "yuna_normal", noTimeFilter: true, next: "day1_after_yuna_back_5" },
-    "day1_after_yuna_back_5": { character: "yuna_normal", noTimeFilter: true, next: "day1_after_yuna_back_6" },
-    "day1_after_yuna_back_6": { character: "yuna_smile", noTimeFilter: true, next: "day1_after_yuna_back_7" },
-    "day1_after_yuna_back_7": { character: "yuna_smile", noTimeFilter: true, next: "day1_after_yuna_back_13" },
-    "day1_after_yuna_back_8": { character: "yuna_shy", noTimeFilter: true, next: "day1_after_yuna_back_9" },
-    "day1_after_yuna_back_9": { character: "yuna_shy", noTimeFilter: true, next: "day1_after_yuna_back_10" },
-    "day1_after_yuna_back_10": { character: "yuna_normal", noTimeFilter: true, next: "day1_after_yuna_back_11" },
-    "day1_after_yuna_back_11": { character: "yuna_normal", noTimeFilter: true, next: "day1_after_yuna_back_12" },
-    "day1_after_yuna_back_12": { character: "yuna_serious", noTimeFilter: true, next: "day1_after_yuna_back_13" },
-    "day1_after_yuna_back_13": { background: "hallway", character: "yuna_normal", noTimeFilter: true, next: "day1_after_yuna_back_14" },
-    "day1_after_yuna_back_14": { character: "yuna_shy", noTimeFilter: true, next: "day1_after_yuna_back_15" },
-    "day1_after_yuna_back_15": { character: "yuna_smile", noTimeFilter: true, next: "day1_after_home_1" },
+    "day1_after_yuna_back_1": { character: "yuna_scared", next: "day1_after_yuna_back_2" },
+    "day1_after_yuna_back_2": { character: "yuna_shy", next: "day1_after_yuna_back_3" },
+    "day1_after_yuna_back_3": { character: "yuna_shy", next: "day1_after_yuna_back_4" },
+    "day1_after_yuna_back_4": { character: "yuna_normal", next: "day1_after_yuna_back_5" },
+    "day1_after_yuna_back_5": { character: "yuna_normal", next: "day1_after_yuna_back_6" },
+    "day1_after_yuna_back_6": { character: "yuna_smile", next: "day1_after_yuna_back_7" },
+    "day1_after_yuna_back_7": { character: "yuna_smile", next: "day1_after_yuna_back_13" },
+    "day1_after_yuna_back_8": { character: "yuna_shy", next: "day1_after_yuna_back_9" },
+    "day1_after_yuna_back_9": { character: "yuna_shy", next: "day1_after_yuna_back_10" },
+    "day1_after_yuna_back_10": { character: "yuna_normal", next: "day1_after_yuna_back_11" },
+    "day1_after_yuna_back_11": { character: "yuna_normal", next: "day1_after_yuna_back_12" },
+    "day1_after_yuna_back_12": { character: "yuna_serious", next: "day1_after_yuna_back_13" },
+    "day1_after_yuna_back_13": { background: "hallway", character: "yuna_normal", next: "day1_after_yuna_back_14" },
+    "day1_after_yuna_back_14": { character: "yuna_shy", next: "day1_after_yuna_back_15" },
+    "day1_after_yuna_back_15": { character: "yuna_smile", next: "day1_after_home_1" },
 
     "day1_after_riin_tea_choice": {
         character: "riin_gentle",

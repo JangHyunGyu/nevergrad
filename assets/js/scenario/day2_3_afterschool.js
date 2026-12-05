@@ -72,11 +72,11 @@ Object.assign(SCENARIO[2], {
 
     // --- 선택 1: 전부 허용한다 ---
     "day2_after_allow_1": {
-        character: null,
+        character: "eunsu_gentle",
         next: "day2_after_allow_2"
     },
     "day2_after_allow_2": {
-        character: null,
+        character: "eunsu_gentle",
         next: "day2_after_sea_start"
     },
 
@@ -198,7 +198,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_after_sea_choice"
     },
     "day2_after_sea_choice": {
-        character: null,
+        character: "sea_sad",
         choices: [
             {
                 next: "day2_after_sea_23",

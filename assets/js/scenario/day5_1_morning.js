@@ -188,10 +188,9 @@ Object.assign(SCENARIO[5], {
         timeOfDay: null,
         character: "yuna_bound",
         unskippable: true,
-        branches: [
-            { condition: "met_yuna", next: "day5_morning_rescue_3" }
-        ],
-        next: "day5_morning_rescue_2_unknown"
+        condition: "met_yuna",
+        fallback: "day5_morning_rescue_2_unknown",
+        next: "day5_morning_rescue_3"
     },
     // ── met_yuna 미충족: 모르는 여학생 — 한 씬 후 합류 ──
     "day5_morning_rescue_2_unknown": {

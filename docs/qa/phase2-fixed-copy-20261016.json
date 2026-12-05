@@ -1,5 +1,5 @@
 {
-  "sha256": "738d99a9eb59d4f5120ef0f7c02a2095879de97c6efb2d75d5cb03fe5971931d",
+  "sha256": "ea7b43eb36928edd399c00a96804bddb00bf56cd7a89b569f28abb69a0672fba",
   "chapters": [
     {
       "scenarioFile": "day1_2_lunch.js",
@@ -383,7 +383,7 @@
           "text": "아니, 오늘 거랑 똑같이 해줘. 맛있었어."
         },
         "day1_lunch_sea_menu_8": {
-          "text": "바닥에 뭐가 긁혀 있는데 네 물건처럼 꽤 낡았어."
+          "text": "어, 도시락통 바닥에 이니셜 같은 게 긁혀 있네. 꽤 오래 쓴 통이야?"
         },
         "day1_lunch_sea_menu_9": {
           "text": "*세아가 반사적으로 도시락통 아래에 손바닥을 받쳐 가렸다.*"
@@ -411,7 +411,7 @@
           ]
         },
         "day1_lunch_yuna_lens_1": {
-          "text": "방금 넘긴 건 왜 감춰? 흔들린 사진이야?"
+          "text": "방금 건 왜 얼른 넘겼어? 흔들린 사진이야?"
         },
         "day1_lunch_yuna_lens_2": {
           "text": "노출이 잘못 맞아서요. 하얗게 날아간 건 보여드리기 부끄러워요."
@@ -450,7 +450,7 @@
           "text": "*유나가 렌즈 캡을 끼우자 '딸깍' 하고 마른 플라스틱 소리가 났다.*"
         },
         "day1_lunch_yuna_lens_14": {
-          "text": "종 치기 직전엔 복도가 꽤 붐벼요. 교문 안쪽 벚나무가 예뻐서 신발장 앞까지 사람이 몰리거든요."
+          "text": "종 치기 직전엔 복도가 꽤 붐벼요. 지금 일어나셔야 5교시 안 늦으실 거예요."
         },
         "day1_lunch_yuna_lens_15": {
           "text": "고마워. 사진 더 정리하면 다음에 또 보여줘."
@@ -461,8 +461,8 @@
         "day1_lunch_riin_chart_choice": {
           "text": "*침대에서 내려오자 실내화 너머로 차가운 바닥이 느껴졌다.*",
           "choices": [
-            "손목 안쪽에 남은 체온계 자국을 묻는다",
-            "책상 위 클립보드에 적힌 시간표를 본다"
+            "손목 안쪽에 남은 눌린 자국을 묻는다",
+            "책상 위 클립보드에 적힌 명단을 본다"
           ]
         },
         "day1_lunch_riin_chart_1": {
@@ -472,7 +472,7 @@
           "text": "응. 이마 짚었을 때보다 맥이 조금 빨라 보이길래."
         },
         "day1_lunch_riin_chart_3": {
-          "text": "맥박은 손목으로 재잖아요. 이건 금속이 눌린 자국 같은데요."
+          "text": "맥은 손가락으로 짚잖아요. 이건 금속이 눌린 자국 같은데요."
         },
         "day1_lunch_riin_chart_4": {
           "text": "*리인 선생님이 가운 주머니에 손을 넣으며 고개를 살짝 기울였다.*"
@@ -511,7 +511,7 @@
           "text": "네, 그럴게요. 쉬게 해주셔서 감사합니다."
         },
         "day1_lunch_alone_rail_choice": {
-          "text": "*오래된 긁힌 자국이다. 가까이서 볼까, 아니면 아까 빛이 반짝였던 쪽을 볼까.*",
+          "text": "*난간 아래에 새겨진 홈이 눈에 걸린다. 가까이 들여다볼까, 아니면 아까 빛이 반짝였던 쪽을 찾아볼까.*",
           "choices": [
             "손톱 끝으로 긁힌 홈의 깊이를 확인한다",
             "운동장 구석에서 반짝였던 렌즈 쪽을 다시 찾는다"
@@ -548,7 +548,7 @@
           "text": "방금 누가 올라왔었나?"
         },
         "day1_lunch_alone_rail_11": {
-          "text": "*계단 아래를 내려다봤지만 4층 복도까지 인기척은 없었다.*"
+          "text": "*햇볕에 데워진 탓이겠지. 계단 아래를 내려다봤지만 4층 복도까지 인기척은 없었다.*"
         },
         "day1_lunch_alone_rail_12": {
           "text": "*층계참 창문 틈으로 운동장 함성이 멀게 올라왔다.*"
@@ -560,7 +560,7 @@
           "text": "*3층 복도로 접어들자 예비종이 울리기 시작했다.*"
         },
         "day1_lunch_alone_rail_15": {
-          "text": "*교실 문을 열기 전, 내 자리 대각선 뒤쪽의 빈 책상이 먼저 눈에 들어왔다.*"
+          "text": "*교실 복도 창문 너머로 내 자리 바로 뒤쪽의 빈 책상이 먼저 눈에 들어왔다.*"
         }
       },
       "hooks": [
@@ -681,7 +681,6 @@
         },
         "day1_after_yuna_back_choice": {
           "character": "yuna_normal",
-          "noTimeFilter": true,
           "choices": [
             {
               "next": "day1_after_yuna_back_1",
@@ -712,78 +711,63 @@
         },
         "day1_after_yuna_back_1": {
           "character": "yuna_scared",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_2"
         },
         "day1_after_yuna_back_2": {
           "character": "yuna_shy",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_3"
         },
         "day1_after_yuna_back_3": {
           "character": "yuna_shy",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_4"
         },
         "day1_after_yuna_back_4": {
           "character": "yuna_normal",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_5"
         },
         "day1_after_yuna_back_5": {
           "character": "yuna_normal",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_6"
         },
         "day1_after_yuna_back_6": {
           "character": "yuna_smile",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_7"
         },
         "day1_after_yuna_back_7": {
           "character": "yuna_smile",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_13"
         },
         "day1_after_yuna_back_8": {
           "character": "yuna_shy",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_9"
         },
         "day1_after_yuna_back_9": {
           "character": "yuna_shy",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_10"
         },
         "day1_after_yuna_back_10": {
           "character": "yuna_normal",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_11"
         },
         "day1_after_yuna_back_11": {
           "character": "yuna_normal",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_12"
         },
         "day1_after_yuna_back_12": {
           "character": "yuna_serious",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_13"
         },
         "day1_after_yuna_back_13": {
           "background": "hallway",
           "character": "yuna_normal",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_14"
         },
         "day1_after_yuna_back_14": {
           "character": "yuna_shy",
-          "noTimeFilter": true,
           "next": "day1_after_yuna_back_15"
         },
         "day1_after_yuna_back_15": {
           "character": "yuna_smile",
-          "noTimeFilter": true,
           "next": "day1_after_home_1"
         },
         "day1_after_riin_tea_choice": {
@@ -1062,7 +1046,7 @@
           "text": "암실도 따로 있어? 요즘은 다 디지털로 찍지 않아?"
         },
         "day1_after_yuna_back_12": {
-          "text": "디지털은 누가 지우면 끝이잖아요. 현상해 둔 필름은 손으로 없애기 전엔 안 사라져요."
+          "text": "파일은 실수로 날아가면 끝이잖아요. 현상해 둔 필름은 직접 버리기 전엔 남거든요."
         },
         "day1_after_yuna_back_13": {
           "text": "*현관 신발장 앞에서 유나가 실내화 주머니를 고쳐 쥐었다.*"
@@ -1123,7 +1107,7 @@
           "text": "오늘 밤에 좀 설쳐도 내일 아침엔 제시간에 눈 떠질 거야. 걱정 말고 자."
         },
         "day1_after_riin_tea_15": {
-          "text": "*빈 종이컵을 헹궈 싱크대 옆에 놓고 가방을 고쳐 멨다.*"
+          "text": "*티백 봉투를 가방 앞주머니에 챙겨 넣고 의자에서 일어났다.*"
         },
         "day1_after_eunsu_file_choice": {
           "text": "*은수 선생님의 책상 위 서류철 옆에 흰 지우개 가루가 뭉쳐 있다.*",
@@ -1553,7 +1537,7 @@
           "text": "미루는 거 아니야. 금요일까지 네가 안 까먹나 보려는 거지."
         },
         "day2_lunch_sea_tkt_6": {
-          "text": "어라, 아직 안 뜯고 있었네? 주말 약속을 벌써 왜 까먹어."
+          "text": "며칠 남지도 않았는데 주말 약속을 벌써 왜 까먹어."
         },
         "day2_lunch_sea_tkt_7": {
           "text": "안 까먹으면 됐어. 크로플 사줄 테니까 금요일 저녁에 딴소리하지 마."
@@ -1580,7 +1564,7 @@
           "text": "*유나가 카메라 전원을 끄려다 내 시선을 의식하고 멈칫했다.*",
           "choices": [
             "시간이 찍히지 않은 첫 사진의 그림자를 자세히 본다",
-            "사진부실이 있다는 구관 위치를 물어본다"
+            "사진부실이 어디 있는지 물어본다"
           ]
         },
         "day2_lunch_yuna_map_1": {
@@ -1623,7 +1607,7 @@
           "text": "내일 점심에는 제가 먼저 찾을지도 몰라요. 그땐 놀라지 마세요."
         },
         "day2_lunch_riin_pulse_choice": {
-          "text": "*찻잔 받침에 남은 둥근 물기가 형광등 불빛을 받아 반짝였다.*",
+          "text": "*티슈 상자 쪽으로 손을 뻗으려다 선생님 책상 위 클립보드가 눈에 들어왔다.*",
           "choices": [
             "받침을 닦으며 기록지 아래 겹쳐진 이전 차트를 본다",
             "어젯밤 잠결에 스친 복도 기억을 꺼낸다"
@@ -1651,7 +1635,7 @@
           "text": "그냥 숫자가 같길래 신기해서요."
         },
         "day2_lunch_riin_pls_8": {
-          "text": "사실 어젯밤 잠결에 어두운 학교 복도를 걷는 꿈을 잠깐 꾼 것 같거든요. 문마다 잠겨 있고 비상등만 켜져 있던…"
+          "text": "방금 말하다가 문득 떠올랐는데, 어젯밤에 어두운 학교 복도를 걷는 꿈을 꾼 것 같아요. 문마다 잠겨 있고 비상등만 켜져 있던…"
         },
         "day2_lunch_riin_pls_9": {
           "text": "*리인 선생님이 찻잔을 싱크대에 내려놓다 동작을 멈췄다.*"
@@ -1669,7 +1653,7 @@
           "text": "*선생님이 수돗물을 틀어 찻잔을 헹궜다. 물소리가 보건실 안을 채웠다.*"
         },
         "day2_lunch_rooftop_step_choice": {
-          "text": "*옥상 바람이 잦아들자 철망 너머와 계단 아래쪽에서 서로 다른 기척이 느껴졌다.*",
+          "text": "*바람이 잦아들자 철망 너머 화단 쪽으로 시선이 갔다. 열린 옥상 문 아래 비상계단에서는 또각거리는 낮은 구두 소리가 희미하게 올라왔다.*",
           "choices": [
             "철망이 휜 자리 아래쪽 본관 뒤편 화단을 내려다본다",
             "비상계단 아래에서 들린 구두 소리를 따라 내려가 본다"
@@ -1709,10 +1693,10 @@
           "text": "*주워 들자 스티커 모서리에 '제13차 교육과정 점검'이라는 인쇄 글자가 반쯤 찢겨 있었다.*"
         },
         "day2_lunch_rooftop_stp_12": {
-          "text": "*구겨진 모서리를 반듯하게 펴 주머니에 넣었다. '교육과정 점검'이 아니라 누군가 인쇄물 위에 날짜를 덧댄 느낌이었다.*"
+          "text": "*구겨진 모서리를 반듯하게 펴 주머니에 넣었다. '교육과정 점검'이라는 글자만 바탕과 색이 미세하게 달라, 원래 문구 위에 덧인쇄한 것 같았다.*"
         },
         "day2_lunch_rooftop_stp_13": {
-          "text": "*교실 쪽 복도 문을 열었다. 마침 점심 종이 다시 울렸다.*"
+          "text": "*교실 쪽 복도 문을 열자 마침 오후 수업 예비종이 울렸다.*"
         }
       },
       "hooks": [
@@ -2053,7 +2037,7 @@
           "text": "*꺼내 보니 방금 설치한 '한울 스마트 캠퍼스' 앱 상단에 '학생회실 체류 확인 완료'라는 배너가 떴다가 사라졌다.*"
         },
         "day2_after_detour_hall_5": {
-          "text": "출입할 때 큐알 찍은 적도 없는데 방 위치까지 뜨네."
+          "text": "출입할 때 QR 찍은 적도 없는데 방 위치까지 뜨네."
         },
         "day2_after_detour_hall_6": {
           "text": "*배터리 잔량이 아까보다 4퍼센트나 깎여 있었다.*"
@@ -2065,16 +2049,16 @@
           "text": "*휴대폰 화면을 끄고 주머니에 넣었다. 모퉁이를 돌자 자판기 쪽에서 낯익은 목소리가 들려왔다.*"
         },
         "day2_after_detour_hall_9": {
-          "text": "*복도 형광등 불빛 아래로 같은 반 남학생 서넛이 모여 웃고 있었다.*"
+          "text": "*복도 형광등 불빛 아래로 같은 반 애들 서넛이 모여 웃고 있었다.*"
         },
         "day2_after_detour_hall_10": {
           "text": "*자판기 위 환풍구에서 미지근한 바람이 웅웅거리며 불어 나왔다.*"
         },
         "day2_after_detour_hall_11": {
-          "text": "*인기척을 들었는지 그중 하나가 고개를 돌렸다.*"
+          "text": "*자판기에서 캔 떨어지는 소리가 퉁 하고 울렸다.*"
         },
         "day2_after_detour_hall_12": {
-          "text": "*나도 표정을 풀고 자판기 쪽으로 다가갔다.*"
+          "text": "*나도 굳었던 표정을 풀고 그쪽으로 걸어갔다.*"
         },
         "day2_after_detour_lib_1": {
           "text": "*도서관 앞 복도 게시판에는 이달의 추천 도서 목록과 사진부 전시 안내문이 압정으로 꽂혀 있었다.*"
@@ -2155,7 +2139,7 @@
           "text": "*리인 선생님이 현관 쪽으로 먼저 걸어가며 내 어깨를 가볍게 톡 두드렸다.*"
         },
         "day2_after_detour_nur_13": {
-          "text": "*지나가는 가운 자락에서 싸늘한 알코올 냄새가 스쳤다.*"
+          "text": "*선생님이 팔에 걸친 가운 자락에서 톡 쏘는 알코올 냄새가 스쳤다.*"
         },
         "day2_after_detour_nur_14": {
           "text": "*발걸음을 돌려 자판기가 있는 복도 쪽으로 향했다.*"
@@ -2164,7 +2148,7 @@
           "text": "*설화가 사라진 교문 안쪽 길에 노을 그림자만 길게 남아 있다.*",
           "choices": [
             "설화가 서 있던 보도블록 위를 살펴본다",
-            "설화가 걸어들어간 본관 3층 창문을 올려다본다"
+            "본관 3층 창문을 올려다본다"
           ]
         },
         "day2_after_seolhwa_trc_1": {
@@ -2180,7 +2164,7 @@
           "text": "방금 입 모양, 분명히 내 이름을 부른 것 같았는데."
         },
         "day2_after_seolhwa_trc_5": {
-          "text": "*내 이름을 부를 때보다 끝입술이 길게 벌어졌다. '가지 마'였는지도 모른다. 분필 조각을 주머니 안쪽 깊숙이 넣었다.*"
+          "text": "*내 이름을 부를 때보다 마지막 입 모양이 옆으로 길게 벌어졌다. '가지 마'였는지도 모른다. 분필 조각을 주머니 안쪽 깊숙이 넣었다.*"
         },
         "day2_after_seolhwa_trc_6": {
           "text": "*고개를 들어 본관 3층 왼쪽 끝 창문을 올려다봤다.*"
@@ -2195,19 +2179,19 @@
           "text": "*교문을 지키는 수위실 창문 안쪽에서 초록색 모니터 불빛이 깜빡였다.*"
         },
         "day2_after_seolhwa_trc_10": {
-          "text": "*주머니 속 휴대폰이 다시 짧게 울렸다. '하교 지점 통과 확인' 알림이었다.*"
+          "text": "*교문을 나서자 주머니 속 휴대폰이 짧게 울렸다. '하교 지점 통과 확인' 알림이었다.*"
         },
         "day2_after_seolhwa_trc_11": {
           "text": "정문 지날 때마다 기록이 남는 건가."
         },
         "day2_after_seolhwa_trc_12": {
-          "text": "*휴대폰을 주머니에 넣고 교문 밖 내리막길을 걸었다.*"
+          "text": "*휴대폰을 주머니에 도로 넣고 내리막길을 내려갔다.*"
         },
         "day2_after_seolhwa_trc_13": {
           "text": "*가로등이 하나씩 켜지자 내 그림자가 등 뒤로 길게 늘어졌다.*"
         },
         "day2_after_seolhwa_trc_14": {
-          "text": "*내일 아침에는 누구보다 먼저 교실 뒷자리부터 확인해야겠다.*"
+          "text": "*내일 아침에는 등교하자마자 교실 뒷자리부터 확인해 봐야겠다.*"
         }
       },
       "hooks": [
@@ -2504,17 +2488,17 @@
       },
       "entries": {
         "day3_lunch_yuna_pocket_choice": {
-          "text": "*복도 모퉁이에 서서 가방 안쪽에 넣은 유나의 카메라를 손바닥으로 눌렀다.*",
+          "text": "*복도 모퉁이에 서서 주머니 속 SD카드 케이스를 손바닥으로 눌렀다.*",
           "choices": [
-            "카메라 배터리 잔량과 메모리카드 슬롯을 확인한다",
+            "케이스를 열어 SD카드 표면을 확인한다",
             "복도 게시판에 붙은 학사일정표의 오늘 날짜를 본다"
           ]
         },
         "day3_lunch_yuna_pkt_1": {
-          "text": "*가방 지퍼를 반쯤 열고 카메라 아래쪽 배터리 덮개를 손끝으로 만져봤다.*"
+          "text": "*주머니에서 작은 플라스틱 케이스를 꺼내 뚜껑을 살짝 열었다.*"
         },
         "day3_lunch_yuna_pkt_2": {
-          "text": "*메모리카드 슬롯 옆에 유나가 손톱으로 그어둔 작은 표시가 있었다. 이미 복사본을 빼돌렸다는 신호였다.*"
+          "text": "*SD카드 모서리에 유나가 손톱으로 그어 둔 작은 흠집이 있었다. 원본과 헷갈리지 않게 남겨 둔 표시였다.*"
         },
         "day3_lunch_yuna_pkt_3": {
           "text": "13장. 이름만 다르고 전부 내 얼굴이었어."

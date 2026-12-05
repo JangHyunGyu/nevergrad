@@ -47,6 +47,12 @@ Object.assign(SCENARIO[2], {
     },
     "day2_morning_wakeup_5": {
         character: null,
+        branches: [
+            {
+                condition: "checked_minsu_chat_day1",
+                next: "day2_history_callback_5"
+            }
+        ],
         next: "day2_morning_wakeup_6"
     },
     "day2_morning_wakeup_6": {
@@ -149,11 +155,11 @@ Object.assign(SCENARIO[2], {
 
     // ===== 데자뷔 핀 #4 — 자판기 =====
     "day2_morning_walk_17": {
-        background: "hallway",
         character: "sea_normal",
         next: "day2_morning_deja4_1"
     },
     "day2_morning_deja4_1": {
+        background: "hallway",
         character: "sea_normal",
         next: "day2_morning_deja4_2"
     },
@@ -399,13 +405,7 @@ Object.assign(SCENARIO[2], {
     },
     "day2_morning_pen_4": {
         "character": "sea_normal",
-        "next": "day2_morning_pen_5",
-        "branches": [
-            {
-                "condition": "checked_minsu_chat_day1",
-                "next": "day2_history_callback_5"
-            }
-        ]
+        "next": "day2_morning_pen_5"
     },
     "day2_morning_pen_5": {
         "character": "sea_normal",
@@ -531,18 +531,18 @@ Object.assign(SCENARIO[2], {
     "day2_morning_pen_yuna_5": {
         "background": "corridor",
         "character": "yuna_normal",
-        "next": "day2_morning_pen_yuna_6",
+        "next": "day2_morning_pen_yuna_6"
+    },
+    "day2_morning_pen_yuna_6": {
+        "background": "corridor",
+        "character": "yuna_normal",
+        "next": "day2_morning_pen_yuna_7",
         "branches": [
             {
                 "condition": "received_yuna_photo",
                 "next": "day2_history_callback_6"
             }
         ]
-    },
-    "day2_morning_pen_yuna_6": {
-        "background": "corridor",
-        "character": "yuna_normal",
-        "next": "day2_morning_pen_yuna_7"
     },
     "day2_morning_pen_yuna_7": {
         "background": "corridor",
@@ -582,7 +582,12 @@ Object.assign(SCENARIO[2], {
     "day2_morning_pen_eunsu_6": {
         "background": "corridor",
         "character": "eunsu_gentle",
-        "next": "day2_morning_pen_eunsu_7",
+        "next": "day2_morning_pen_eunsu_7"
+    },
+    "day2_morning_pen_eunsu_7": {
+        "background": "corridor",
+        "character": "eunsu_gentle",
+        "next": "day2_morning_pen_eunsu_8",
         "branches": [
             {
                 "condition": "tried_kill_safety_app",
@@ -590,27 +595,22 @@ Object.assign(SCENARIO[2], {
             }
         ]
     },
-    "day2_morning_pen_eunsu_7": {
-        "background": "corridor",
-        "character": "eunsu_gentle",
-        "next": "day2_morning_pen_eunsu_8"
-    },
     "day2_morning_pen_eunsu_8": {
         "background": "classroom",
-        "character": "eunsu_gentle",
+        "character": null,
         "next": "day2_morning_class_3"
     },
     "day2_history_callback_5": {
-        "character": "sea_normal",
-        "next": "day2_morning_pen_5"
+        "character": null,
+        "next": "day2_morning_wakeup_6"
     },
     "day2_history_callback_6": {
         "character": "yuna_normal",
-        "next": "day2_morning_pen_yuna_6"
+        "next": "day2_morning_pen_yuna_7"
     },
     "day2_history_callback_7": {
         "character": "eunsu_gentle",
-        "next": "day2_morning_pen_eunsu_7"
+        "next": "day2_morning_pen_eunsu_8"
     },
     "day2_expansion_action_2_a": {
         "character": "sea_normal",

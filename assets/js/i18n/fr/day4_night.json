@@ -12,7 +12,7 @@
         "text": "*Mon téléphone sonne. C'est Sea.*"
     },
     "day4_night_phone_2": {
-        "text": "{name}, je me suis inquiétée parce que tu as soudainement disparu aujourd'hui"
+        "text": "{name}, tu es bien rentré ? Je n'avais pas de nouvelles, je me suis inquiétée"
     },
     "day4_night_phone_3": {
         "text": "Allons-y ensemble demain aussi"
@@ -21,25 +21,25 @@
         "text": "C'est une promesse."
     },
     "day4_night_phone_5": {
-        "text": "*30 secondes plus tard. Sea*\n\nC'est une promesse."
+        "text": "*30 secondes plus tard.*\n\nC'est promis."
     },
     "day4_night_phone_6": {
-        "text": "*15 secondes plus tard. Sea*\n\nPromis ?"
+        "text": "*15 secondes plus tard.*\n\nPromis ?"
     },
     "day4_night_phone_7": {
         "text": "*Le prochain message apparaît avant que la vibration ne se termine.*"
     },
     "day4_night_phone_8": {
-        "text": "*10 secondes plus tard. Sea*\n\nTu dors ?"
+        "text": "*10 secondes plus tard.*\n\nTu dors ?"
     },
     "day4_night_phone_9": {
-        "text": "*5 secondes plus tard. Sea*\n\n...Ne t'endors pas. Encore un peu."
+        "text": "*5 secondes plus tard.*\n\n…Ne t'endors pas. Encore un peu."
     },
     "day4_night_phone_10": {
-        "text": "*3 secondes plus tard. Sea*\n\nS'il te plaît"
+        "text": "*3 secondes plus tard.*\n\nS'il te plaît"
     },
     "day4_night_phone_11": {
-        "text": "*Aucun indicateur de lecture n’apparaît. J’ai verrouillé l’écran.*"
+        "text": "*Sans ouvrir la conversation, je verrouillai l'écran.*"
     },
     "day4_night_phone_eunsu": {
         "text": "Tu pourrais venir un peu plus tôt demain ? J’ai quelque chose à te dire."
@@ -48,7 +48,7 @@
         "text": "Bonne nuit, {name}."
     },
     "day4_night_phone_eunsu_3": {
-        "text": "*'Dors bien.' Sous la bulle, l'icône de l'application de sécurité des élèves flotte elle aussi.*"
+        "text": "*« Dors bien. » Sous la notification sur l'écran verrouillé flotte également l'icône de l'appli de sécurité des élèves.*"
     },
     "day4_night_phone_end": {
         "text": "*J'ai mis mon téléphone dans le tiroir. La vibration continuait. Je l'ai enveloppe dans une serviette pour etouffer le son.*"
@@ -66,13 +66,13 @@
         "text": "*Dans l'historique des notifications, aucune entrée n'apparaît à cette même heure.*"
     },
     "day4_night_save_glitch_5": {
-        "text": "*J'ai ouvert l'application. Ce n'est pas le menu habituel pour les élèves. L'écran est différent. Fond noir, texte blanc. — Un panneau d'administration.*"
+        "text": "*En ouvrant l'application, à la place du menu habituel pour les élèves s'afficha un panneau d'administration en lettres blanches sur fond noir.*"
     },
     "day4_night_save_glitch_6": {
         "text": "***En haut de l'écran : 'NEVERGRAD — Système de gestion des sujets v4.7'***"
     },
     "day4_night_save_glitch_7": {
-        "text": "*Une liste s'affiche. 13 lignes.\n\n#01 Kim Dojin — Terminé\n#03 Park Seojin — Terminé / Tentative de sortie par le portail principal Jour 4\n#07 Kim Taeho — ██ réaction / Contact externe : Lee Seolhwa\n#09 Han Jiho — Terminé / Détection précoce Jour 3\n...\n#13 {name} — En cours\n\nLes autres lignes sont masquées en gris dans un menu replié.*"
+        "text": "*Une liste s'affiche. 13 lignes.\n\n#01 Kim Dojin — Terminé\n#03 Park Seojin — Terminé / Tentative de sortie par le portail principal Jour 4\n#07 Kim Taeho — Réaction anormale / Contact externe : Lee Seolhwa\n#09 Han Jiho — Terminé / Détection précoce Jour 3\n…\n#13 {name} — En cours\n\nLes autres lignes demeurent masquées en gris dans un menu replié.*"
     },
     "day4_night_save_glitch_8": {
         "text": "*Je suis du doigt les treize lignes de haut en bas : onze des douze premiers noms portent la mention 'Terminé'.*"
@@ -84,7 +84,7 @@
         "text": "*Seul le #07 diffère. « Réaction anormale ». Contact externe : Lee Seolhwa. Mon doigt qui faisait défiler l’écran s’arrête sur le nom Seolhwa.*"
     },
     "day4_night_save_glitch_11": {
-        "text": "*#09. Han Jiho. Détection précoce Jour 3. Tout s'est arrêté le troisième jour. L'heure de traitement au bout de la ligne a deux jours d'avance sur les autres.*"
+        "text": "*#09 Han Jiho. Détection précoce Jour 3. La date de traitement au bout de la ligne précède de deux jours toutes les autres.*"
     },
     "day4_night_save_glitch_12": {
         "text": "*#13. Mon nom. 'En cours.'*"
@@ -105,7 +105,7 @@
         "text": "*Liste des autorisations en bas de l'écran. Autorisé est ON, les éléments bloqués sont des verrous gris. Seul l'emplacement est toujours actif.*"
     },
     "day4_night_save_glitch_18": {
-        "text": "*Accepter ou refuser ce jour-là n'a rien changé : quatre jours complets de relevés de position sont là, sans un seul trou.*"
+        "text": "*Peu importait comment j'avais réglé les autorisations. Les relevés de position des quatre jours étaient tous là, sans un seul manque.*"
     },
     "day4_night_save_glitch_19": {
         "text": "*L'application s'est fermée. Toute seule. Le menu habituel pour élèves est revenu. 'Bonne nuit, {name} !'*"
@@ -135,10 +135,10 @@
         "text": "*La paume devant le miroir, je compte jusqu’à deux sans pouvoir bouger.*"
     },
     "day4_night_mirror_8": {
-        "text": "*J’entends une présence derrière moi et me retourne. Seolhwa se tient devant la porte de la salle de bains. De l’eau goutte des manches mouillées de son uniforme.*\n\nSeolhwa, aujourd'hui encore, je n'ai pas pu essuyer le miroir."
+        "text": "*Un bruit de présence se fit entendre derrière moi. En me retournant, je vis Seolhwa devant la porte de la salle de bains. Des gouttes tombaient du bout de ses manches trempées.*"
     },
     "day4_night_mirror_9": {
-        "text": "*Seolhwa me regarde sans un mot. Le dessous de ses yeux est très creusé.*\n\nPourquoi je m'arrête devant le miroir à chaque fois ?"
+        "text": "*Seolhwa me fixait sans un mot. Ses yeux étaient profondément cernés.*"
     },
     "day4_night_mirror_10": {
         "text": "...Ne l'essuie pas."
@@ -174,16 +174,16 @@
         "text": "*Seul l'endroit où Seolhwa se tenait encore à l'instant est vide.*"
     },
     "day4_night_mirror_hit1_4": {
-        "text": "Tu es pas dans le miroir. Tu es juste derrière moi. Pourquoi…?\n\n*J’ouvre la bouche, mais aucun son ne sort.*"
+        "text": "*Elle n'est pas dans le miroir, alors qu'elle se tenait bel et bien juste derrière moi. J'ouvris la bouche, mais aucun son ne sortit.*"
     },
     "day4_night_mirror_hit1_5": {
-        "text": "*Je me retourne et Seolhwa est là. L’eau goutte des pointes de ses cheveux mouillés. Le contour de ses yeux est humide, lui aussi.*\n\nTu es là, alors pourquoi le miroir ne te reflète pas ?"
+        "text": "*En me retournant, Seolhwa était là, debout. Des gouttes tombaient de ses cheveux mouillés et le contour de ses yeux était humide.*"
     },
     "day4_night_mirror_hit1_6": {
         "text": "*J'ai regardé le miroir à nouveau. Dans le miroir — seulement moi. Moi et une salle de bain vide.*"
     },
     "day4_night_mirror_hit1_7": {
-        "text": "*Je regarde derrière moi : Seolhwa est là. Dans le miroir, elle n’apparaît pas. Je me retourne à nouveau : elle est là. Toujours absente du miroir.*\n\nNe bouge pas un instant. Je n'ai pas rêvé."
+        "text": "*Quand je regarde derrière moi, Seolhwa est là. Quand je regarde le miroir, il n'y a personne. Derrière moi, elle y est toujours ; dans le miroir, le vide.*"
     },
     "day4_night_mirror_hit1_8": {
         "text": "*Sous le néon reflété dans le miroir, il n'y a qu'une suite de carreaux vides.*"
@@ -195,13 +195,13 @@
         "text": "*La silhouette de Seolhwa debout hier soir dans ma chambre et l'entrée #07 de l'application se rejoignent sur une même ligne.*"
     },
     "day4_night_mirror_hit1_11": {
-        "text": "*Je repense à la ligne #07 dans l’application : 'Contact extérieur : Lee Seolhwa'. La partie à côté était noircie.*\n\nSeolhwa. Il y avait une partie cachée près de ton nom. Il y avait quoi ?"
+        "text": "*« Réaction anormale » et « Contact externe : Lee Seolhwa » sur la ligne #07. Le carrelage vide dans le miroir et cette phrase se confondirent soudain.*\n\nSeolhwa… que s'est-il passé au septième cycle ?"
     },
     "day4_night_mirror_hit1_12": {
-        "text": "*La salle de bains dans le miroir est vide, pourtant des mèches mouillées vacillent au bord droit de mon champ de vision.*\n\nArrête. Ne me cherche pas dans le miroir, regarde par ici."
+        "text": "Arrête de regarder là-dedans. Ne me cherche pas dans le miroir, regarde par ici."
     },
     "day4_night_mirror_hit1_13": {
-        "text": "*Le miroir et le bord de ma vision sont décalés d’un cran.*"
+        "text": "*La salle de bains dans le miroir demeurait vide, tandis que seuls des cheveux mouillés vacillaient tout au bord droit de mon champ de vision. Le miroir et ma vue se décalèrent d'un cran.*"
     },
     "day4_night_mirror_hit1_14": {
         "text": "...Pardon."
@@ -234,7 +234,7 @@
         "text": "*Mon badge est attaché à la dernière ligne.*"
     },
     "day4_night_mirror_hit2_9": {
-        "text": "*Du café chaud, un déjeuner préparé juste comme il faut, une case vide sur la feuille de présence, Seolhwa absente du miroir. Tout visait le même visage.*"
+        "text": "*Mon lait préféré, les plats du déjeuner, la case vide du registre d'appel, jusqu'au dossier de Seolhwa : tout était consigné sous mon nom.*"
     },
     "day4_night_mirror_overlay": {
         "text": ""
@@ -264,7 +264,7 @@
         "text": "*Elle s'assied près de moi. Je suis seul dans le miroir.*\n\nTu n'as pas besoin de parler. Reste juste à côté de moi."
     },
     "day4_night_mirror_collapse_9": {
-        "text": "*Je pose ma paume sur le carrelage près de Seolhwa : nettement plus froid qu'ailleurs.*\n\n…Le sol est glacé ici, mais impossible de te toucher pour autant."
+        "text": "*Je posai la main sur les carreaux à l'endroit où se tenait Seolhwa. Ils étaient nettement plus froids qu'ailleurs.*\n\n…Le carrelage est pourtant si glacé."
     },
     "day4_night_plan": {
         "text": "*...Je ne me suis relevé qu'une fois le froid du carrelage remonté jusqu'à l'intérieur de mes genoux.*"
@@ -282,7 +282,7 @@
         "text": "*Deux : Mme Eunsu garde les portes, Mme Riin gère les doses, et Sea connaît la moindre de mes habitudes.*"
     },
     "day4_night_plan_6": {
-        "text": "*Trois. Seolhwa = contact extérieur de #07. N'apparaît pas dans les miroirs. Liée à l'indice de la main gauche.*"
+        "text": "*Trois. Le dossier de Seolhwa à côté du #07. Elle n'apparaissait pas dans le miroir, et les mots gravés ce matin sur le mur l'avaient été de ma main gauche.*"
     },
     "day4_night_plan_7": {
         "text": "*Quatre : les noms effacés en classe et le sous-sol de l'ancien bâtiment relèvent du même registre.*"
@@ -294,7 +294,7 @@
         "text": "*Six : le grand portail sera verrouillé. S'il reste une issue, ce sera vers l'arrière du vieux bâtiment.*"
     },
     "day4_night_plan_10": {
-        "text": "*...J'arrête d'écrire et pose le stylo.*"
+        "text": "*La pointe du stylo s'arrêta un bref instant sur le papier. Je repris mon souffle et continuai la ligne suivante.*"
     },
     "day4_night_plan_11": {
         "text": "*Sept : Mme Riin comme Mme Eunsu cachent quelque chose. Impossible de savoir sur qui compter au bout.*"
@@ -354,23 +354,23 @@
         "text": "*De la main gauche, les traits tournaient dans le même sens. Les noms avaient changé, mais pas la main.*"
     },
     "day4_night_deduction_hand_hint": {
-        "text": "*Le nom imprimé n’avait pas ces traits. J’ai ouvert ma main gauche, l’index taché de graphite, et retracé l’écriture contre le mur.*"
+        "text": "*Sur le badge imprimé, pas de tracé manuscrit. En ouvrant ma main gauche, l'éraflure sur mon index blanchie par l'eau sautait aux yeux. En repensant aux entailles du mur ce matin, je dessinai les traits dans le vide.*"
     },
     "day4_night_deduction_seolhwa": {
-        "text": "*J’ai rouvert la ligne #07 : 'Contact extérieur : Lee Seolhwa'. Elle était là, mais le miroir ne reflétait que le porte-serviettes.*",
+        "text": "*La ligne #07 vue à l'instant dans l'application me revint : « Contact externe : Lee Seolhwa ». Quand je lève les yeux, Seolhwa est debout là ; dans le miroir seul le porte-serviettes se reflète.*",
         "choices": [
             "Comparer le contact de #07 au reflet absent",
             "Vérifier si la lumière s’est éteinte"
         ]
     },
     "day4_night_deduction_record_match": {
-        "text": "*Je pointe le nom inscrit à côté du #07. Seolhwa est liée à moi depuis lors; j'ai beau la voir, elle n'est pas réellement dans cette salle de bains.*"
+        "text": "*Le nom inscrit à côté du #07. Elle est parfaitement nette sous mes yeux, et pourtant elle ne se tient pas réellement dans cette salle de bains.*"
     },
     "day4_night_deduction_record_hint": {
         "text": "*La lampe et le porte-serviettes se reflétaient. Seule sa place était vide. J’ai regardé le nom près de #07, puis son visage.*"
     },
     "day4_night_truth_sea_1": {
-        "text": "*J'affiche les pièces jointes par date : dans les scans des notes de Sea, le même plat est barré puis réécrit à répétition.*"
+        "text": "*Je rouvris l'application de sécurité et descendis tout en bas du suivi quotidien : l'onglet du panneau d'administration y demeurait accessible en lecture seule. En ouvrant les pièces jointes, les notes scannées de Sea s'affichèrent par ordre chronologique.*"
     },
     "day4_night_truth_sea_2": {
         "text": "*À l'écran, j'ai sélectionné et ouvert trois scans de notes portant exactement la même question.*",
@@ -384,7 +384,7 @@
         "text": "*La réponse que j’ai devinée avant de parler a été corrigée 12 fois. Il y avait aussi une case où j'écrivais que je ne connaissais pas.*"
     },
     "day4_night_truth_sea_4": {
-        "text": "*Je rouvre l'application de sécurité et descends tout en bas du suivi quotidien : un panneau administrateur replié y reste accessible en lecture seule.*"
+        "text": "*Chaque note scannée portait une date et un numéro différents. Sea réécrivait les mêmes questions cycle après cycle.*"
     },
     "day4_night_truth_sea_choice": {
         "text": "*J'ai choisi parmi les disques pourquoi Sea connaissait mes goûts.*",
@@ -427,7 +427,7 @@
         "text": "*Le montant de la récupération était inscrit des deux côtés de la diminution. Le médicament qui s'est échappé a été calculé séparément.*"
     },
     "day4_night_truth_riin_choice": {
-        "text": "Pourquoi la dose a-t-elle diminué après la septième fois ?",
+        "text": "*Pourquoi la dose a-t-elle diminué après le septième cycle ?*",
         "choices": [
             "Il y avait une pénurie de médicaments en stock.",
             "Pour limiter les signes d'altération de la mémoire.",
@@ -462,7 +462,7 @@
         "text": "*Une fois le test clos, il faudrait me transférer ailleurs. Mme Eunsu réécrivait sans cesse ces rapports pour retarder mon départ.*"
     },
     "day4_night_truth_eunsu_choice": {
-        "text": "Pourquoi les enseignants ont-ils publié des rapports différents ?",
+        "text": "*Pourquoi Mme Eunsu envoyait-elle des rapports différents ?*",
         "choices": [
             "Ils ont continué l'expérience et ont essayé de me garder en classe.",
             "Je ne connaissais pas le contenu du document parce que j'ai seulement apposé ma signature.",

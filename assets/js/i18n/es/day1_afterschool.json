@@ -6,7 +6,7 @@
         "text": "*Después de clases. ¿Adónde debería ir?*",
         "choices": [
             "Pasar por la sala del consejo estudiantil a buscar a Sea",
-            "Quizá pasar por la biblioteca (puede que esté Yuna)",
+            "Pasar por la biblioteca a buscar a Yuna",
             "Pasar por la enfermería a saludar",
             "Ir a la sala de profesores a revisar los papeles",
             "Irme directamente a casa"
@@ -19,7 +19,7 @@
         "text": "¡Anda, viniste! Pasa, esta es la sala del consejo estudiantil."
     },
     "day1_after_sea_3": {
-        "text": "*Sea me da una lata de bebida. La anilla viene un poco levantada para que se abra enseguida.*\n\nAh, levantaste un poco la anilla para que abra fácil. Gracias."
+        "text": "*Sea me tiende una lata de bebida. La anilla viene un poco levantada para que se abra enseguida.*\n\nAh, la dejaste un poco levantada para que abra fácil. Gracias."
     },
     "day1_after_sea_4": {
         "text": "Entonces, ¿cómo te estás adaptando?"
@@ -58,16 +58,16 @@
         "text": "Gracias. Entonces dejaré apartadas unas cuantas solicitudes de las fáciles."
     },
     "day1_after_sea_16": {
-        "text": "*Sea sonríe mientras hace girar suavemente entre ambas manos la lata ya vacía.*\n\nMañana me paso cuando terminen las clases."
+        "text": "*Sea sonríe mientras hace girar suavemente entre ambas manos la lata ya vacía.*\n\nVale, mañana vendré en cuanto terminen las clases."
     },
     "day1_after_yuna_1": {
         "text": "*Yuna está organizando fotos en un asiento junto a la ventana.*\n\n¿Estabas ordenando fotos? ¿Me puedo sentar un rato?"
     },
     "day1_after_yuna_2": {
-        "text": "¡Viniste! ¡De verdad te pasaste a buscarme por la biblioteca!"
+        "text": "¡Sunbae! ¡De verdad viniste después de clases!"
     },
     "day1_after_yuna_3": {
-        "text": "*Yuna me pasa la cámara. Voy viendo fotos del colegio, de los cerezos en flor y de gatos.*\n\n¿Este gato también vive aquí?"
+        "text": "*Yuna gira la pantalla de la cámara hacia mí. Entre las fotos que estaba ordenando aparece en grande la de un gato amarillo.*\n\n¿Este gato también vive en el instituto?"
     },
     "day1_after_yuna_4": {
         "text": "Este gato es Queso. Yo le puse el nombre."
@@ -100,7 +100,7 @@
         "text": "Este es... el asiento en el que te sentaste, sunbae. La luz es agradable allí. Tómalo."
     },
     "day1_after_yuna_14": {
-        "text": "*Tomo la foto. La luz cae en diagonal sobre un libro. En el borde aparece impresa una pequeña hora de captura.*"
+        "text": "*Tomo la foto. Sobre el libro abierto se alarga la luz del sol de la tarde. En un lado del margen blanco aparece anotada en pequeño la hora de la toma.*"
     },
     "day1_after_riin_1": {
         "text": "*Al pasar por la enfermería, la señorita Riin me sirve té de hierbas caliente en un vaso de papel. Un vapor tenue sube por el borde.*\n\nQué buen aroma. ¿Puedo tomármelo un momento antes de irme?"
@@ -130,7 +130,7 @@
         "text": "Gracias."
     },
     "day1_after_riin_10": {
-        "text": "*La enfermera Riin pone una melodía de piano muy baja; el compás llega antes que las notas.*\n\nComo suena bajito, da paz."
+        "text": "*La enfermera Riin pone una melodía de piano muy baja; el compás llega antes que las notas.*\n\nSuena tan suave que relaja el oído."
     },
     "day1_after_riin_11": {
         "text": "Pásate sin reparo otra vez a esta misma hora. Tendré té preparado."
@@ -142,7 +142,7 @@
         "text": "¿{name}? ¿Qué te trae por aquí después de clase?"
     },
     "day1_after_eunsu_2": {
-        "text": "*La profesora Eunsu se gira mientras prepara café.*\n\nNada grave, solo pasaba a preguntar un par de cosas tras mi primer día."
+        "text": "*La profesora Eunsu se gira mientras prepara café.*\n\nSolo pasaba a comprobar si faltaba algo en los papeles de mi traslado de esta mañana."
     },
     "day1_after_eunsu_3": {
         "text": "Las copias del expediente de tu anterior colegio llegaron con un poco de retraso. Estarías muy liado preparando la mudanza, ¿no?"
@@ -184,7 +184,7 @@
         "text": "*Agito ligeramente la mano, pero la sombra tras el cristal no se inmuta.*"
     },
     "day1_after_home_6": {
-        "text": "*Sin esperar más, me doy la vuelta y me dirijo a casa.*"
+        "text": "*Por el contraluz parece que no logra verme bien. Sin esperar más, me doy la vuelta y me dirijo a casa.*"
     },
     "day1_after_end": {
         "text": ""
@@ -312,7 +312,7 @@
         "text": "¿Hay un cuarto oscuro separado? ¿No todo el mundo dispara en formato digital ahora?"
     },
     "day1_after_yuna_back_12": {
-        "text": "Lo digital se pierde si alguien lo borra. Una película revelada no desaparece hasta que alguien la destruye con sus manos."
+        "text": "Un archivo desaparece para siempre si se borra por accidente. Una película revelada se queda ahí hasta que la tiras tú mismo."
     },
     "day1_after_yuna_back_13": {
         "text": "*En los casilleros de zapatos de la entrada, Yuna ajustó su agarre en su bolso de zapatillas.*"
@@ -373,7 +373,7 @@
         "text": "Aunque duermas regular esta noche, mañana abrirás los ojos a la hora. No le des vueltas y descansa."
     },
     "day1_after_riin_tea_15": {
-        "text": "*Enjuago el vaso vacío, lo dejo junto al fregadero y me cuelgo la mochila al hombro.*"
+        "text": "*Guardo los sobres de té en el bolsillo delantero de la mochila y me levanto de la silla.*"
     },
     "day1_after_eunsu_file_choice": {
         "text": "*Migas de borrador blanco yacían en un pequeño montón al lado de una carpeta en el escritorio de la Sra. Eunsu.*",

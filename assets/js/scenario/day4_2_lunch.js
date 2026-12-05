@@ -76,7 +76,7 @@ Object.assign(SCENARIO[4], {
         "setFlags": [
             "found_yuna_camera"
         ],
-        "next": "day4_lunch_darkroom_1"
+        "next": "day4_lunch_yuna_7"
     },
 
     // ── 카메라 사진 확인 ──
@@ -96,7 +96,7 @@ Object.assign(SCENARIO[4], {
     "day4_lunch_yuna_9": {
         character: null,
         // 날짜가 어젯밤
-        next: "day4_lunch_yuna_10"
+        next: "day4_lunch_darkroom_1"
     },
 
     // ── 구관 복도, 지하실 문 — 진입 실패 ──
@@ -205,7 +205,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_lunch_nurse_2": {
         "character": null,
-        "next": "day4_lunch_nurse_tray_1"
+        "next": "day4_lunch_nurse_3"
     },
     "day4_lunch_nurse_3": {
         background: "nurse_office",
@@ -237,7 +237,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_lunch_nurse_noyuna_3": {
         character: "riin_syringe",
-        next: "day4_lunch_nurse_13"
+        next: "day4_lunch_nurse_tray_1"
     },
     // ── met_yuna = true: 유나 전학 언급 ──
     "day4_lunch_nurse_6": {
@@ -275,7 +275,7 @@ Object.assign(SCENARIO[4], {
     "day4_lunch_nurse_12": {
         character: "riin_strained_smile",
         // 리인은 유나가 지금 괜찮지 않다는 걸 알고 있다
-        next: "day4_lunch_nurse_13"
+        next: "day4_lunch_nurse_tray_1"
     },
     "day4_lunch_nurse_13": {
         // "피곤해 보여"
@@ -308,6 +308,7 @@ Object.assign(SCENARIO[4], {
             },
             {
                 "next": "day4_lunch_nurse_ask_yuna",
+                "condition": "met_yuna",
                 "stats": {
                     "yuna": {
                         "affinity": 2
@@ -340,7 +341,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_lunch_roof_2": {
         "character": null,
-        "next": "day4_lunch_roof_etch_1"
+        "next": "day4_lunch_roof_3"
     },
     "day4_lunch_roof_3": {
         character: null,
@@ -352,8 +353,8 @@ Object.assign(SCENARIO[4], {
         character: null,
         // 작은 글씨: "지하에 답이 있어"
         choices: [
-            { next: "day4_lunch_roof_5", setFlags: ["photographed_rooftop_mark"], stats: { seolhwa: { affinity: 3 } } },
-            { next: "day4_lunch_roof_5", stats: { yuna: { affinity: 1 }, eunsu: { affinity: -1 } } }
+            { next: "day4_lunch_roof_5", stats: { seolhwa: { affinity: 3 } } },
+            { next: "day4_lunch_roof_5", setFlags: ["photographed_rooftop_mark"], stats: { yuna: { affinity: 1 }, eunsu: { affinity: -1 } } }
         ]
     },
     "day4_lunch_roof_5": {
@@ -369,7 +370,7 @@ Object.assign(SCENARIO[4], {
     "day4_lunch_roof_7": {
         character: null,
         // 설화가 실제로 여기 있었던 시절에 새긴 거다
-        next: "day4_lunch_end"
+        next: "day4_lunch_roof_etch_1"
     },
 
     // ── 점심 종료 ──
@@ -504,7 +505,7 @@ Object.assign(SCENARIO[4], {
     "day4_lunch_darkroom_12": {
         "background": "photo_club_room",
         "character": null,
-        "next": "day4_lunch_yuna_7"
+        "next": "day4_lunch_yuna_10"
     },
     "day4_lunch_yuna_hide_1": {
         "character": null,
@@ -635,7 +636,7 @@ Object.assign(SCENARIO[4], {
     "day4_lunch_nurse_tray_8": {
         "background": "closeup_m13_ampoule",
         "character": null,
-        "next": "day4_lunch_nurse_3"
+        "next": "day4_lunch_nurse_13"
     },
     "day4_lunch_nurse_key_1": {
         "character": "riin_pain",
@@ -879,7 +880,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_lunch_roof_record_3": {
         "character": null,
-        "next": "day4_lunch_roof_3"
+        "next": "day4_lunch_end"
     },
     "day4_lunch_roof_left_1": {
         "character": "seolhwa_sad",
@@ -891,7 +892,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_lunch_roof_left_3": {
         "character": null,
-        "next": "day4_lunch_roof_3"
+        "next": "day4_lunch_end"
     },
     "day4_history_callback_28": {
         "character": null,

@@ -504,6 +504,8 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_riin_msg_choice"
     },
     "day1_night_riin_msg_choice": {
+        "character": "riin_smile",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "choices": [
             {
@@ -528,11 +530,15 @@ Object.assign(SCENARIO[1], {
         ]
     },
     "day1_night_riin_msg_thanks_1": {
+        "character": "riin_smile",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
         "next": "day1_night_sleep_1"
     },
     "day1_night_riin_msg_pick_1": {
+        "character": "riin_smile",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
         "next": "day1_night_sleep_1"
@@ -595,6 +601,8 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_yuna_msg_choice"
     },
     "day1_night_yuna_msg_choice": {
+        "character": "yuna_normal",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "choices": [
             {
@@ -624,11 +632,15 @@ Object.assign(SCENARIO[1], {
         ]
     },
     "day1_night_yuna_msg_ask_1": {
+        "character": "yuna_normal",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
         "next": "day1_night_sleep_1"
     },
     "day1_night_yuna_msg_time_1": {
+        "character": "yuna_normal",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
         "next": "day1_night_sleep_1"
@@ -691,6 +703,8 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_eunsu_msg_choice"
     },
     "day1_night_eunsu_msg_choice": {
+        "character": "eunsu_gentle",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "choices": [
             {
@@ -718,11 +732,15 @@ Object.assign(SCENARIO[1], {
         ]
     },
     "day1_night_eunsu_msg_kind_1": {
+        "character": "eunsu_gentle",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
         "next": "day1_night_sleep_1"
     },
     "day1_night_eunsu_msg_app_1": {
+        "character": "eunsu_gentle",
+        "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
         "next": "day1_history_callback_4"
@@ -733,14 +751,17 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_sleep_1"
     },
     "day1_history_callback_1": {
+        "night": true,
         "character": null,
         "next": "day1_night_app_6"
     },
     "day1_history_callback_2": {
+        "night": true,
         "character": null,
         "next": "day1_night_app_8"
     },
     "day1_history_callback_3": {
+        "night": true,
         "character": null,
         "next": "day1_night_app_12"
     },
@@ -750,10 +771,12 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_sleep_1"
     },
     "day1_expansion_action_1_a": {
+        "night": true,
         "character": null,
         "next": "day1_night_app_13"
     },
     "day1_expansion_action_1_b": {
+        "night": true,
         "character": null,
         "next": "day1_night_app_13"
     }

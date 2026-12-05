@@ -564,7 +564,7 @@ Object.assign(SCENARIO[4], {
     "day4_night_mirror_hit2_2": {
         character: null,
         unskippable: true,
-        next: "day4_night_mirror_hit2_3"
+        next: "day4_night_mirror_overlay"
     },
     // 사진 13장 대조
     "day4_night_mirror_hit2_3": {
@@ -604,11 +604,11 @@ Object.assign(SCENARIO[4], {
         glitch: { heavyGlitch: true },
         next: "day4_night_mirror_hit2_9"
     },
-    // 회상: 치킨가스, 커피... 환각을 등 뒤에 세워두고
+    // 회상: 우유, 도시락... 환각을 등 뒤에 세워두고
     "day4_night_mirror_hit2_9": {
         character: null,
         unskippable: true,
-        next: "day4_night_mirror_overlay"
+        next: "day4_night_mirror_collapse"
     },
 
     // ★ 13장 사진 강제 오버레이
@@ -638,7 +638,7 @@ Object.assign(SCENARIO[4], {
             silence: true
         },
         autoAdvanceDelay: 9500,
-        next: "day4_night_mirror_collapse"
+        next: "day4_night_mirror_hit2_3"
     },
 
     // ── 붕괴 ──
@@ -909,7 +909,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_night_truth_sea_wrong_1": {
         "character": null,
-        "next": "day4_night_truth_sea_wrong_2"
+        "next": "day4_night_truth_riin_1"
     },
     "day4_night_truth_sea_wrong_2": {
         "character": null,
@@ -974,7 +974,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_night_truth_riin_wrong_1": {
         "character": null,
-        "next": "day4_night_truth_riin_wrong_2"
+        "next": "day4_night_truth_eunsu_1"
     },
     "day4_night_truth_riin_wrong_2": {
         "character": null,
@@ -1023,7 +1023,7 @@ Object.assign(SCENARIO[4], {
     },
     "day4_night_truth_eunsu_wrong_1": {
         "character": null,
-        "next": "day4_night_truth_eunsu_wrong_2"
+        "next": "day4_night_truth_result"
     },
     "day4_night_truth_eunsu_wrong_2": {
         "character": null,

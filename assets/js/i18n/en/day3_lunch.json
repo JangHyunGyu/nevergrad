@@ -18,7 +18,7 @@
         "text": "*'Sunbae, please come to the rooftop at lunchtime. Make sure you come alone. It's important. - Yuna'*"
     },
     "day3_lunch_note_unknown_2": {
-        "text": "*Yuna. An unfamiliar name. I try to picture the class seating chart, but that square is empty.*"
+        "text": "*Yuna. A name I've never heard before. Maybe someone slipped a note for an upperclassman in another room into my desk by mistake.*"
     },
     "day3_lunch_note_unknown_3": {
         "text": "*Folding the slip into my pocket, only the dry scratch of paper lingers on my fingertips.*"
@@ -44,7 +44,7 @@
         "text": "You came."
     },
     "day3_lunch_rooftop_2": {
-        "text": "*Yuna pulled a camera out from under her cardigan and held it up.*\n\nThis is the important thing? What am I supposed to look at?"
+        "text": "*Yuna pulls a camera out from inside her uniform.*\n\nDid you call me up here to show me this?"
     },
     "day3_lunch_rooftop_3": {
         "text": "*Yuna holds out the camera so tightly that her knuckles turn white.*"
@@ -53,7 +53,7 @@
         "text": "Go to the next one."
     },
     "day3_lunch_rooftop_5": {
-        "text": "*I take the camera. A photo is on screen.*\n\nJust scroll through? I'll start from the first."
+        "text": "*As I take the camera, a photo appears on the LCD screen.*\n\nDo I just scroll sideways?"
     },
     "day3_lunch_rooftop_6": {
         "text": "*A student with short black hair stands at the school gate. The name tag on his stiff uniform reads 'Kim Dojin'.*\n\nKim Dojin? Was he a transfer student too?"
@@ -62,7 +62,7 @@
         "text": "*When I pressed the button to bring up the next photo, Yuna added in a low voice.*\n\nPlease look at the next one too. Right down to the name tag."
     },
     "day3_lunch_rooftop_8": {
-        "text": "*Same gate, brown hair. The name tag says 'Park Seojin'.*\n\nPark Seojin. Different name. But that face—"
+        "text": "*Same gate, brown hair. The name tag says 'Park Seojin'.*\n\nPark Seojin. Different name, yet the shape of those eyes..."
     },
     "day3_lunch_rooftop_9": {
         "text": "*As my thumb clicked to the next photo, Yuna's eyes followed the screen.*\n\nThere's more. Please look all the way to the end."
@@ -80,10 +80,10 @@
         "text": "*It's my photo.*"
     },
     "day3_lunch_rooftop_14": {
-        "text": "*I check the name tag in the photo again.*\n\nThat's my name. Why are all the others different?"
+        "text": "*I look down at the name tag in the photo again.*\n\nThat's my name. But everyone in the earlier photos has a different one."
     },
     "day3_lunch_rooftop_15": {
-        "text": "*I can't put the camera down. I go back through the photos from the beginning, one at a time.*\n\nWait. Let me go back. Maybe I misread something—"
+        "text": "*Unable to put the camera down, I click back through the photos from the very beginning.*\n\nHold on. I must be seeing things wrong."
     },
     "day3_lunch_rooftop_16": {
         "text": "The hair and the name tags. Don't look only at those."
@@ -113,16 +113,16 @@
         "text": "...They disappear every time. A week at most."
     },
     "day3_lunch_rooftop_25": {
-        "text": "A week at most? What do you mean, disappear? Transfer away?"
+        "text": "What do you mean, disappear? Are you saying they all transferred away?"
     },
     "day3_lunch_rooftop_26": {
         "text": "You're the thirteenth."
     },
     "day3_lunch_rooftop_27": {
-        "text": "*I tugged at the knot of my tie. Dry saliva catches in my throat.*\n\nGive me a second. I just need some air."
+        "text": "*I loosen the knot of my tie. Even in the cold rooftop wind, my throat feels tightly choked.*\n\nGive me a second. I need to catch my breath."
     },
     "day3_lunch_rooftop_28": {
-        "text": "*Holding out a tiny case with the copied SD card, Yuna shakes her head when I hesitate to take it.*\n\nWait—why leave even the copy with me?"
+        "text": "*Yuna presses a small plastic case holding a copy of the SD card into my hand, shaking her head when I try to give it back.*\n\nWouldn't it be safer if you kept it?"
     },
     "day3_lunch_rooftop_29": {
         "text": "Keep it."
@@ -131,7 +131,7 @@
         "text": "*Moisture gathered at the tips of Yuna's lashes. She didn't wipe her eyes.*\n\nAll right, I'll hold on to it. Are you okay?"
     },
     "day3_lunch_door_1": {
-        "text": "*The rooftop door suddenly slams shut with a bang.*"
+        "text": "*Behind us, the heavy iron door slams shut with a bang, the metallic clang echoing down the concrete stairwell.*"
     },
     "day3_lunch_door_2": {
         "text": "*I push, but it won't open.*\n\nIt's locked. From the outside."
@@ -168,7 +168,7 @@
         "text": "*My foot slipped at the edge of the step. Yuna briefly caught the cuff of my sleeve.*\n\nSunbae, walk slowly for now. You don't have to say anything."
     },
     "day3_lunch_door_open_6": {
-        "text": "*A wave of nausea made me bend forward, and Yuna stepped down ahead of me to point at the landing wall.*\n\nSunbae, lean on the wall right here and catch your breath for a moment."
+        "text": "*My foot slips off the edge of the step and my stomach lurches. As I hunch forward, Yuna hurries down a step ahead, steadying my arm and pointing at the landing wall.*\n\nSunbae, brace yourself here and catch your breath for a moment."
     },
     "day3_lunch_nametag_1": {
         "text": "*...My gaze drops to the name tag on my chest. My name. Three syllables I've pinned on every morning.*"
@@ -215,7 +215,7 @@
         "text": "I do like mackerel, but I never told you that."
     },
     "day3_lunch_sea_6": {
-        "text": "How do you know that?",
+        "text": "*I pause with my spoon and look at Sea.*",
         "choices": [
             "Ask her directly",
             "Pass it off as a joke",
@@ -238,25 +238,25 @@
         "text": "...Then that's fine."
     },
     "day3_lunch_sea_12": {
-        "text": "*Sea stops as she reaches for a side dish with her chopsticks. Her gaze stays fixed on her tray for a while.*\n\nWhy ask, then? Is there a reason I shouldn't go alone?"
+        "text": "*Sea stops reaching for a side dish with her chopsticks, her gaze locked on her tray.*\n\nWhy? Am I not allowed to walk around alone?"
     },
     "day3_lunch_sea_13": {
-        "text": "Answer when I ask. I'm asking about you.\n\n*It's loud all around us. At this table, the only sound is chopsticks touching plates.*"
+        "text": "No, it's just—when I ask you something, I want you to answer right away.\n\n*The cafeteria hums with noise all around us, yet at our table only the crisp click of chopsticks against steel trays cuts through.*"
     },
     "day3_lunch_sea_14": {
         "text": "There's something you haven't told me, isn't there?"
     },
     "day3_lunch_sea_15": {
-        "text": "*Her voice drops. Her grip tightens on her chopsticks until the piece of mackerel splits clean in half.*\n\nYou're hiding things too. Put the chopsticks down first."
+        "text": "*Her voice drops low. Pressure tightens at the tips of her chopsticks until the piece of mackerel snaps clean in two.*\n\nWhat's gotten into you all of a sudden?"
     },
     "day3_lunch_sea_16": {
         "text": "Just kidding. Eat."
     },
     "day3_lunch_sea_17": {
-        "text": "*The corners of Sea's mouth curled back up, yet her eyes didn't soften in the slightest.*\n\nA joke? It didn't sound like one just now."
+        "text": "*The corners of Sea's mouth curve back up, though her eyes don't soften in the slightest.*\n\n...Sure. Let's eat."
     },
     "day3_lunch_riin_1": {
-        "text": "*I opened the door to the nurse's office. The sharp smell of disinfectant stings my nose. Standing in front of the cabinet, Nurse Riin turns toward me.*\n\nNurse Riin, could I rest here for a little bit?"
+        "text": "*I slide open the infirmary door, and the sharp scent of antiseptic hits my nose. Standing before the medicine cabinet, the school nurse turns around.*\n\nMs. Riin, could I rest here for a minute?"
     },
     "day3_lunch_riin_first": {
         "text": "What's wrong, {name}? You don't look well."
@@ -302,13 +302,13 @@
         "text": "...You don't have to finish it. The taste is a bit much, right?"
     },
     "day3_lunch_riin_drink_3": {
-        "text": "*Nurse Riin takes the empty cup and turns away. Past her profile, I caught sight of her biting her lip hard.*"
+        "text": "*She takes the half-drunk cup and turns back to the sink. As she pours the liquid away, I catch her profile biting down hard on her lower lip.*"
     },
     "day3_lunch_riin_refuse_1": {
         "text": "...Is that so? It's okay."
     },
     "day3_lunch_riin_refuse_2": {
-        "text": "*Nurse Riin takes the cup away. She pours the contents into the sink. The moment the purple liquid touches the water, it loses its color.*\n\nThe color disappeared as soon as it touched water. That's what you just offered me to drink, right?"
+        "text": "*Taking the cup, she empties it into the sink. The instant tap water hits it, the purple liquid turns completely clear.*\n\n...The color vanished the second water touched it."
     },
     "day3_lunch_alone_1": {
         "text": "*I stayed in the classroom and ate alone. Through the window, I can see the schoolyard. Kids are playing soccer.*"
@@ -317,13 +317,13 @@
         "text": "*The sounds from the field cut off at the window. Only the tip of my chopsticks scraping against the lunchbox compartment remains.*"
     },
     "day3_lunch_alone_3": {
-        "text": "*I look back at Seolhwa's empty desk behind me. Only the curtain by the window sways lightly in the breeze, and the date above the blackboard has turned to the third day.*"
+        "text": "*I glance back at Seolhwa's empty desk behind mine. Only the window curtains ripple gently in the breeze, and Wednesday's date is freshly written in the corner of the blackboard.*"
     },
     "day3_lunch_alone_4": {
         "text": "*There are pencil marks on Seolhwa's desk. Very thin writing. **'Get out of here'***"
     },
     "day3_lunch_alone_5": {
-        "text": "*The chopsticks fell from my hand. They rolled over the lunchbox lid and hit the floor. The sound rang all the way to the end of the classroom.*"
+        "text": "*My chopsticks stall in midair. Strength drains from my fingers, and the metal clatters sharply onto the lunchbox lid.*"
     },
     "day3_lunch_alone_6": {
         "text": "*I run my hand over the desk surface. It's been carved deeply. It wasn't written once. Multiple times. Traces of the same words written over and over.*"
@@ -335,20 +335,20 @@
         "text": "*I set down my chopsticks and closed the lunchbox.*"
     },
     "day3_lunch_end": {
-        "text": "*The warning bell rang, and classmates came crowding in from the hallway. Lowered beneath my desk, my palm still held a lingering chill.*"
+        "text": "*The warning bell rings and classmates stream back in from the hall. Lowered beneath my desk, my fingertips refuse to warm up.*"
     },
     "day3_lunch_yuna_pocket_choice": {
-        "text": "*At the hallway corner, I pressed my palm against Yuna's camera inside my bag.*",
+        "text": "*Standing at the hallway corner, I press my palm against the SD card case in my pocket.*",
         "choices": [
-            "Check the camera’s battery level and memory-card slot",
-            "Look at today’s date on the school calendar on the hallway board"
+            "Open the case and inspect the SD card's surface",
+            "Check today's date on the academic calendar on the hallway board"
         ]
     },
     "day3_lunch_yuna_pkt_1": {
-        "text": "*I opened the zipper halfway and felt the battery cover beneath the camera.*"
+        "text": "*I slip the small plastic case out of my pocket and crack the lid open slightly.*"
     },
     "day3_lunch_yuna_pkt_2": {
-        "text": "*Beside the memory-card slot was a small scratch Yuna had made with her nail. It meant she had already smuggled out a copy.*"
+        "text": "*Along the corner of the SD card sits a tiny nick Yuna etched with her fingernail—a mark she left so it wouldn't get mixed up with the original.*"
     },
     "day3_lunch_yuna_pkt_3": {
         "text": "Thirteen photos. Different names, but every face was mine."

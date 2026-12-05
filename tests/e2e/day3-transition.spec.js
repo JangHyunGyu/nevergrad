@@ -34,7 +34,7 @@ for (const [lang, leader, width, height] of cases) {
             game.state.playerName = 'QA';
             game.state.currentDay = 3;
             game.state.currentSlot = 'night';
-            game.state.currentScene = 'day3_night_end';
+            game.state.currentScene = 'day3_night_pressure_branch';
             for (const stats of Object.values(game.state.stats)) stats.affinity = -20;
             game.state.stats[leader].affinity = 35;
             const saved = game.save.saveToSlot(9);

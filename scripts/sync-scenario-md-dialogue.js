@@ -35,12 +35,13 @@ const SLOT_LABELS = {
 };
 
 function parseScenarioFileName(file) {
-    const match = file.match(/^day(\d+)_(\d+)_(morning|lunch|afterschool|night)\.js$/);
+    const match = file.match(/^day(\d+)_(\d+)_(morning|lunch|afterschool|night)(?:_([a-z]))?\.js$/);
     if (!match) return null;
     return {
         day: Number(match[1]),
         order: Number(match[2]),
         slot: match[3],
+        part: match[4] || '',
         json: `day${match[1]}_${match[3]}.json`
     };
 }
@@ -49,7 +50,7 @@ function sortScenarioFiles(a, b) {
     const pa = parseScenarioFileName(a);
     const pb = parseScenarioFileName(b);
     if (!pa || !pb) return a.localeCompare(b);
-    return pa.day - pb.day || pa.order - pb.order || a.localeCompare(b);
+    return pa.day - pb.day || pa.order - pb.order || pa.part.localeCompare(pb.part) || a.localeCompare(b);
 }
 
 function loadScenarioFile(file) {
@@ -91,10 +92,34 @@ function loadSpeakerMetadata() {
     vm.createContext(sandbox);
     vm.runInContext(fs.readFileSync(CONFIG_FILE, 'utf8'), sandbox, { filename: CONFIG_FILE });
     vm.runInContext(fs.readFileSync(SPEAKERS_FILE, 'utf8'), sandbox, { filename: SPEAKERS_FILE });
+    const overlaySpeakersFile = path.join(SCENARIO_DIR, 'speakers_overlays.js');
+    if (fs.existsSync(overlaySpeakersFile)) {
+        vm.runInContext(fs.readFileSync(overlaySpeakersFile, 'utf8'), sandbox, { filename: overlaySpeakersFile });
+    }
     return {
         speakerNames: sandbox.NEVERGRAD_SPEAKER_NAMES || {},
         scenarioSpeakers: sandbox.SCENARIO_SPEAKERS || {}
     };
+}
+
+function loadMergedScenarioOverlays(scenarioFiles) {
+    const sandbox = { SCENARIO: {}, window: {} };
+    vm.createContext(sandbox);
+    vm.runInContext(fs.readFileSync(CONFIG_FILE, 'utf8'), sandbox, { filename: CONFIG_FILE });
+    for (const file of scenarioFiles) {
+        const fullPath = path.join(SCENARIO_DIR, file);
+        vm.runInContext(fs.readFileSync(fullPath, 'utf8'), sandbox, { filename: file });
+    }
+    const overlayFiles = [
+        path.join(SCENARIO_DIR, 'character_scene_sync_overlays.js'),
+        path.join(ROOT, 'assets', 'js', 'modules', 'cast_md_sync_overlays.js')
+    ];
+    for (const overlayFile of overlayFiles) {
+        if (fs.existsSync(overlayFile)) {
+            vm.runInContext(fs.readFileSync(overlayFile, 'utf8'), sandbox, { filename: overlayFile });
+        }
+    }
+    return sandbox.SCENARIO || {};
 }
 
 function displaySpeaker(sceneId) {
@@ -169,6 +194,7 @@ function generateSection() {
     const scenarioFiles = fs.readdirSync(SCENARIO_DIR)
         .filter(file => parseScenarioFileName(file))
         .sort(sortScenarioFiles);
+    const mergedScenario = loadMergedScenarioOverlays(scenarioFiles);
     const i18nEntries = collectI18nEntries();
     const consumed = new Set();
     const lines = [];
@@ -211,7 +237,8 @@ function generateSection() {
             if (normalizeText(entry.text).length > 0) stats.displayedText++;
             if (Array.isArray(entry.choices)) stats.choices += entry.choices.length;
 
-            const block = formatEntry(sceneId, scene, entry, `${scenarioFile} / ${koFile}`);
+            const effectiveScene = (mergedScenario[data.day] && mergedScenario[data.day][sceneId]) || scene;
+            const block = formatEntry(sceneId, effectiveScene, entry, `${scenarioFile} / ${koFile}`);
             if (block) {
                 lines.push(block);
             }
@@ -301,5 +328,8 @@ if (require.main === module) {
 
 module.exports = {
     hasContentDifference,
-    normalizeLineEndings
+    normalizeLineEndings,
+    parseScenarioFileName,
+    sortScenarioFiles,
+    loadSpeakerMetadata
 };

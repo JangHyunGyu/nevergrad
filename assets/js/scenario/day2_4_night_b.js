@@ -10,7 +10,7 @@ Object.assign(SCENARIO[2], {
         charOpacity: 0.7,
         night: true,
         messengerDelay: 1200,
-        next: "day2_night_sea_12"
+        next: "day2_night_sea_13"
     },
     "day2_night_sea_10": {
         character: "sea_normal",
@@ -43,13 +43,13 @@ Object.assign(SCENARIO[2], {
     "day2_night_sea_14": {
         character: null,
         night: true,
+        sfx: "sfx_phone_vibrate.mp3",
+        vibrate: "notification",
         next: "day2_night_sea_14a"
     },
     "day2_night_sea_14a": {
         character: null,
         night: true,
-        sfx: "sfx_phone_vibrate.mp3",
-        vibrate: "notification",
         next: "day2_night_eunsu_1"
     },
     "day2_night_eunsu_1": {

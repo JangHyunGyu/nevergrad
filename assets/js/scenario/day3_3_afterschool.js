@@ -298,7 +298,7 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_sea_truth_9"
     },
     "day3_after_sea_truth_9": {
-        character: null,
+        character: "sea_broken_smile",
         unskippable: true,
         next: "day3_after_yuna_check"
     },

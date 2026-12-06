@@ -1,79 +1,79 @@
 {
     "day5_after_start": {
-        "text": "*Después de la escuela.*"
+        "text": "*Después de clases.*"
     },
     "day5_after_branch": {
         "text": ""
     },
     "day5_after_cage_1": {
-        "text": "...¿Estás seguro?"
+        "text": "¿Estás seguro?"
     },
     "day5_after_cage_2": {
         "text": "Sí."
     },
     "day5_after_cage_3": {
-        "text": "*La profesora Eunsu cierra el registro sobre la última casilla con una sonrisa.*"
+        "text": "*La profesora Eunsu cerró con una sonrisa la última casilla de la lista de asistencia.*"
     },
     "day5_after_cage_4": {
-        "text": "...Entonces está bien."
+        "text": "Entonces está bien."
     },
     "day5_after_cage_5": {
         "text": "*La profesora Eunsu me rodea los hombros para llevarme de vuelta a mi sitio; tiene los dedos fríos.*"
     },
     "day5_after_cage_6": {
-        "text": "*Al sentarme, Sea se acerca y desliza una taza hacia mí. Tanto la enfermera Riin como la profesora Eunsu sonríen.*\n\nBebe un poco. Solo quédate aquí; tu sitio nunca cambió."
+        "text": "*Al sentarme, Sea se acerca y desliza una taza hacia mí. Tanto la enfermera Riin como la profesora Eunsu sonríen.*\n\nToma un poco de té. Quédate aquí tal como estás; tu sitio no ha cambiado."
     },
     "day5_after_cage_7": {
-        "text": "...{name} solo tiene que quedarse aquí. En el sitio que figura en la lista de asistencia."
+        "text": "{name}, quédate aquí. En el mismo sitio que figura en la lista de asistencia."
     },
     "day5_after_cage_8": {
-        "text": "*Tragué un sorbo de té y dejé la taza. Entre el sonido de la porcelana al tocar el escritorio rozó una voz que dijo «Huye» y luego se desvaneció.*"
+        "text": "*Di un sorbo al té y dejé la taza. Entre el sonido de la porcelana sobre el pupitre se deslizó una voz que susurraba «Huye», y luego se desvaneció.*"
     },
     "day5_after_cage_9": {
-        "text": "*Todos sonríen casi al mismo tiempo. Es una escena extraña, pero mi mano que sostiene la taza se afloja.*"
+        "text": "*Todos sonríen casi al mismo tiempo. Aunque es una escena extraña, la mano con la que sostengo la taza pierde toda fuerza.*"
     },
     "day5_after_cage_10": {
-        "text": "*La palabra que intentaba recordar se me resbaló de la punta de la lengua. Está bien. Mi nombre está en la lista de asistencia.*"
+        "text": "*Olvidé qué quería decir. Mi nombre está en la lista de asistencia.*"
     },
     "day5_after_caught_1": {
         "text": "*Al abrir los ojos veo el techo de hormigón bajo un tubo que parpadea: el sótano. Enfrente, Yuna sigue atada e inconsciente en otra silla.*"
     },
     "day5_after_caught_2": {
-        "text": "*Intenté mover las manos. No se mueven. ...Correas de cuero. Atado a una silla.*"
+        "text": "*Intento mover las manos, pero las correas de cuero en las muñecas me mantienen atado a la silla.*"
     },
     "day5_after_caught_3": {
-        "text": "*La misma silla. Las mismas correas. La misma luz fluorescente. Una disposición que ya había visto primero en el sueño.*"
+        "text": "*Es la misma silla, las mismas correas de cuero y la misma luz fluorescente que vi en el sueño.*"
     },
     "day5_after_caught_4": {
-        "text": "Despertaste, {name}."
+        "text": "Has despertado, {name}."
     },
     "day5_after_caught_5": {
-        "text": "...¿Intentaste desviarte? ¿Sabes lo peligroso que es?"
+        "text": "¿Intentaste escapar? ¿Sabes lo peligroso que es eso?"
     },
     "day5_after_caught_6": {
-        "text": "Prepararé el chequeo final. Solo necesito sacar sangre y conectar el suero."
+        "text": "Prepararé el chequeo final. Solo hay que sacar sangre y conectar el suero."
     },
     "day5_after_caught_7": {
-        "text": "*La enfermera Riin me desinfecta la parte interior del codo. El algodón con alcohol toca la piel con una sensación fría. Tenso la muñeca.*\n\n¿Mi revisión? ¿Atarme es parte de una revisión?"
+        "text": "*La enfermera Riin me desinfecta la cara interna del codo. El algodón con alcohol deja un frío cortante sobre la piel. Tenso las muñecas.*\n\n¿Un chequeo mío? ¿Atarme es parte de un chequeo?"
     },
     "day5_after_caught_choice": {
-        "text": "*...¿Qué hago?*",
+        "text": "*¿Qué hago?*",
         "choices": [
             "Resistir",
             "Aceptarlo"
         ]
     },
     "day5_after_caught_resist_1": {
-        "text": "*Tensé cada músculo. Las correas de cuero se clavan en mis muñecas. Sigo esforzándome contra ellas.*"
+        "text": "*Tensé todo el cuerpo. Las correas de cuero se clavaron en mis muñecas, pero no aflojé la fuerza.*"
     },
     "day5_after_caught_resist_2": {
-        "text": "¡Suélteme! ¡¿Qué clase de revisión es esta, atándome así?!"
+        "text": "¡Suéltenme! ¡¿Qué clase de revisión es esta si me tienen atado?!"
     },
     "day5_after_caught_resist_3": {
-        "text": "Si te mueves, es peligroso. Quédate quieto—"
+        "text": "Si te mueves es peligroso. Quédate quieto—"
     },
     "day5_after_caught_resist_4": {
-        "text": "*Se fue la luz y se apagaron los fluorescentes.*"
+        "text": "*Se cortó la electricidad y se apagaron los fluorescentes.*"
     },
     "day5_after_caught_resist_5": {
         "text": "*En la oscuridad, un roce frío me recorrió la muñeca. La imagen residual de Seolhwa se superpuso a mi vista, pero la mano que tantea la correa de cuero es la mía.*"
@@ -82,25 +82,25 @@
         "text": "*Aunque no veo nada delante, mi mano izquierda encuentra primero la hebilla. Las yemas de mis dedos sacan el cierre siguiendo el mismo orden que ya habían recorrido antes.*"
     },
     "day5_after_caught_resist_7": {
-        "text": "*Antes siquiera de estirar la mano hacia la silla del lado opuesto, una lluvia de pasos bajó de golpe por las escaleras. Corrí a oscuras. Las yemas de mis dedos seguían las muescas de la pared mientras mis pies giraban hacia la salida de emergencia.*"
+        "text": "*Antes siquiera de alargar la mano hacia la silla de enfrente, una lluvia de pisadas bajó por las escaleras. Eché a correr a oscuras. Las yemas de los dedos seguían los surcos de la pared mientras mis pies giraban hacia la salida de emergencia.*"
     },
     "day5_after_caught_submit_1": {
         "text": "*La fuerza se me va. Las correas de cuero ya no duelen. La cabeza se me cae y los ojos se cierran.*"
     },
     "day5_after_caught_submit_2": {
-        "text": "*La jeringa toca mi brazo. La aguja entra. Líquido frío se extiende por mis venas.*"
+        "text": "*La aguja de la jeringa entra en mi brazo. Un líquido helado se extiende por mis venas.*"
     },
     "day5_after_caught_submit_3": {
         "text": "*Me sube la temperatura. Los pensamientos se difuminan.*"
     },
     "day5_after_caught_submit_4": {
-        "text": "*Un nombre se escapa. No queda ni la primera sílaba.*"
+        "text": "*El nombre que intentaba recordar se esfuma. No queda ni la primera sílaba.*"
     },
     "day5_after_confront_1": {
-        "text": "*Desde atrás — pasos. Subiendo las escaleras. Un paso. Otro paso. Lento. Sin correr.*"
+        "text": "*Alguien sube la escalera trasera escalón a escalón, sin prisa.*"
     },
     "day5_after_confront_2": {
-        "text": "*Los pasos se acercan. El sonido de zapatos de vestir golpeando el concreto. Los zapatos de la profesora Eunsu.*"
+        "text": "*El sonido de los zapatos de la profesora Eunsu contra el hormigón se acerca cada vez más.*"
     },
     "day5_after_confront_3": {
         "text": "*El sonido de los zapatos se corta al final de las escaleras. Aparece la profesora Eunsu, sin aliento y con el pelo revuelto.*\n\nQuédese ahí. No se acerque más."
@@ -109,28 +109,28 @@
         "text": "*En el rellano, la profesora Eunsu recupera el aliento alzando la vista hacia mí, sin rastro ya de sonrisa.*"
     },
     "day5_after_confront_5": {
-        "text": "{name}. Detente ahí. La zona de la salida de emergencia está restringida."
+        "text": "{name}, detente ahí. La zona de la salida de emergencia está clausurada."
     },
     "day5_after_confront_6": {
-        "text": "*Eunsu se pasa la jeringa a la mano derecha. La aguja brilla bajo la luz de emergencia.*\n\nDeje eso en el suelo."
+        "text": "*Eunsu se pasa la jeringa a la mano derecha. La aguja brilla bajo la luz de emergencia.*\n\nDeje eso."
     },
     "day5_after_confront_7": {
-        "text": "*Eunsu tiene la frente húmeda y la piel oscura bajo los ojos. Entra aire frío por la salida de emergencia.*"
+        "text": "*Eunsu tiene la frente húmeda de sudor y profundas ojeras oscuras. Por la salida de emergencia entra una corriente de aire frío.*"
     },
     "day5_after_confront_8": {
-        "text": "Cada ficha tenía los mismos cuatro campos. Desviación. Seguimiento. Recuperación. Reinicio."
+        "text": "Cada ficha tenía las mismas cuatro casillas: fuga, rastreo, recuperación, reinicio."
     },
     "day5_after_confront_9": {
-        "text": "La 1.ª vez me enfadé. La 2.ª intenté encontrar la causa."
+        "text": "La primera vez me enfadé. La segunda intenté encontrar la causa."
     },
     "day5_after_confront_10": {
-        "text": "A partir de la tercera vez, se me quedaron más tus ojos de la mañana siguiente que el día en que escapaste."
+        "text": "Desde la tercera vez, odiaba más la mañana siguiente que el día en que huías. Porque no me reconocías."
     },
     "day5_after_confront_11": {
-        "text": "Así que empecé por cerrar las puertas. Las personas, la aplicación, incluso el camino a la escuela."
+        "text": "Por eso empecé por cerrar las puertas. Puse vigilancia, hice instalar la aplicación y bloqueé hasta el camino al instituto."
     },
     "day5_after_confront_12": {
-        "text": "Eliminé los sonidos que odiabas primero. Comida, asientos, incluso el orden de las conversaciones. Los números mejoraron."
+        "text": "Primero eliminé los ruidos que detestabas. Cambié la comida, los asientos y hasta el orden de las conversaciones. Y los números mejoraron."
     },
     "day5_after_confront_13": {
         "text": "El día 1, cuando entraste en el aula, la punta del bolígrafo se me enganchó dos veces en el papel, aunque era el formulario de siempre."
@@ -145,7 +145,7 @@
         "text": "*El líquido dentro de la jeringa relució bajo la luz fluorescente. En la etiqueta, con letras pequeñas, decía 'RESET / S-13'.*"
     },
     "day5_after_confront_17": {
-        "text": "Elige ahora, {name}. Una inyección y olvidarás cada papel de hoy; volverás a estar tranquilo como antes."
+        "text": "Elige ahora, {name}. Con una sola inyección olvidarás todos los papeles de hoy y volverás a estar tranquilo como antes."
     },
     "day5_after_confront_18": {
         "text": "Cuando borremos los recuerdos empezarás de nuevo desde el lunes por la mañana, tu primer día aquí. Vuelve al aula."
@@ -161,44 +161,44 @@
         "choices": [
             "«No. Voy a recordar.»",
             "«Bórrelo, por favor.»",
-            "«Salgamos, profesora.»"
+            "«Salgamos juntos, profesora.»"
         ]
     },
     "day5_after_true_1": {
         "text": "*A la profesora Eunsu se le cayó la jeringa. El vidrio chocó contra las baldosas y se hizo añicos.*"
     },
     "day5_after_true_2": {
-        "text": "...bueno. Es la puerta otra vez esta vez."
+        "text": "Ya veo. Otra vez hacia la puerta."
     },
     "day5_after_true_3": {
         "text": "*Cierra los ojos y se aparta.*\n\nYuna, ahora. Ve a la puerta. Voy detrás."
     },
     "day5_after_true_4": {
-        "text": "*Pasé por la salida de emergencia. Con Yuna. La escalera de incendios detrás del ala antigua.*"
+        "text": "*Salimos con Yuna por la salida de emergencia hasta la escalera de incendios detrás del edificio antiguo.*"
     },
     "day5_after_true_5": {
-        "text": "*El aire del amanecer es frío. Más allá de la valla de la escuela — se ve la carretera. Miré atrás.*"
+        "text": "*El aire de la noche es helado. Más allá de la valla del instituto se divisa la carretera. Miré atrás.*"
     },
     "day5_after_true_6": {
-        "text": "*Seolhwa está de pie dentro de la salida de emergencia. No puede cruzar la puerta.*\n\nVen con nosotros. ¿Puedes salir si te doy la mano?"
+        "text": "*Seolhwa está de pie dentro de la salida de emergencia. No puede cruzar la puerta.*\n\nVen con nosotros. ¿Puedes salir si te tomo de la mano?"
     },
     "day5_after_true_7": {
         "text": "Seolhwa—"
     },
     "day5_after_true_seolhwa_branch": {
-        "text": "...Vete."
+        "text": "Vete."
     },
     "day5_after_true_8": {
-        "text": "ir. ahora."
+        "text": "Vete. Ahora."
     },
     "day5_after_true_9": {
-        "text": "*La luz de emergencia atraviesa su rostro sonriente y ilumina las baldosas detrás de ella.*"
+        "text": "*La luz de emergencia atraviesa su rostro sonriente e ilumina las baldosas detrás de ella.*"
     },
     "day5_after_true_10": {
-        "text": "Las seis veces se detuvieron aquí. Hoy, simplemente sal."
+        "text": "Las seis veces se detuvieron aquí. Hoy sal sin mirar atrás."
     },
     "day5_after_true_11": {
-        "text": "Mi registro termina aquí. Tú pasa por la puerta."
+        "text": "Mi registro termina aquí. Tú cruza esa puerta."
     },
     "day5_after_true_11a": {
         "text": "Lee Seolhwa. Recordaré ese nombre."
@@ -207,10 +207,10 @@
         "text": "*El contorno de Seolhwa se dispersa. El olor de las escaleras bajo la lluvia, la manga mojada del uniforme, la mano fría que sujetaba mi izquierda: todo me invade de golpe.*"
     },
     "day5_after_forget_1": {
-        "text": "...Bórrame."
+        "text": "Bórrelo, por favor."
     },
     "day5_after_forget_2": {
-        "text": "...¿Estás seguro?"
+        "text": "¿Estás seguro?"
     },
     "day5_after_forget_3": {
         "text": "Esos espacios en blanco son todo mi registro, ¿verdad?"
@@ -222,19 +222,19 @@
         "text": "Bórrelo, por favor. Los nombres no dejan de volverme a la cabeza."
     },
     "day5_after_forget_6": {
-        "text": "*La profesora Eunsu levanta la jeringa y la acerca a mi brazo.*\n\n¿Puedo cerrar los ojos?"
+        "text": "*Eunsu levantó la jeringa y la acercó a mi brazo.*\n\n¿Puedo cerrar los ojos?"
     },
     "day5_after_forget_7": {
-        "text": "...Lo siento."
+        "text": "Lo siento."
     },
     "day5_after_forget_8": {
-        "text": "*La aguja entró en mi brazo. Frío. La conciencia se desvanece.*"
+        "text": "*Cuando la fría aguja entró en mi brazo, la conciencia empezó a nublarse.*"
     },
     "day5_after_forget_9": {
-        "text": "*Visto por última vez: Seolhwa. La boca se mueve. No hay sonido.*"
+        "text": "*Lo último que alcanzo a ver es a Seolhwa. Mueve los labios, pero no se oye ningún sonido.*"
     },
     "day5_after_forget_10": {
-        "text": "*Leo sus labios: \"No olvides.\"*"
+        "text": "*Leo sus labios: «No olvides».*"
     },
     "day5_after_forget_11": {
         "text": "*Olvidé.*"
@@ -243,7 +243,7 @@
         "text": "*Solo queda el zumbido del fluorescente.*"
     },
     "day5_after_resist_1": {
-        "text": "...¿Juntos?"
+        "text": "¿Juntos?"
     },
     "day5_after_resist_2": {
         "text": "Supongo que esta no es su primera firma. Pero ya no debería seguir firmando."
@@ -252,10 +252,10 @@
         "text": "*La profesora Eunsu guarda silencio por un momento.*"
     },
     "day5_after_resist_4": {
-        "text": "No. Desde la 3.ª vez, fue mi elección."
+        "text": "No. Desde la tercera vez, fue mi elección."
     },
     "day5_after_resist_5": {
-        "text": "Cada firma posterior está escrita a mano, {name}."
+        "text": "Todas las firmas después de esa son de mi puño y letra, {name}."
     },
     "day5_after_resist_6": {
         "text": "Si usted se queda aquí, otro estudiante acabará ocupando ese asiento."
@@ -276,46 +276,46 @@
         "text": "*Deja la jeringa en el suelo y se queda de pie un largo rato.*\n\nDéjela ahí. Ahora abra la puerta con esa mano."
     },
     "day5_after_resist_12": {
-        "text": "... Una vez que salga, cada documento tendrá mi nombre."
+        "text": "Si salgo, mi nombre estará en cada documento."
     },
     "day5_after_resist_13": {
         "text": "Lo sé."
     },
     "day5_after_resist_13a": {
-        "text": "Podrías ir a la cárcel."
+        "text": "Podría ir a la cárcel."
     },
     "day5_after_resist_13b": {
         "text": "Lo sé."
     },
     "day5_after_resist_13c": {
-        "text": "El 11.º Oh Taehyun... dijo que confiaba en mí. Que estaba bien porque yo era su profesora."
+        "text": "El undécimo, Oh Taehyun, dijo que confiaba en mí. Que todo estaría bien porque yo era su profesora."
     },
     "day5_after_resist_13d": {
         "text": "*La profesora Eunsu no logra acabar la frase y cierra la boca.*\n\nDijo que confiaba en usted, ¿y qué es lo que hizo a cambio?"
     },
     "day5_after_resist_13e": {
-        "text": "...Lo borré esa noche. A la mañana siguiente, ese estudiante preguntó: '¿Quién es usted, profesora?'"
+        "text": "Esa noche lo borré. A la mañana siguiente me preguntó: «¿Quién es usted, profesora?»."
     },
     "day5_after_resist_13f": {
         "text": "Aun así, firmé. En la línea siguiente y en la que venía después."
     },
     "day5_after_resist_13g": {
-        "text": "...Te borré con mis propias manos. ¿Y todavía?"
+        "text": "Te borré con mis propias manos. ¿Y aun así?"
     },
     "day5_after_resist_14": {
-        "text": "*Tapándose la boca con la mano, la profesora tarda en poder hablar.*\n\nYa la oí. Todo hasta hoy lo firmó usted; entonces también le toca a usted detenerlo."
+        "text": "*Tapándose la boca con la mano, la profesora tarda en poder hablar.*\n\nYa la escuché. Todo hasta hoy lo firmó usted; entonces también le toca a usted detenerlo."
     },
     "day5_after_resist_15": {
-        "text": "Llévemosnos a Yuna y salgamos juntos. Aunque pague ante la ley fuera, es mejor que escribir otra línea aquí abajo."
+        "text": "Llevémonos a Yuna y salgamos juntos. Aunque pague ante la ley fuera, es mejor que escribir otra línea aquí."
     },
     "day5_after_ghost_1": {
-        "text": "*Las puntas de mis pies no se despegan, como si estuvieran pegadas al suelo.*"
+        "text": "*Intento volverme, pero los pies no me responden.*"
     },
     "day5_after_ghost_2": {
         "text": "*La profesora Eunsu se acerca con la jeringa en la mano.*"
     },
     "day5_after_ghost_3": {
-        "text": "...Yo lo haré."
+        "text": "Yo me encargo."
     },
     "day5_after_ghost_4": {
         "text": "¿Seolhwa—?"
@@ -330,7 +330,7 @@
         "text": "*Seolhwa me mira fijamente con un rostro que no existe en ninguna de las fotos que he visto.*\n\nNi se te ocurra sacarme solo a mí."
     },
     "day5_after_ghost_8": {
-        "text": "Correr. ahora."
+        "text": "Corre. Ahora."
     },
     "day5_after_ghost_9": {
         "text": "*Mi cuerpo se movió. Las puntas de mis pies giraron hacia la salida de emergencia. Tomé la mano de Yuna y corrí.*\n\n¡Yuna, no me sueltes la mano y corre!"
@@ -345,16 +345,16 @@
         "text": "*Cuando el timbre de alarma que accioné retumbó por el pasillo, la imagen residual de Seolhwa que temblaba bajo la luz de emergencia se disipó.*"
     },
     "day5_after_ghost_13": {
-        "text": "*Dentro del edificio se entremezclan sirenas, carreras y gritos. Empujé por la espalda a Yuna con su cámara para que se adelantara hacia el puesto policial frente a la estación. Al volver la vista atrás, tras la barandilla de la escalera de emergencia aún titilaba la sombra tenue de Seolhwa.*"
+        "text": "*Dentro del edificio se entremezclan sirenas, carreras y gritos. Empujé por la espalda a Yuna con su cámara para que se adelantara hacia la comisaría frente a la estación. Al volver la vista atrás, tras la barandilla de la escalera de emergencia aún titilaba la silueta tenue de Seolhwa.*"
     },
     "day5_after_end": {
-        "text": "*...*"
+        "text": "*Cayó la noche.*"
     },
     "day5_after_confront_observe": {
         "text": "*El viento entra por el hueco de la salida de emergencia. El olor a polvo del aula se disipa brevemente.*",
         "choices": [
             "No apartar la vista de la jeringa",
-            "Escuchar la voz de Eunsu",
+            "Escuchar con atención a Eunsu",
             "Buscar a Seolhwa"
         ]
     }

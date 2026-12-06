@@ -2944,7 +2944,7 @@ class GlitchSystemAdvanced {
         finalEl.textContent = finalText || this._pickLocalized({
             ko: '\uB098\uB294 \uC5F4\uC138 \uBC88\uC9F8 \uAECD\uB370\uAE30\uB2E4.',
             en: 'I am the 13th shell.',
-            ja: '私は13番目の殻だ。',
+            ja: '僕は13番目の殻だ。',
             es: 'Soy la decimotercera cáscara.',
             fr: 'Je suis la treizième coquille.',
             de: 'Ich bin die dreizehnte Hülle.',
@@ -2982,8 +2982,8 @@ class GlitchSystemAdvanced {
         return {
             'day1_gate_1': this._pickLocalized({
                 ko: '처음 온 학교인데 왜 이 길이 낯익지? 피곤해서 그런가.',
-                en: '...I feel like I know this path. Why? It is my first time at this school. ...I must be tired.',
-                ja: '...この道を知っている気がする。なぜ? 初めて来る学校なのに。...疲れているだけだろう。',
+                en: "I know this path. How? It's my first day here. ...I must just be tired.",
+                ja: '……この道、知っている気がする。なぜだろう？ 初めて来る学校なのに。……疲れているだけか。',
                 es: '...Siento que conozco este camino. ¿Por qué? Es mi primera vez en esta escuela. ...Debo estar cansado.',
                 fr: "...J'ai l'impression de connaître ce chemin. Pourquoi ? C'est ma première fois dans cette école. ...Je dois être fatigué.",
                 de: '...Ich habe das Gefühl, diesen Weg zu kennen. Warum? Ich bin zum ersten Mal an dieser Schule. ...Ich muss müde sein.',
@@ -2994,8 +2994,8 @@ class GlitchSystemAdvanced {
             }),
             'day1_hallway_1': this._pickLocalized({
                 ko: '저 웃음, 어디서 본 것 같은데. 아닌가.',
-                en: '...That smile. I have seen it somewhere. ...Or maybe not.',
-                ja: '...あの笑顔。どこかで見たことがある。...違うかもしれない。',
+                en: "That smile. I've seen it somewhere before. ...Haven't I?",
+                ja: '……あの笑顔。どこかで見たことがある。……いや、気のせいか。',
                 es: '...Esa sonrisa. La he visto en algún lugar. ...O tal vez no.',
                 fr: "...Ce sourire. Je l'ai déjà vu quelque part. ...Ou peut-être pas.",
                 de: '...Dieses Lächeln. Ich habe es irgendwo schon gesehen. ...Oder vielleicht nicht.',
@@ -3018,8 +3018,8 @@ class GlitchSystemAdvanced {
             }),
             'day3_after_riin_drink': this._pickLocalized({
                 ko: '이 맛, 익숙한데. 마셔 본 적도 없는데.',
-                en: '...This taste is not unfamiliar, even though I have never drunk it before.',
-                ja: '...この味。知らない味じゃない。飲んだこともないのに。',
+                en: "I know this taste. Even though I've never drunk it before.",
+                ja: '……この味、知っている。飲んだこともないはずなのに。',
                 es: '...Este sabor no me resulta desconocido, aunque nunca lo había bebido.',
                 fr: "...Ce goût ne m'est pas inconnu, même si je ne l'ai jamais bu.",
                 de: '...Dieser Geschmack ist mir nicht fremd, obwohl ich es noch nie getrunken habe.',
@@ -3353,7 +3353,7 @@ class GlitchSystemAdvanced {
                     pt: 'Nome atual: {name}',
                     zh: '\u5f53\u524d\u540d\u5b57\uff1a{name}'
                 ,
-                    'zh-tw': '當前名字：{name}'
+                    'zh-tw': '目前名字：{name}'
                 }
         );
         const overlayText = overlayTextRaw.replace('{name}', playerName);

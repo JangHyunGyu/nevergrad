@@ -1,24 +1,24 @@
 {
     "day4_night_start": {
-        "text": "*Je suis revenu dans la hambre. J'ai verrouille la porte et mis la haine.*"
+        "text": "*Je suis rentré dans ma chambre. J'ai fermé la porte à double tour et passé la chaîne de sécurité.*"
     },
     "day4_night_start_2": {
-        "text": "*Après avoir mis la chaîne, j'ai placé une chaise devant la porte. Le pied de la chaise touche la porte et grince.*"
+        "text": "*Une fois la chaîne mise, j'ai bloqué une chaise contre le battant. Un pied de bois grince légèrement contre la porte.*"
     },
     "day4_night_start_3": {
-        "text": "*Sous l'autocollant du fabricant de la serrure électronique, au-dessus de l'entrée, un petit numéro de gestion est collé. Un numéro que je n'avais pas vu en emménageant.*"
+        "text": "*Au-dessus de l'entrée, sous l'autocollant du fabricant de la serrure électronique, figure un petit numéro de gestion. Un matricule que je n'avais jamais remarqué en emménageant.*"
     },
     "day4_night_phone": {
         "text": "*Mon téléphone sonne. C'est Sea.*"
     },
     "day4_night_phone_2": {
-        "text": "{name}, tu es bien rentré ? Je n'avais pas de nouvelles, je me suis inquiétée"
+        "text": "{name}, tu es bien rentré ? Je n'avais aucune nouvelle, je me suis inquiétée"
     },
     "day4_night_phone_3": {
-        "text": "Allons-y ensemble demain aussi"
+        "text": "On y va ensemble demain aussi"
     },
     "day4_night_phone_4": {
-        "text": "C'est une promesse."
+        "text": "Promis."
     },
     "day4_night_phone_5": {
         "text": "*30 secondes plus tard.*\n\nC'est promis."
@@ -27,133 +27,133 @@
         "text": "*15 secondes plus tard.*\n\nPromis ?"
     },
     "day4_night_phone_7": {
-        "text": "*Le prochain message apparaît avant que la vibration ne se termine.*"
+        "text": "*Avant même que la vibration s'arrête, une nouvelle bulle s'affiche.*"
     },
     "day4_night_phone_8": {
         "text": "*10 secondes plus tard.*\n\nTu dors ?"
     },
     "day4_night_phone_9": {
-        "text": "*5 secondes plus tard.*\n\n…Ne t'endors pas. Encore un peu."
+        "text": "*5 secondes plus tard.*\n\n…Ne t'endors pas. Pas encore."
     },
     "day4_night_phone_10": {
         "text": "*3 secondes plus tard.*\n\nS'il te plaît"
     },
     "day4_night_phone_11": {
-        "text": "*Sans ouvrir la conversation, je verrouillai l'écran.*"
+        "text": "*Sans ouvrir la discussion, j'ai verrouillé l'écran.*"
     },
     "day4_night_phone_eunsu": {
-        "text": "Tu pourrais venir un peu plus tôt demain ? J’ai quelque chose à te dire."
+        "text": "Tu pourrais venir un peu plus tôt demain ? J'ai quelque chose à te dire."
     },
     "day4_night_phone_eunsu_2": {
         "text": "Bonne nuit, {name}."
     },
     "day4_night_phone_eunsu_3": {
-        "text": "*« Dors bien. » Sous la notification sur l'écran verrouillé flotte également l'icône de l'appli de sécurité des élèves.*"
+        "text": "*« Bonne nuit. » Sur l'écran verrouillé, l'icône de l'application de sécurité des élèves s'affiche juste sous sa notification.*"
     },
     "day4_night_phone_end": {
-        "text": "*J'ai mis mon téléphone dans le tiroir. La vibration continuait. Je l'ai enveloppe dans une serviette pour etouffer le son.*"
+        "text": "*J'ai glissé mon téléphone dans le tiroir. Il continuait de vibrer sans relâche. Je l'ai enveloppé dans une serviette pour étouffer le bruit.*"
     },
     "day4_night_save_glitch": {
-        "text": "*Le téléphone, enveloppé dans une serviette et rangé dans le tiroir, se met à vibrer de nouveau tout seul.*"
+        "text": "*Enveloppé dans la serviette au fond du tiroir, le téléphone se remet à vibrer tout seul.*"
     },
     "day4_night_save_glitch_2": {
-        "text": "*Je l'ai sorti. Une notification de l'application de sécurité scolaire s'affiche.*"
+        "text": "*Je l'ai ressorti. Une notification de l'application de sécurité scolaire clignote à l'écran.*"
     },
     "day4_night_save_glitch_3": {
-        "text": "*'Suje—' Un clignotement. La notification change. 'Bonne nuit, {name} !'*"
+        "text": "*« Suj— » Un clignotement, et le texte bascule : « Bonne nuit, {name} ! »*"
     },
     "day4_night_save_glitch_4": {
-        "text": "*Dans l'historique des notifications, aucune entrée n'apparaît à cette même heure.*"
+        "text": "*Dans l'historique des notifications, aucune entrée n'apparaît à cette heure-là.*"
     },
     "day4_night_save_glitch_5": {
-        "text": "*En ouvrant l'application, à la place du menu habituel pour les élèves s'afficha un panneau d'administration en lettres blanches sur fond noir.*"
+        "text": "*En ouvrant l'application, à la place du menu habituel des élèves s'est affiché un panneau d'administration en lettres blanches sur fond noir.*"
     },
     "day4_night_save_glitch_6": {
-        "text": "***En haut de l'écran : 'NEVERGRAD — Système de gestion des sujets v4.7'***"
+        "text": "***En haut de l'écran : « NEVERGRAD — Système de gestion des sujets v4.7 »***"
     },
     "day4_night_save_glitch_7": {
-        "text": "*Une liste s'affiche. 13 lignes.\n\n#01 Kim Dojin — Terminé\n#03 Park Seojin — Terminé / Tentative de sortie par le portail principal Jour 4\n#07 Kim Taeho — Réaction anormale / Contact externe : Lee Seolhwa\n#09 Han Jiho — Terminé / Détection précoce Jour 3\n…\n#13 {name} — En cours\n\nLes autres lignes demeurent masquées en gris dans un menu replié.*"
+        "text": "*Une liste s'affiche. Treize lignes.\n\n#01 Kim Dojin — Terminé\n#03 Park Seojin — Terminé / Tentative de fuite par le grand portail (Jour 4)\n#07 Kim Taeho — Réaction anormale / Contact externe : Lee Seolhwa\n#09 Han Jiho — Terminé / Repérage précoce (Jour 3)\n…\n#13 {name} — En cours\n\nLes autres lignes restent masquées en gris dans un menu replié.*"
     },
     "day4_night_save_glitch_8": {
-        "text": "*Je suis du doigt les treize lignes de haut en bas : onze des douze premiers noms portent la mention 'Terminé'.*"
+        "text": "*J'ai suivi les treize lignes du doigt, de haut en bas. Onze des douze premiers noms portent la mention « Terminé ».*"
     },
     "day4_night_save_glitch_9": {
-        "text": "*J'ai regardé les dates. Les intervalles ne sont pas réguliers. 3 mois, 4 mois, 3 mois... Mais la durée est toujours la même. **5 jours.***"
+        "text": "*Les intervalles entre les dates varient : trois mois, quatre mois, trois mois. Mais la durée reste invariablement la même. **Cinq jours.***"
     },
     "day4_night_save_glitch_10": {
-        "text": "*Seul le #07 diffère. « Réaction anormale ». Contact externe : Lee Seolhwa. Mon doigt qui faisait défiler l’écran s’arrête sur le nom Seolhwa.*"
+        "text": "*Seul le #07 diffère. « Réaction anormale ». Contact externe : Lee Seolhwa. Mon doigt s'immobilise net sur le prénom Seolhwa.*"
     },
     "day4_night_save_glitch_11": {
-        "text": "*#09 Han Jiho. Détection précoce Jour 3. La date de traitement au bout de la ligne précède de deux jours toutes les autres.*"
+        "text": "*#09 Han Jiho. Repérage précoce au Jour 3. La date de clôture au bout de la ligne devance toutes les autres de deux jours.*"
     },
     "day4_night_save_glitch_12": {
-        "text": "*#13. Mon nom. 'En cours.'*"
+        "text": "*#13. Mon nom. « En cours ».*"
     },
     "day4_night_save_glitch_13": {
-        "text": "*J'ai fait défiler vers le bas. D'autres onglets apparaissent.*"
+        "text": "*J'ai fait défiler l'écran. D'autres onglets apparaissent plus bas.*"
     },
     "day4_night_save_glitch_14": {
-        "text": "*« Historique de suivi de localisation ». Je touche l’onglet. Un point rouge se déplace sur le plan de l’école. C’est mon parcours des quatre derniers jours.*"
+        "text": "*« Historique de géolocalisation ». J'ai appuyé sur l'onglet. Un point rouge se déplace sur le plan du lycée : c'est tout mon trajet des quatre derniers jours.*"
     },
     "day4_night_save_glitch_15": {
-        "text": "*Les trajets des quatre derniers jours défilent à la même vitesse. Le portail, les escaliers, même les étages où je me suis attardé sont notés en chiffres.*"
+        "text": "*Mes déplacements des quatre derniers jours rejouent à vitesse constante. Le portail, les escaliers, même les étages où je me suis attardé sont chiffrés à la seconde près.*"
     },
     "day4_night_save_glitch_16": {
-        "text": "*La demande d'autorisation que j'avais validée au Jour 2 me revient en tête. \"Nécessaire pour localiser les élèves en cas d'urgence dans l'établissement\".*"
+        "text": "*La demande d'autorisation que j'ai validée au Jour 2 me revient devant les yeux : « Nécessaire pour localiser les élèves en cas d'urgence dans l'enceinte du lycée ».*"
     },
     "day4_night_save_glitch_17": {
-        "text": "*Liste des autorisations en bas de l'écran. Autorisé est ON, les éléments bloqués sont des verrous gris. Seul l'emplacement est toujours actif.*"
+        "text": "*En bas de l'écran s'affiche la liste des autorisations : activées sur ON, les refusées bloquées en gris. Seule la localisation demeure allumée.*"
     },
     "day4_night_save_glitch_18": {
-        "text": "*Peu importait comment j'avais réglé les autorisations. Les relevés de position des quatre jours étaient tous là, sans un seul manque.*"
+        "text": "*Quels que soient mes réglages, cela n'a servi à rien. Les relevés de position des quatre derniers jours sont tous enregistrés, sans la moindre coupure.*"
     },
     "day4_night_save_glitch_19": {
-        "text": "*L'application s'est fermée. Toute seule. Le menu habituel pour élèves est revenu. 'Bonne nuit, {name} !'*"
+        "text": "*L'application se referme toute seule, laissant revenir le menu ordinaire : « Bonne nuit, {name} ! »*"
     },
     "day4_night_save_glitch_20": {
-        "text": "*C'est bien la même icône. Le jour, un simple code QR de carte d'élève ; la nuit, treize lignes s'affichent.*"
+        "text": "*C'est pourtant exactement la même icône. Le jour, un banal QR code de carte d'élève ; la nuit, treize lignes apparaissent.*"
     },
     "day4_night_mirror": {
-        "text": "*J'ai défait deux boutons de ma chemise d'uniforme. La marque du bouton du col reste rouge sur ma peau. Je suis allé dans la salle de bain. J'ai ouvert l'eau du lavabo. Je me suis lavé le visage.*"
+        "text": "*En déboutonnant les deux premiers boutons de ma chemise d'uniforme, la marque rouge du col apparaît sur ma peau. Je suis allé à la salle de bains, j'ai ouvert le robinet et me suis lavé le visage.*"
     },
     "day4_night_mirror_2": {
-        "text": "*Même après m’être aspergé le visage d’eau froide deux fois de plus, je n’arrive pas à détacher ma main du rebord du lavabo.*"
+        "text": "*Même après m'être aspergé d'eau froide par deux fois encore, mes mains ne parviennent pas à lâcher le rebord du lavabo.*"
     },
     "day4_night_mirror_3": {
-        "text": "*...Le miroir. Il est embue.*"
+        "text": "*Le miroir. Il est couvert de buée.*"
     },
     "day4_night_mirror_4": {
-        "text": "*Je ne l'avais pas essuyé une seule fois jusqu'ici. Une buée sans trace de main couvre le miroir.*"
+        "text": "*Je ne l'avais encore jamais essuyé une seule fois. Une buée intacte recouvre la glace.*"
     },
     "day4_night_mirror_5": {
-        "text": "*Des gouttes d'eau glissent sur la buée, ouvrant d'abord seulement la partie à hauteur des yeux.*"
+        "text": "*Des gouttes d'eau glissent le long de la buée, dégageant d'abord la bande à hauteur de mes yeux.*"
     },
     "day4_night_mirror_6": {
-        "text": "*...Cette fois, je dois l'essuyer.*"
+        "text": "*Cette fois, il faut que je l'essuie.*"
     },
     "day4_night_mirror_7": {
-        "text": "*La paume devant le miroir, je compte jusqu’à deux sans pouvoir bouger.*"
+        "text": "*La paume suspendue devant le miroir, j'ai compté jusqu'à deux sans réussir à bouger.*"
     },
     "day4_night_mirror_8": {
-        "text": "*Un bruit de présence se fit entendre derrière moi. En me retournant, je vis Seolhwa devant la porte de la salle de bains. Des gouttes tombaient du bout de ses manches trempées.*"
+        "text": "*Une présence s'est fait sentir derrière moi. En me retournant, j'ai vu Seolhwa debout sur le seuil de la salle de bains. Des gouttes d'eau tombaient du bout de ses manches trempées.*"
     },
     "day4_night_mirror_9": {
-        "text": "*Seolhwa me fixait sans un mot. Ses yeux étaient profondément cernés.*"
+        "text": "*Seolhwa me regarde sans un mot. Ses yeux sont profondément cernés.*"
     },
     "day4_night_mirror_10": {
-        "text": "...Ne l'essuie pas."
+        "text": "Ne l'essuie pas."
     },
     "day4_night_mirror_11": {
-        "text": "Pas encore... ne regarde pas."
+        "text": "Pas encore. Ne regarde pas."
     },
     "day4_night_mirror_12": {
-        "text": "*...J'ai regardé le miroir à nouveau.*"
+        "text": "*J'ai reporté les yeux sur le miroir.*"
     },
     "day4_night_mirror_swipe": {
-        "text": "*J'ai levé la main. J'ai posé ma paume sur le miroir. C'est froid.*"
+        "text": "*J'ai levé la main et plaqué ma paume contre la vitre. C'est glacé.*"
     },
     "day4_night_mirror_swipe_2": {
-        "text": "*J'ai essuye lentement. De haut en bas. Une fois.*"
+        "text": "*De haut en bas, j'ai essuyé d'un seul geste.*"
     },
     "day4_night_mirror_swipe_3": {
         "text": "*La buée se dissipe. Mon front apparaît.*"
@@ -162,365 +162,365 @@
         "text": "*Deuxième fois. Mes yeux apparaissent.*"
     },
     "day4_night_mirror_swipe_5": {
-        "text": "*Troisième passage. Le nez. La bouche. Le menton. Mon visage apparaît.*"
+        "text": "*Au troisième passage, le nez, la bouche, le menton… mon visage entier se dévoile.*"
     },
     "day4_night_mirror_hit1": {
-        "text": "*Dans le miroir — l'espace derrière moi se reflète.*"
+        "text": "*Dans le miroir, l'espace derrière mon dos se reflète.*"
     },
     "day4_night_mirror_hit1_2": {
-        "text": "*Personne n'est là.*"
+        "text": "*Il n'y a personne.*"
     },
     "day4_night_mirror_hit1_3": {
-        "text": "*Seul l'endroit où Seolhwa se tenait encore à l'instant est vide.*"
+        "text": "*L'endroit où se tenait Seolhwa l'instant d'avant est vide.*"
     },
     "day4_night_mirror_hit1_4": {
-        "text": "*Elle n'est pas dans le miroir, alors qu'elle se tenait bel et bien juste derrière moi. J'ouvris la bouche, mais aucun son ne sortit.*"
+        "text": "*Elle n'est pas dans le miroir. Et pourtant, elle était juste derrière moi. J'ai ouvert la bouche, mais aucun son n'en est sorti.*"
     },
     "day4_night_mirror_hit1_5": {
-        "text": "*En me retournant, Seolhwa était là, debout. Des gouttes tombaient de ses cheveux mouillés et le contour de ses yeux était humide.*"
+        "text": "*Quand je me retourne, Seolhwa est bel et bien là. L'eau s'égoutte de la pointe de ses cheveux mouillés, et le bord de ses yeux est humide.*"
     },
     "day4_night_mirror_hit1_6": {
-        "text": "*J'ai regardé le miroir à nouveau. Dans le miroir — seulement moi. Moi et une salle de bain vide.*"
+        "text": "*Je regarde de nouveau le miroir : il n'y a que moi et une salle de bains déserte.*"
     },
     "day4_night_mirror_hit1_7": {
-        "text": "*Quand je regarde derrière moi, Seolhwa est là. Quand je regarde le miroir, il n'y a personne. Derrière moi, elle y est toujours ; dans le miroir, le vide.*"
+        "text": "*Derrière moi, Seolhwa est là. Dans le miroir, il n'y a personne. Je me retourne : elle est toujours là. Dans la glace, le vide.*"
     },
     "day4_night_mirror_hit1_8": {
-        "text": "*Sous le néon reflété dans le miroir, il n'y a qu'une suite de carreaux vides.*"
+        "text": "*Sous le néon reflété par la glace, il n'y a qu'une rangée de carreaux vides.*"
     },
     "day4_night_mirror_hit1_9": {
-        "text": "*Seul le porte-serviettes, à l'endroit où se tenait Seolhwa, se reflète en blanc.*"
+        "text": "*À l'endroit même où se tient Seolhwa, seul le porte-serviettes renvoie son reflet blanc.*"
     },
     "day4_night_mirror_hit1_10": {
-        "text": "*La silhouette de Seolhwa debout hier soir dans ma chambre et l'entrée #07 de l'application se rejoignent sur une même ligne.*"
+        "text": "*L'image de Seolhwa debout hier soir dans ma chambre et la ligne #07 de l'application se rejoignent soudain sur un même fil.*"
     },
     "day4_night_mirror_hit1_11": {
-        "text": "*« Réaction anormale » et « Contact externe : Lee Seolhwa » sur la ligne #07. Le carrelage vide dans le miroir et cette phrase se confondirent soudain.*\n\nSeolhwa… que s'est-il passé au septième cycle ?"
+        "text": "*« Réaction anormale » et « Contact externe : Lee Seolhwa » à la ligne #07. Le carrelage vide dans le miroir et cette phrase se sont superposés d'un coup.*\n\nSeolhwa… que s'est-il passé au septième cycle ?"
     },
     "day4_night_mirror_hit1_12": {
-        "text": "Arrête de regarder là-dedans. Ne me cherche pas dans le miroir, regarde par ici."
+        "text": "Arrête de regarder là-dedans. Ne me cherche pas dans le miroir, regarde-moi."
     },
     "day4_night_mirror_hit1_13": {
-        "text": "*La salle de bains dans le miroir demeurait vide, tandis que seuls des cheveux mouillés vacillaient tout au bord droit de mon champ de vision. Le miroir et ma vue se décalèrent d'un cran.*"
+        "text": "*La salle de bains dans le miroir demeure déserte, tandis qu'à l'extrême bord droit de mon champ de vision flottent des mèches mouillées. Le reflet et mon regard se décalent d'un cran.*"
     },
     "day4_night_mirror_hit1_14": {
-        "text": "...Pardon."
+        "text": "Pardon."
     },
     "day4_night_mirror_hit1_15": {
-        "text": "Seolhwa. C’est à moi que tu parles, hein ?"
+        "text": "Seolhwa. C'est bien à moi que tu dis ça ?"
     },
     "day4_night_mirror_hit2": {
-        "text": "*Ma vision se rétrécit. Je fixe le miroir. Mon visage. Je regarde mon visage.*"
+        "text": "*Je ne quitte pas le miroir des yeux.*"
     },
     "day4_night_mirror_hit2_2": {
-        "text": "*Pour la première fois en 4 jours, je regarde vraiment mon visage. L’eau goutte de la pointe de mon menton. Seules les marques du cordon du badge restent sur mon cou.*"
+        "text": "*Pour la première fois en quatre jours, je regarde vraiment mon visage. Une goutte d'eau tombe de mon menton, et mon cou garde la marque du cordon du badge.*"
     },
     "day4_night_mirror_hit2_3": {
-        "text": "*Les visages qui viennent de défiler sur le miroir se confondent un à un avec mon reflet.*"
+        "text": "*Les noms des photos qui viennent de défiler devant mes yeux se confondent un à un avec mon reflet dans le miroir.*"
     },
     "day4_night_mirror_hit2_4": {
         "text": "*#01. Kim Dojin. Cheveux noirs courts. La même ligne de sourcils.*"
     },
     "day4_night_mirror_hit2_5": {
-        "text": "*#03. Park Seojin. Cheveux châtains. La même courbe au coin des lèvres.*"
+        "text": "*#03. Park Seojin. Cheveux châtains. La même courbe aux commissures des lèvres.*"
     },
     "day4_night_mirror_hit2_6": {
-        "text": "*#07. Kim Taeho. Joues creuses—pourtant yeux, nez et bouche restent exactement à la même place.*"
+        "text": "*#07. Kim Taeho. Des joues creuses. Et pourtant, la disposition des yeux, du nez et de la bouche est exactement la même.*"
     },
     "day4_night_mirror_hit2_7": {
-        "text": "*Couleur de cheveux différente. Noms différents. Mais compare à mon visage dans le miroir — tous identiques.*"
+        "text": "*Couleurs de cheveux et noms changent, mais la place des yeux, du nez et de la bouche est identique chez tous.*"
     },
     "day4_night_mirror_hit2_8": {
-        "text": "*Mon badge est attaché à la dernière ligne.*"
+        "text": "*Mon badge est épinglé sur la dernière ligne.*"
     },
     "day4_night_mirror_hit2_9": {
-        "text": "*Mon lait préféré, les plats du déjeuner, la case vide du registre d'appel, jusqu'au dossier de Seolhwa : tout était consigné sous mon nom.*"
+        "text": "*Mon lait préféré, les plats de mon bento, la case vide du registre d'appel, jusqu'au dossier de Seolhwa : tout était classé sous mon nom.*"
     },
     "day4_night_mirror_overlay": {
         "text": ""
     },
     "day4_night_mirror_collapse": {
-        "text": "*J'ai reculé en titubant. Mon dos a heurté le mur. J'ai glissé vers le bas.*"
+        "text": "*J'ai reculé en titubant jusqu'à heurter le mur du dos.*"
     },
     "day4_night_mirror_collapse_2": {
-        "text": "*L'écorchure sur mon index gauche pique au contact de l'eau, ramenant aussitôt le trait brisé du casier et celui du mur.*"
+        "text": "*L'écorchure sur mon index gauche, ramollie par l'eau, me lance d'un coup, ramenant devant mes yeux le trait brisé du casier et les gravures du mur ce matin.*"
     },
     "day4_night_mirror_collapse_3": {
-        "text": "*Je me suis laissé glisser contre le mur jusqu'à m'asseoir. Le froid du carrelage a touché mes genoux.*"
+        "text": "*Je me suis laissé glisser le long du mur jusqu'à m'asseoir. Le froid du carrelage a saisi mes genoux.*"
     },
     "day4_night_mirror_collapse_4": {
-        "text": "*J'ai serré les dents si fort que toute ma mâchoire me lance.*"
+        "text": "*Je serrais tellement les dents que toute ma mâchoire m'en faisait mal.*"
     },
     "day4_night_mirror_collapse_5": {
-        "text": "*Pendant un moment, je n’arrive pas à parler.*"
+        "text": "*Pendant un long moment, aucun mot n'a pu sortir de ma bouche.*"
     },
     "day4_night_mirror_collapse_6": {
-        "text": "*L'eau ruisselle le long du lavabo et trempe mes doigts jusqu'au poignet.*"
+        "text": "*Un filet d'eau ruisselant du lavabo a glissé de mes doigts jusqu'à mon poignet.*"
     },
     "day4_night_mirror_collapse_7": {
-        "text": "*Le sol de la salle de bain est froid. Le bruit de la trotteuse se superpose encore et encore.*"
+        "text": "*À travers la porte me parvient le tic-tac de la trotteuse de l'horloge murale.*"
     },
     "day4_night_mirror_collapse_8": {
-        "text": "*Elle s'assied près de moi. Je suis seul dans le miroir.*\n\nTu n'as pas besoin de parler. Reste juste à côté de moi."
+        "text": "*Même lorsque Seolhwa s'assoit près de moi, je reste seul dans le miroir.*\n\nPas besoin de parler. Reste juste à côté de moi."
     },
     "day4_night_mirror_collapse_9": {
-        "text": "*Je posai la main sur les carreaux à l'endroit où se tenait Seolhwa. Ils étaient nettement plus froids qu'ailleurs.*\n\n…Le carrelage est pourtant si glacé."
+        "text": "*J'ai posé la main sur le carrelage à l'endroit où Seolhwa était assise. Il était anormalement plus froid qu'ailleurs.*\n\n…Et pourtant, le carrelage est si glacé."
     },
     "day4_night_plan": {
-        "text": "*...Je ne me suis relevé qu'une fois le froid du carrelage remonté jusqu'à l'intérieur de mes genoux.*"
+        "text": "*Je ne me suis relevé qu'une fois les genoux engourdis par le froid.*"
     },
     "day4_night_plan_2": {
-        "text": "*J'ai regardé le miroir de nouveau. Des paupières gonflées et un nez rouge. Une goutte d'eau descend sous les marques du cordon du badge.*"
+        "text": "*Dans le miroir, j'avais les paupières gonflées et le nez rouge. La marque du cordon du badge restait visible sur mon cou.*"
     },
     "day4_night_plan_3": {
-        "text": "*J'ai ouvert le carnet. Ma main tremble, mais j'écris. De la main gauche. Des traces de graphite tachent le bord de la page neuve.*"
+        "text": "*J'ai ouvert mon carnet et écrit de la main gauche. Les lettres partent de travers et le graphite marque lourdement chaque trait.*"
     },
     "day4_night_plan_4": {
-        "text": "*Un. Le même visage, le treizième nom. Les douze cases précédentes portent la mention « Terminé ».*"
+        "text": "*Un : le même visage, le treizième nom. Les douze cases précédentes portent la mention « Terminé ».*"
     },
     "day4_night_plan_5": {
-        "text": "*Deux : Mme Eunsu garde les portes, Mme Riin gère les doses, et Sea connaît la moindre de mes habitudes.*"
+        "text": "*Deux : Mme Eunsu contrôle les accès, Mme Riin gère les doses, et Sea connaît la moindre de mes habitudes.*"
     },
     "day4_night_plan_6": {
-        "text": "*Trois. Le dossier de Seolhwa à côté du #07. Elle n'apparaissait pas dans le miroir, et les mots gravés ce matin sur le mur l'avaient été de ma main gauche.*"
+        "text": "*Trois : près du #07 figure le dossier de Seolhwa. Elle n'apparaissait pas dans le miroir, et c'est ma propre main gauche qui a gravé le mur ce matin.*"
     },
     "day4_night_plan_7": {
         "text": "*Quatre : les noms effacés en classe et le sous-sol de l'ancien bâtiment relèvent du même registre.*"
     },
     "day4_night_plan_8": {
-        "text": "*Cinq : les douze dossiers précédents ont tous pris fin la cinquième nuit. Demain sera le cinquième jour.*"
+        "text": "*Cinq : les douze cas précédents ont tous pris fin la cinquième nuit. Demain est le dernier jour.*"
     },
     "day4_night_plan_9": {
-        "text": "*Six : le grand portail sera verrouillé. S'il reste une issue, ce sera vers l'arrière du vieux bâtiment.*"
+        "text": "*Six : le grand portail est condamné. La seule issue possible passe par l'arrière de l'ancien bâtiment.*"
     },
     "day4_night_plan_10": {
-        "text": "*La pointe du stylo s'arrêta un bref instant sur le papier. Je repris mon souffle et continuai la ligne suivante.*"
+        "text": "*La mine s'est arrêtée un instant sur la page. J'ai repris mon souffle avant de poursuivre à la ligne suivante.*"
     },
     "day4_night_plan_11": {
-        "text": "*Sept : Mme Riin comme Mme Eunsu cachent quelque chose. Impossible de savoir sur qui compter au bout.*"
+        "text": "*Sept : Mme Riin tout comme Mme Eunsu cachent quelque chose. Impossible de savoir de quel côté elles se rangeront à la fin.*"
     },
     "day4_night_plan_12": {
-        "text": "*huit. Le numéro 03 s'est retrouvé à la porte principale. Cela ne peut pas être la même chose.*"
+        "text": "*Huit : le #03 a été arrêté au grand portail. Hors de question d'emprunter le même chemin.*"
     },
     "day4_night_plan_13": {
-        "text": "*Neuf : contrairement aux autres, le #07 s'est figé après son contact avec Seolhwa—ce qui s'est passé cette nuit-là manque.*"
+        "text": "*Neuf : contrairement aux autres, le #07 s'est figé après son contact avec Seolhwa. Ce qui s'est produit cette nuit-là reste un blanc dans le dossier.*"
     },
     "day4_night_plan_14": {
-        "text": "*Dix. Le nº 09 a été découvert au jour 3. Une réponse trop rapide est un piège.*"
+        "text": "*Dix : le #09 a agi trop tôt et s'est fait repérer dès le troisième jour.*"
     },
     "day4_night_plan_15": {
-        "text": "*Mes mains tremblent. Les lettres partent de travers. Mais je ne m'arrête pas.*"
+        "text": "*Malgré l'écriture tremblante, j'ai réussi à noter jusqu'au dixième point.*"
     },
     "day4_night_plan_choice": {
-        "text": "*Au bas de la page du cahier, j'ai inscrit trois pistes.*",
+        "text": "*Au bas de la page, j'ai inscrit trois options.*",
         "choices": [
             "Sortir du lycée",
             "Envoyer les dossiers à l'extérieur",
-            "Faire face à Mme Eunsu"
+            "Affronter Mme Eunsu"
         ]
     },
     "day4_night_plan_escape": {
-        "text": "*Le portail est une impasse. Je passerai par la sortie de secours de l’ancienne aile.*"
+        "text": "*Le grand portail est déjà surveillé. Je passerai par l'issue de secours de l'ancien bâtiment.*"
     },
     "day4_night_plan_expose": {
-        "text": "*Les preuves que je porte sur moi risquent d'être confisquées. J'envoie d'abord des copies à l'extérieur.*"
+        "text": "*On risque de me confisquer les preuves que je porte sur moi. J'enverrai d'abord des copies à l'extérieur.*"
     },
     "day4_night_plan_confront": {
-        "text": "*Devant Mme Eunsu, je sortirai directement le dossier numéro 13 ainsi que les douze cas précédents.*"
+        "text": "*Je mettrai directement le dossier numéro 13 et les douze précédents sous les yeux de Mme Eunsu.*"
     },
     "day4_night_plan_final": {
-        "text": "*J'ai préparé mon sac. Preuves. Téléphone. L'appareil photo de Yuna. Le strict minimum.*"
+        "text": "*Dans mon sac, je n'ai gardé que le strict nécessaire : mes notes, mon téléphone et les preuves réunies.*"
     },
     "day4_night_plan_final_2": {
-        "text": "*J'ai écrit sur la dernière ligne du cahier.*"
+        "text": "*J'ai écrit sur la dernière ligne du carnet :*"
     },
     "day4_night_plan_final_3": {
-        "text": "***'Douze échecs. Il ne devrait pas y avoir de ligne suivante. Déménagez avant demain soir.'***"
+        "text": "***« Douze échecs. Il ne doit pas y avoir de ligne suivante. Agir avant demain soir. »***"
     },
     "day4_night_plan_final_4": {
-        "text": "*J’ai réglé le réveil. Demain sera le cinquième jour.*"
+        "text": "*J'ai réglé mon réveil. Demain sera le cinquième jour.*"
     },
     "day4_night_end": {
         "text": "*— Fin du Jour 4 —*"
     },
     "day4_night_deduction_hand": {
-        "text": "*Tenant mon index gauche écorché, je trace côte à côte dans ma tête le trait du casier et la gravure du mur.*",
+        "text": "*Tout en serrant mon index gauche écorché, j'ai superposé en pensée l'angle des traits du casier et les entailles gravées sur le mur ce matin.*",
         "choices": [
-            "Tracer de la main gauche",
-            "Repenser à la police du nom"
+            "Tracer les traits de la main gauche",
+            "Me rappeler la police du badge"
         ]
     },
     "day4_night_deduction_hand_match": {
-        "text": "*De la main gauche, les traits tournaient dans le même sens. Les noms avaient changé, mais pas la main.*"
+        "text": "*En les traçant de la main gauche, les traits se brisaient exactement dans la même direction. Les noms avaient beau changer, la main restait la même.*"
     },
     "day4_night_deduction_hand_hint": {
-        "text": "*Sur le badge imprimé, pas de tracé manuscrit. En ouvrant ma main gauche, l'éraflure sur mon index blanchie par l'eau sautait aux yeux. En repensant aux entailles du mur ce matin, je dessinai les traits dans le vide.*"
+        "text": "*Sur le badge imprimé, pas de tracé manuscrit. En ouvrant ma main gauche, l'éraflure blanchie par l'eau sautait aux yeux sur mon index. En repensant aux sillons du mur ce matin, j'ai esquissé les traits dans le vide.*"
     },
     "day4_night_deduction_seolhwa": {
-        "text": "*La ligne #07 vue à l'instant dans l'application me revint : « Contact externe : Lee Seolhwa ». Quand je lève les yeux, Seolhwa est debout là ; dans le miroir seul le porte-serviettes se reflète.*",
+        "text": "*La ligne #07 aperçue tout à l'heure dans l'application m'est revenue : « Contact externe : Lee Seolhwa ». Dès que je lève les yeux, Seolhwa est là ; dans le miroir, seul le porte-serviettes se reflète.*",
         "choices": [
-            "Comparer le contact de #07 au reflet absent",
-            "Vérifier si la lumière s’est éteinte"
+            "Croiser le dossier #07 avec l'absence de reflet",
+            "Vérifier si la lumière de la salle de bains s'est éteinte"
         ]
     },
     "day4_night_deduction_record_match": {
-        "text": "*Le nom inscrit à côté du #07. Elle est parfaitement nette sous mes yeux, et pourtant elle ne se tient pas réellement dans cette salle de bains.*"
+        "text": "*Ce nom inscrit à côté du #07. Je la vois si nettement devant moi, et pourtant elle ne se tient pas réellement dans cette salle de bains.*"
     },
     "day4_night_deduction_record_hint": {
-        "text": "*La lampe et le porte-serviettes se reflétaient. Seule sa place était vide. J’ai regardé le nom près de #07, puis son visage.*"
+        "text": "*Le néon comme le porte-serviettes se reflétaient dans la glace. Seule la place de Seolhwa restait vide. J'ai alterné le regard entre le nom près du #07 et le visage devant moi.*"
     },
     "day4_night_truth_sea_1": {
-        "text": "*Je rouvris l'application de sécurité et descendis tout en bas du suivi quotidien : l'onglet du panneau d'administration y demeurait accessible en lecture seule. En ouvrant les pièces jointes, les notes scannées de Sea s'affichèrent par ordre chronologique.*"
+        "text": "*En rouvrant l'application de sécurité et en descendant tout en bas du suivi quotidien, j'ai vu que le panneau d'administration restait accessible en lecture seule. En ouvrant les pièces jointes, les notes numérisées de Sea se sont affichées par ordre chronologique.*"
     },
     "day4_night_truth_sea_2": {
-        "text": "*À l'écran, j'ai sélectionné et ouvert trois scans de notes portant exactement la même question.*",
+        "text": "*À l'écran, j'ai sélectionné et affiché trois scans de notes portant exactement la même question.*",
         "choices": [
-            "Trier par date",
-            "Lire d'abord les réponses effacées",
+            "Trier par ordre chronologique",
+            "Lire d'abord les réponses raturées",
             "Comparer avec le relevé de cette semaine"
         ]
     },
     "day4_night_truth_sea_3": {
-        "text": "*La réponse que j’ai devinée avant de parler a été corrigée 12 fois. Il y avait aussi une case où j'écrivais que je ne connaissais pas.*"
+        "text": "*Les préférences qu'elle devinait avant même que j'en parle étaient le fruit de douze corrections successives. Certaines cases portaient même encore la mention « inconnu ».*"
     },
     "day4_night_truth_sea_4": {
-        "text": "*Chaque note scannée portait une date et un numéro différents. Sea réécrivait les mêmes questions cycle après cycle.*"
+        "text": "*Chaque note numérisée portait une date et un numéro différents. Cycle après cycle, Sea réécrivait les mêmes questions.*"
     },
     "day4_night_truth_sea_choice": {
-        "text": "*J'ai choisi parmi les disques pourquoi Sea connaissait mes goûts.*",
+        "text": "*D'après les archives, j'ai compris pourquoi Sea connaissait tous mes goûts.*",
         "choices": [
-            "Lire uniquement l'historique de recherche de mon téléphone",
-            "Dès le début, nous avions les mêmes goûts.",
-            "J'ai noté différentes réponses pour chaque cycle précédent."
+            "Elle a seulement lu mon historique de recherche",
+            "Nous avions les mêmes goûts par pur hasard",
+            "Elle notait mes réponses au fil des cycles précédents"
         ]
     },
     "day4_night_truth_sea_right_1": {
-        "text": "*La même question sur des années différentes; douze liasses complètes de la première à la dernière page.*"
+        "text": "*Toujours la même question, mais avec des années différentes. Douze liasses complètes, de la première à la dernière page.*"
     },
     "day4_night_truth_sea_right_2": {
-        "text": "*Elle note même ce que je laissais dans mon assiette : Sea recensait mes dégoûts plus soigneusement encore que mes envies.*"
+        "text": "*Même ce que je laissais dans mon assiette y figurait en détail. Sea consignait ce que je n'aimais pas avec plus de soin encore que mes préférences.*"
     },
     "day4_night_truth_sea_right_3": {
-        "text": "*J'ai recopié dans mon carnet l'ancienne date où ce dégoût avait été noté pour la première fois, juste à côté du jour où je l'ai dit moi-même cette semaine.*"
+        "text": "*J'ai recopié dans mon carnet l'ancienne date où ce dégoût apparaissait pour la première fois, juste à côté du jour où je l'ai mentionné cette semaine.*"
     },
     "day4_night_truth_sea_wrong_1": {
-        "text": "*La note sur la nourriture était datée d'avant l'historique de recherche.*"
+        "text": "*Les notes sur mes repas étaient antérieures à mon historique de recherche.*"
     },
     "day4_night_truth_sea_wrong_2": {
-        "text": "*À côté de la mauvaise réponse restaient les traces de douze corrections.*"
+        "text": "*À côté des réponses erronées subsistaient les traces de douze corrections.*"
     },
     "day4_night_truth_riin_1": {
-        "text": "*Le nombre de dossiers de médicaments a diminué à partir du septième lot. Il y avait la même signature dans chaque espace où la capacité était modifiée.*"
+        "text": "*Dans le registre d'administration, les doses baissaient à partir du septième dossier. Chaque case où le dosage avait été modifié portait la même signature.*"
     },
     "day4_night_truth_riin_2": {
-        "text": "*En mettant côte à côte la date où le nom de Seolhwa avait disparu et celle de sa première réduction de dose, il n'y avait qu'un seul jour d'écart.*"
+        "text": "*En rapprochant la date de disparition de Seolhwa et celle de la première baisse de dosage, il n'y avait qu'un seul jour d'écart.*"
     },
     "day4_night_truth_riin_3": {
-        "text": "*À côté du scan du relevé de médication figurait un fichier annexe encore non ouvert.*",
+        "text": "*À côté du scan du registre de médication figurait un fichier annexe que je n'avais pas encore ouvert.*",
         "choices": [
             "Vérifier les quantités en stock",
-            "Comparer les signatures des dosages",
-            "Faire d'abord une capture de l'écran affiché"
+            "Comparer les signatures sur les dosages",
+            "Capturer d'abord l'écran affiché"
         ]
     },
     "day4_night_truth_riin_4": {
-        "text": "*Le montant de la récupération était inscrit des deux côtés de la diminution. Le médicament qui s'est échappé a été calculé séparément.*"
+        "text": "*À côté des doses diminuées figuraient les quantités récupérées. Les ampoules sorties du circuit étaient comptabilisées à part.*"
     },
     "day4_night_truth_riin_choice": {
-        "text": "*Pourquoi la dose a-t-elle diminué après le septième cycle ?*",
+        "text": "*Pourquoi les doses ont-elles diminué après le septième cycle ?*",
         "choices": [
-            "Il y avait une pénurie de médicaments en stock.",
-            "Pour limiter les signes d'altération de la mémoire.",
-            "L'expérience arrivait à son terme et demandait moins de dose."
+            "Parce que le stock de produit manquait",
+            "Pour limiter les signes d'altération de la mémoire",
+            "Parce que l'expérience touchait à sa fin"
         ]
     },
     "day4_night_truth_riin_right_1": {
-        "text": "*Il restait une quantité suffisante dans le grand livre des stocks. Cependant, le nombre n’a diminué que dans ma section prescription.*"
+        "text": "*Le registre des stocks indiquait des réserves largement suffisantes. Pourtant, les chiffres ne chutaient que dans ma colonne de prescription.*"
     },
     "day4_night_truth_riin_right_2": {
-        "text": "*La note disait : Dommages constatés. La première lettre du nom effacé est restée en dessous.*"
+        "text": "*La note portait la mention « Observation de séquelles ». Juste en dessous subsistait la première lettre d'un nom effacé.*"
     },
     "day4_night_truth_riin_right_3": {
-        "text": "*Dans mon carnet, j'ai inscrit côte à côte la date de signature de Mme Riin et celle de Seolhwa.*"
+        "text": "*J'ai noté dans mon carnet la date de la signature de Mme Riin côte à côte avec celle de Seolhwa.*"
     },
     "day4_night_truth_riin_wrong_1": {
-        "text": "*Le nombre de nouvelles ampoules arrivées le même jour a été noté. L’explication selon laquelle il y avait une pénurie de médicaments n’était pas correcte.*"
+        "text": "*La livraison de nouvelles ampoules était enregistrée le jour même. L'hypothèse d'une pénurie ne tenait pas.*"
     },
     "day4_night_truth_riin_wrong_2": {
-        "text": "*Il n'y avait aucun document mettant fin à l'expérience. Dans l’expérience en cours, quelqu’un n’a modifié que le dosage.*"
+        "text": "*Aucun document n'indiquait l'arrêt du protocole. Au cœur d'une expérience qui se poursuivait, quelqu'un n'avait modifié que le dosage.*"
     },
     "day4_night_truth_eunsu_1": {
-        "text": "*Il y avait un cercle dans la colonne valide du rapport du conseil d'administration. Les dossiers d'observation interne font état d'un examen de cession le même jour.*"
+        "text": "*Sur le rapport destiné au conseil, la case « Valide » était entourée. À la même date, le registre interne mentionnait pourtant une « mise au rebut envisagée ».*"
     },
     "day4_night_truth_eunsu_2": {
-        "text": "*Les deux portent la signature de Mme Eunsu. Ce ne sont pas des brouillons fautifs, mais deux rapports distincts rédigés selon le destinataire.*"
+        "text": "*Les deux documents portent la signature de Mme Eunsu. Ce ne sont pas des brouillons ratés, mais de doubles rapports rédigés différemment selon le destinataire.*"
     },
     "day4_night_truth_eunsu_3": {
-        "text": "*Au fur et à mesure que la date passait au treizième, le mot « valide » était répété pour chaque base approuvée pour le cycle suivant.*"
+        "text": "*D'un cycle à l'autre jusqu'au treizième, le mot « valide » revenait à chaque justification permettant d'approuver la phase suivante.*"
     },
     "day4_night_truth_eunsu_4": {
-        "text": "*Une fois le test clos, il faudrait me transférer ailleurs. Mme Eunsu réécrivait sans cesse ces rapports pour retarder mon départ.*"
+        "text": "*Si l'expérience prenait fin, il faudrait me transférer ailleurs. Mme Eunsu réécrivait sans cesse ces rapports pour l'empêcher.*"
     },
     "day4_night_truth_eunsu_choice": {
-        "text": "*Pourquoi Mme Eunsu envoyait-elle des rapports différents ?*",
+        "text": "*Pourquoi Mme Eunsu remettait-elle des rapports contradictoires ?*",
         "choices": [
-            "Ils ont continué l'expérience et ont essayé de me garder en classe.",
-            "Je ne connaissais pas le contenu du document parce que j'ai seulement apposé ma signature.",
-            "J'essayais d'obtenir la permission d'obtenir mon diplôme de la fondation."
+            "Pour prolonger l'expérience et me retenir dans sa classe",
+            "Elle n'avait fait que prêter sa signature sans connaître le contenu",
+            "Elle cherchait à obtenir de la fondation l'autorisation de me diplômer"
         ]
     },
     "day4_night_truth_eunsu_right_1": {
-        "text": "*La case de diplôme reste vide sur les treize cycles. Ce tampon 'Valide' me garde en vie autant qu'il me tient enfermé ici.*"
+        "text": "*La case de validation du diplôme reste vide sur les treize cycles. Ce tampon « Valide » était autant la preuve qu'elle me maintenait en vie que les chaînes qui m'empêchaient de quitter cet endroit.*"
     },
     "day4_night_truth_eunsu_right_2": {
-        "text": "*J'ai abaissé l'écran et retranscrit dans mon carnet ce que la professeure m'avait dit : rester dans sa classe jusqu'au bout.*"
+        "text": "*J'ai refermé la page et consigné dans mon carnet ce que Mme Eunsu m'avait dit : de rester dans sa classe jusqu'au bout.*"
     },
     "day4_night_truth_eunsu_right_3": {
-        "text": "*J'ai seulement laissé un espace pour les questions que je lui poserais directement.*"
+        "text": "*J'ai simplement laissé une marge blanche pour y noter ce que je lui demanderais en face.*"
     },
     "day4_night_truth_eunsu_wrong_1": {
-        "text": "*Impossible qu'elle ignore le contenu : elle a corrigé elle-même les dates d'injection et la note sous la signature est bien de sa main.*"
+        "text": "*Impossible qu'elle en ait ignoré le contenu : elle avait elle-même corrigé les dates d'injection, et la note sous la signature était bien de sa main.*"
     },
     "day4_night_truth_eunsu_wrong_2": {
-        "text": "*La section d'approbation de l'obtention du diplôme n'a jamais été remplie. J'ai recommencé à enregistrer mes observations internes.*"
+        "text": "*La case d'approbation du diplôme n'avait jamais été remplie. Je suis revenu au registre d'observation interne.*"
     },
     "day4_night_truth_result": {
         "text": ""
     },
     "day4_night_truth_complete_1": {
-        "text": "*Lorsque les dates des trois enregistrements étaient reliées sur une seule ligne, il était clair qui avait caché la même chose et qui l'avait légèrement modifiée.*"
+        "text": "*Une fois les dates des trois dossiers alignées sur une même chronologie, on distinguait clairement qui avait dissimulé les faits et qui en avait légèrement infléchi le cours.*"
     },
     "day4_night_truth_complete_2": {
-        "text": "*J'ai détaché de mon carnet les questions à poser demain, puis les ai pliées séparément pour chaque personne avant de les ranger.*"
+        "text": "*J'ai arraché de mon carnet les pages avec mes questions pour demain, puis je les ai pliées séparément pour chaque personne.*"
     },
     "day4_night_truth_complete_3": {
-        "text": "*Alors que j'écrivais le dernier rendez-vous avec ma main gauche, Seolhwa a regardé le dos de ma main et a hoché doucement la tête.*"
+        "text": "*Alors que j'inscrivais la dernière date de la main gauche, Seolhwa a baissé les yeux sur le dos de ma main et hoché doucement la tête.*"
     },
     "day4_night_truth_partial_1": {
-        "text": "*Les dates qui ne correspondent pas restent vides. Si je faisais semblant de savoir, je ne pourrais pas poser la même question demain.*"
+        "text": "*Les dates qui ne concordaient pas sont restées en blanc. Si je faisais semblant de savoir, je ne pourrais plus poser ces questions demain.*"
     },
     "day4_night_truth_partial_2": {
-        "text": "*J'ai d'abord plié et rangé les seules notes du carnet déjà vérifiées. Pour le reste, j'ai pris des captures d'écran classées dans l'ordre des vérifications de demain.*"
+        "text": "*J'ai d'abord plié et rangé les notes déjà vérifiées. Pour le reste, j'ai pris des captures d'écran classées dans l'ordre où je devrai les confronter demain.*"
     },
     "day4_history_callback_34": {
-        "text": "*J'ai trouvé ce que j'ai entendu directement de Sea dans mon cahier. Je l'ai noté séparément pour voir si la personne qui a reçu la notification et celle dont les autorisations ont été modifiées étaient les mêmes.*"
+        "text": "*J'ai retrouvé dans mon carnet ce que Sea m'avait avoué de vive voix. J'ai noté à part la question de savoir si la personne qui recevait les alertes était aussi celle qui avait modifié les autorisations.*"
     },
     "day4_history_callback_35": {
-        "text": "*J'ai dessiné un porte-clés accroché dans la poche de la salle de santé. Je devais aussi vérifier quelle porte ouvrirait la main droguée.*"
+        "text": "*J'ai croqué le porte-clés entrevu dans la poche de la blouse à l'infirmerie. Il fallait aussi vérifier quelle porte ouvrait la main qui avait diminué les doses.*"
     },
     "day4_history_callback_36": {
-        "text": "*J'ai placé ma note sur la clé à côté de l'écran du rapport. J'ai aussi consigné dans mon carnet, avec la date, la réponse précisant que la porte s'ouvre de l'intérieur.*"
+        "text": "*J'ai rapproché ma note sur la clé de l'écran du rapport. J'ai aussi consigné dans mon carnet, avec la date, sa réponse sur la porte qui s'ouvre de l'intérieur.*"
     },
     "day4_expansion_action_8_a": {
-        "text": "*En zoomant pour aligner jusqu'aux plis sur les scans, je constate que d'une année à l'autre Sea posait exactement les mêmes questions dans le même ordre.*"
+        "text": "*En zoomant jusqu'à aligner les plis des pages numérisées, j'ai constaté que d'une année sur l'autre, Sea posait toujours exactement les mêmes questions dans le même ordre.*"
     },
     "day4_expansion_action_8_b": {
-        "text": "*La première réponse effacée était une phrase disant que j'aimais les œufs. Il restait bien plus de traces de crayon autour de la rature que dans la case de la bonne réponse.*"
+        "text": "*La première réponse gommée disait que j'aimais les œufs. Il restait bien plus de traces de crayon autour des ratures que dans la case de la bonne réponse.*"
     },
     "day4_expansion_action_9_a": {
-        "text": "*En additionnant les quantités reçues, le stock restant tombait juste. Ce n'était pas par manque de réserve qu'elle avait réduit ma dose.*"
+        "text": "*En additionnant les quantités reçues, le solde restant tombait juste. Ce n'était pas par manque de stock qu'on avait réduit mes doses.*"
     },
     "day4_expansion_action_9_b": {
-        "text": "*La date sous la signature avait été modifiée en premier. Mme Riin avait abaissé le chiffre du dosage un jour avant les autres responsables.*"
+        "text": "*La date sous la signature avait été modifiée avant tout le reste. Mme Riin avait abaissé le dosage un jour avant les autres responsables.*"
     }
 }

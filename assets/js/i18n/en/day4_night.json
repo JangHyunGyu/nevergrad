@@ -1,21 +1,21 @@
 {
     "day4_night_start": {
-        "text": "*I came back to the room. Locked the door and fastened the chain.*"
+        "text": "*Back in my room. I lock the deadbolt and slide the chain across.*"
     },
     "day4_night_start_2": {
-        "text": "*After fastening the chain, I placed a chair in front of the door. The chair leg presses against the door and creaks.*"
+        "text": "*Once the chain is hooked, I wedge a chair against the door. Its legs press into the frame and creak.*"
     },
     "day4_night_start_3": {
-        "text": "*Under the door-lock manufacturer's sticker above the entryway, there is a small management number. A number I never saw when I moved in.*"
+        "text": "*Beneath the keypad lock's manufacturer sticker, a tiny management number sits printed on the metal—one that wasn't there when I moved in.*"
     },
     "day4_night_phone": {
-        "text": "*My phone rings. It's Sea.*"
+        "text": "*My phone buzzes. It's Sea.*"
     },
     "day4_night_phone_2": {
         "text": "{name}, did you make it home okay? I couldn't reach you, so I got worried"
     },
     "day4_night_phone_3": {
-        "text": "Let's go together tomorrow too"
+        "text": "Let's walk in together tomorrow too"
     },
     "day4_night_phone_4": {
         "text": "It's a promise."
@@ -27,7 +27,7 @@
         "text": "*15 seconds later.*\n\nPromise?"
     },
     "day4_night_phone_7": {
-        "text": "*The next message appears before the vibration ends.*"
+        "text": "*Another bubble pops up before the vibration even stops.*"
     },
     "day4_night_phone_8": {
         "text": "*10 seconds later.*\n\nAre you asleep?"
@@ -48,7 +48,7 @@
         "text": "Good night, {name}."
     },
     "day4_night_phone_eunsu_3": {
-        "text": "*'Sleep well.' Right below the message banner on my lock screen sits the Student Safety App icon.*"
+        "text": "*'Good night.' Right below the message banner on my lock screen sits the Student Safety App icon.*"
     },
     "day4_night_phone_end": {
         "text": "*I put my phone in the drawer. The vibration kept going. I wrapped it in a towel to muffle the sound.*"
@@ -57,19 +57,19 @@
         "text": "*Wrapped in a towel inside the drawer, my phone starts vibrating again on its own.*"
     },
     "day4_night_save_glitch_2": {
-        "text": "*I took it out. A student safety app notification is on the screen.*"
+        "text": "*I pull it out. A Student Safety App alert glows on the screen.*"
     },
     "day4_night_save_glitch_3": {
-        "text": "*'Subje--' Flicker. The notification changes. 'Have a good night, {name}!'*"
+        "text": "*'Subje—' Flicker. The alert swaps out: 'Good night, {name}!'*"
     },
     "day4_night_save_glitch_4": {
-        "text": "*There is no entry from that same time in the notification history.*"
+        "text": "*There's no trace of it at that timestamp in the notification log.*"
     },
     "day4_night_save_glitch_5": {
         "text": "*Opening the app, instead of the usual student menu, a stark admin panel of white text on pitch black appears.*"
     },
     "day4_night_save_glitch_6": {
-        "text": "***Top of screen: 'NEVERGRAD -- Subject Management System v4.7'***"
+        "text": "***Top of screen: 'NEVERGRAD — Subject Management System v4.7'***"
     },
     "day4_night_save_glitch_7": {
         "text": "*A list loads. Thirteen rows.\n\n#01 Kim Dojin — Terminated\n#03 Park Seojin — Terminated / Day 4 main gate escape attempt\n#07 Kim Taeho — Abnormal response / External contact: Lee Seolhwa\n#09 Han Jiho — Terminated / Day 3 early detection\n...\n#13 {name} — In Progress\n\nThe rest of the rows are grayed out inside a collapsed menu.*"
@@ -78,10 +78,10 @@
         "text": "*Tracing my finger down all thirteen rows, eleven of the first twelve names read 'Terminated.'*"
     },
     "day4_night_save_glitch_9": {
-        "text": "*I looked at the dates. The intervals aren't consistent. 3 months, 4 months, 3 months... But the duration is always the same. **5 days.***"
+        "text": "*The gaps between dates vary—three months, four months, three months. Yet the duration is always identical: **five days.***"
     },
     "day4_night_save_glitch_10": {
-        "text": "*Only #07 is different. 'Anomalous response.' External contact: Lee Seolhwa. My scrolling finger stops at Seolhwa’s name.*"
+        "text": "*Only #07 is different. 'Abnormal response.' External contact: Lee Seolhwa. My scrolling thumb freezes over Seolhwa's name.*"
     },
     "day4_night_save_glitch_11": {
         "text": "*#09 Han Jiho. Day 3 early detection. The date logged at the end of his row is two days earlier than all the others.*"
@@ -93,7 +93,7 @@
         "text": "*I scrolled down. There are more tabs below.*"
     },
     "day4_night_save_glitch_14": {
-        "text": "*“Location tracking history.” I tap the tab. A red dot moves across the school floor plan, tracing my movements over the past four days.*"
+        "text": "*'Location Tracking History.' I tap the tab. A red dot glides across the campus floor plan, tracing my movements over the past four days.*"
     },
     "day4_night_save_glitch_15": {
         "text": "*The routes from the past four days replay at the same speed. The gate, the stairs, even the floors where I lingered are recorded in numbers.*"
@@ -102,37 +102,37 @@
         "text": "*The permission request I tapped on Day 2 comes back to me. 'Required to locate students during campus emergencies'.*"
     },
     "day4_night_save_glitch_17": {
-        "text": "*Permission list at the bottom of the screen. Allowed is ON, blocked items are gray locks. Only location is still on.*"
+        "text": "*The permissions list at the bottom of the screen: allowed items glow ON, blocked items sit under gray padlocks. Only Location stays switched on.*"
     },
     "day4_night_save_glitch_18": {
-        "text": "*No matter how I touched the permission settings, it meant nothing—four full days of location logs sit intact without a single gap.*"
+        "text": "*No matter how I tried to lock down those settings, none of it mattered—four full days of location logs sit intact without a single gap.*"
     },
     "day4_night_save_glitch_19": {
-        "text": "*The app closed. By itself. Back to the normal student menu. 'Have a good night, {name}!'*"
+        "text": "*The app closes on its own, snapping back to the regular student menu. 'Good night, {name}!'*"
     },
     "day4_night_save_glitch_20": {
         "text": "*It's unmistakably the same icon. By day it was an ordinary student ID QR code, yet by night thirteen rows appear.*"
     },
     "day4_night_mirror": {
-        "text": "*I unbuttoned two buttons on my uniform shirt. The spot where the collar button sat is red against my skin. I went to the bathroom. Turned on the sink. Washed my face.*"
+        "text": "*I undo the top two buttons of my shirt, leaving a red mark where the collar pressed against my throat. In the bathroom, I turn on the faucet and splash water over my face.*"
     },
     "day4_night_mirror_2": {
-        "text": "*Even after I splash cold water twice more, I can’t take my hand off the edge of the sink.*"
+        "text": "*Even after splashing cold water twice more, my hands stay locked to the rim of the sink.*"
     },
     "day4_night_mirror_3": {
         "text": "*The mirror is fogged over.*"
     },
     "day4_night_mirror_4": {
-        "text": "*I have not wiped it once until now. Untouched steam covers the mirror.*"
+        "text": "*I haven't wiped it once yet. An untouched film of condensation blankets the glass.*"
     },
     "day4_night_mirror_5": {
-        "text": "*Drops of water run down through the fog, opening only the part at eye level first.*"
+        "text": "*Beads of water slide down through the mist, clearing a narrow strip right at eye level.*"
     },
     "day4_night_mirror_6": {
-        "text": "*...This time, I have to wipe it.*"
+        "text": "*This time, I have to wipe it.*"
     },
     "day4_night_mirror_7": {
-        "text": "*With my palm held in front of the mirror, I can’t move as I count to two.*"
+        "text": "*Holding my palm just inches from the glass, I freeze for two full beats.*"
     },
     "day4_night_mirror_8": {
         "text": "*Footsteps stir behind me. Turning around, I find Seolhwa standing in the bathroom doorway, droplets falling from the ends of her soaked uniform sleeves.*"
@@ -147,22 +147,22 @@
         "text": "Not yet... don't look."
     },
     "day4_night_mirror_12": {
-        "text": "*...I looked at the mirror again.*"
+        "text": "*I look back at the mirror.*"
     },
     "day4_night_mirror_swipe": {
         "text": "*I raised my hand. Placed my palm on the mirror. It's cold.*"
     },
     "day4_night_mirror_swipe_2": {
-        "text": "*I wiped slowly. Top to bottom. Once.*"
+        "text": "*I wipe from top to bottom. Once.*"
     },
     "day4_night_mirror_swipe_3": {
-        "text": "*The fog clears. My forehead is revealed.*"
+        "text": "*The steam clears. My forehead appears.*"
     },
     "day4_night_mirror_swipe_4": {
-        "text": "*Second time. My eyes are revealed.*"
+        "text": "*A second swipe. My eyes appear.*"
     },
     "day4_night_mirror_swipe_5": {
-        "text": "*Third time. Nose. Mouth. Chin. My face is revealed.*"
+        "text": "*With the third swipe, my nose, mouth, and jaw come into view—my whole face.*"
     },
     "day4_night_mirror_hit1": {
         "text": "*The mirror shows the space behind me.*"
@@ -171,7 +171,7 @@
         "text": "*No one is there.*"
     },
     "day4_night_mirror_hit1_3": {
-        "text": "*Only the place where Seolhwa was standing a moment ago is empty.*"
+        "text": "*The spot where Seolhwa was standing a second ago is empty.*"
     },
     "day4_night_mirror_hit1_4": {
         "text": "*She isn't in the mirror—even though she's standing right behind me. I open my mouth, yet no voice comes out.*"
@@ -180,16 +180,16 @@
         "text": "*When I turn around, Seolhwa is right there. Water drips from the tips of her wet hair, and her eyes glisten damply.*"
     },
     "day4_night_mirror_hit1_6": {
-        "text": "*I looked at the mirror again. In the mirror -- only me. Me and an empty bathroom.*"
+        "text": "*I glance back at the mirror—just me and an empty bathroom.*"
     },
     "day4_night_mirror_hit1_7": {
         "text": "*I look behind me: Seolhwa is there. I look in the mirror: empty air. Turn back: there she is. Back to the glass: nothing.*"
     },
     "day4_night_mirror_hit1_8": {
-        "text": "*Under the fluorescent light in the mirror, only empty tiles continue on.*"
+        "text": "*Under the mirror's fluorescent glare, bare tiles stretch uninterrupted.*"
     },
     "day4_night_mirror_hit1_9": {
-        "text": "*Only the towel rack where Seolhwa stood is reflected in white.*"
+        "text": "*Only the bare white towel rack shows where Seolhwa is standing.*"
     },
     "day4_night_mirror_hit1_10": {
         "text": "*The image of Seolhwa standing in my room last night and the #07 record in the app line up together.*"
@@ -207,13 +207,13 @@
         "text": "I'm sorry."
     },
     "day4_night_mirror_hit1_15": {
-        "text": "Seolhwa. You’re talking to me, right?"
+        "text": "Seolhwa. You're talking to me, right?"
     },
     "day4_night_mirror_hit2": {
-        "text": "*My vision narrows. I stare at the mirror. My face. I look at my face.*"
+        "text": "*I don't take my eyes off the mirror.*"
     },
     "day4_night_mirror_hit2_2": {
-        "text": "*For the first time in 4 days, I look properly at my face. Water drips from the tip of my chin, and only the marks of the name-tag cord remain on my neck.*"
+        "text": "*For the first time in four days, I really look at my own face. Water drips off my chin, and the faint red crease of a lanyard cord lines my neck.*"
     },
     "day4_night_mirror_hit2_3": {
         "text": "*The faces flickering across the mirror overlap with my own reflection, name by name.*"
@@ -228,70 +228,70 @@
         "text": "*#07. Kim Taeho. Sunken cheeks—yet eyes, nose, and mouth still sit in the exact same places.*"
     },
     "day4_night_mirror_hit2_7": {
-        "text": "*Different hair color. Different names. But compared to my face in the mirror -- all identical.*"
+        "text": "*Different hair colors, different names—yet the placement of every eye, nose, and mouth matches mine.*"
     },
     "day4_night_mirror_hit2_8": {
-        "text": "*My name tag is attached to the last row.*"
+        "text": "*My name tag sits pinned to the very last row.*"
     },
     "day4_night_mirror_hit2_9": {
-        "text": "*Milk preferences, bento side dishes, the blank line in the roll, even Seolhwa's records—all of it filed neatly under my name.*"
+        "text": "*My milk preference, what I leave behind in my lunchbox, that blank line on the roll, even Seolhwa's records—all of it filed neatly under my name.*"
     },
     "day4_night_mirror_overlay": {
         "text": ""
     },
     "day4_night_mirror_collapse": {
-        "text": "*I stumbled backward. My back hit the wall. I slid down.*"
+        "text": "*I stagger backward until my spine hits the tile wall.*"
     },
     "day4_night_mirror_collapse_2": {
         "text": "*The raw nick on my left index knuckle stings in the tap water—overlapping in my mind with the hooked strokes from the locker and my bedroom wall.*"
     },
     "day4_night_mirror_collapse_3": {
-        "text": "*I slid down with my back against the wall and sat there. The chill of the tiles touched my knees.*"
+        "text": "*I slide down the wall and sink onto the floor, the cold tile biting through to my knees.*"
     },
     "day4_night_mirror_collapse_4": {
         "text": "*I've been clenching my back teeth so hard my jaw aches.*"
     },
     "day4_night_mirror_collapse_5": {
-        "text": "*For a while, I can’t speak.*"
+        "text": "*For a long moment, no words will come.*"
     },
     "day4_night_mirror_collapse_6": {
         "text": "*Water runs over the sink rim, soaking down my wet fingers to my wrist.*"
     },
     "day4_night_mirror_collapse_7": {
-        "text": "*The bathroom floor is cold. The ticking of the clock's second hand overlaps again and again.*"
+        "text": "*The ticking of the wall clock outside carries right through the bathroom door.*"
     },
     "day4_night_mirror_collapse_8": {
         "text": "*Seolhwa sits beside me. Only I appear in the mirror.*\n\nYou don't have to talk. Just stay beside me."
     },
     "day4_night_mirror_collapse_9": {
-        "text": "*I press my hand to the floor tiles where Seolhwa sits—unnaturally cold compared to the rest of the room.*\n\n...The tiles are freezing cold, and yet..."
+        "text": "*I press my palm to the floor tiles where Seolhwa sits—sharply colder than the rest of the room.*\n\n...The tiles are ice-cold, though."
     },
     "day4_night_plan": {
-        "text": "*...Only after the chill of the tiles climbed up to the inside of my knees did I stand.*"
+        "text": "*I sit there until my knees go numb, then finally push myself up.*"
     },
     "day4_night_plan_2": {
-        "text": "*I looked in the mirror again. Swollen eyelids and a red nose. A drop of water rolls down beneath the name tag cord marks.*"
+        "text": "*The face in the mirror stares back with puffy eyes and a red nose, the faint line of the lanyard still ringed around my neck.*"
     },
     "day4_night_plan_3": {
-        "text": "*I opened the notebook. My hand is shaking, but I write. With my left hand. Graphite marks stain the edge of the new page.*"
+        "text": "*I flip open my notebook and write with my left hand. The letters slant crookedly, thick smudges of graphite rubbing off with every stroke.*"
     },
     "day4_night_plan_4": {
-        "text": "*One. The same face, the thirteenth name. The twelve fields before it say “Terminated.”*"
+        "text": "*One: same face, thirteenth name. The twelve rows above mine all end in 'Terminated.'*"
     },
     "day4_night_plan_5": {
         "text": "*Two: Ms. Eunsu holds the keys, Ms. Riin mixes the doses, and Sea knows every routine I have.*"
     },
     "day4_night_plan_6": {
-        "text": "*Three. Seolhwa's record sits beside #07. She casts no reflection in the mirror, and it was my left hand that carved those letters into the wall this morning.*"
+        "text": "*Three: Seolhwa's name is logged beside #07. She casts no reflection in the mirror—and it was my own left hand that gouged those words into my wall this morning.*"
     },
     "day4_night_plan_7": {
-        "text": "*Four: that erased desk upstairs and the old wing's basement belong to the exact same ledger.*"
+        "text": "*Four: the erased name on the classroom roll and the old wing basement belong to the exact same ledger.*"
     },
     "day4_night_plan_8": {
-        "text": "*Five: all twelve cases before me ended on the fifth night. Tomorrow is day five.*"
+        "text": "*Five: all twelve subjects before me ended on the fifth night. Tomorrow is Day 5.*"
     },
     "day4_night_plan_9": {
-        "text": "*Six: the main gate will be watched. If there's any way clear, it has to be out the back of the old building.*"
+        "text": "*Six: the main gate is blocked off. The only way out is behind the old building.*"
     },
     "day4_night_plan_10": {
         "text": "*My pen stalls briefly over the page. Taking a steady breath, I keep writing the next line.*"
@@ -300,16 +300,16 @@
         "text": "*Seven: both Ms. Riin and Ms. Eunsu are holding pieces back. No telling who stands where when it breaks.*"
     },
     "day4_night_plan_12": {
-        "text": "*eight. #03 ended up at the main gate. It cannot be the same way.*"
+        "text": "*Eight: #03 was terminated at the main gate. I can't take that same route.*"
     },
     "day4_night_plan_13": {
         "text": "*Nine: unlike the rest, #07 stalled out right after crossing paths with Seolhwa—what happened that night is still missing.*"
     },
     "day4_night_plan_14": {
-        "text": "*heat. #09 was caught on Day 3. The quick answer is a trap.*"
+        "text": "*Ten: #09 moved too early and got caught on Day 3.*"
     },
     "day4_night_plan_15": {
-        "text": "*My hands tremble. The letters come out crooked. But I didn't stop.*"
+        "text": "*The handwriting is jagged, but I don't stop until the tenth line is down on paper.*"
     },
     "day4_night_plan_choice": {
         "text": "*At the bottom of the notebook page, I wrote down three paths.*",
@@ -320,7 +320,7 @@
         ]
     },
     "day4_night_plan_escape": {
-        "text": "*The front gate is a dead end. I’ll take the old wing’s emergency exit.*"
+        "text": "*The main gate is already watched. I'll take the old wing's emergency exit.*"
     },
     "day4_night_plan_expose": {
         "text": "*Any evidence I carry on me could be seized. I'll send copies outside first.*"
@@ -329,29 +329,29 @@
         "text": "*In front of Ms. Eunsu, I'll lay out the record for #13 and the twelve cases before it myself.*"
     },
     "day4_night_plan_final": {
-        "text": "*I packed my bag. Evidence. Phone. Yuna's camera. The bare minimum.*"
+        "text": "*I pack only the essentials into my bag: my notes, my phone, and the evidence I've gathered.*"
     },
     "day4_night_plan_final_2": {
-        "text": "*I wrote on the last line of the notebook.*"
+        "text": "*I write across the bottom line of the page.*"
     },
     "day4_night_plan_final_3": {
-        "text": "***'Twelve failures. There should not be a next line. Move before tomorrow night.'***"
+        "text": "***'Twelve failures. There won't be a next line. Move before tomorrow night.'***"
     },
     "day4_night_plan_final_4": {
-        "text": "*I set the alarm. Tomorrow is the fifth day.*"
+        "text": "*I set my alarm. Tomorrow is Day 5.*"
     },
     "day4_night_end": {
-        "text": "*-- End of Day 4 --*"
+        "text": "*— End of Day 4 —*"
     },
     "day4_night_deduction_hand": {
         "text": "*Gripping my raw left index finger, I picture the hooked stroke inside the locker beside the deep gouges on my bedroom wall.*",
         "choices": [
             "Trace the strokes with my left hand",
-            "Recall the name tag’s typeface"
+            "Recall the name tag's typeface"
         ]
     },
     "day4_night_deduction_hand_match": {
-        "text": "*With my left hand, the strokes bent the same way. The names changed. The writing hand didn’t.*"
+        "text": "*When I trace it left-handed, the stroke hooks at the exact same angle. The names changed; the hand holding the pen never did.*"
     },
     "day4_night_deduction_hand_hint": {
         "text": "*A printed name tag holds no handwriting strokes. Opening my left hand, the scraped skin on my index finger shows pale and waterlogged. Picturing the grooves on my wall this morning, I trace the strokes through the air.*"
@@ -367,7 +367,7 @@
         "text": "*The name written beside #07. Clear as day to my eyes, yet she isn't truly standing inside this bathroom at all.*"
     },
     "day4_night_deduction_record_hint": {
-        "text": "*The light and towel rail both had reflections. Only her place was empty. I looked from the name beside #07 to her face.*"
+        "text": "*Both the fluorescent light and the towel rack show in the mirror—only the space where Seolhwa stands is blank. I look back and forth between the name beside #07 and her face.*"
     },
     "day4_night_truth_sea_1": {
         "text": "*Reopening the Safety App and scrolling past the bottom of the daily log, I find the collapsed admin panel still open in read-only view. Pulling up the attachments opens Sea's scanned memos in chronological order.*"
@@ -381,21 +381,21 @@
         ]
     },
     "day4_night_truth_sea_3": {
-        "text": "*The answer I guessed correctly before speaking was corrected 12 times. There was also a box where I wrote that I did not know.*"
+        "text": "*Every preference she guessed before I spoke was an answer she'd revised twelve times. Some boxes even still said she didn't know.*"
     },
     "day4_night_truth_sea_4": {
         "text": "*Each scanned memo carries a different date and cycle number—Sea writing the exact same questions all over again, cycle after cycle.*"
     },
     "day4_night_truth_sea_choice": {
-        "text": "*I chose from the records why Sea knew my tastes.*",
+        "text": "*Looking at the records, I pinpoint how Sea knew all my preferences.*",
         "choices": [
-            "Only read my phone search history",
-            "From the beginning, we happened to have similar tastes.",
-            "I wrote down different answers for each previous cycle."
+            "She only read my phone's search history",
+            "We just happened to share the same tastes",
+            "She logged different answers across earlier cycles"
         ]
     },
     "day4_night_truth_sea_right_1": {
-        "text": "*Same question, twelve different years across the tabs—twelve stacked batches from first to last.*"
+        "text": "*Same question, different years on every sheet—twelve batches stacked from first to last.*"
     },
     "day4_night_truth_sea_right_2": {
         "text": "*Even leftovers I pushed aside are catalogued—Sea kept closer notes on everything I disliked than what I enjoyed.*"
@@ -404,16 +404,16 @@
         "text": "*I copied into my notebook the old date when my dislike was first written down, right beside the date I said it out loud myself this time.*"
     },
     "day4_night_truth_sea_wrong_1": {
-        "text": "*The date on the food note came before the search history.*"
+        "text": "*The dates on those food notes predate my search history.*"
     },
     "day4_night_truth_sea_wrong_2": {
-        "text": "*Beside the wrong answer were traces of twelve corrections.*"
+        "text": "*Twelve separate erasings and rewrites crowd the margin beside that wrong answer.*"
     },
     "day4_night_truth_riin_1": {
-        "text": "*The number of medication records decreased starting from the seventh batch. There was the same signature in each space where the capacity was changed.*"
+        "text": "*Starting from the seventh batch, the numbers on the medication logs drop. Beside every altered dosage sits the exact same signature.*"
     },
     "day4_night_truth_riin_2": {
-        "text": "*When I placed the date Seolhwa's name disappeared next to the date of her first dose reduction, there was only a single day between them.*"
+        "text": "*Lining up the day Seolhwa's name vanished beside the first dose reduction leaves only a single day between them.*"
     },
     "day4_night_truth_riin_3": {
         "text": "*Beside the scanned medication log sat an unopened attachment file.*",
@@ -424,39 +424,39 @@
         ]
     },
     "day4_night_truth_riin_4": {
-        "text": "*The recovery amount was written on both sides of the decrease. The medicine that escaped was calculated separately.*"
+        "text": "*Next to each reduced dose is a column for reclaimed volume—the diverted medication tallied separately on its own line.*"
     },
     "day4_night_truth_riin_choice": {
         "text": "*Why did the dosage decrease after the seventh cycle?*",
         "choices": [
-            "There was a shortage of medicine in stock.",
-            "To limit signs of memory impairment.",
-            "The experiment was winding down so less was needed."
+            "There was a shortage of medicine in stock",
+            "To minimize signs of memory damage",
+            "The trial was wrapping up so less was needed"
         ]
     },
     "day4_night_truth_riin_right_1": {
-        "text": "*There was sufficient quantity left in the inventory ledger. However, the number only went down in my prescription section.*"
+        "text": "*Plenty of stock remained in the inventory ledger—yet the numbers dropped exclusively in my prescription column.*"
     },
     "day4_night_truth_riin_right_2": {
-        "text": "*The note said: Damage observed. The first letter of the erased name remained below it.*"
+        "text": "*The margin note reads: 'Damage observed.' Beneath it, the first character of an erased name still shows faintly.*"
     },
     "day4_night_truth_riin_right_3": {
         "text": "*In my notebook, I wrote down the date of Ms. Riin's signature side by side with Seolhwa's date.*"
     },
     "day4_night_truth_riin_wrong_1": {
-        "text": "*The number of new ampoules that arrived on the same day was written down. The explanation that there was a shortage of medicine was not correct.*"
+        "text": "*New ampoule deliveries were logged for that very same date. A supply shortage doesn't add up.*"
     },
     "day4_night_truth_riin_wrong_2": {
-        "text": "*There was no document discontinuing the experiment. In the ongoing experiment, someone changed only the dosage.*"
+        "text": "*No document halts the trial. Someone altered only the dosage while keeping the run going.*"
     },
     "day4_night_truth_eunsu_1": {
-        "text": "*There was a circle in the valid column of the board report. Internal observation records noted a disposal review on the same day.*"
+        "text": "*The board report has 'Valid' circled. On that very same date, the internal observation log reads 'Disposal Review.'*"
     },
     "day4_night_truth_eunsu_2": {
         "text": "*Ms. Eunsu's signature sits on both sets. Not messy drafts—deliberate twin reports written differently depending on who's reading.*"
     },
     "day4_night_truth_eunsu_3": {
-        "text": "*As the date passed until the thirteenth, the word \"valid\" was repeated for each basis approved for the next cycle.*"
+        "text": "*All the way through the thirteenth cycle, 'Valid' appears again and again on every justification approving another reset.*"
     },
     "day4_night_truth_eunsu_4": {
         "text": "*Once a trial closes, she's supposed to transfer me out. Ms. Eunsu has been rewriting the reports specifically to stall that transfer.*"
@@ -466,7 +466,7 @@
         "choices": [
             "To keep the experiment going and hold me inside the classroom",
             "She only lent her signature and didn't know what the document contained",
-            "She was trying to get graduation permission from the foundation"
+            "She was trying to get graduation clearance from the foundation"
         ]
     },
     "day4_night_truth_eunsu_right_1": {
@@ -482,13 +482,13 @@
         "text": "*She definitely knew what was inside—she altered the dosing dates by hand, and the note under the signature is Ms. Eunsu's handwriting.*"
     },
     "day4_night_truth_eunsu_wrong_2": {
-        "text": "*The graduation approval section was never filled out. I went back to recording my internal observations.*"
+        "text": "*The graduation approval column was never filled out once. I switch back to the internal observation log.*"
     },
     "day4_night_truth_result": {
         "text": ""
     },
     "day4_night_truth_complete_1": {
-        "text": "*When the dates of the three records were connected in one line, it was clear who had hidden the same thing and who had changed it slightly.*"
+        "text": "*Once the dates across all three logs line up in a single timeline, it's clear who buried the truth—and who quietly bent the numbers.*"
     },
     "day4_night_truth_complete_2": {
         "text": "*I tore the pages of questions for tomorrow out of my notebook, folded them separately by person, and tucked them away.*"
@@ -497,16 +497,16 @@
         "text": "*As I wrote the last date with my left hand, Seolhwa looked at the back of my hand and nodded quietly.*"
     },
     "day4_night_truth_partial_1": {
-        "text": "*Dates that do not match are left blank. If I pretended to know, I couldn't ask the same question tomorrow.*"
+        "text": "*The dates that don't line up yet stay blank. If I pretend to know what I don't, I won't be able to press them with the right questions tomorrow.*"
     },
     "day4_night_truth_partial_2": {
         "text": "*I folded away only the notebook entries I'd verified so far. For the rest, I took screenshots and arranged them in the order I'd cross-check tomorrow.*"
     },
     "day4_history_callback_34": {
-        "text": "*I found what I heard directly from Sea in my notebook. I wrote it down separately to see if the person who received the notification and the person whose permissions were changed were the same.*"
+        "text": "*I flip to my notes on what Sea told me directly, marking out a separate line to check whether whoever got the alerts was the same person who altered my permissions.*"
     },
     "day4_history_callback_35": {
-        "text": "*I drew a keychain that hung in the pocket of the health room. I also had to check which door the hand that had been drugged would open.*"
+        "text": "*I sketch the keyring I spotted hanging from the pocket in the infirmary. I need to find out which door the hand that cut my dosage opens too.*"
     },
     "day4_history_callback_36": {
         "text": "*I held my note about the key up beside the report screen. I also recorded in my notebook, along with the date, the answer that the door opens from the inside.*"

@@ -1,9 +1,9 @@
 {
     "day4_after_start": {
-        "text": "*La cloche retentit et la salle se vide, tandis qu'au fond de mon sac l'enveloppe glissée ce matin froisse doucement.*"
+        "text": "*La sonnerie de fin des cours retentit et la classe se vide. Au fond de mon sac, le coin de l'enveloppe glissée ce matin froisse doucement.*"
     },
     "day4_after_start_2": {
-        "text": "*Je note dans mon cahier les indices que j’ai vus pendant la pause déjeuner.*"
+        "text": "*J'ai noté dans mon carnet les indices découverts à midi.*"
     },
     "day4_after_start_3": {
         "text": "*Sea se dirige vers la salle du conseil des élèves. Mme Eunsu doit être en salle des professeurs, et Mme Riin à l'infirmerie.*"
@@ -13,96 +13,96 @@
         "choices": [
             "Suivre Sea",
             "Aller voir Mme Eunsu",
-            "Faire face à Mme Riin"
+            "Confronter Mme Riin"
         ]
     },
     "day4_after_sea_route": {
-        "text": "*À peine entré derrière Sea dans la salle du conseil, elle se retourna et tourna le verrou de la porte. Clic.*"
+        "text": "*À peine entré derrière Sea dans la salle du conseil, elle s'est retournée pour tourner le verrou. Clic.*"
     },
     "day4_after_sea_2": {
-        "text": "Pourquoi tu fermes à clé ? Je t'ai suivie parce que j'ai moi aussi quelque chose à vérifier avec toi."
+        "text": "Pourquoi tu fermes à clé ? Moi aussi, j'ai quelque chose à vérifier avec toi."
     },
     "day4_after_sea_3": {
-        "text": "D'accord. La porte est fermée à clé, alors finissons d'en parler ici."
+        "text": "Tant mieux. La porte est fermée à clé, on peut finir de parler ici."
     },
     "day4_after_sea_4": {
-        "text": "*Sea a le contour des yeux rouge. Sur le bureau traîne un mouchoir en papier froissé.*"
+        "text": "*Sea a les yeux rougis. Sur le bureau traîne un mouchoir en papier froissé.*"
     },
     "day4_after_sea_5": {
         "text": "*Dehors, dans la cour, les élèves s'en vont. Derrière la vitre, le mouvement de leurs lèvres et leurs rires se décalent d'un demi-temps.*"
     },
     "day4_after_sea_6": {
-        "text": "...{name}."
+        "text": "{name}."
     },
     "day4_after_sea_7": {
         "text": "*Sea me fixe sans même cligner des yeux.*"
     },
     "day4_after_sea_8": {
-        "text": "...Combien de fois ça fait, au juste ?"
+        "text": "Combien de fois ça fait, à la fin ?"
     },
     "day4_after_sea_9": {
-        "text": "...De quoi tu parles ?"
+        "text": "De quoi tu parles ?"
     },
     "day4_after_sea_10": {
-        "text": "*Les lèvres de Sea frémirent deux fois avant qu'elle ne détourne la tête.*"
+        "text": "*Les lèvres de Sea ont tremblé deux fois sans qu'un son sorte, puis elle a détourné la tête.*"
     },
     "day4_after_sea_11": {
-        "text": "Ce n’est rien. Oublie."
+        "text": "Rien. Oublie ça."
     },
     "day4_after_sea_force": {
-        "text": "*« Oublie. » Même après avoir lâché ce mot, les doigts de Sea ne quittent pas le nœud du bracelet à son poignet.*",
+        "text": "*« Oublie ça. » Même après avoir lâché ces mots, ses doigts ne quittent pas le nœud du bracelet à son poignet.*",
         "choices": [
             "Je ne poserai plus de questions",
             "Dis-moi tout maintenant"
         ]
     },
     "day4_after_sea_accept": {
-        "text": "*Même en entendant cela, Sea ne s'écarte pas de la porte verrouillée.*"
+        "text": "*Malgré ma réponse, Sea ne bouge pas d'un pouce devant la porte verrouillée.*"
     },
     "day4_after_sea_accept_2": {
-        "text": "Ne bouge pas d'ici aujourd'hui."
+        "text": "Aujourd'hui, ne sors pas d'ici."
     },
     "day4_after_sea_accept_3": {
-        "text": "*Par la fenêtre, le rouge du crépuscule s'étira jusqu'au sol de la salle du conseil. Après un long silence, Sea reprit d'une voix basse.*"
+        "text": "*Par la fenêtre, la lueur rouge du couchant s'étirait loin sur le sol de la salle du conseil. Après un long silence, Sea a repris d'une voix sourde.*"
     },
     "day4_after_sea_confess_1": {
-        "text": "...Douze fois."
+        "text": "Douze fois."
     },
     "day4_after_sea_confess_2": {
-        "text": "Comment ça, douze fois ? Ne parle pas de choses dont je ne me souviens pas comme si c'était évident."
+        "text": "Comment ça, douze fois ? Arrête de parler de choses dont je n'ai aucun souvenir comme si elles allaient de soi."
     },
     "day4_after_sea_confess_3": {
-        "text": "J'ai mis ton badge sur ce bureau douze fois. Je t'ai entendu dire douze fois \"Je viendrai demain aussi\"."
+        "text": "J'ai collé ton badge sur ce bureau douze fois. Et je t'ai entendu dire douze fois « Je reviendrai demain »."
     },
     "day4_after_sea_confess_4": {
-        "text": "Chaque fois que cinq jours passaient et que revenait le premier matin, ton regard me croisait comme si tu ne me connaissais pas."
+        "text": "Chaque fois que cinq jours s'écoulaient et que revenait le premier matin, ton regard me croisait comme si j'étais une parfaite inconnue."
     },
     "day4_after_sea_confess_5": {
-        "text": "*Sea esquissa le geste d'essuyer le coin de son œil avec sa manche, puis arrêta sa main.*"
+        "text": "*Sea a levé sa manche pour s'essuyer le coin de l'œil, puis s'est arrêtée en chemin.*"
     },
     "day4_after_sea_confess_6": {
-        "text": "Pour la 9ème fois, tu m'as confectionné un bracelet. Avec « Mer » gravé à l’intérieur."
+        "text": "La neuvième fois, tu m'as tressé un bracelet. Avec « Sea » gravé à l'intérieur."
     },
     "day4_after_sea_confess_7": {
-        "text": "*Sea retroussa sa manche d'uniforme. Le vieux bracelet de fil à son poignet s'effilochait par endroits.*"
+        "text": "*Sea relève la manche de son uniforme. Le vieux bracelet tressé à son poignet s'effiloche par endroits.*"
     },
     "day4_after_sea_confess_8": {
-        "text": "La dixième fois, tu as vu ça et tu as demandé : 'C'est joli, qui te l'a donné ?'"
+        "text": "La dixième fois, tu l'as remarqué et tu m'as demandé : « Il est joli, qui te l'a offert ? »"
     },
     "day4_after_sea_confess_9": {
-        "text": "C’est toi qui l’as noué pour moi, et il n’y avait même aucune marque sur ton poignet."
+        "text": "C'est toi qui me l'avais noué. Et pourtant, il ne restait aucune trace à ton propre poignet."
     },
     "day4_after_sea_confess_10": {
-        "text": "*Sea sourit, les yeux humides. Une goutte accrochée au coin de sa paupière roula le long de sa joue.*"
+        "text": "*Sea a souri, les yeux embués. Une larme suspendue au bord de sa paupière a roulé sur sa joue.*"
     },
     "day4_after_sea_12loop": {
-        "text": "*Sea me saisit le bras avec force. Sa paume était brûlante.*"
+        "text": "*Sea m'a agrippé le bras de toutes ses forces. Sa paume était brûlante.*"
     },
     "day4_after_sea_12loop_2": {
-        "text": "*Elle murmure si bas qu'on l'entend à peine.*"
+        "text": "*Elle murmure si bas que sa voix se perd presque dans son souffle.*"
     },
     "day4_after_sea_12loop_3": {
-        "text": "...Seojin."
+        "text": "Seojin."
     },
     "day4_after_sea_12loop_4": {
         "text": "Seojin… ? Comment tu viens de m'appeler ?"
@@ -111,162 +111,162 @@
         "text": "C'est le nom de qui, ça ?"
     },
     "day4_after_sea_12loop_6": {
-        "text": "*Sa main se crispa, froissant la manche de mon uniforme. Pour toute réponse, seul son souffle tremblant m'effleura.*"
+        "text": "*Ses doigts se sont crispés, froissant ma manche d'uniforme. Pour toute réponse, seul son souffle tremblant m'a effleuré.*"
     },
     "day4_after_sea_12loop_7": {
-        "text": "*Seojin. Ce n'est pas mon nom, et pourtant ces deux syllabes accrochent étrangement mon oreille, comme si on m'avait déjà appelé ainsi quelque part.*"
+        "text": "*Seojin. Ce n'est pas mon nom, et pourtant ces deux syllabes sonnent étrangement familières, comme si on m'avait déjà appelé ainsi autrefois.*"
     },
     "day4_after_sea_12loop_8": {
-        "text": "Ce n’est pas quelque chose à dire."
+        "text": "Je n'aurais pas dû le dire."
     },
     "day4_after_sea_12loop_9": {
-        "text": "*Elle ne lâche pas mon bras. Ses doigts froissent encore ma manche.*\n\nAlors lâche-moi."
+        "text": "*Elle ne me lâche pas le bras. Ses doigts continuent de froisser ma manche.*\n\nAlors lâche-moi."
     },
     "day4_after_sea_12loop_10": {
-        "text": "*Au poignet de Sea qui serrait ma manche, le vieux bracelet de fil se retourna, révélant l'envers d'une petite plaque métallique nouée au fil.*"
+        "text": "*Au poignet de Sea qui serrait ma manche, le vieux bracelet tressé s'est retourné, dévoilant l'envers d'une petite plaque métallique accrochée au nœud.*"
     },
     "day4_after_sea_12loop_11": {
-        "text": "*À l'intérieur sont gravés en petit les deux caractères de « Sea ». Jusqu'au dernier trait qui boucle vers la gauche, c'est trait pour trait mon écriture.*"
+        "text": "*À l'intérieur est gravé le prénom « Sea » en lettres minuscules. Jusqu'à cette dernière boucle qui revient vers la gauche, c'est trait pour trait mon écriture.*"
     },
     "day4_after_sea_12loop_12": {
-        "text": "*Sea remarque aussi que mon regard reste figé sur l'intérieur du bracelet.*\n\nC'est bien mon écriture, et pourtant je n'ai aucun souvenir de l'avoir fait."
+        "text": "*Sea remarque aussitôt que mon regard s'est figé sur l'intérieur du bracelet.*\n\nC'est clairement mon écriture, et pourtant je n'ai aucun souvenir de l'avoir gravée."
     },
     "day4_after_sea_12loop_13": {
-        "text": "...Il est joli, non ?"
+        "text": "Il est joli, pas vrai ?"
     },
     "day4_after_sea_12loop_14": {
-        "text": "*Sea garda le coin des lèvres relevé sans essuyer les larmes qui lui coulaient sur la joue.*"
+        "text": "*Sea a gardé un demi-sourire aux lèvres sans essuyer les larmes qui lui coulaient sur la joue.*"
     },
     "day4_after_ft_sea_pre": {
-        "text": "*Elle ne me lâche pas le bras quand j’essaie de me lever.*\n\nJe ne vais pas m'enfuir, lâche mon bras."
+        "text": "*Quand j'essaie de me lever, elle refuse de me lâcher le bras.*\n\nJe ne vais pas m'enfuir, lâche-moi."
     },
     "day4_after_ft_sea": {
-        "text": "... Si vous avez quelque chose à dire, dites-le. Cela ne changera rien."
+        "text": "Si tu as quelque chose à dire, dis-le. De toute façon, ça ne changera rien."
     },
     "day4_after_ft_sea_choice": {
-        "text": "*Qu'est-ce que je dois répondre ? La main de Sea serre toujours mon bras.*",
+        "text": "*Que lui répondre ? La main de Sea serre toujours mon bras.*",
         "choices": [
             "Pardon d'avoir tout oublié.",
-            "Qu'est-ce que tu as gardé en mémoire pendant ces douze fois ?",
-            "Cette fois, je n'oublierai jamais. Sortons ensemble."
+            "Qu'est-ce que tu gardais en mémoire pendant ces douze cycles ?",
+            "Cette fois, je n'oublierai pas. Sortons ensemble."
         ]
     },
     "day4_after_ft_sea_apologize": {
-        "text": "...Je l'ai entendu treize fois. Je sais que t'étais sincère à chaque fois."
+        "text": "Je l'ai entendue treize fois, cette phrase. Et je sais que tu étais sincère à chaque fois."
     },
     "day4_after_ft_sea_ask": {
-        "text": "Je ne m'en souvenais pas. Je l'écrivais de nouveau à chaque fois."
+        "text": "Je ne m'en souvenais pas de tête. Je réécrivais tout à chaque fois."
     },
     "day4_after_ft_sea_promise": {
-        "text": "Ça aussi, je l'ai entendu. Tu l'as dit, puis tu l'as oublié le lendemain."
+        "text": "Ça aussi, je l'ai déjà entendu. Tu l'as promis, et le lendemain tu avais tout oublié."
     },
     "day4_after_ft_sea_quiet": {
-        "text": "...Laisse tomber. Va-t'en."
+        "text": "Laisse tomber. Va-t'en."
     },
     "day4_after_ft_sea_post": {
-        "text": "*Sea a fini par lâcher prise. La trace de ses doigts est restée sur mon avant-bras. Elle a tiré le bas de sa manche sur le nœud effiloché du bracelet.*\n\nTu as beau le cacher sous ta manche, j'ai déjà tout vu."
+        "text": "*Sea a fini par lâcher prise, laissant l'empreinte de ses doigts sur mon avant-bras. Elle a tiré le bord de sa manche sur le nœud effiloché du bracelet.*\n\nTu as beau le cacher sous ta manche, j'ai déjà tout vu."
     },
     "day4_after_eunsu_route": {
-        "text": "*Je me suis dirigé vers la salle des professeurs. Dans mon sac, l'enveloppe me cogne le flanc à chaque pas.*"
+        "text": "*Je me suis dirigé vers la salle des professeurs. À chaque pas, l'enveloppe dans mon sac me battait le flanc.*"
     },
     "day4_after_eunsu_2": {
-        "text": "*Mme Eunsu était seule dans la salle des professeurs. Toutes les autres chaises étaient soigneusement rangées sous les bureaux. En me voyant, elle poussa un court soupir.*"
+        "text": "*Mme Eunsu est seule dans la salle des professeurs. Toutes les autres chaises sont soigneusement rangées sous les bureaux. En me voyant, elle a poussé un bref soupir.*"
     },
     "day4_after_eunsu_3": {
-        "text": "...Tu es alle dans l'ancien bâtiment."
+        "text": "Tu as fini par comprendre."
     },
     "day4_after_eunsu_4": {
-        "text": "...Avez-vous vu quel numéro vous figurez sur la liste de présence?"
+        "text": "Tu as vu à quelle ligne est ton nom sur le registre d'appel ?"
     },
     "day4_after_eunsu_4a": {
-        "text": "*Tout en parlant, Mme Eunsu continuait de verser l'eau dans le filtre. Le filet s'écoulant du bec ne tremblait pas d'un millimètre.*"
+        "text": "*Tout en parlant, Mme Eunsu continue de verser l'eau dans le filtre à café. Le mince filet qui s'écoule du bec ne tremble pas d'un millimètre.*"
     },
     "day4_after_eunsu_5": {
-        "text": "*Une fois les deux tasses remplies, elle versa tout naturellement deux cuillères de sucre et une demi-dose de crème dans la mienne avant de la poser devant moi.*"
+        "text": "*Une fois les deux tasses remplies, elle a ajouté le plus naturellement du monde deux cuillères de sucre et une demi-cuillère de crème dans la mienne avant de la poser devant moi.*"
     },
     "day4_after_eunsu_6": {
-        "text": "*C'est exactement le dosage que je me préparais toujours à la maison.*\n\nComment connaissez-vous mes goûts pour le café ? Je n'en ai jamais parlé ici."
+        "text": "*C'est exactement le dosage que je me prépare toujours chez moi.*\n\nComment connaissez-vous mes goûts pour le café ? Je n'en ai jamais parlé ici."
     },
     "day4_after_eunsu_7": {
-        "text": "*Ce n'est pas une rubrique du dossier d'admission, et je n'ai jamais bu de café en salle des professeurs.*"
+        "text": "*Ce n'est pas quelque chose qu'on indique sur un dossier d'inscription, et je n'ai jamais bu de café en salle des professeurs.*"
     },
     "day4_after_eunsu_8": {
-        "text": "C'est ça, non ? Tes gouts."
+        "text": "C'est bien comme tu l'aimes, non ?"
     },
     "day4_after_eunsu_9": {
-        "text": "*Mme Eunsu sourit. Même l'anse de la tasse était tournée exactement vers ma main gauche.*"
+        "text": "*Mme Eunsu sourit. Même l'anse de la tasse est tournée exactement vers ma main gauche.*"
     },
     "day4_after_eunsu_10": {
-        "text": "*Le tiroir du bureau est à moitié ouvert. Des post-it à l'intérieur. Des dizaines. Couverts d'écriture serree. — Ce sont tous des noms. Differents noms. Certains barres.*"
+        "text": "*Le tiroir du bureau est entrouvert. À l'intérieur s'entassent des dizaines de pense-bêtes couverts d'une écriture serrée. Que des noms. Tous différents. Certains sont rayés.*"
     },
     "day4_after_eunsu_11": {
-        "text": "*Mon nom est inscrit sur le post-it tout en bas. C'est le seul qui ne soit pas barré.*\n\nQui sont tous ces gens ?"
+        "text": "*Tout en bas, mon propre nom est inscrit sur le dernier billet. C'est le seul qui ne soit pas rayé.*\n\nQui sont toutes ces personnes ?"
     },
     "day4_after_eunsu_12": {
         "text": "*Silence.*"
     },
     "day4_after_eunsu_13": {
-        "text": "C'est bon, {name}. Je vais le remettre en ordre."
+        "text": "{name}. Il suffit de tout remettre en ordre."
     },
     "day4_after_eunsu_14": {
-        "text": "*La main de Mme Eunsu s'arrêta au-dessus de ma tête. Les doigts qui allaient m'effleurer se replièrent lentement.*"
+        "text": "*La main de Mme Eunsu s'est figée au-dessus de ma tête. Les doigts qui allaient me caresser les cheveux se sont lentement repliés.*"
     },
     "day4_after_eunsu_15": {
-        "text": "*Au bout de ses doigts repliés subsistait une tache d'encre rouge, de la même teinte que le stylo utilisé pour pointer le registre d'appel.*"
+        "text": "*Au bout de ses doigts repliés restait une trace d'encre rouge, de la même teinte que le stylo avec lequel on rayait les noms sur le registre.*"
     },
     "day4_after_riin_route": {
-        "text": "*Direction l'infirmerie. Une odeur de désinfectant s'échappe par la fente sous la porte.*"
+        "text": "*Je me suis dirigé vers l'infirmerie. Une odeur de désinfectant s'échappe sous la porte.*"
     },
     "day4_after_riin_2": {
-        "text": "*Mme Riin, qui triait des dossiers, figea son geste en me voyant et couvrit les feuilles de sa paume. Le mouvement parut naturel, mais j'avais déjà lu le titre : « Registre de médication S-13 ».*"
+        "text": "*Mme Riin, qui classait des papiers, a figé son geste en me voyant et posé sa paume sur la liasse. Le mouvement paraissait naturel, mais j'avais déjà lu le titre : « Registre d'administration S-13 ».*"
     },
     "day4_after_riin_3": {
         "text": "Qu'est-ce qu'il y a ? Ne me surprends pas comme ça sans faire de bruit."
     },
     "day4_after_riin_4": {
-        "text": "*Sa main demeurait posée sur les documents. Entre ses doigts transparaissait une partie du titre : « S-13 ».*"
+        "text": "*Sa main reste posée sur les feuillets. Entre ses doigts, une partie du titre transparaît encore : « S-13 ».*"
     },
     "day4_after_riin_5": {
         "text": "Mme Riin."
     },
     "day4_after_riin_5a": {
-        "text": "Hmm ?"
+        "text": "Oui ?"
     },
     "day4_after_riin_5b": {
-        "text": "Dites-le-moi maintenant, s’il vous plaît."
+        "text": "Maintenant, dites-moi la vérité, s'il vous plaît."
     },
     "day4_after_riin_6": {
-        "text": "*Un court silence s'installa. Mme Riin scruta mon visage sans mot dire.*"
+        "text": "*Un court silence s'est installé. Mme Riin scrute mon visage sans rien dire.*"
     },
     "day4_after_riin_7": {
-        "text": "...Alors tu y es alle."
+        "text": "Qu'est-ce que tu sais déjà ?"
     },
     "day4_after_riin_8": {
-        "text": "*Mme Riin se leva, jeta un coup d'œil dans le couloir puis verrouilla la porte de l'infirmerie.*"
+        "text": "*Mme Riin s'est levée, a jeté un coup d'œil dans le couloir puis a verrouillé la porte de l'infirmerie.*"
     },
     "day4_after_riin_9": {
-        "text": "Qu'est-ce que tu as vu dans l'enceinte du lycée ?"
+        "text": "Qu'as-tu vu dans le lycée ?"
     },
     "day4_after_riin_10": {
-        "text": "Le dossier S-13 que vous venez de cacher. Jusqu'au nom effacé du registre d'appel."
+        "text": "Le dossier S-13 que vous venez de cacher. Et les noms effacés sur le registre d'appel."
     },
     "day4_after_riin_11": {
-        "text": "*Mme Riin garda le silence jusqu'à ce que le voyant du thermomètre sur le bureau s'éteigne.*"
+        "text": "*Mme Riin a gardé le silence jusqu'à ce que l'écran du thermomètre sur le bureau s'éteigne.*"
     },
     "day4_after_riin_12": {
-        "text": "...Rapide. Plus rapide que le douzième."
+        "text": "C'est rapide. Plus rapide que lors du douzième cycle."
     },
     "day4_after_riin_15": {
-        "text": "*Elle sortit de la poche de sa blouse une petite clé métallique.*"
+        "text": "*Elle a tiré une petite clé métallique de la poche de sa blouse.*"
     },
     "day4_after_riin_16": {
-        "text": "*La main que Mme Riin tendait vers moi hésita dans le vide.*"
+        "text": "*La main que Mme Riin tendait vers moi s'est arrêtée en suspens.*"
     },
     "day4_after_riin_17": {
-        "text": "...Pas encore."
+        "text": "Pas encore."
     },
     "day4_after_riin_18": {
-        "text": "*La clé regagna la poche de sa blouse. En se mordant le coin de la lèvre, elle murmura les mots « calendrier de clôture ».*"
+        "text": "*La clé a regagné la poche de sa blouse. En se mordant la lèvre, elle a laissé échapper tout bas les mots « calendrier de clôture ».*"
     },
     "day4_after_riin_19": {
         "text": "Vous venez de parler d'un calendrier de clôture. Qu'est-ce qui va m'arriver ?"
@@ -275,276 +275,276 @@
         "text": "Demain."
     },
     "day4_after_riin_21": {
-        "text": "*Mme Riin me regarda droit dans les yeux. Le cordon de travers de son badge ne bougea pas d'un fil.*"
+        "text": "*Mme Riin me fixe droit dans les yeux. Le cordon tordu de son badge ne bouge pas d'un fil.*"
     },
     "day4_after_riin_22": {
-        "text": "Ne bouge pas ce soir. Et n’en parle à personne."
+        "text": "Ne fais rien cette nuit. Et n'en parle à personne."
     },
     "day4_after_riin_23": {
-        "text": "Surtout pas Eunsu."
+        "text": "Surtout pas à Eunsu."
     },
     "day4_after_riin_24": {
         "text": "*La voix de Mme Riin baisse d'un ton.*"
     },
     "day4_after_riin_25": {
-        "text": "Je les retiendrai jusqu'à demain matin."
+        "text": "Je vais les retenir jusqu'à demain matin."
     },
     "day4_after_riin_26": {
-        "text": "*Elle détourna la tête vers la cour baignée de soleil couchant. Une lueur rougeâtre s'étira jusque sur le sol de l'infirmerie.*"
+        "text": "*Elle a tourné la tête vers la cour rougie par le soleil couchant. La lueur pourpre s'étendait jusqu'au sol de l'infirmerie.*"
     },
     "day4_after_riin_27": {
-        "text": "Je ne peux plus continuer."
+        "text": "Je ne peux plus continuer comme ça."
     },
     "day4_after_end": {
-        "text": "*Le soleil se couche, et les lumières des fenêtres de la classe s’éteignent les unes après les autres. Demain sera le cinquième jour.*"
+        "text": "*Le soleil se couche et les fenêtres des salles de classe s'éteignent une à une. Demain sera le cinquième jour.*"
     },
     "day4_xover_yuna_1": {
-        "text": "*Dans ce recoin désert du couloir, le souvenir exact d'hier me revient en bloc, quand Yuna m'avait arrêté.*\n\nYuna ? On peut parler ici ?"
+        "text": "*À l'angle du couloir désert, le souvenir exact du moment où Yuna m'a interpellé hier me revient d'un bloc.*\n\nYuna ? On peut parler ici ?"
     },
     "day4_xover_yuna_2": {
-        "text": "Dis, le nom de Lee Junho te dit quelque chose ?"
+        "text": "Sunbae, le nom de Lee Junho vous dit quelque chose ?"
     },
     "day4_xover_yuna_3": {
-        "text": "...Qui ça ?"
+        "text": "Qui ça ?"
     },
     "day4_xover_yuna_4": {
         "text": "Je m'en doutais."
     },
     "day4_xover_yuna_5": {
-        "text": "C'était pareil à chaque fois dans les archives. Tu arrivais avec le même visage en disant ne rien savoir."
+        "text": "C'était pareil à chaque fois dans les archives. Vous arriviez avec le même visage, en assurant ne rien savoir."
     },
     "day4_xover_yuna_6": {
-        "text": "*Dans mon souvenir, Yuna ouvre un fin cahier de tirages et me le tend.*"
+        "text": "*Dans mon souvenir, Yuna ouvre un mince album de tirages photo et me le tend.*"
     },
     "day4_xover_yuna_7": {
-        "text": "Tout est là. Du numéro un jusqu'à maintenant."
+        "text": "Tout est là. Du numéro un jusqu'à aujourd'hui."
     },
     "day4_xover_yuna_8": {
-        "text": "Chacun d'entre eux, c'est toi."
+        "text": "C'est vous sur toutes les photos, Sunbae."
     },
     "day4_xover_yuna_9": {
-        "text": "*Douze tirages dans l'album montrent le même uniforme, le même couloir et le même visage—seule l'expression change de cliché en cliché.*\n\nJe n'ai aucun souvenir, et pourtant c'est bien mon visage. Tu savais tout ça et tu es quand même venue me parler ?"
+        "text": "*Sur les douze tirages de l'album apparaissent le même uniforme, le même couloir et le même visage ; seule l'expression varie d'une photo à l'autre.*\n\nJe n'ai aucun souvenir de tout ça, et pourtant c'est bien mon visage. Tu savais tout et tu es quand même venue me parler ?"
     },
     "day4_xover_yuna_10": {
-        "text": "*En clignant des yeux, l'image rémanente de Yuna refermant l'album s'est dissipée au bout du couloir baigné par le couchant.*"
+        "text": "*En clignant des yeux, l'image rémanente de Yuna refermant l'album s'est dissoute au fond du couloir baigné de soleil couchant.*"
     },
     "day4_xover_yuna_skip": {
-        "text": "*En sortant de la classe, j'ai jeté un regard vers le bout du couloir. Le couloir menant au club photo est désert.*"
+        "text": "*En sortant de classe, j'ai jeté un regard vers le bout du couloir. L'allée menant au club photo était déserte.*"
     },
     "day4_xover_yuna_skip_met": {
-        "text": "*En sortant de classe, le bout du couloir reste mort; même le coin près du distributeur où se tenait Yuna est vide.*"
+        "text": "*Je suis sorti de classe, mais le bout du couloir restait silencieux. Même l'espace près du distributeur où se tenait Yuna était vide.*"
     },
     "day4_xover_yuna_skip_2": {
-        "text": "Non. Allons voir ailleurs d'abord."
+        "text": "Non. Allons plutôt voir ailleurs d'abord."
     },
     "day4_xover_yuna_skip_3": {
-        "text": "*J'ai tourné les talons. Dans le couloir vide, seule la lumière du soir s'allonge sur le sol.*"
+        "text": "*J'ai tourné les talons. Dans le couloir vide, seule la lumière rasante du soir s'allongeait sur le sol.*"
     },
     "day4_after_eunsu_evidence_menu": {
         "text": "*Je ne peux m'appuyer que sur du concret. Par quelle preuve commencer ?*",
         "choices": [
-            "Mettez la photo sur la table",
-            "Montrez le porte-clés",
-            "J'évoque l'histoire de l'ampoule sans nom.",
-            "n'en dis pas plus maintenant"
+            "Poser la photo sur la table",
+            "Désigner le porte-clés",
+            "Parler de l'ampoule sans étiquette",
+            "Ne rien ajouter pour l'instant"
         ]
     },
     "day4_after_eunsu_evidence_0_1": {
-        "text": "*J'affiche sur mon écran les photos prises depuis l'appareil de Yuna et pose le téléphone sur la table. La main de Mme Eunsu se fige sur le dossier.*"
+        "text": "*J'ai affiché la photo prise sur l'appareil de Yuna et posé mon téléphone sur la table. Dès qu'elle a vu l'écran, la main de Mme Eunsu s'est figée sur le dossier.*"
     },
     "day4_after_eunsu_evidence_0_2": {
         "text": "Où as-tu trouvé ça ?"
     },
     "day4_after_eunsu_evidence_0_3": {
-        "text": "Dis-moi qui est sur la photo en premier."
+        "text": "Dites-moi d'abord qui figure sur cette photo."
     },
     "day4_after_eunsu_evidence_0_4": {
-        "text": "*La professeure n'a pas touché la photo. À la place, elle a simplement frotté la table du bout des doigts pour voir si le coin était humide.*"
+        "text": "*Mme Eunsu n'a pas touché à la photo. Elle s'est contentée de frotter le bord de la table du bout des doigts, comme pour vérifier s'il était humide.*"
     },
     "day4_after_eunsu_evidence_0_5": {
         "text": "Si c'est une copie, zoome un peu pour voir si la date au bord n'a pas été coupée."
     },
     "day4_after_eunsu_evidence_0_6": {
-        "text": "*Avant qu'elle ait fini de parler, j'ai glissé la photo dans ma poche. La professeure a ravalé les mots qui allaient me demander de la rendre.*"
+        "text": "*Avant même qu'elle ait fini sa phrase, j'ai glissé la photo dans ma poche. Elle a ravalé les mots qu'elle allait prononcer pour me la réclamer.*"
     },
     "day4_after_eunsu_evidence_1_1": {
-        "text": "La porte du sous-sol s'ouvre avec cette clé, n'est-ce pas ?"
+        "text": "Cette clé ouvre aussi la porte du sous-sol, n'est-ce pas ?"
     },
     "day4_after_eunsu_evidence_1_2": {
-        "text": "*Alors que l'enseignante passait la ficelle autour de son cou dans son chemisier, il y eut un bruit de touches qui se heurtèrent.*"
+        "text": "*Quand elle a rentré le cordon autour de son cou sous son chemisier, un tintement de clés entrechoquées s'est fait entendre.*"
     },
     "day4_after_eunsu_evidence_1_3": {
         "text": "Dis-moi d'abord de quelle porte tu parles."
     },
     "day4_after_eunsu_evidence_1_4": {
-        "text": "Si je vous le dis, vous allez changer la serrure."
+        "text": "Si je vous le dis, vous allez en changer la serrure."
     },
     "day4_after_eunsu_evidence_1_5": {
-        "text": "*Le stylo sur la table tomba des mains du professeur. Pendant que je le récupérais, la chaîne de clé est ressortie.*"
+        "text": "*Le stylo posé sur le bureau a échappé à ses doigts. Pendant qu'elle le ramassait, la chaînette des clés est ressortie de son col.*"
     },
     "day4_after_eunsu_evidence_1_6": {
-        "text": "Si tu parles de l'issue de secours du vieux bâtiment, les normes incendie imposent qu'elle s'ouvre de l'intérieur. Quant à la porte du sous-sol, elle ne te regarde pas."
+        "text": "Si tu parles de l'issue de secours de l'ancien bâtiment, les normes incendie imposent qu'elle s'ouvre de l'intérieur. Quant à la porte du sous-sol, ce ne sont pas tes affaires."
     },
     "day4_after_eunsu_evidence_2_1": {
-        "text": "Pourquoi les médicaments dans le cabinet de l'infirmière ne sont-ils pas étiquetés ?"
+        "text": "Pourquoi les flacons de l'infirmerie n'ont-ils aucune étiquette ?"
     },
     "day4_after_eunsu_evidence_2_2": {
-        "text": "*Le professeur a regardé mon bras gauche. Même si les manches n'étaient pas retroussées, le regard s'arrêtait au coude.*"
+        "text": "*Elle a jeté un œil à mon bras gauche. Même si ma manche n'était pas retroussée, son regard s'est arrêté au niveau du coude.*"
     },
     "day4_after_eunsu_evidence_2_3": {
         "text": "Pour les médicaments, demande à Mme Riin."
     },
     "day4_after_eunsu_evidence_2_4": {
-        "text": "Si c'est vous qui l'avez envoyé, je devrais vous le demander."
+        "text": "Si c'est vous qui m'y avez envoyé, c'est bien à vous que je dois poser la question."
     },
     "day4_after_eunsu_evidence_2_5": {
-        "text": "*Lorsque le professeur a fermé le dossier, seul l’onglet avec mon nom est sorti.*"
+        "text": "*Lorsque Mme Eunsu a refermé le dossier, seul l'onglet portant mon nom en a dépassé.*"
     },
     "day4_after_eunsu_evidence_2_6": {
-        "text": "Je vérifierai ce que tu as pris. D'ici là, n'accepte rien de personne."
+        "text": "Je vérifierai moi-même ce que tu as pris. D'ici là, n'accepte rien de personne."
     },
     "day4_after_eunsu_followup_0": {
-        "text": "*Dès qu'elle a refermé les lèvres, j'ai repris la parole en premier.*",
+        "text": "*Dès qu'elle s'est tue, c'est moi qui ai enchaîné le premier.*",
         "choices": [
-            "Noter ce que je viens d'entendre dans mon carnet",
-            "Demander pourquoi la réponse a changé",
-            "Mettre fin à la conversation et reculer"
+            "Noter ses propos dans mon carnet",
+            "Demander pourquoi sa réponse a changé",
+            "Mettre fin à l'entretien et reculer"
         ]
     },
     "day4_after_eunsu_followup_0_write_1": {
-        "text": "*Je sors un stylo et note ses mots sur la date des photos tandis qu'elle surveille quelle ligne j'écris.*"
+        "text": "*J'ai sorti mon stylo pour noter ce qu'elle venait de dire sur la date des photos, tandis qu'elle suivait du regard la ligne que j'écrivais.*"
     },
     "day4_after_eunsu_followup_0_write_2": {
-        "text": "*Je referme le carnet en poche afin qu'elle ne puisse plus changer de version demain.*"
+        "text": "*J'ai refermé le carnet et l'ai glissé dans ma poche : de quoi l'empêcher de changer de version plus tard.*"
     },
     "day4_after_eunsu_followup_0_press_1": {
-        "text": "Ce qu'on dit en salle des professeurs et les phrases qu'on couche dans un rapport, ce n'est pas pareil. Décide d'abord quelle réponse tu veux."
+        "text": "Ce qu'on dit en salle des professeurs et les phrases qu'on couche sur un rapport, ce n'est pas la même chose. Décide d'abord quelle réponse tu veux entendre."
     },
     "day4_after_eunsu_followup_0_press_2": {
-        "text": "*La professeure a poussé le stylo posé sur son bureau vers moi. Sans le saisir, je l'ai replacé au milieu de la table.*"
+        "text": "*Mme Eunsu a poussé un stylo vers moi sur le bureau. Sans le prendre, je l'ai repoussé au centre de la table.*"
     },
     "day4_after_eunsu_followup_1": {
-        "text": "*Une fois la chaînette de la clé disparue sous son col, j'ai repris la parole.*",
+        "text": "*Une fois la chaînette des clés disparue sous son col, j'ai repris la parole.*",
         "choices": [
-            "Noter ce que je viens d'entendre dans mon carnet",
-            "Demander pourquoi la réponse a changé",
-            "Mettre fin à la conversation et reculer"
+            "Noter ses propos dans mon carnet",
+            "Demander pourquoi sa réponse a changé",
+            "Mettre fin à l'entretien et reculer"
         ]
     },
     "day4_after_eunsu_followup_1_write_1": {
-        "text": "*Quand j'ai retranscrit dans mon carnet qu'elle s'ouvrait de l'intérieur, la professeure a posé un regard silencieux sur ma ligne.*"
+        "text": "*Lorsque j'ai consigné dans mon carnet que la porte s'ouvrait de l'intérieur, elle a baissé les yeux sans un mot sur ce que j'écrivais.*"
     },
     "day4_after_eunsu_followup_1_write_2": {
-        "text": "*Je clipse mon stylo au carnet; cet aveu sur le sous-sol va compléter les trous du dossier.*"
+        "text": "*J'ai clipsé mon stylo sur le carnet refermé. Maintenant que le sous-sol était confirmé, il restait à croiser cela avec les blancs du dossier.*"
     },
     "day4_after_eunsu_followup_1_press_1": {
-        "text": "Répondre selon le règlement de sécurité et te prévenir à part, ce sont deux choses distinctes. Si tu veux tout demander, choisis mieux ton moment."
+        "text": "Répondre selon le règlement de sécurité et te prévenir en privé, ce sont deux choses différentes. Si tu veux tout savoir, choisis mieux ton moment."
     },
     "day4_after_eunsu_followup_1_press_2": {
-        "text": "*Le bout de son doigt a tapoté une fois le coin du dossier. J'ai soutenu son regard sans détourner les yeux.*"
+        "text": "*Son index a tapoté une fois le coin du dossier. J'ai soutenu son regard sans détourner les yeux.*"
     },
     "day4_after_eunsu_followup_2": {
-        "text": "*Profitant de l'instant où sa main s'est arrêtée sur l'onglet du dossier, j'ai reposé une question.*",
+        "text": "*Profitant de l'instant où sa main s'est figée sur l'onglet du dossier, j'ai posé une nouvelle question.*",
         "choices": [
-            "Noter ce que je viens d'entendre dans mon carnet",
-            "Demander pourquoi la réponse a changé",
-            "Mettre fin à la conversation et reculer"
+            "Noter ses propos dans mon carnet",
+            "Demander pourquoi sa réponse a changé",
+            "Mettre fin à l'entretien et reculer"
         ]
     },
     "day4_after_eunsu_followup_2_write_1": {
-        "text": "*Pendant que je notais qu'elle vérifierait les médicaments de l'infirmerie, la professeure s'est penchée pour observer mon écriture.*"
+        "text": "*Pendant que je notais qu'elle vérifierait les médicaments de l'infirmerie, elle s'est penchée pour lire mon écriture.*"
     },
     "day4_after_eunsu_followup_2_write_2": {
-        "text": "*Je corne la page en poche—on voit maintenant exactement où les versions de l'infirmerie et du bureau s'opposent.*"
+        "text": "*J'ai corné le coin de la page en guise de marque. On voit désormais exactement où les versions de l'infirmerie et de la salle des professeurs divergent.*"
     },
     "day4_after_eunsu_followup_2_press_1": {
-        "text": "Ce que je peux te dire comme professeure principale et ce que je consigne comme responsable des dossiers diffèrent. Contentons-nous de ça pour aujourd'hui."
+        "text": "Ce que je te dis comme professeure principale et ce que je consigne comme responsable des dossiers ne se confondent pas. Contente-toi de ça pour aujourd'hui."
     },
     "day4_after_eunsu_followup_2_press_2": {
-        "text": "*Elle repousse le classeur dans un coin du bureau. Je ne détourne pas les yeux.*"
+        "text": "*Elle a repoussé le dossier dans un coin du bureau. Je ne l'ai pas quittée des yeux.*"
     },
     "day4_after_sea_evidence_menu": {
-        "text": "*Devant Sea, il y a un autre angle d'attaque. Par quoi commencer ?*",
+        "text": "*Face à Sea, j'ai d'autres cartes en main. Par quoi commencer ?*",
         "choices": [
-            "Montrer une photo de la gravure sur le toit",
-            "Renseignez-vous sur l'historique de la fermeture forcée de l'application.",
-            "n'en dis pas plus maintenant"
+            "Montrer la photo de la gravure sur le toit",
+            "L'interroger sur l'arrêt forcé de l'application",
+            "Ne rien ajouter pour l'instant"
         ]
     },
     "day4_after_sea_evidence_0_1": {
-        "text": "*Lorsque j'ai allumé la photo gravée sous le grillage, Sea a tenté de m'arracher mon téléphone. Tout d'abord, j'ai éteint l'écran.*"
+        "text": "*Dès que j'ai affiché la photo de la gravure sous le grillage, Sea a tenté de m'arracher le téléphone des mains. J'ai éteint l'écran avant qu'elle n'y arrive.*"
     },
     "day4_after_sea_evidence_0_2": {
-        "text": "Tu es allé sur le toit ? Je t'avais dit de ne pas toucher à la rambarde."
+        "text": "Tu es monté sur le toit ? Je t'avais pourtant dit de ne pas t'approcher de la rambarde."
     },
     "day4_after_sea_evidence_0_3": {
-        "text": "Savez-vous qui l'a gravé ?"
+        "text": "Tu sais qui a gravé ça ?"
     },
     "day4_after_sea_evidence_0_4": {
-        "text": "*Sea a caché sa main gauche derrière son dos et a frotté de son pouce la marque de bague sur son doigt.*"
+        "text": "*Sea a dissimulé sa main gauche dans son dos et frotté du pouce la marque laissée par une bague sur son doigt.*"
     },
     "day4_after_sea_evidence_0_5": {
-        "text": "Où as-tu entendu parler de Seolhwa ? Il n'y avait même pas de nom sur la photo."
+        "text": "Où as-tu entendu parler de Seolhwa ? Il n'y avait même pas son nom sur la photo."
     },
     "day4_after_sea_evidence_0_6": {
-        "text": "*Sea comprit avec un temps de retard que je n'avais pas encore prononcé le nom de Seolhwa. La chaise racla le sol en reculant.*"
+        "text": "*Sea a compris avec un temps de retard que je n'avais pas encore prononcé le nom de Seolhwa. Sa chaise a raclé le sol tandis qu'elle reculait.*"
     },
     "day4_after_sea_evidence_1_1": {
-        "text": "Avez-vous également reçu une alerte lorsque j'ai fermé l'application le premier jour ?"
+        "text": "Tu as aussi reçu une alerte quand j'ai coupé l'application le premier jour ?"
     },
     "day4_after_sea_evidence_1_2": {
-        "text": "*Sea a hoché la tête aussitôt, mais a refermé la bouche en réalisant que sa réponse était sortie trop vite.*"
+        "text": "*Sea a hoché la tête d'instinct, puis a refermé la bouche en réalisant qu'elle s'était trahie trop vite.*"
     },
     "day4_after_sea_evidence_1_3": {
-        "text": "Je pensais que la batterie était morte. Alors j'ai vérifié."
+        "text": "J'ai cru que ta batterie était à plat. C'est pour ça que j'ai vérifié."
     },
     "day4_after_sea_evidence_1_4": {
-        "text": "J'ai seulement fermé l'application. Qu'est-ce que ça a à voir avec la batterie ?"
+        "text": "J'avais juste coupé l'appli, qu'est-ce que la batterie vient faire là-dedans ?"
     },
     "day4_after_sea_evidence_1_5": {
-        "text": "*Le téléphone portable a sonné une fois dans la main de Sea. Sea a arrêté de vibrer sans voir la notification.*"
+        "text": "*Le téléphone a vibré une fois dans la main de Sea. Sans même lire l'alerte, elle a coupé la sonnerie.*"
     },
     "day4_after_sea_evidence_1_6": {
-        "text": "Quand tu coupes l'application, ils m'interrogent aussi. Ils demandent pourquoi je ne t'ai pas arrêté. Je dois leur répondre."
+        "text": "Quand tu la coupes, on me demande des comptes à moi aussi. Pourquoi je ne t'en ai pas empêché. Il faut bien que je réponde quelque chose."
     },
     "day4_after_sea_followup_0": {
-        "text": "*Quand Sea s'est mordue la lèvre en s'interrompant, c'est moi qui l'ai pressée de questions.*",
+        "text": "*Alors que Sea se mordait la lèvre en se taisant, j'ai repris la main pour la pousser dans ses retranchements.*",
         "choices": [
-            "Noter ce que je viens d'entendre dans mon carnet",
-            "Demander pourquoi la réponse a changé",
-            "Mettre fin à la conversation et reculer"
+            "Noter ses propos dans mon carnet",
+            "Demander pourquoi sa version a changé",
+            "Mettre fin à la discussion et reculer"
         ]
     },
     "day4_after_sea_followup_0_write_1": {
-        "text": "*Quand j'ai noté dans mon carnet ce qu'elle avait dit sur la rambarde du toit, Sea a penché la tête pour voir quelle ligne j'écrivais.*"
+        "text": "*Quand j'ai noté dans mon carnet ce qu'elle venait de lâcher sur la rambarde du toit, Sea s'est penchée pour voir quelle ligne j'écrivais.*"
     },
     "day4_after_sea_followup_0_write_2": {
-        "text": "*Je referme le carnet en observant Sea : son visage reste calme, seuls ses doigts s'immobilisent une fraction de seconde sur la table.*"
+        "text": "*J'ai refermé mon carnet et soutenu le regard de Sea. Son visage restait impassible, mais ses doigts se sont figés une fraction de seconde sur le bureau.*"
     },
     "day4_after_sea_followup_0_press_1": {
-        "text": "Sur le moment, je n'avais pas d'autre choix que d'esquiver comme ça. Je ne suis pas la seule autour de toi à accorder son discours."
+        "text": "Sur le moment, je n'avais pas d'autre moyen de m'en sortir. Je ne suis pas la seule autour de toi à devoir accorder son discours."
     },
     "day4_after_sea_followup_0_press_2": {
-        "text": "*Sea a tourné les yeux vers la porte du bureau des élèves. Derrière la vitre dépolie, l'ombre de quelqu'un s'était immobilisée.*"
+        "text": "*Sea a jeté un regard vers la porte du conseil des élèves. Derrière la vitre dépolie, la silhouette de quelqu'un s'était immobilisée.*"
     },
     "day4_after_sea_followup_1": {
-        "text": "*J'ai repris la parole face à Sea qui fixait son téléphone dont la vibration venait de cesser.*",
+        "text": "*J'ai repris la parole face à Sea qui fixait toujours son téléphone silencieux.*",
         "choices": [
-            "Noter ce que je viens d'entendre dans mon carnet",
-            "Demander pourquoi la réponse a changé",
-            "Mettre fin à la conversation et reculer"
+            "Noter ses propos dans mon carnet",
+            "Demander pourquoi sa version a changé",
+            "Mettre fin à la discussion et reculer"
         ]
     },
     "day4_after_sea_followup_1_write_1": {
-        "text": "*Je notai que l'alerte de fermeture de l'application arrivait aussi chez Sea. Ses pupilles vacillèrent légèrement en suivant la pointe de mon stylo.*"
+        "text": "*J'ai inscrit que les alertes de coupure de l'appli parvenaient aussi à Sea. Ses yeux ont légèrement vacillé en suivant la pointe de mon stylo.*"
     },
     "day4_after_sea_followup_1_write_2": {
-        "text": "*Je range le carnet dans mon sac; après ses excuses sur les alertes tuteur, elle en a déjà trop montré.*"
+        "text": "*J'ai glissé le carnet dans la poche avant de mon sac. Après s'être contredite jusque sur les alertes de tuteur, elle ne pouvait plus faire semblant de rien.*"
     },
     "day4_after_sea_followup_1_press_1": {
-        "text": "Je ne pouvais pas te dire la vérité dès le départ. Moi aussi, j'étais obligée de faire mes rapports comme on me l'ordonnait."
+        "text": "Je ne pouvais pas te dire la vérité dès le début. Moi aussi, je n'avais pas d'autre choix que de faire mon rapport comme on me l'exigeait."
     },
     "day4_after_sea_followup_1_press_2": {
-        "text": "*L'ombre projetée sur la vitre du couloir s'est éloignée lentement. Sea n'a pas desserré les lèvres avant que les pas ne s'évanouissent.*"
+        "text": "*L'ombre projetée sur la vitre du couloir s'est éloignée lentement. Sea n'a pas desserré les lèvres tant que les pas ne se sont pas éteints.*"
     }
 }

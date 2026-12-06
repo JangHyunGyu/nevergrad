@@ -1,30 +1,30 @@
 {
     "day3_lunch_start": {
-        "text": "*Pause déjeuner. J'ai ouvert le tiroir de mon bureau, et il y a un mot à l'intérieur.*"
+        "text": "*Pause déjeuner. En ouvrant le tiroir de mon bureau, je découvre un mot glissé à l'intérieur.*"
     },
     "day3_lunch_note_yuna": {
         "text": "*« Sunbae, venez sur le toit à la pause déjeuner, s'il vous plaît. Venez absolument seul. C'est important. — Yuna »*"
     },
     "day3_lunch_note_yuna_2": {
-        "text": "*Au bas du mot, un fil noir est resté accroché, comme s'il était tombé d'une dragonne d'appareil photo.*"
+        "text": "*Au bas du papier adhère un bout de fil noir, comme échappé d'une dragonne d'appareil photo.*"
     },
     "day3_lunch_note_yuna_brief": {
-        "text": "*« Sunbae, venez sur le toit à la pause déjeuner, s'il vous plaît. Il y a quelque chose d'important. — Yuna »*"
+        "text": "*« Sunbae, venez sur le toit à la pause déjeuner, s'il vous plaît. J'ai quelque chose d'important. — Yuna »*"
     },
     "day3_lunch_note_yuna_brief_2": {
-        "text": "*C'est la cadette du club photo que j'ai saluée brièvement sur le terrain. La fin des lettres est appuyée, comme si elles avaient été tracées à la hâte.*"
+        "text": "*C'est cette élève du club photo que j'avais brièvement saluée dans la cour. Les derniers traits sont écrasés sur le papier, comme tracés à la hâte.*"
     },
     "day3_lunch_note_unknown": {
         "text": "*« Sunbae, venez sur le toit à la pause déjeuner, s'il vous plaît. Venez absolument seul. C'est important. — Yuna »*"
     },
     "day3_lunch_note_unknown_2": {
-        "text": "*Yuna. Je n'ai jamais entendu ce nom. Je me demandai si quelqu'un n'avait pas glissé ce mot par erreur dans le casier d'un élève d'une autre classe.*"
+        "text": "*Yuna. Ce nom ne me dit rien. Je me demande si ce mot n'était pas destiné à un aîné d'une autre classe et n'a pas fini dans mon tiroir par erreur.*"
     },
     "day3_lunch_note_unknown_3": {
-        "text": "*Je plie le mot dans ma poche ; seul le contact rêche du papier reste au bout de mes doigts.*"
+        "text": "*Je plie le billet et le glisse dans ma poche. Seule la texture rêche du papier demeure au bout de mes doigts.*"
     },
     "day3_lunch_choice_no_yuna": {
-        "text": "*...Qu'est-ce que je fais ?*",
+        "text": "*Où aller ?*",
         "choices": [
             "Déjeuner avec Sea",
             "Aller à l'infirmerie",
@@ -32,7 +32,7 @@
         ]
     },
     "day3_lunch_choice": {
-        "text": "*...Qu'est-ce que je fais ?*",
+        "text": "*Où aller ?*",
         "choices": [
             "Aller sur le toit",
             "Déjeuner avec Sea",
@@ -41,37 +41,37 @@
         ]
     },
     "day3_lunch_rooftop_1": {
-        "text": "...Vous êtes venu."
+        "text": "Merci d'être venu."
     },
     "day3_lunch_rooftop_2": {
-        "text": "*Yuna sortit l'appareil photo qu'elle tenait contre elle.*\n\nC'est pour me montrer ça que tu m'as appelé ici ?"
+        "text": "*Yuna sort l'appareil photo qu'elle tenait serré contre elle.*\n\nC'est pour me montrer ça que tu m'as fait monter ?"
     },
     "day3_lunch_rooftop_3": {
-        "text": "*Yuna me tend l'appareil si crispée que ses phalanges blanchissent.*"
+        "text": "*En me tendant l'appareil, Yuna serre tellement fort que ses phalanges en blanchissent.*"
     },
     "day3_lunch_rooftop_4": {
-        "text": "...Faites défiler."
+        "text": "Faites défiler."
     },
     "day3_lunch_rooftop_5": {
-        "text": "*Lorsque je pris l'appareil, une photo s'afficha sur l'écran.*\n\nJe n'ai qu'à les faire défiler sur le côté ?"
+        "text": "*Je prends l'appareil en main ; une photo s'affiche déjà sur le petit écran.*\n\nJe fais juste défiler vers le côté ?"
     },
     "day3_lunch_rooftop_6": {
-        "text": "*Un élève aux cheveux noirs courts se tient devant le portail du lycée. Le badge de son uniforme raide porte le nom « Kim Dojin ».*\n\nKim Dojin ? Un nouveau aussi ?"
+        "text": "*Un élève aux cheveux noirs coupés court se tient devant le portail du lycée. Sur son uniforme encore raide, le badge indique « Kim Dojin ».*\n\nKim Dojin ? C'était un nouveau, lui aussi ?"
     },
     "day3_lunch_rooftop_7": {
-        "text": "*Quand j'ai appuyé sur le bouton pour passer à la photo suivante, Yuna a ajouté à voix basse.*\n\nRegardez aussi la suivante, s'il vous plaît. Jusqu'au badge."
+        "text": "*Lorsque j'appuie sur le bouton pour passer à la photo suivante, Yuna ajoute à voix basse :*\n\nRegardez aussi la suivante, s'il vous plaît. Jusqu'au badge."
     },
     "day3_lunch_rooftop_8": {
         "text": "*Même portail, cheveux bruns. Le badge indique « Park Seojin ».*\n\nPark Seojin. Le nom est différent, pourtant ce regard…"
     },
     "day3_lunch_rooftop_9": {
-        "text": "*Quand j'ai fait défiler la photo suivante du pouce, le regard de Yuna a suivi l'écran.*\n\nIl y en a encore. Regardez jusqu'au bout."
+        "text": "*Alors que je fais défiler la photo suivante du pouce, les yeux de Yuna suivent l'écran.*\n\nIl y en a encore. Regardez jusqu'au bout."
     },
     "day3_lunch_rooftop_10": {
-        "text": "*La photo suivante montre un garçon aux cheveux longs et au visage émacié. Son badge porte le nom « Kim Taeho ».*\n\nKim Taeho. Encore le même portail. Elle date de quand ?"
+        "text": "*La suivante montre un garçon aux cheveux longs et aux traits émaciés. Le badge porte le nom « Kim Taeho ».*\n\nKim Taeho. Toujours le même portail. Tu l'as prise quand ?"
     },
     "day3_lunch_rooftop_11": {
-        "text": "*Tandis que les photos défilaient l'une après l'autre, Yuna a repris d'un ton pressant.*\n\nAllez jusqu'à la dernière, s'il vous plaît. Ne vous arrêtez pas au milieu."
+        "text": "*Tandis que les photos défilent à la suite, Yuna reprend d'une voix pressante :*\n\nAllez jusqu'à la dernière, s'il vous plaît. Ne vous arrêtez pas en chemin."
     },
     "day3_lunch_rooftop_12": {
         "text": "*La toute dernière photo montre le portail du lycée au matin de mon premier jour.*"
@@ -80,61 +80,61 @@
         "text": "*C'est ma photo.*"
     },
     "day3_lunch_rooftop_14": {
-        "text": "*J'observai de nouveau le badge sur la photo.*\n\nC'est mon nom. Pourtant, sur toutes les photos d'avant, les noms sont différents."
+        "text": "*Je scrute de nouveau le badge sur la photo.*\n\nC'est mon nom. Pourtant, sur toutes les photos d'avant, les noms sont différents."
     },
     "day3_lunch_rooftop_15": {
-        "text": "*Incapable de lâcher l'appareil, j'appuyai sur retour pour faire défiler les clichés depuis le tout premier.*\n\nAttends. J'ai forcément mal vu."
+        "text": "*Incapable de lâcher l'appareil, j'appuie sur retour pour reparcourir les clichés depuis le tout premier.*\n\nAttends. J'ai forcément mal vu."
     },
     "day3_lunch_rooftop_16": {
-        "text": "Les cheveux et les badges. Ne regardez pas que ça."
+        "text": "La couleur des cheveux et les badges. Ne regardez pas que ça."
     },
     "day3_lunch_rooftop_17": {
-        "text": "Les yeux, le nez, la bouche. Pareils. Yuna, c'est mon visage."
+        "text": "Les yeux, le nez, la bouche... tout est pareil. Yuna, c'est mon visage."
     },
     "day3_lunch_rooftop_18": {
-        "text": "13 photos. 13 badges, et c'est toujours moi. Comment tu as pris ça ?"
+        "text": "Treize photos. Treize badges différents, et c'est toujours moi. Comment tu as pris ça ?"
     },
     "day3_lunch_rooftop_19": {
-        "text": "Je n'ai pas touché à ces photos. Sunbae, regardez-moi, s'il vous plaît.\n\n*Après ces mots, Yuna ne regarde plus que moi, les yeux rougis.*"
+        "text": "Je n'ai pas retouché ces photos. Sunbae, regardez-moi, s'il vous plaît.\n\n*Après ces mots, Yuna pose ses yeux rougis droit sur moi, sans les détourner.*"
     },
     "day3_lunch_rooftop_20": {
-        "text": "*L'écran de l'appareil photo que je tiens tremble légèrement.*\n\nJe serais venu plusieurs fois ? Je pensais que c'était la première."
+        "text": "*L'écran de l'appareil tremble au bout de mes doigts.*\n\nTu veux dire que je suis venu plusieurs fois ? Pourtant, c'est la première fois que je viens ici."
     },
     "day3_lunch_rooftop_21": {
-        "text": "*Yuna se mord fort la lèvre; autour de son cou, l'extrémité de la lanière est toute effilochée.*\n\nVous avez beau vérifier, ça ne changera rien. S'il vous plaît, écoutez-moi."
+        "text": "*Yuna se mord fort la lèvre ; autour de son cou, le bout de la dragonne est tout effiloché.*\n\nVous aurez beau vérifier, ça ne changera rien. Sunbae, écoutez-moi, s'il vous plaît."
     },
     "day3_lunch_rooftop_22": {
-        "text": "*Les mots se sont bloqués dès la première syllabe. La dernière photo est toujours affichée à l'écran.*\n\nOù sont passés tous ces gens ?"
+        "text": "*Les mots me restent coincés dès la première syllabe. À l'écran, la dernière photo est toujours affichée.*\n\nOù sont passés tous ces gens ?"
     },
     "day3_lunch_rooftop_23": {
         "text": "*Yuna entrouvre péniblement les lèvres. Sa voix est si basse qu'elle se perd presque dans le vent.*"
     },
     "day3_lunch_rooftop_24": {
-        "text": "...À chaque fois, ils disparaissent. Une semaine au plus."
+        "text": "Ils disparaissent à chaque fois. Une semaine, tout au plus."
     },
     "day3_lunch_rooftop_25": {
-        "text": "Qu'est-ce que tu veux dire par disparaître ? Qu'ils ont tous été transférés ailleurs ?"
+        "text": "Qu'est-ce que tu entends par « disparaître » ? Qu'ils ont tous changé de lycée ?"
     },
     "day3_lunch_rooftop_26": {
-        "text": "Vous êtes le treizième."
+        "text": "C'est vous le treizième, Sunbae."
     },
     "day3_lunch_rooftop_27": {
-        "text": "*Je desserrai mon nœud de cravate. Malgré le vent froid sur le toit, j'avais la gorge nouée.*\n\nAttends une seconde. Laisse-moi reprendre mon souffle."
+        "text": "*Je desserre mon nœud de cravate. Malgré le vent glacé sur le toit, j'ai la gorge complètement nouée.*\n\nAttends une seconde. Laisse-moi reprendre mon souffle."
     },
     "day3_lunch_rooftop_28": {
-        "text": "*Yuna me mit dans la main un petit étui contenant une copie sur carte SD. Quand je voulus le lui rendre, elle secoua la tête.*\n\nCe ne serait pas plus sûr que tu la gardes ?"
+        "text": "*Yuna me glisse dans la main un petit étui contenant une copie sur carte SD. Lorsque j'essaie de le lui rendre, elle secoue la tête.*\n\nCe ne serait pas mieux que ce soit toi qui la gardes ?"
     },
     "day3_lunch_rooftop_29": {
-        "text": "...Gardez-le."
+        "text": "Gardez-la."
     },
     "day3_lunch_rooftop_30": {
-        "text": "*Une larme perle au bout des cils de Yuna. Elle n'essuie pas ses yeux.*\n\nD'accord, je le garde. Et toi, ça va ?"
+        "text": "*Une lueur humide perle au bout des cils de Yuna, sans qu'elle cherche à essuyer ses yeux.*\n\nD'accord, je la garde. Et toi, ça va ?"
     },
     "day3_lunch_door_1": {
-        "text": "*Derrière moi, la porte en fer claqua d'un coup. La résonance métallique dévala les murs de la cage d'escalier.*"
+        "text": "*Dans mon dos, la porte métallique claque d'un coup sec. La résonance du fer dévale les murs de la cage d'escalier.*"
     },
     "day3_lunch_door_2": {
-        "text": "*Je pousse, elle ne s'ouvre pas.*\n\nElle est verrouillée. De l'extérieur."
+        "text": "*J'ai beau pousser le battant, rien ne bouge.*\n\nC'est fermé à clé. De l'extérieur."
     },
     "day3_lunch_door_3": {
         "text": "Sunbae, ils nous ont repérés."
@@ -147,42 +147,42 @@
         ]
     },
     "day3_lunch_door_bang": {
-        "text": "Il y a quelqu'un ? Ouvrez la porte, s'il vous plaît !\n\n*J'ai tambouriné contre la porte en fer jusqu'à m'en brûler les paumes. Au bout d'environ cinq minutes, un déclic a retenti à l'intérieur de la poignée et la porte s'est entrouverte toute seule.*\n\nYuna, c'est ouvert. Sortons."
+        "text": "Il y a quelqu'un ? Ouvrez la porte, s'il vous plaît !\n\n*Je tambourine contre la porte métallique jusqu'à en avoir les paumes cuisantes. Au bout de cinq bonnes minutes, un déclic retentit dans la serrure et le battant s'entrouvre tout seul.*\n\nYuna, c'est ouvert. Sortons."
     },
     "day3_lunch_door_wait": {
-        "text": "*J'ai tenu les épaules crispées de Yuna pour l'apaiser. Environ cinq minutes plus tard, un déclic est venu de la poignée verrouillée et la porte s'est entrouverte.*\n\nViens doucement. La porte est ouverte."
+        "text": "*Je pose les mains sur les épaules crispées de Yuna pour la calmer. Cinq minutes plus tard environ, un déclic retentit dans la serrure bloquée et la porte s'entrouvre.*\n\nViens doucement. La porte est ouverte."
     },
     "day3_lunch_door_open": {
-        "text": "Il n'y a personne. Et aucun cadenas non plus pour verrouiller de l'extérieur.\n\n*Je descends l'escalier. Yuna me suit sans un mot.*"
+        "text": "Il n'y a personne. Et je ne vois aucun cadenas non plus pour fermer de dehors.\n\n*Je descends l'escalier. Yuna me suit sans un mot.*"
     },
     "day3_lunch_door_open_2": {
-        "text": "*Le bruit de l'écran de l'appareil qu'on fait défiler reste encore au bout de mes doigts. Clic. Clic. Clic.*"
+        "text": "*La sensation du petit déclic à chaque photo qui défilait me reste encore au bout du pouce.*"
     },
     "day3_lunch_door_open_3": {
-        "text": "*Les carreaux carrés de la cage d'escalier s'alignent comme les badges sur ces photos.*"
+        "text": "*Les dalles carrées du palier s'alignent comme autant de badges sur ces photos.*"
     },
     "day3_lunch_door_open_4": {
-        "text": "Dans mon ancienne école, avec Minsu… Non, attends. Je me souviens plus de la suite."
+        "text": "Dans mon ancien lycée, avec Minsu… Non, attends. Je n'arrive plus à me souvenir de la suite."
     },
     "day3_lunch_door_open_5": {
-        "text": "*Mon pied a dérapé au bord de la marche. Yuna a brièvement retenu le bout de ma manche.*\n\nSunbae, marchez doucement pour l'instant. Vous n'avez pas besoin de parler."
+        "text": "*Mon pied dérape au bord d'une marche. Yuna me retient aussitôt par le bout de la manche.*\n\nSunbae, marchez doucement pour l'instant. Vous n'avez pas besoin de parler."
     },
     "day3_lunch_door_open_6": {
-        "text": "*La dernière marche se déroba sous mes pieds et mon estomac se noua. Comme je me pliais en avant, Yuna descendit une marche pour me soutenir le bras et désigna le mur du palier.*\n\nSunbae, appuyez-vous ici et reprenez votre souffle un instant."
+        "text": "*Mon pied rate la dernière marche et mon estomac se retourne. Tandis que je me plie en deux, Yuna descend d'une marche pour me soutenir le bras et désigne le mur du palier.*\n\nSunbae, appuyez-vous ici et reprenez votre souffle un instant."
     },
     "day3_lunch_nametag_1": {
-        "text": "*...Mon regard descend vers le badge sur ma poitrine. Mon nom. Trois syllabes que j'ai épinglées chaque matin.*"
+        "text": "*Mon regard descend vers mon badge. Mon propre nom. Celui que j'épingle chaque matin.*"
     },
     "day3_lunch_nametag_2": {
-        "text": "*— Soudain, ça semble étranger, comme un mot d'une autre langue. Je l'ai touché du bout des doigts. Seule la sensation du plastique m'est revenue.*",
+        "text": "*Il me paraît tout à coup étranger. Je l'effleure du bout des doigts : seul le contact froid du plastique me répond.*",
         "choices": [
             "Toucher encore le badge",
-            "Vérifier avec Yuna",
-            "Respirer puis avancer"
+            "Vérifier auprès de Yuna",
+            "Reprendre mon souffle et continuer"
         ]
     },
     "day3_lunch_door_open_7": {
-        "text": "*L'étui de la carte mémoire dans ma poche heurte doucement mes phalanges à chaque pas.*"
+        "text": "*Dans ma poche, l'étui de la carte mémoire vient heurter ma main à chaque pas. L'angle en plastique froid n'arrête pas de me raccrocher les doigts.*"
     },
     "day3_lunch_door_open_8": {
         "text": "*En avançant dans le couloir, je regarde les élèves que je croise. Certains commencent à me saluer, puis referment la bouche. D'autres passent comme s'ils voyaient mon visage pour la première fois.*"
@@ -191,10 +191,10 @@
         "text": "Sunbae, les photos... ne les montrez à personne. Surtout pas aux professeurs."
     },
     "day3_lunch_door_open_10": {
-        "text": "...Compris."
+        "text": "Compris."
     },
     "day3_lunch_door_open_11": {
-        "text": "Rentrez maintenant, et ne perdez surtout pas cette carte.\n\n*Nous nous séparons au rez-de-chaussée. Avant de tourner, Yuna serre son appareil contre elle et me jette un dernier regard.*"
+        "text": "Sunbae, rentrez maintenant. Et ne perdez surtout pas cette carte.\n\n*Nous nous séparons au rez-de-chaussée. Avant de tourner au coin, Yuna serre son appareil contre elle et me jette un dernier coup d'œil.*"
     },
     "day3_lunch_door_open_12": {
         "text": "*Je me retrouve seul. Le couloir est long.*"
@@ -203,60 +203,60 @@
         "text": "Tu manges avec moi aujourd'hui, non ?"
     },
     "day3_lunch_sea_2": {
-        "text": "*Sea me fait signe par-dessus une table; elle m'a déjà gardé la place d'en face avec un deuxième verre d'eau.*"
+        "text": "*Sea me fait signe par-dessus la table ; elle m'a déjà gardé la place d'en face, avec un second verre d'eau posé devant.*"
     },
     "day3_lunch_sea_3": {
-        "text": "*Je m’assois en face de Sea. Elle regarde mon plateau.*"
+        "text": "*Je m'assois en face d'elle. Sea jette un œil à mon plateau.*"
     },
     "day3_lunch_sea_4": {
-        "text": "Le menu d'aujourd'hui est pas mal. {name}, tu aimes le maquereau, non."
+        "text": "Le menu est pas mal aujourd'hui. Tu aimes le maquereau, {name}, non ?"
     },
     "day3_lunch_sea_5": {
-        "text": "J'aime le maquereau, mais je te l'ai jamais dit."
+        "text": "C'est vrai que j'aime le maquereau, mais je ne te l'ai jamais dit."
     },
     "day3_lunch_sea_6": {
-        "text": "*J'immobilisai mes baguettes et regardai Sea.*",
+        "text": "*J'arrête mes baguettes en l'air et dévisage Sea.*",
         "choices": [
-            "Demander franchement",
-            "Le tourner en plaisanterie",
+            "Lui demander franchement",
+            "Tourner ça en plaisanterie",
             "Observer son expression"
         ]
     },
     "day3_lunch_sea_7": {
-        "text": "Tu as toujours aimé ça… enfin non, je veux dire que tout à l'heure tu as regardé ce plat en premier."
+        "text": "Tu as toujours aimé ça… Ah, non, je veux dire : au self tout à l'heure, tes yeux se sont posés tout de suite sur ce plat."
     },
     "day3_lunch_sea_8": {
-        "text": "*Le bout des baguettes de Sea s'arrête au-dessus d'un morceau de maquereau. Son sourire reste le même pendant qu'elle attend ma réponse.*\n\nPrendre le poisson en premier, ça veut pas dire qu'on l'aime."
+        "text": "*La pointe des baguettes de Sea s'immobilise au-dessus d'un morceau de maquereau. Tandis qu'elle attend ma réponse, son sourire ne bouge pas d'un millimètre.*\n\nPrendre du poisson en premier, ça ne veut pas forcément dire qu'on l'aime."
     },
     "day3_lunch_sea_9": {
-        "text": "...{name}, on dirait que tu te balades tout seul en ce moment, non ?"
+        "text": "{name}, on dirait que tu te balades souvent tout seul ces derniers temps, non ?"
     },
     "day3_lunch_sea_10": {
-        "text": "Vraiment ? Pas vraiment."
+        "text": "Ah bon ? Pas tellement, pourtant."
     },
     "day3_lunch_sea_11": {
-        "text": "...Alors ça va."
+        "text": "Alors tant mieux."
     },
     "day3_lunch_sea_12": {
-        "text": "*Sea s'arrêta alors qu'elle saisissait un accompagnement avec ses baguettes. Elle garda les yeux rivés sur son plateau un moment.*\n\nPourquoi ? Je n'ai pas le droit de me balader seul ?"
+        "text": "*Sea s'interrompt au moment de saisir un accompagnement entre ses baguettes et garde longuement les yeux rivés sur son plateau.*\n\nPourquoi ? J'ai pas le droit de me balader tout seul ?"
     },
     "day3_lunch_sea_13": {
-        "text": "Non, pour rien. C'est juste que j'aimerais que tu me répondes tout de suite quand je te pose une question.\n\n*Il y a du bruit partout autour. Ce n'est qu'à notre table que le cliquetis des baguettes sur le plateau résonnait si nettement.*"
+        "text": "Non, comme ça. C'est juste que j'aimerais que tu me répondes du tac au tac quand je te pose une question.\n\n*Autour de nous, la cantine bruit de voix. Seul le cliquetis des baguettes contre le métal résonne avec netteté à notre table.*"
     },
     "day3_lunch_sea_14": {
-        "text": "...Tu me caches quelque chose, n'est-ce pas."
+        "text": "Tu me caches quelque chose, pas vrai ?"
     },
     "day3_lunch_sea_15": {
-        "text": "*Sa voix baissa. Ses doigts se crispèrent sur ses baguettes et le morceau de maquereau se fendit net en deux.*\n\nQu'est-ce qui te prend tout à coup ?"
+        "text": "*Sa voix baisse d'un ton. Ses doigts se crispent sur ses baguettes, et le morceau de maquereau se fend net en deux.*\n\nQu'est-ce que tu racontes tout d'un coup ?"
     },
     "day3_lunch_sea_16": {
-        "text": "...Je plaisante. Mange."
+        "text": "Je plaisante. Mange."
     },
     "day3_lunch_sea_17": {
-        "text": "*Le coin des lèvres de Sea remonta, mais son regard ne se radoucit pas le moins du monde.*\n\n…Bon. Mangeons."
+        "text": "*Ses lèvres se relèvent de nouveau, mais ses prunelles ne se décrispent pas d'un pouce.*\n\n…Ouais. Mangeons."
     },
     "day3_lunch_riin_1": {
-        "text": "*J'ouvris la porte de l'infirmerie. L'odeur de désinfectant me piqua le nez. L'infirmière scolaire, debout devant l'armoire, se tourna vers moi.*\n\nMadame, je peux me reposer ici un instant ?"
+        "text": "*J'ouvre la porte de l'infirmerie. L'odeur d'antiseptique me pique aussitôt les narines. Debout devant l'armoire, l'infirmière scolaire se retourne.*\n\nMadame, je peux me reposer ici un instant ?"
     },
     "day3_lunch_riin_first": {
         "text": "Qu'est-ce qui ne va pas, {name} ? Tu n'as pas l'air bien."
@@ -268,84 +268,84 @@
         "text": "Qu'est-ce qui se passe, {name} ? Tu n'as pas bonne mine."
     },
     "day3_lunch_riin_3": {
-        "text": "J'ai un peu le vertige."
+        "text": "J'ai un peu la tête qui tourne."
     },
     "day3_lunch_riin_4": {
         "text": "*Elle montre le lit du fond, s'approche et pose une main fraîche sur mon front.*\n\nReste assis là. Je vais d'abord vérifier si tu as de la fièvre."
     },
     "day3_lunch_riin_5": {
-        "text": "Pas de fièvre... mais ton teint n'est pas bon."
+        "text": "Pas de fièvre… mais tu as mauvaise mine."
     },
     "day3_lunch_riin_6": {
-        "text": "*L'infirmière Riin se retourne et ouvre l'armoire. Je vois son dos. Elle prend un flacon, le repose, puis saisit celui d'à côté.*\n\nC'est quel médicament ? Pour les vertiges ?"
+        "text": "*Mme Riin me tourne le dos pour ouvrir l'armoire. Elle soulève un flacon, le repose, puis saisit celui d'à côté.*\n\nC'est quel médicament ? Contre les étourdissements ?"
     },
     "day3_lunch_riin_7": {
-        "text": "J'ai une boisson aux électrolytes. Si tu as le vertige, prends juste une gorgée."
+        "text": "J'ai une boisson aux électrolytes. Si la tête te tourne, bois-en juste une gorgée."
     },
     "day3_lunch_riin_8": {
-        "text": "*Riin se retourne avec un gobelet transparent de liquide violet pâle. De petites ondulations se forment sans cesse à la surface.*\n\nC'est sa couleur normale ? Ça ressemble pas à une boisson ordinaire."
+        "text": "*Quand Mme Riin se retourne, elle tient un gobelet transparent rempli d'un liquide violet pâle. De fines ondulations continuent d'agiter la surface.*\n\nC'est normal, cette couleur ? Ça n'a pas l'air d'une boisson ordinaire."
     },
     "day3_lunch_riin_9": {
         "text": "C'est un mélange de vitamines et d'électrolytes. Le goût n'est peut-être pas terrible."
     },
     "day3_lunch_riin_choice": {
-        "text": "*Mme Riin sourit et me tend le verre, mais son autre main reste près du robinet de l’évier.*\n\nAttendez. Je suis obligé de le boire ?",
+        "text": "*Mme Riin sourit et me tend le gobelet, mais son autre main reste près du robinet de l'évier.*\n\nAttendez, madame. Je suis obligé de le boire ?",
         "choices": [
             "Boire",
             "Refuser"
         ]
     },
     "day3_lunch_riin_drink_1": {
-        "text": "*J'en bois une gorgée. Un goût amer reste sous ma langue. Ma bouche est légèrement sèche.*\n\nC'est amer. Une gorgée suffit, vous avez dit ?"
+        "text": "*J'en bois une gorgée. Un goût amer reste sous ma langue. Ma bouche est légèrement sèche.*\n\nC'est amer. Vous avez bien dit qu'une gorgée suffisait ?"
     },
     "day3_lunch_riin_drink_2": {
-        "text": "...Tu n'es pas oblige de tout boire. Le gout est un peu special, non ?"
+        "text": "Tu n'es pas obligé de tout boire. Le goût est un peu particulier, non ?"
     },
     "day3_lunch_riin_drink_3": {
-        "text": "*Mme Riin reprit le gobelet entamé et se tourna vers l'évier. Tandis qu'elle y versait le liquide, je vis de profil qu'elle se mordait durement la lèvre.*"
+        "text": "*Mme Riin reprend le gobelet entamé et se tourne vers l'évier. Tandis qu'elle y verse le liquide, je l'aperçois de profil en train de se mordre durement la lèvre.*"
     },
     "day3_lunch_riin_refuse_1": {
-        "text": "...Ah bon ? D'accord."
+        "text": "Ah bon ? Pas de souci."
     },
     "day3_lunch_riin_refuse_2": {
-        "text": "*Elle reprit le gobelet et le vida dans l'évier. Dès que l'eau du robinet le toucha, le liquide violet devint aussitôt transparent.*\n\n…Sa couleur disparaît dès qu'il touche l'eau."
+        "text": "*Elle reprend le gobelet et le vide dans l'évier. Au contact de l'eau du robinet, le liquide violet devient aussitôt transparent.*\n\n…La couleur disparaît dès qu'il touche l'eau."
     },
     "day3_lunch_alone_1": {
-        "text": "*Je suis resté en classe et j'ai mangé seul. Par la fenêtre, je vois la cour. Des élèves jouent au foot.*"
+        "text": "*Je reste en classe pour déjeuner seul. Par la fenêtre, j'aperçois la cour où des élèves jouent au foot.*"
     },
     "day3_lunch_alone_2": {
-        "text": "*Les bruits du terrain se sont coupés à la fenêtre. Il ne reste que la pointe de mes baguettes raclant un compartiment de la boîte-repas.*"
+        "text": "*Le brouhaha du terrain meurt contre la vitre. Il ne reste plus que le raclement de mes baguettes au fond du bentô.*"
     },
     "day3_lunch_alone_3": {
-        "text": "*Je me retournai vers le bureau vide de Seolhwa, derrière moi. Seul le rideau près de la fenêtre ondulait dans la brise, et la date du mercredi venait d'être inscrite dans un coin du tableau.*"
+        "text": "*Je me retourne vers le bureau vide de Seolhwa, juste derrière moi. Seul le rideau près de la fenêtre frémit dans la brise, et la date du mercredi vient d'être inscrite dans un coin du tableau.*"
     },
     "day3_lunch_alone_4": {
-        "text": "*Il y a des marques de crayon sur le bureau de Seolhwa. Une écriture très fine. **'Sors d’ici'***"
+        "text": "*Sur le bureau de Seolhwa, une inscription au crayon se dessine en lettres très fines : **« Sors d'ici »***"
     },
     "day3_lunch_alone_5": {
-        "text": "*Mes baguettes s'arrêtèrent dans le vide. Mes doigts lâchèrent prise et le métal heurta sèchement le couvercle du bentô.*"
+        "text": "*Mes baguettes se figent en l'air. Mes doigts lâchent prise et le métal claque sèchement sur le couvercle du bentô.*"
     },
     "day3_lunch_alone_6": {
-        "text": "*Je passe ma main sur la surface du bureau. C'est gravé profondément. Ce n'a pas été écrit une seule fois. Plusieurs fois. Des traces des mêmes mots écrits encore et encore.*"
+        "text": "*Je passe les doigts sur le bois du bureau. Le sillon est profond. On n'a pas écrit ça d'un seul trait : les mêmes lettres ont été repassées avec force, encore et encore.*"
     },
     "day3_lunch_alone_7": {
-        "text": "*...L'écriture est là même que celle du casier. Mon écriture.*"
+        "text": "*L'écriture est la même que celle du casier. La mienne.*"
     },
     "day3_lunch_alone_8": {
-        "text": "*J’ai reposé mes baguettes et refermé le bentô.*"
+        "text": "*Je repose mes baguettes et referme le bentô.*"
     },
     "day3_lunch_end": {
-        "text": "*La première sonnerie retentit et les élèves affluèrent du couloir. Glissés sous mon bureau, mes doigts peinaient à se réchauffer.*"
+        "text": "*La première sonnerie retentit et les élèves affluent du couloir. Glissés sous mon bureau, mes doigts peinent à se réchauffer.*"
     },
     "day3_lunch_yuna_pocket_choice": {
-        "text": "*Au coin du couloir, je pressai de la paume l'étui de la carte SD dans ma poche.*",
+        "text": "*À l'angle du couloir, je presse de la paume l'étui de la carte SD au fond de ma poche.*",
         "choices": [
             "Ouvrir l'étui et vérifier la surface de la carte SD",
             "Regarder la date du jour sur le calendrier scolaire affiché dans le couloir"
         ]
     },
     "day3_lunch_yuna_pkt_1": {
-        "text": "*Je sortis le petit étui en plastique de ma poche et en soulevai légèrement le couvercle.*"
+        "text": "*Je sors le petit étui en plastique de ma poche et entrouvre le couvercle.*"
     },
     "day3_lunch_yuna_pkt_2": {
         "text": "*Sur le coin de la carte SD figurait une fine entaille que Yuna avait tracée à l'ongle : un repère laissé pour ne pas la confondre avec l'originale.*"
@@ -354,10 +354,10 @@
         "text": "Treize photos. Des noms différents, mais chaque visage était le mien."
     },
     "day3_lunch_yuna_pkt_4": {
-        "text": "*Je l'ai marmonné dans ma barbe. C'était ma voix, mais j'avais l'impression de répéter les mots de quelqu'un d'autre.*"
+        "text": "*À marmonner ça tout bas, j'ai l'impression de répéter les mots d'un étranger avec ma propre voix.*"
     },
     "day3_lunch_yuna_pkt_5": {
-        "text": "*Je me suis dirigé vers le tableau d'affichage du couloir et j'ai regardé à travers la vitre le calendrier scolaire.*"
+        "text": "*Je m'approche du panneau d'affichage dans le couloir et observe le calendrier scolaire derrière la vitre.*"
     },
     "day3_lunch_yuna_pkt_6": {
         "text": "*La case du mercredi est vide, tandis que le vendredi est entouré d'un gros cercle au feutre rouge.*"
@@ -366,135 +366,135 @@
         "text": "*Yuna a parlé d'une semaine tout au plus. Vendredi, ça fera exactement cinq jours.*"
     },
     "day3_lunch_yuna_pkt_8": {
-        "text": "*Il reste deux jours. Après vendredi, la treizième photo serait classée comme les douze précédentes.*"
+        "text": "*Il reste deux jours. Passé vendredi, la treizième photo sera classée comme les douze précédentes.*"
     },
     "day3_lunch_yuna_pkt_9": {
         "text": "*Au bruit de la porte de la salle des profs qui s'ouvre au fond du couloir, je rajuste mon sac sur l'épaule.*"
     },
     "day3_lunch_yuna_pkt_10": {
-        "text": "*Je me suis dirigé vers la porte d'entrée de la classe, au rythme de quelqu'un qui n'a rien à cacher.*"
+        "text": "*D'un pas mesuré, comme si de rien n'était, je gagne la porte avant de la classe.*"
     },
     "day3_lunch_yuna_pkt_11": {
-        "text": "*Avant de toucher la poignée, j'ai essuyé une fois ma paume moite contre la couture de mon pantalon.*"
+        "text": "*Avant de saisir la poignée, j'essuie ma paume moite contre la couture de mon pantalon.*"
     },
     "day3_lunch_sea_tray_choice": {
-        "text": "*Sea se tenait avec son plateau et tendit la main pour empiler le mien dessus comme si c'était naturel.*",
+        "text": "*Sea se lève avec son plateau et tend naturellement la main pour y empiler le mien.*",
         "choices": [
-            "Proposer de porter mon propre plateau et de marcher à ses côtés jusqu'au retour",
-            "Montrez l'élastique à cheveux bleu marine autour du poignet de Sea."
+            "Dire que je porte mon plateau et marcher à côté d'elle jusqu'au retour",
+            "Désigner l'élastique bleu marine autour du poignet de Sea"
         ]
     },
     "day3_lunch_sea_try_1": {
-        "text": "Je porte le mien. Je ne vais pas laisser la déléguée s’occuper aussi de mon plateau."
+        "text": "Je porte le mien. Je ne vais pas laisser la déléguée s'occuper aussi de mon plateau."
     },
     "day3_lunch_sea_try_2": {
-        "text": "*Sea retira sa main avec un petit rire.*"
+        "text": "*Sea retire sa main avec un bref rire.*"
     },
     "day3_lunch_sea_try_3": {
-        "text": "D’accord. Mais on va ensemble au retour des plateaux. Sinon, tu vas encore partir ailleurs."
+        "text": "D'accord. Mais on va ensemble jusqu'au retour des plateaux. Sinon, tu vas encore filer ailleurs."
     },
     "day3_lunch_sea_try_4": {
-        "text": "Où pourrais-je m'égarer ? Partout dans cette école, c'est pareil."
+        "text": "Où veux-tu que je file ? Tout se ressemble dans ce lycée."
     },
     "day3_lunch_sea_try_5": {
-        "text": "Le toit, l’ancien bâtiment... Il y a plus d’endroits inutiles que tu ne le crois."
+        "text": "Le toit, l'ancien bâtiment… Il y a plus d'endroits où tu n'as rien à faire que tu ne le crois."
     },
     "day3_lunch_sea_try_6": {
-        "text": "Cet élastique à cheveux autour de ton poignet. Je ne me souviens pas l'avoir vu hier. Est-ce nouveau ?"
+        "text": "Cet élastique autour de ton poignet… je ne l'avais pas vu hier, il est neuf ?"
     },
     "day3_lunch_sea_try_7": {
-        "text": "*Sea a touché l'élastique bleu marine de son poignet gauche avec sa main libre.*"
+        "text": "*De sa main libre, Sea effleure l'élastique bleu marine passé à son poignet gauche.*"
     },
     "day3_lunch_sea_try_8": {
         "text": "Je le garde pour le sport ou pour ranger les dossiers. Pourquoi ? Ça ne me va pas ?"
     },
     "day3_lunch_sea_try_9": {
-        "text": "Non, c'est juste effiloché. Je pensais que tu l'avais depuis un moment."
+        "text": "Non, comme il est tout peluché, je me disais que tu devais l'avoir depuis longtemps."
     },
     "day3_lunch_sea_try_10": {
-        "text": "Je ne change pas ce dont j’ai l’habitude. Je le garde jusqu’à ce que ça casse."
+        "text": "Je ne change pas facilement ce dont j'ai l'habitude. Je le garde jusqu'à ce qu'il casse."
     },
     "day3_lunch_sea_try_11": {
-        "text": "*Deux plateaux s'entrechoquent bruyamment sur le rail du retour.*"
+        "text": "*Sur le rail du retour, nos deux plateaux s'entrechoquent dans un fracas métallique.*"
     },
     "day3_lunch_riin_sink_choice": {
-        "text": "*Juste avant de quitter l'infirmerie, j'ai remarqué l'évier et la poubelle derrière Mme Riin.*",
+        "text": "*Juste avant de franchir la porte de l'infirmerie, mon regard tombe sur l'évier et la poubelle derrière le dos de Mme Riin.*",
         "choices": [
-            "Regardez l'humidité violet pâle autour du drain de l'évier.",
-            "Regardez le capuchon de l'ampoule en verre jeté dans la poubelle à pédale"
+            "Observer les traces d'eau violet pâle autour de la bonde de l'évier",
+            "Observer le capuchon d'ampoule en verre jeté dans la poubelle à pédale"
         ]
     },
     "day3_lunch_riin_snk_1": {
-        "text": "*Au bord de l'évier en inox subsiste une faible trace violacée mal rincée.*"
+        "text": "*Au bord de l'évier en inox subsiste une mince trace violacée mal rincée.*"
     },
     "day3_lunch_riin_snk_2": {
-        "text": "*Au moment où une goutte du robinet les a touchés, le violet s'est dissous et a coulé dans les égouts.*"
+        "text": "*Dès qu'une goutte tombée du robinet l'effleure, la teinte violacée se dissout à vue d'œil et s'engouffre dans la bonde.*"
     },
     "day3_lunch_riin_snk_3": {
-        "text": "Cela réagit terriblement vite à l’eau pour une boisson vitaminée."
+        "text": "Pour une boisson vitaminée, ça réagit drôlement vite au contact de l'eau."
     },
     "day3_lunch_riin_snk_4": {
-        "text": "*J'ai baissé mon regard vers l'espace dans la poubelle à pédale blanche sous l'évier.*"
+        "text": "*J'abaisse un peu les yeux vers l'entrebâillement de la poubelle à pédale blanche, sous l'évier.*"
     },
     "day3_lunch_riin_snk_5": {
-        "text": "*Sous les tampons alcoolisés, un petit goulot d'étranglement en verre marron et un morceau d'étiquette argentée étaient à moitié cachés.*"
+        "text": "*Sous des cotons imbibés d'alcool, le petit col d'une ampoule en verre brun et un bout d'étiquette argentée sont à demi enfouis.*"
     },
     "day3_lunch_riin_snk_6": {
-        "text": "*Au bout de l’étiquette, il ne restait que la lettre 'M' et un trait d’union.*"
+        "text": "*Sur le bout de l'étiquette ne subsistent que la lettre « M » et un trait d'union.*"
     },
     "day3_lunch_riin_snk_7": {
         "text": "{name}, tu n'es pas encore parti ? Tu as toujours la tête qui tourne ?"
     },
     "day3_lunch_riin_snk_8": {
-        "text": "*MS. Riin s'est retournée et s'est essuyé les mains avec une serviette. Les lumières fluorescentes reflétaient le blanc dans ses lunettes.*"
+        "text": "*Mme Riin se retourne en s'essuyant les mains avec un essuie-tout. Les néons jettent un reflet blanc sur ses verres de lunettes.*"
     },
     "day3_lunch_riin_snk_9": {
-        "text": "Non, ça va maintenant. Mon lacet était défait, je regardais juste."
+        "text": "Non, ça va mieux. Mon lacet était un peu desserré, je vérifiais juste."
     },
     "day3_lunch_riin_snk_10": {
-        "text": "D’accord. Si tu as la nausée en cours cet après-midi, descends tout de suite. Ne te force pas."
+        "text": "D'accord. Si tu as la nausée en cours cet après-midi, ne prends pas sur toi et descends tout de suite."
     },
     "day3_lunch_riin_snk_11": {
-        "text": "*J'ai baissé la tête au lieu de répondre et j'ai fermé la porte de l'infirmerie.*"
+        "text": "*Je hoche simplement la tête en guise de réponse et referme la porte de l'infirmerie.*"
     },
     "day3_lunch_alone_chalk_choice": {
-        "text": "*Quand j'ai retiré ma main du bureau de Seolhwa, le silence de la classe s'est pressé contre mes oreilles.*",
+        "text": "*Quand je retire ma main du bureau de Seolhwa, le silence de la salle me pèse sur les tympans.*",
         "choices": [
-            "Brossez le dos de ma main le long du dessus du tiroir du bureau de Seolhwa.",
-            "Vérifiez l'espace vide à côté du nom de Seolhwa dans le registre de présence sur le bureau de l'enseignant."
+            "Passer le dos de la main sous le plafond du tiroir du bureau de Seolhwa",
+            "Vérifier les cases vides à côté du nom de Seolhwa dans le registre d'appel"
         ]
     },
     "day3_lunch_alone_chk_1": {
-        "text": "*J'ai fouillé le bureau de Seolhwa et j'ai palpé le dessous du bois au-dessus du tiroir.*"
+        "text": "*Je glisse la main dans le tiroir du bureau de Seolhwa et tâte à l'aveugle la face cachée du plateau supérieur.*"
     },
     "day3_lunch_alone_chk_2": {
         "text": "*Mon ongle accroche des entailles rêches : douze petits traits gravés aussi profondément que l'inscription du dessus.*"
     },
     "day3_lunch_alone_chk_3": {
-        "text": "Douze fois. Elle comptait aussi dans le tiroir."
+        "text": "Douze fois. Elle tenait le compte jusque dans son tiroir."
     },
     "day3_lunch_alone_chk_4": {
-        "text": "*Quand j'ai retiré ma main, de la vieille poussière de bois a recouvert son dos de blanc.*"
+        "text": "*Lorsque je retire ma main, une fine poussière de bois blanchit le dos de ma main.*"
     },
     "day3_lunch_alone_chk_5": {
-        "text": "*Je me suis dirigé vers le bureau du professeur à l'avant et j'ai touché la dernière ligne du registre de présence ouvert.*"
+        "text": "*Je m'avance jusqu'à l'estrade et suis du doigt la toute dernière ligne du registre d'appel resté ouvert.*"
     },
     "day3_lunch_alone_chk_6": {
-        "text": "*À côté des trois caractères « Lee Seolhwa », les espaces du lundi au mercredi étaient tous vides.*"
+        "text": "*En face du nom « Lee Seolhwa », toutes les cases de présence du lundi au mercredi sont vierges du moindre signe.*"
     },
     "day3_lunch_alone_chk_7": {
-        "text": "*Il n'y avait aucune note pour absence ou départ anticipé. Complètement vide. Tenu à la lumière, le papier présentait des couches d'indentations provenant d'écritures au crayon effacées.*"
+        "text": "*Pas la moindre mention d'absence ni de départ anticipé : des cases absolument vides. À contre-jour, le papier laisse pourtant apparaître des sillons superposés d'inscriptions au crayon gommées.*"
     },
     "day3_lunch_alone_chk_8": {
-        "text": "Ils l'ont rayée du registre, et personne ne dit rien ?"
+        "text": "Ils l'ont rayée jusque dans le registre d'appel, et personne ne dit rien ?"
     },
     "day3_lunch_alone_chk_9": {
-        "text": "*Au-delà des fenêtres du couloir, les pas des étudiants revenant du déjeuner se rapprochaient.*"
+        "text": "*De l'autre côté des fenêtres donnant sur le couloir, les pas des élèves qui remontent de la cantine se rapprochent.*"
     },
     "day3_lunch_alone_chk_10": {
-        "text": "*J’ai refermé le registre d’appel sous son angle d’origine et suis retourné m’asseoir à ma place.*"
+        "text": "*Je referme le registre d'appel en le replaçant sous son angle d'origine et retourne m'asseoir à ma place.*"
     },
     "day3_lunch_alone_chk_11": {
-        "text": "*Juste avant que la porte ne s'ouvre, j'ai déplacé mon sac pour cacher les mots « Sortez d'ici » sur le bureau derrière moi.*"
+        "text": "*Juste avant que la porte ne s'ouvre, je glisse légèrement mon sac pour masquer le « Sors d'ici » sur le bureau derrière moi.*"
     }
 }

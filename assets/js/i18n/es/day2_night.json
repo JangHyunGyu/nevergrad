@@ -1,27 +1,27 @@
 {
     "day2_night_start": {
-        "text": "*Enciendo el celular.*"
+        "text": "*Enciendo el teléfono.*"
     },
     "day2_night_phone_1": {
-        "text": "*El chat grupal de la antigua escuela. 'Leído por 3'. Nadie respondió. Ya van dos días.*"
+        "text": "*El chat grupal de mi antigua escuela. «Leído por 3». Ninguna respuesta. Ya van dos días así.*"
     },
     "day2_night_phone_2": {
-        "text": "*Le mandé un mensaje a Minsu.*\n\nOye, Minsu. Llevo ya dos días en el instituto nuevo y ni me escribes."
+        "text": "*Le mandé un mensaje a Minsu.*\n\nOye, Minsu. Llevo ya dos días en la escuela nueva y ni me escribes."
     },
     "day2_night_phone_3": {
-        "text": "*10 minutos después. Apareció el indicador '...'. Minsu esta escribiendo.*"
+        "text": "*Diez minutos después aparece el indicador «…». Minsu está escribiendo.*"
     },
     "day2_night_phone_4": {
-        "text": "*5 segundos. El indicador de escritura sigue parpadeando. ¿Esta escribiendo un mensaje largo?*"
+        "text": "*Cinco segundos. El indicador sigue parpadeando. ¿Estará escribiendo un mensaje largo?*"
     },
     "day2_night_phone_5": {
         "text": "*Llegó la respuesta.*"
     },
     "day2_night_phone_6": {
-        "text": "Sí, todo bien. ¿Cómo está por allá?"
+        "text": "Sí, todo bien. ¿Qué tal por ahí?"
     },
     "day2_night_phone_7": {
-        "text": "*Normalmente pondría algún emoticono después del signo de interrogación. Esta vez no hay ninguno.*"
+        "text": "*Normalmente pondría algún emoticono después del signo de interrogación, pero esta vez no hay nada.*"
     },
     "day2_night_phone_8": {
         "text": "*Para llevar más de cinco segundos escribiendo, la respuesta es apenas una línea corta.*"
@@ -30,7 +30,7 @@
         "text": "*Respondí.*\n\n¿Por qué escribes tan seco? ¿Te ha pasado algo?"
     },
     "day2_night_phone_10": {
-        "text": "*1 minuto. 2 minutos. El indicador de escritura aparece de nuevo.*"
+        "text": "*Un minuto. Dos minutos. El indicador de escritura vuelve a aparecer.*"
     },
     "day2_night_phone_11": {
         "text": "No. No pasa nada. Estaba ocupado."
@@ -39,21 +39,21 @@
         "text": "*Esta vez tampoco hay ni un emoticono, ni una sola abreviatura. Las tres frases terminan en punto.*"
     },
     "day2_night_phone_13": {
-        "text": "*La punta de mi pulgar se quedó mucho tiempo suspendida sobre el campo de texto.*",
+        "text": "*La yema de mi pulgar quedó detenida largo rato sobre el cuadro de texto.*",
         "choices": [
             "Mandarle otro mensaje a Minsu",
             "Revisar otra vez el viejo chat grupal",
-            "Dejar el celular y pensar"
+            "Dejar el teléfono y pensar"
         ]
     },
     "day2_night_ft_messenger": {
-        "text": "*Respondí.*\n\nOye, Minsu, ¿sí eres tú? No suenas como tú. ¿Pasó algo?"
+        "text": "*Le escribo de nuevo.*\n\nOye, Minsu, ¿de verdad eres tú? Qué raro hablas. ¿Pasó algo?"
     },
     "day2_night_ft_messenger_2": {
         "text": "*Indicador de escritura. Parpadea sin parar. Cinco segundos, diez, veinte.*"
     },
     "day2_night_ft_messenger_3": {
-        "text": "Sí soy yo. Es que tengo un poco de sueño."
+        "text": "Sí que soy yo. Solo tengo algo de sueño."
     },
     "day2_night_ft_messenger_4": {
         "text": "*El indicador de escritura que parpadeaba durante 20 segundos desaparece y deja una sola burbuja con un mensaje corto.*"
@@ -71,13 +71,13 @@
         "text": "Pásate también después de clases."
     },
     "day2_night_sea_4": {
-        "text": "*Respondo*\n\nNos vemos mañana. Suerte con los preparativos."
+        "text": "*Le respondo.*\n\nNos vemos mañana. Suerte con los preparativos."
     },
     "day2_night_sea_5": {
         "text": "¿Preparativos? Tú tienes que ayudarme."
     },
     "day2_night_sea_6": {
-        "text": "Te estaré esperando de nuevo mañana por la mañana"
+        "text": "Te estaré esperando mañana por la mañana también"
     },
     "day2_night_sea_7": {
         "text": "No hace falta que llegues temprano. Hace frío."
@@ -89,7 +89,7 @@
         "text": ""
     },
     "day2_night_sea_9_alt": {
-        "text": "No te duermas muy tarde y descansa bien. Nos vemos mañana en el portón. Buenas noches."
+        "text": "No te acuestes muy tarde y descansa bien. Nos vemos mañana en el portón. Buenas noches."
     },
     "day2_night_sea_9": {
         "text": "Pero lo del sábado sigue en pie, ¿verdad?"
@@ -98,16 +98,16 @@
         "text": "¿El sábado? Por supuesto."
     },
     "day2_night_sea_11": {
-        "text": "Sí. Entonces queda decidido."
+        "text": "Sí. Quedamos en eso entonces."
     },
     "day2_night_sea_12": {
-        "text": "Buenas noches entonces"
+        "text": "Pues buenas noches"
     },
     "day2_night_sea_13": {
         "text": "Buenas noches."
     },
     "day2_night_sea_14": {
-        "text": "*Dejé el celular. Afuera, tras la ventana, asoma la luna. Sonó una alerta distinta al tono habitual de mensajería.*"
+        "text": "*Dejé el teléfono. Afuera, tras la ventana, asoma la luna. Sonó una alerta distinta al tono habitual de mensajería.*"
     },
     "day2_night_sea_14a": {
         "text": "*Llegó un mensaje a través de la Aplicación de Seguridad Estudiantil.*"
@@ -116,16 +116,16 @@
         "text": "{name}, lo hiciste bien en tu presentación de hoy. Te estás adaptando rápido."
     },
     "day2_night_eunsu_2": {
-        "text": "¿Puedes pasar por la oficina de profesores mañana? Hay un documento que necesito revisar."
+        "text": "¿Puedes pasarte por la sala de profesores mañana? Hay un documento que debo revisar contigo."
     },
     "day2_night_eunsu_3": {
-        "text": "Sí, entendido."
+        "text": "Sí, profesora. De acuerdo."
     },
     "day2_night_eunsu_4": {
         "text": "👍 Descansa."
     },
     "day2_night_eunsu_5": {
-        "text": "*El espacio para la foto de perfil en la aplicación de seguridad estudiantil estaba vacío. Debajo del nombre del remitente, en lugar de un número de teléfono, solo había una etiqueta gris que decía 'Profesor titular'.*"
+        "text": "*El hueco para la foto de perfil en la aplicación de seguridad estudiantil estaba vacío. Debajo del nombre del remitente, en lugar de un número de teléfono, solo aparecía una etiqueta gris que decía «Tutora».*"
     },
     "day2_night_flash_1": {
         "text": "*Me acuesto bajo las sábanas y cierro los ojos.*"
@@ -134,10 +134,10 @@
         "text": "*Un pasillo escolar bajo la lluvia cruza ante mis ojos. Corro junto a alguien con el uniforme empapado—*"
     },
     "day2_night_flash_3": {
-        "text": "*Tomados de la mano. La mano de una chica. Una mano fría.*"
+        "text": "*Sostengo la mano helada de una chica.*"
     },
     "day2_night_flash_4": {
-        "text": "*\"Por aquí\" -- la voz de alguien. Una voz familiar.*"
+        "text": "*«Por aquí» —la voz de alguien. Una voz conocida.*"
     },
     "day2_night_flash_5": {
         "text": "*Abro los ojos. Tengo sudor en la frente.*"
@@ -146,37 +146,37 @@
         "text": "*La habitación está en silencio. Pero en las plantas de los pies todavía quedaba el frío del piso mojado del pasillo.*"
     },
     "day2_night_flash_7": {
-        "text": "*Sin darme cuenta, me estaba sujetando el hombro. Las puntas frías de los dedos de la profesora Eunsu hoy se superpusieron con la mano húmeda que acababa de estrechar.*"
+        "text": "*Sin darme cuenta, me estaba agarrando el hombro. Los dedos fríos que la profesora Eunsu apoyó hoy en mí se fundieron en mi recuerdo con aquella mano húmeda que acababa de sujetar.*"
     },
     "day2_night_flash_8": {
-        "text": "*Veo los documentos de transferencia bajo la lámpara de escritorio. La esquina del papel está doblada en el mismo ángulo que esta mañana.*"
+        "text": "*Bajo la lámpara del escritorio asoman los papeles del traslado. La esquina del folio sigue doblada exactamente igual que esta mañana.*"
     },
     "day2_night_search_1": {
-        "text": "*...Me quité la manta y me levanté. No podía dormir. Tomé mi celular. Escribí 'Escuela Preparatoria Haedoji' en la barra de búsqueda.*"
+        "text": "*Aparté las sábanas y me levanté. No lograba conciliar el sueño. Tomé el teléfono y escribí «Escuela Haedoji» en el buscador.*"
     },
     "day2_night_search_2": {
         "text": "*En la web oficial aparecían el saludo de la dirección y la historia del centro. El enlace del anuario estaba bloqueado con «En preparación» y en la lista del profesorado, incluida la profesora Eunsu, no había ni una sola foto.*"
     },
     "day2_night_search_3": {
-        "text": "*Busqué «Preparatoria Haedoji» en la pestaña de noticias, pero incluso la prensa local estaba vacía. En el centro de la pantalla solo apareció: «No hay documentos que coincidan con la búsqueda».*"
+        "text": "*Busqué «Escuela Haedoji» en la pestaña de noticias, pero incluso la prensa local estaba vacía. En el centro de la pantalla solo apareció: «No hay documentos que coincidan con la búsqueda».*"
     },
     "day2_night_search_4": {
         "text": "*Incluso al pasar a la pestaña de imágenes, solo aparecían recuadros grises vacíos en cada miniatura.*"
     },
     "day2_night_search_5": {
-        "text": "*El brillo de la pantalla bajó automáticamente. El nombre de la escuela sigue en la barra de búsqueda. Dejé el celular sin borrarlo.*"
+        "text": "*El brillo de la pantalla bajó automáticamente. El nombre de la escuela sigue en la barra de búsqueda. Dejé el teléfono sin borrarlo.*"
     },
     "day2_night_dream_1": {
-        "text": "*Cierro los ojos de nuevo. Esta vez, me duermo.*"
+        "text": "*Cierro los ojos otra vez. Esta vez sí me quedo dormido.*"
     },
     "day2_night_dream_2": {
-        "text": "*Estoy soñando.*"
+        "text": "*Sueño.*"
     },
     "day2_night_dream_3": {
         "text": "*Era un aula, pero con los pupitres dispuestos de otra manera que en mi clase actual. En una esquina de la pizarra había una fecha anotada, aunque las letras estaban borrosas e ilegibles.*"
     },
     "day2_night_dream_4": {
-        "text": "*Alguien ocupa el asiento delantero. Cabello largo. Solo puedo ver su espalda.*"
+        "text": "*Alguien está sentado en las filas de delante. Solo distingo su espalda y su cabello largo.*"
     },
     "day2_night_dream_5": {
         "text": "*Sin darme cuenta, le hablé hacia el pupitre de delante: «Oye, ¿estás bien?»*"
@@ -185,10 +185,10 @@
         "text": "*Esa persona se volvió despacio. Era Seolhwa. A diferencia de siempre, la Seolhwa del sueño sonreía levemente con los labios cerrados.*"
     },
     "day2_night_dream_7": {
-        "text": "*Seolhwa abre la boca, pero no sale ningún sonido. Sus labios se detienen en 'Ayú—'*"
+        "text": "*Seolhwa entreabre los labios, pero no sale ningún sonido. Solo alcanzan a formar un «Ayú—».*"
     },
     "day2_night_dream_7a": {
-        "text": "*Antes de que salga la siguiente palabra, la fecha de la pizarra se emborrona y corre.*"
+        "text": "*Antes de que termine la palabra, la fecha escrita en la pizarra se emborrona y se deshace.*"
     },
     "day2_night_dream_8": {
         "text": "*El aula se oscurece. El rostro de Seolhwa se difumina.*"
@@ -197,13 +197,13 @@
         "text": "*—*"
     },
     "day2_night_wake_1": {
-        "text": "*De madrugada abro un momento los ojos del sueño ligero. Por la rendija de la cortina se cuela una luz azulada.*"
+        "text": "*De madrugada despierto un instante de un sueño ligero. Por la rendija de la cortina se filtra la luz azulada del alba.*"
     },
     "day2_night_wake_2": {
         "text": "*Solo el rostro sonriente de Seolhwa en el sueño sigue flotando ante mis ojos. El sonido se apagó, pero la forma de sus labios aún sigue nítida.*"
     },
     "day2_night_wake_3": {
-        "text": "*Al rozar el móvil cargando junto a la almohada, tras las notificaciones de la pantalla de bloqueo asomaba tenue el buscador con el nombre del instituto que no había cerrado antes de dormir.*"
+        "text": "*Al rozar el teléfono cargando junto a la almohada, tras las notificaciones de la pantalla de bloqueo asomaba tenue el buscador con el nombre de la escuela que no había cerrado antes de dormir.*"
     },
     "day2_night_end": {
         "text": "*— Fin del Día 2 —*"
@@ -218,69 +218,69 @@
         "text": "*Dejé el teléfono boca abajo y volví a pensar en las tres frases de Minsu.*"
     },
     "day2_night_ft_putdown_2": {
-        "text": "*El móvil vibró sobre el escritorio. Lo giré para volver a ver la pantalla.*"
+        "text": "*El teléfono vibró sobre el escritorio. Lo giré para volver a ver la pantalla.*"
     },
     "day2_night_drawer_1": {
         "text": "*Desvelado, tiro de un cajón para ordenar un poco y se atasca a medias con una tela enrollada en el riel.*"
     },
     "day2_night_drawer_2": {
-        "text": "*Cuando metí la mano y la saqué, era una camisa de vestir doblada y los botones eran del mismo color que los que llevaba hoy.*"
+        "text": "*Metí la mano para sacarla: era una camisa blanca doblada, con botones del mismo color que la que llevé hoy.*"
     },
     "day2_night_drawer_3": {
-        "text": "*Me di la vuelta al cuello. Sólo quedaron dos hilos de hilo cortado donde debería haber estado la marca.*"
+        "text": "*Le di la vuelta al cuello. En el lugar donde debería estar la etiqueta solo quedaban dos cabos de hilo cortados.*"
     },
     "day2_night_drawer_4": {
-        "text": "*¿Lo habrían cortado en la tintorería al quitar la etiqueta del nombre? Ni siquiera recordaba bien haber llevado la camisa.*"
+        "text": "*¿La habrían cortado en la tintorería al quitar el nombre? Ni siquiera recordaba haberla llevado a lavar.*"
     },
     "day2_night_drawer_5": {
-        "text": "*Al presionar con el dedo un bolsillo endurecido, un trozo de papel seco se deshizo por dentro.*"
+        "text": "*Al apretar con los dedos el bolsillo acartonado, crujió por dentro un trozo de papel seco.*"
     },
     "day2_night_drawer_6": {
-        "text": "*Cuando coloqué la camisa en el cajón y le di la vuelta al forro del bolsillo, encontré trozos de papel lavado pegados a las costuras.*"
+        "text": "*Extendí la camisa sobre el cajón y volví del revés el forro del bolsillo; adherido a la costura había un trozo de papel deshecho por el lavado.*"
     },
     "day2_night_drawer_7": {
-        "text": "*Se me cayó una esquina mientras me lo quitaba. La parte restante tenía tinta esparcida como una mancha azul.*"
+        "text": "*Al despegarlo se rompió una esquina. En el resto del papel la tinta se había corrido en una mancha azulada.*"
     },
     "day2_night_drawer_8": {
-        "text": "*Solo quedan líneas parecidas a un 7 y la parte superior del carácter 'ok'.*"
+        "text": "*Solo quedaban unas líneas parecidas a un 7 y la parte superior de la sílaba «ok».*"
     },
     "day2_night_drawer_9": {
         "text": "*Tal vez el papel se había mezclado con las cosas de la mudanza. Acerqué la lámpara sobre el escritorio.*"
     },
     "day2_night_drawer_choice": {
-        "text": "*El papel mojado y seco estaba finamente adherido a la punta de mi uña.*",
+        "text": "*El papel, que se había mojado y vuelto a secar, se me quedó pegado en la punta de la uña.*",
         "choices": [
-            "Lo miro a la luz del stand.",
-            "Creo que confundí la ropa de otra persona.",
-            "Tira el papel a la basura."
+            "Mirarlo a contraluz bajo la lámpara",
+            "Pensar que se coló ropa de otra persona",
+            "Tirar el papel a la papelera"
         ]
     },
     "day2_night_drawer_light_1": {
-        "text": "*Sostuve el papel cerca de la lámpara. La luz se filtró desde el área más delgada, haciendo que la línea negra pareciera diferente en grosor.*"
+        "text": "*Acerqué el papel a la bombilla de la lámpara. La luz atravesó las zonas más gastadas y dejó ver distinto grosor en los trazos negros.*"
     },
     "day2_night_drawer_light_2": {
-        "text": "*Quedaban dos puntos al lado del 7. Es posible que alguien haya escrito el número de página.*"
+        "text": "*Junto al 7 quedaban dos puntos. Tal vez alguien había anotado un número de página.*"
     },
     "day2_night_drawer_light_3": {
-        "text": "*Incluso los trazos que parecían formar 'ok' resultan irreconocibles al tapar una parte.*"
+        "text": "*Al tapar una parte, incluso los trazos que parecían formar «ok» resultaban irreconocibles.*"
     },
     "day2_night_drawer_light_4": {
-        "text": "*Al fotografiarlo con el móvil y ampliar la imagen, la textura del papel destaca más que la letra.*"
+        "text": "*Al fotografiarlo con el teléfono y ampliar la imagen, la textura del papel destaca más que la letra.*"
     },
     "day2_night_drawer_light_5": {
         "text": "*Le puse la fecha a la foto y guardé el trozo en el bolsillo trasero del cuaderno.*"
     },
     "day2_night_drawer_light_6": {
-        "text": "*Cogí un pequeño trozo que había rodado debajo del escritorio y junté los dos lados, pero un trazo estaba vacío.*"
+        "text": "*Recogí también un trocito que había caído bajo el escritorio e intenté encajar ambas partes, pero seguía faltando un trazo.*"
     },
     "day2_night_drawer_light_7": {
-        "text": "*Colgué mi camisa en una percha y me abrí la manga izquierda. Había una línea en el interior de mi muñeca que parecía dibujada con un lápiz.*"
+        "text": "*Al colgar la camisa en una percha y estirar la manga izquierda, vi en el interior del puño una línea que parecía trazada a lápiz.*"
     },
     "day2_night_drawer_light_8": {
-        "text": "*Pensé que habría enjuagado menos detergente, así que me mojé las yemas de los dedos y los froté, pero la mancha seguía ahí.*"
+        "text": "*Pensé que sería resto de detergente mal aclarado y froté con los dedos húmedos, pero la marca no desapareció.*"
     },
     "day2_night_drawer_light_9": {
-        "text": "*Decidí volver a mirarlo mañana con luz y dejé el celular.*"
+        "text": "*Decidí volver a mirarlo mañana con luz y dejé el teléfono.*"
     },
     "day2_night_drawer_laundry_1": {
         "text": "*Al extender la camisa sobre la que llevaba puesta, los hombros coinciden exactos, solo las mangas quedan un dedo más cortas.*"
@@ -292,7 +292,7 @@
         "text": "*Guardé aparte los trozos de papel en un sobre vacío. Cuando encuentre una tintorería por el barrio, preguntaré.*"
     },
     "day2_night_drawer_laundry_4": {
-        "text": "*Escribo 'Camisa' en la bolsa e intento añadir la fecha, encendiendo el móvil para mirar qué día es hoy.*"
+        "text": "*Escribo «Camisa» en el sobre y, al ir a poner la fecha, enciendo el teléfono para comprobar qué día es hoy.*"
     },
     "day2_night_drawer_laundry_5": {
         "text": "*Miré la fecha escrita debajo del horario y la copié. A estas horas de la noche, termino revisando dos veces hasta lo más sencillo.*"
@@ -301,13 +301,13 @@
         "text": "*Mañana tendré que preguntar dónde queda una tintorería. De momento dejé la camisa colgada en una percha.*"
     },
     "day2_night_drawer_bin_1": {
-        "text": "*Tiré el papel a la basura. Me limpié las escamas de los dedos con una toalla mojada.*"
+        "text": "*Sacudí los trozos de papel en la papelera y me limpié las briznas pegadas a los dedos con una toalla húmeda.*"
     },
     "day2_night_drawer_bin_2": {
-        "text": "*Un trazo parecido a un número fue brevemente visible en el fondo del bote de basura, pero se ocultó inmediatamente cuando se colocó un pañuelo nuevo sobre él.*"
+        "text": "*En el fondo de la papelera asomó un instante un trazo que parecía un número, antes de quedar cubierto por un pañuelo nuevo.*"
     },
     "day2_night_drawer_bin_3": {
-        "text": "*La ropa estaba en buenas condiciones, por lo que era un desperdicio tirarla. Doblé solo la parte cortada de la etiqueta hacia adentro y la colgué en una percha.*"
+        "text": "*La camisa estaba impecable y daba lástima tirarla. Doblé hacia dentro el resto de la etiqueta cortada y la colgué en una percha.*"
     },
     "day2_night_drawer_bin_4": {
         "text": "*También recogí el botón de repuesto del uniforme que rodaba en una esquina del cajón y lo guardé en el mismo compartimento.*"
@@ -317,7 +317,7 @@
         "choices": [
             "Ordenar el cuaderno y los papeles del traslado",
             "Terminar de ordenar el cajón y el sentido de las perchas",
-            "Apagar la luz directamente y acostarse"
+            "Apagar la luz directamente y acostarme"
         ]
     },
     "day2_night_drawer_join_2": {
@@ -327,13 +327,13 @@
         "text": "*Solo después de comprobar dos veces que la alarma estaba activada conecté el cargador.*"
     },
     "day2_night_drawer_join_4": {
-        "text": "*Metí el borde de la cobija bajo los pies y me acosté de lado.*"
+        "text": "*Remetí el borde del edredón bajo los pies y me tumbé de lado.*"
     },
     "day2_history_callback_8": {
-        "text": "*Recordé el lápiz que había agarrado por la mañana. También giré las mangas de la camisa desde la izquierda, pero accidentalmente cambié el orden.*"
+        "text": "*Recordé el agarre del bolígrafo de esta mañana. Empecé doblando la manga izquierda de la camisa, aunque luego cambié el orden sin motivo.*"
     },
     "day2_history_callback_9": {
-        "text": "*Recordé la notificación de Sea que saltó ayer de madrugada. Por miedo a despertarme otra vez hoy, puse el móvil en silencio.*"
+        "text": "*Recordé la notificación de Sea que saltó ayer de madrugada. Por miedo a despertarme otra vez hoy, puse el teléfono en silencio.*"
     },
     "day2_expansion_action_3_a": {
         "text": "*Sujeté el cuaderno con una goma para que no se abriera, alineé los bordes de los papeles del traslado a un lado del escritorio y cerré el cajón.*"

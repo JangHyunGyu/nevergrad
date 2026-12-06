@@ -937,7 +937,7 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             ja: '幸せな教室。永遠に。',
             es: 'Un aula feliz. Para siempre.',
             fr: 'Une classe heureuse. Pour toujours.',
-            de: 'Ein glueckliches Klassenzimmer. Fuer immer.',
+            de: 'Ein glückliches Klassenzimmer. Für immer.',
             pt: 'Uma sala de aula feliz. Para sempre.',
             zh: '幸福的教室。永远。'
         ,
@@ -946,11 +946,11 @@ GallerySystem.ENDING_DESCRIPTIONS = {
         'GHOST END': {
             ko: '학교를 빠져나왔지만 교실에는 무언가 남았다.',
             en: 'You left, but something stayed behind in the classroom.',
-            ja: 'あなたは去ったが、何かが教室に残った。',
+            ja: '学校を去ったあとも、教室に何かが残った。',
             es: 'Te fuiste, pero algo se quedó en el aula.',
-            fr: 'Tu es parti, mais quelque chose est reste dans la classe.',
-            de: 'Du bist gegangen, aber etwas blieb im Klassenzimmer zurueck.',
-            pt: 'Voce foi embora, mas algo ficou na sala de aula.',
+            fr: 'Tu es parti, mais quelque chose est resté dans la classe.',
+            de: 'Du bist gegangen, aber etwas blieb im Klassenzimmer zurück.',
+            pt: 'Você foi embora, mas algo ficou na sala de aula.',
             zh: '你离开了学校，但教室里留下了什么。'
         ,
             'zh-tw': '你離開了學校，但教室裡留下了什麼。'
@@ -960,9 +960,9 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             en: 'You escaped. But there was a price.',
             ja: '脱出した。けれど代償があった。',
             es: 'Escapaste. Pero hubo un precio.',
-            fr: "Tu t'es echappe. Mais il y a eu un prix.",
+            fr: "Tu t'es échappé. Mais il y a eu un prix.",
             de: 'Du bist entkommen. Aber es hatte seinen Preis.',
-            pt: 'Voce escapou. Mas houve um preco.',
+            pt: 'Você escapou. Mas houve um preço.',
             zh: '逃出来了，但证据并不充分。'
         ,
             'zh-tw': '逃出來了，但證據並不充分。'
@@ -970,11 +970,11 @@ GallerySystem.ENDING_DESCRIPTIONS = {
         'COMPLICIT END': {
             ko: '공범이 되었다.',
             en: 'You became an accomplice.',
-            ja: 'あなたは共犯者になった。',
+            ja: '共犯者になった。',
             es: 'Te convertiste en cómplice.',
             fr: 'Tu es devenu complice.',
             de: 'Du wurdest zum Komplizen.',
-            pt: 'Voce se tornou cumplice.',
+            pt: 'Você se tornou cúmplice.',
             zh: '你成了共犯。'
         ,
             'zh-tw': '你成了共犯。'

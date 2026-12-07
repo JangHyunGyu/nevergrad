@@ -958,6 +958,7 @@ class GlitchSystemAdvanced {
         if (!validLevels.includes(level)) return;
 
         this.level = level;
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.setLevel(level);
 
         // 엔진 상태와 동기화
         if ((((__oc33 = this.engine) === null || __oc33 === void 0 ? void 0 : __oc33.state))) {
@@ -989,6 +990,7 @@ class GlitchSystemAdvanced {
      * @returns {Promise<void>}
      */
     showNoise(duration = 300) {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseNoise(duration);
         if (!this.overlay) return Promise.resolve();
 
         this.overlay.classList.remove('hidden');
@@ -1011,6 +1013,7 @@ class GlitchSystemAdvanced {
      * @returns {Promise<void>}
      */
     showHeavyGlitch(duration = 1000) {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseHeavy(duration);
         if (!this.overlay) return Promise.resolve();
 
         this.overlay.classList.remove('hidden');
@@ -1270,6 +1273,7 @@ class GlitchSystemAdvanced {
      * 화면 가장자리에 붉은 비네트 효과
      */
     showRedVignette() {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.setRedVignette(true);
         if (this._redVignette) return;
 
         const bgOverlay = document.getElementById('bg-overlay');
@@ -1283,6 +1287,7 @@ class GlitchSystemAdvanced {
      * 레드 비네트 제거
      */
     hideRedVignette() {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.setRedVignette(false);
         if (this._redVignette) {
             this._redVignette.classList.remove('vignette-red');
             this._redVignette = null;
@@ -1297,6 +1302,7 @@ class GlitchSystemAdvanced {
      * @returns {Promise<void>}
      */
     showDrugBlur(duration = 500) {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseDrug(duration);
         if (!this.overlay) return Promise.resolve();
 
         this.overlay.classList.remove('hidden');
@@ -2687,6 +2693,7 @@ class GlitchSystemAdvanced {
      * Day 5 모든 대화창에 노이즈 필터 CSS 적용
      */
     enableDay5NoiseFilter() {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.setDay5Noise(true);
         const dialogueBox = document.getElementById('dialogue-box');
         if (dialogueBox) {
             dialogueBox.classList.add('day5-noise');
@@ -2697,6 +2704,7 @@ class GlitchSystemAdvanced {
      * Day 5 노이즈 필터 제거
      */
     disableDay5NoiseFilter() {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.setDay5Noise(false);
         const dialogueBox = document.getElementById('dialogue-box');
         if (dialogueBox) {
             dialogueBox.classList.remove('day5-noise');
@@ -3659,6 +3667,7 @@ class GlitchSystemAdvanced {
     // =========================================================================
 
     temperatureDrop(duration = 2000) {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseTemperatureDrop(duration);
         const gameScreen = document.getElementById('game-screen');
         if (!gameScreen) return;
 
@@ -3678,6 +3687,7 @@ class GlitchSystemAdvanced {
      * 모든 활성 효과 제거 및 초기 상태로 복구
      */
     clearAll() { var __oc94;
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.reset();
         // 모든 타이머 정리
         this._activeTimers.forEach(id => clearTimeout(id));
         this._activeTimers = [];

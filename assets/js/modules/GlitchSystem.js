@@ -108,6 +108,7 @@ class GlitchSystem {
      * 화면에 짧은 노이즈/스캔라인 효과
      */
     screenNoise(duration = 300) { var __oc1, __oc2;
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseNoise(duration);
         if (!this.overlay) return;
         const animated = (((__oc2 = (__oc1 = window.NevergradMotion) === null || __oc1 === void 0 ? void 0 : __oc1.screenNoise) === null || __oc2 === void 0 ? void 0 : __oc2.call(__oc1, this.overlay, duration, false)));
         if (animated) return animated;
@@ -241,6 +242,7 @@ class GlitchSystem {
      * 전체 화면 강한 글리치 (흔들림 + 색수차 + 노이즈)
      */
     async heavyGlitch(duration = 1000) { var __oc5, __oc6, __oc7;
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseHeavy(duration);
         if (!this.overlay) return;
         const gameScreen = document.getElementById('game-screen');
         const animated = (((__oc6 = (__oc5 = window.NevergradMotion) === null || __oc5 === void 0 ? void 0 : __oc5.screenNoise) === null || __oc6 === void 0 ? void 0 : __oc6.call(__oc5, this.overlay, duration, true, gameScreen)));
@@ -324,6 +326,7 @@ class GlitchSystem {
      * Day 4~5 타이머 선택지 직전에 발동하여 반응 시간을 실질적으로 감소
      */
     drugBlur(duration = 500) {
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseDrug(duration);
         if (!this.overlay) return;
         this.overlay.classList.remove('hidden');
         this.overlay.classList.add('drug-blur');
@@ -577,6 +580,7 @@ class GlitchSystem {
     }
 
     resetSession() { var __oc14, __oc15, __oc16, __oc17;
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.reset();
         (((__oc15 = (__oc14 = this.effectLifecycle) === null || __oc14 === void 0 ? void 0 : __oc14.dispose) === null || __oc15 === void 0 ? void 0 : __oc15.call(__oc14)));
         this.effectLifecycle = this.lifecycle.createScope('effects');
         this.stopTabGimmick();

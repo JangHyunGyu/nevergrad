@@ -2842,3 +2842,27 @@ body.cursor-slowed * {
         bottom: calc(clamp(110px, 32vh, 160px) + env(safe-area-inset-bottom));
     }
 }
+
+/* ===== PixiJS 8 WebGL Glitch / Horror Shader Layer ===== */
+.pixi-glitch-layer {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 53;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.22s ease;
+}
+
+.pixi-glitch-layer.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pixi-glitch-layer {
+        display: none !important;
+    }
+}

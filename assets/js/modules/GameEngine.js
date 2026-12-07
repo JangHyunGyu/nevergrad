@@ -423,6 +423,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
         if (!hit || (((__oc13 = window.matchMedia) === null || __oc13 === void 0 ? void 0 : __oc13.call(window, '(prefers-reduced-motion: reduce)').matches))) return;
         void screen.offsetWidth;
         screen.classList.add('cross-glitch');
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.pulseCrossGlitch(550);
         this._crackleAndBuzz();
     }
 
@@ -2483,6 +2484,9 @@ this._handleTimedResult(
     }
 
     _screenFlash(duration = 120) {
+        if (window.NevergradPixiGlitch) {
+            window.NevergradPixiGlitch.pulseFlash(duration);
+        }
         const flash = document.createElement('div');
         flash.className = 'screen-flash-overlay';
         Object.assign(flash.style, {
@@ -2767,6 +2771,7 @@ this._handleTimedResult(
         (((__oc238 = (__oc237 = this.audio) === null || __oc237 === void 0 ? void 0 : __oc237.dispose) === null || __oc238 === void 0 ? void 0 : __oc238.call(__oc237)));
         (((__oc240 = (__oc239 = this.glitch) === null || __oc239 === void 0 ? void 0 : __oc239.dispose) === null || __oc240 === void 0 ? void 0 : __oc240.call(__oc239)));
         (((__oc242 = (__oc241 = this.glitchAdvanced) === null || __oc241 === void 0 ? void 0 : __oc241.clearAll) === null || __oc242 === void 0 ? void 0 : __oc242.call(__oc241)));
+        if (window.NevergradPixiGlitch) window.NevergradPixiGlitch.destroy();
         (((__oc244 = (__oc243 = this.deviceGimmick) === null || __oc243 === void 0 ? void 0 : __oc243.dispose) === null || __oc244 === void 0 ? void 0 : __oc244.call(__oc243)));
         (((__oc246 = (__oc245 = this.metaHorror) === null || __oc245 === void 0 ? void 0 : __oc245.dispose) === null || __oc246 === void 0 ? void 0 : __oc246.call(__oc245)));
         (((__oc248 = (__oc247 = this.lifecycle) === null || __oc247 === void 0 ? void 0 : __oc247.dispose) === null || __oc248 === void 0 ? void 0 : __oc248.call(__oc247)));
@@ -3664,6 +3669,9 @@ this._handleTimedResult(
             this.state.resumeRun();
         } else {
             this.state.pauseRun();
+        }
+        if (window.NevergradPixiGlitch) {
+            window.NevergradPixiGlitch.setScreenActive(id === 'game-screen');
         }
 
         if ((((__oc288 = this.deviceGimmick) === null || __oc288 === void 0 ? void 0 : __oc288.setupOrientationHijack))) {

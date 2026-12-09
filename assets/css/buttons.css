@@ -1,16 +1,10 @@
 /* Shared image skin for native, custom and dynamically created controls. */
-:root { --button-frame: url('../images/ui/glass-frame.webp'); --button-ink: #fff4e9; --button-edge: #e6cfb85c; }
-/* Nine-slice painting keeps the metal corners intact at every control size.
-   Independent border properties survive inline backgrounds and leave icons,
-   select arrows and content pseudo-elements available to their components. */
+:root { --button-ink: #fff6ef; --button-edge: rgba(246, 224, 210, 0.32); }
+/* Sleek Frosted Obsidian-Twilight Glass Controls (9-locale shared UI) */
 body :is(button, input[type='button'], input[type='submit'], input[type='reset'], [role='button'], .archerlab-link, .lang-switcher) {
   border-style: solid !important;
   border-width: 1px !important;
-  border-image-source: var(--button-frame) !important;
-  border-image-slice: 64 112 !important;
-  border-image-width: 10px 16px !important;
-  border-image-repeat: stretch !important;
-  border-image-outset: 0 !important;
+  border-image: none !important;
   min-width: 44px;
   min-height: 44px;
   box-sizing: border-box;
@@ -26,18 +20,18 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
   touch-action: manipulation;
   color: var(--button-ink);
   border-color: var(--button-edge);
-  border-radius: 3px;
-  background: linear-gradient(110deg, #29232f70, #29232f4d);
-  box-shadow: none;
-  text-shadow: 0 1px 3px #100e19, 0 0 8px #100e1999;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  transition: background-color 160ms ease, border-color 160ms ease, filter 160ms ease;
+  border-radius: 6px;
+  background: linear-gradient(155deg, rgba(32, 26, 38, 0.76), rgba(18, 14, 24, 0.78));
+  box-shadow: 0 6px 20px rgba(8, 6, 12, 0.28), inset 0 1px 0 rgba(255, 244, 232, 0.12);
+  text-shadow: 0 1px 3px rgba(10, 8, 16, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 :is(#btn-new-game, #btn-start, #btn-resume) {
   position: relative;
-  background: linear-gradient(110deg, #78535680, #4f3b4859);
-  border-color: transparent;
+  background: linear-gradient(135deg, rgba(138, 76, 88, 0.82), rgba(76, 44, 58, 0.82));
+  border-color: rgba(255, 224, 210, 0.42);
   font-weight: 600;
 }
 .menu-btn { min-height: 44px; padding: 9px 20px; }
@@ -81,13 +75,13 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
 #title-screen .title-menu {
   position: absolute;
   left: 50%;
-  bottom: max(28px, calc(env(safe-area-inset-bottom) + 20px));
+  bottom: max(54px, calc(env(safe-area-inset-bottom) + 46px));
   transform: translateX(-50%);
   width: min(540px, calc(100% - 32px - env(safe-area-inset-left) - env(safe-area-inset-right)));
   max-width: none;
   display: flex;
   flex-direction: row;
-  gap: 8px;
+  gap: 10px;
   padding: 0;
   margin: 0;
   border: 0;
@@ -101,26 +95,27 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
   flex: 1 1 0;
   width: 0;
   min-width: 0;
-  min-height: 44px;
-  padding: 8px 12px;
-  font-size: clamp(.78rem, 1.35vw, .9rem);
+  min-height: 46px;
+  padding: 9px 14px;
+  font-size: clamp(.8rem, 1.35vw, .92rem);
   line-height: 1.35;
   letter-spacing: .04em;
   white-space: normal;
   overflow-wrap: anywhere;
-  background: linear-gradient(110deg, #29232f70, #29232f4d);
+  background: linear-gradient(155deg, rgba(28, 22, 34, 0.78), rgba(16, 12, 22, 0.8));
 }
-#title-screen #btn-new-game { background: linear-gradient(110deg, #78535680, #4f3b4859); }
-#title-screen .title-footer { bottom: max(6px, env(safe-area-inset-bottom)); }
+#title-screen #btn-new-game { background: linear-gradient(135deg, rgba(138, 76, 88, 0.86), rgba(76, 44, 58, 0.84)); }
+#title-screen .title-footer { bottom: max(12px, env(safe-area-inset-bottom)); }
 #title-screen :is(.archerlab-link, .lang-switcher) {
   min-height: 44px;
   box-sizing: border-box;
-  top: max(8px, env(safe-area-inset-top));
+  top: max(10px, env(safe-area-inset-top));
   margin: 0;
-  background-color: #201b292e;
-  border-color: #f5ddc633;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
+  border-radius: 6px;
+  background-color: rgba(20, 17, 26, 0.62);
+  border-color: rgba(246, 224, 210, 0.28);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 #title-screen .archerlab-link { left: max(12px, env(safe-area-inset-left)); }
 #title-screen .lang-switcher { right: max(12px, env(safe-area-inset-right)); max-width: calc(100% - 148px); }
@@ -130,7 +125,7 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
   #title-screen .title-char-lineup { height: min(94svh, 1100px); }
   #title-screen .title-content { width: calc(100% - 24px); padding: 0; }
   #title-screen .title-text { font-size: clamp(1.5rem, 6.2vw, 2.6rem); }
-  #title-screen .title-menu { bottom: max(30px, calc(env(safe-area-inset-bottom) + 22px)); gap: 6px; }
+  #title-screen .title-menu { bottom: max(38px, calc(env(safe-area-inset-bottom) + 32px)); gap: 6px; }
   #title-screen .title-menu .menu-btn { padding: 8px 6px; font-size: .78rem; }
   /* Navigation and gallery remain usable before entering landscape gameplay. */
   body:has(#title-screen.active) .rotate-prompt,
@@ -152,24 +147,20 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
   .choice-btn { opacity: 1; transform: none; pointer-events: auto; }
 }
 
-/* Account trigger matches Nevergrad translucent obsidian glass-frame controls. */
+/* Account trigger matches Nevergrad translucent obsidian frosted-glass controls. */
 archerlab-account-badge::part(trigger) {
   min-height: 44px;
   padding: 6px 14px 6px 11px;
   border-style: solid;
   border-width: 1px;
-  border-color: var(--button-edge);
-  border-image-source: var(--button-frame);
-  border-image-slice: 64 112;
-  border-image-width: 10px 16px;
-  border-image-repeat: stretch;
-  border-radius: 3px;
-  background: linear-gradient(110deg, #29232f70, #29232f4d);
+  border-color: rgba(246, 224, 210, 0.28);
+  border-radius: 6px;
+  background: rgba(20, 17, 26, 0.62);
   color: var(--button-ink);
-  text-shadow: 0 1px 3px #100e19, 0 0 8px #100e1999;
-  box-shadow: none;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
+  text-shadow: 0 1px 3px rgba(10, 8, 16, 0.85);
+  box-shadow: 0 6px 18px rgba(8, 6, 12, 0.24);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 @media (hover: hover) and (pointer: fine) {
   archerlab-account-badge::part(trigger):hover {

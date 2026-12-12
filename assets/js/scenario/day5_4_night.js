@@ -303,7 +303,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_true_10"
     },
     "day5_ending_true_10": {
-        character: "seolhwa_normal",
+        character: "seolhwa_sad",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_ending_true_11"
@@ -315,13 +315,13 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_true_12"
     },
     "day5_ending_true_12": {
-        character: "seolhwa_normal",
+        character: "seolhwa_sad",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_ending_true_13"
     },
     "day5_ending_true_13": {
-        character: "seolhwa_normal",
+        character: "seolhwa_sad",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_ending_true_14"
@@ -350,8 +350,8 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_true_voice_check"
     },
     "day5_ending_true_16": {
+        character: "seolhwa_smile",
         timeOfDay: "night",
-        character: "seolhwa_normal",
         charOpacity: 0.9,
         next: "day5_ending_true_17"
     },
@@ -392,27 +392,27 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_true_22"
     },
     "day5_ending_true_22": {
+        character: "yuna_weak",
         timeOfDay: "night",
-        character: "yuna_normal",
         next: "day5_ending_true_23"
     },
     "day5_ending_true_23": {
+        character: "yuna_weak",
         timeOfDay: "night",
-        character: "yuna_normal",
         next: "day5_ending_true_24"
     },
     // ── 에필로그 / 3개월 후 ──
     "day5_ending_true_24": {
+        character: "yuna_injured_determined",
         timeOfDay: "night",
         background: "emergency_stair_night",
-        character: null,
         fadeOut: false,
         unskippable: true,
         next: "day5_ending_true_25"
     },
     "day5_ending_true_25": {
+        character: "yuna_determined",
         timeOfDay: "night",
-        character: "yuna_normal",
         background: "emergency_stair_night",
         unskippable: true,
         next: "day5_ending_true_26"
@@ -722,9 +722,9 @@ Object.assign(SCENARIO[5], {
     // B. ESCAPE END — "도주"
     // ══════════════════════════════════════════
     "day5_ending_escape_1": {
+        character: "yuna_weak",
         background: "school_fence_dawn",
         bgm: "ending_melancholy.mp3",
-        character: null,
         unskippable: true,
         next: "day5_ending_escape_2"
     },
@@ -739,8 +739,8 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_escape_4"
     },
     "day5_ending_escape_4": {
+        character: "yuna_scared",
         timeOfDay: "dawn",
-        character: "yuna_normal",
         next: "day5_ending_escape_5"
     },
     "day5_ending_escape_5": {
@@ -819,9 +819,9 @@ Object.assign(SCENARIO[5], {
     // C. RESIST END — "반항"
     // ══════════════════════════════════════════
     "day5_ending_resist_1": {
+        character: "eunsu_shocked",
         background: "corridor_emergency",
         bgm: "ending_bittersweet.mp3",
-        character: "eunsu_normal",
         unskippable: true,
         next: "day5_ending_resist_2"
     },
@@ -961,15 +961,15 @@ Object.assign(SCENARIO[5], {
     // D. CAGE END — "새장" (은수 변형)
     // ══════════════════════════════════════════
     "day5_ending_cage_eunsu_1": {
+        character: "eunsu_gentle",
         background: "classroom",
         bgm: "ending_dark.mp3",
         sfx: "sfx_door_slam.mp3",
-        character: "eunsu_normal",
         unskippable: true,
         next: "day5_ending_cage_eunsu_2"
     },
     "day5_ending_cage_eunsu_2": {
-        character: "eunsu_normal",
+        character: "eunsu_close",
         next: "day5_ending_cage_eunsu_3"
     },
     "day5_ending_cage_eunsu_3": {
@@ -1019,18 +1019,18 @@ Object.assign(SCENARIO[5], {
     },
     // ── CAGE END — "새장" (세아 변형) ──
     "day5_ending_cage_sea_1": {
+        character: "sea_vulnerable",
         background: "corridor",
         bgm: "ending_dark.mp3",
-        character: "sea_normal",
         unskippable: true,
         next: "day5_ending_cage_sea_2"
     },
     "day5_ending_cage_sea_2": {
-        character: "sea_normal",
+        character: "sea_hurt",
         next: "day5_ending_cage_sea_3"
     },
     "day5_ending_cage_sea_3": {
-        character: "sea_normal",
+        character: "sea_broken_smile",
         next: "day5_ending_cage_sea_4"
     },
     "day5_ending_cage_sea_4": {
@@ -1081,6 +1081,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_cage_loop"
     },
     "day5_cage_loop": {
+        timeOfDay: "morning",
         background: "classroom",
         bgm: "spring_bright.mp3",
         character: null,
@@ -1178,11 +1179,11 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_forget_2"
     },
     "day5_ending_forget_2": {
-        character: "eunsu_normal",
+        character: "eunsu_syringe",
         next: "day5_ending_forget_3"
     },
     "day5_ending_forget_3": {
-        character: "eunsu_normal",
+        character: "eunsu_cold",
         next: "day5_ending_forget_4"
     },
     "day5_ending_forget_4": {
@@ -1460,18 +1461,18 @@ Object.assign(SCENARIO[5], {
     // G. COMPLICIT END — "공범" (숨겨진 엔딩)
     // ══════════════════════════════════════════
     "day5_ending_complicit_1": {
+        character: "eunsu_cold",
         background: "office",
         bgm: "ending_dark.mp3",
-        character: null,
         unskippable: true,
         next: "day5_ending_complicit_2"
     },
     "day5_ending_complicit_2": {
-        character: "eunsu_normal",
+        character: "eunsu_cold",
         next: "day5_ending_complicit_3"
     },
     "day5_ending_complicit_3": {
-        character: "eunsu_normal",
+        character: "eunsu_cold",
         next: "day5_ending_complicit_4"
     },
     "day5_ending_complicit_4": {
@@ -1483,11 +1484,11 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_complicit_6"
     },
     "day5_ending_complicit_6": {
-        character: "eunsu_normal",
+        character: "eunsu_dark",
         next: "day5_ending_complicit_7"
     },
     "day5_ending_complicit_7": {
-        character: "eunsu_normal",
+        character: "eunsu_smile",
         next: "day5_ending_complicit_8"
     },
     "day5_ending_complicit_8": {
@@ -1559,10 +1560,10 @@ Object.assign(SCENARIO[5], {
         next: "day5_ending_complicit_17"
     },
     "day5_ending_complicit_17": {
+        character: "eunsu_obsessed",
         timeOfDay: "morning",
         characters: { left: "eunsu_normal", right: "seolhwa_quiet" },
         background: "corridor",
-        character: null,
         next: "day5_ending_complicit_18"
     },
     "day5_ending_complicit_18": {
@@ -1635,7 +1636,7 @@ Object.assign(SCENARIO[5], {
         ]
     },
     "day5_ending_true_16_clear": {
-        "character": "seolhwa_normal",
+        "character": "seolhwa_smile",
         "next": "day5_ending_true_17",
         "charOpacity": 0.9,
         "voicePreset": "seolhwa_clear"
@@ -1867,21 +1868,21 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_cage_title"
     },
     "day5_ending_cage_eunsu_epilogue_1": {
+        "character": "eunsu_obsessed",
         "timeOfDay": "sunset",
         "background": "classroom_afternoon",
-        "character": "eunsu_gentle",
         "next": "day5_ending_cage_eunsu_epilogue_2"
     },
     "day5_ending_cage_eunsu_epilogue_2": {
+        "character": "eunsu_obsessed",
         "timeOfDay": "sunset",
         "background": "classroom_afternoon",
-        "character": "eunsu_gentle",
         "next": "day5_ending_cage_eunsu_epilogue_3"
     },
     "day5_ending_cage_eunsu_epilogue_3": {
+        "character": "eunsu_obsessed",
         "timeOfDay": "sunset",
         "background": "classroom_afternoon",
-        "character": "eunsu_gentle",
         "next": "day5_ending_cage_eunsu_epilogue_4"
     },
     "day5_ending_cage_eunsu_epilogue_4": {
@@ -1891,27 +1892,27 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_cage_eunsu_epilogue_5"
     },
     "day5_ending_cage_eunsu_epilogue_5": {
+        "character": "eunsu_dark",
         "timeOfDay": "sunset",
         "background": "classroom_afternoon",
-        "character": "eunsu_normal",
         "next": "day5_ending_cage_eunsu_epilogue_6"
     },
     "day5_ending_cage_eunsu_epilogue_6": {
+        "character": "eunsu_dark",
         "timeOfDay": "sunset",
         "background": "classroom_afternoon",
-        "character": "eunsu_normal",
         "next": "day5_ending_cage_eunsu_epilogue_7"
     },
     "day5_ending_cage_eunsu_epilogue_7": {
+        "character": "eunsu_dark",
         "timeOfDay": "sunset",
         "background": "classroom_afternoon",
-        "character": "eunsu_normal",
         "next": "day5_ending_cage_eunsu_epilogue_8"
     },
     "day5_ending_cage_eunsu_epilogue_8": {
+        "character": "eunsu_dark",
         "timeOfDay": "sunset",
         "background": "classroom_afternoon",
-        "character": "eunsu_normal",
         "next": "day5_ending_cage_eunsu_epilogue_9"
     },
     "day5_ending_cage_eunsu_epilogue_9": {
@@ -2028,15 +2029,15 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_escape_epilogue_4"
     },
     "day5_ending_escape_epilogue_4": {
+        "character": "yuna_scared",
         "timeOfDay": null,
         "background": "street",
-        "character": "yuna_normal",
         "next": "day5_ending_escape_epilogue_5"
     },
     "day5_ending_escape_epilogue_5": {
+        "character": "yuna_serious",
         "timeOfDay": null,
         "background": "street",
-        "character": "yuna_normal",
         "next": "day5_ending_escape_epilogue_6"
     },
     "day5_ending_escape_epilogue_6": {
@@ -2052,9 +2053,9 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_escape_epilogue_8"
     },
     "day5_ending_escape_epilogue_8": {
+        "character": "yuna_scared",
         "timeOfDay": null,
         "background": "apartment_entry_morning",
-        "character": "yuna_normal",
         "next": "day5_ending_escape_epilogue_9"
     },
     "day5_ending_escape_epilogue_9": {
@@ -2458,6 +2459,7 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_forget_epilogue_2"
     },
     "day5_ending_forget_epilogue_2": {
+        "branches": [{ condition: "high_sea_affinity", next: "day5_ending_forget_epilogue_5" }],
         "timeOfDay": null,
         "background": "school_gate_morning",
         "character": null,
@@ -2494,21 +2496,21 @@ Object.assign(SCENARIO[5], {
         "next": "day5_ending_forget_epilogue_7"
     },
     "day5_ending_forget_epilogue_7": {
+        "character": "yuna_scared",
         "timeOfDay": "morning",
         "background": "corridor",
-        "character": "yuna_normal",
         "next": "day5_ending_forget_epilogue_8"
     },
     "day5_ending_forget_epilogue_8": {
+        "character": "yuna_serious",
         "timeOfDay": "morning",
         "background": "corridor",
-        "character": "yuna_normal",
         "next": "day5_ending_forget_epilogue_9"
     },
     "day5_ending_forget_epilogue_9": {
+        "character": "yuna_serious",
         "timeOfDay": "morning",
         "background": "corridor",
-        "character": "yuna_normal",
         "next": "day5_ending_forget_epilogue_10",
         "glitch": {
             "memoryFlash": {
@@ -2518,21 +2520,21 @@ Object.assign(SCENARIO[5], {
         }
     },
     "day5_ending_forget_epilogue_10": {
+        "character": "riin_startled",
         "timeOfDay": "morning",
         "background": "corridor",
-        "character": "riin_normal",
         "next": "day5_ending_forget_epilogue_11"
     },
     "day5_ending_forget_epilogue_11": {
+        "character": "riin_pain",
         "timeOfDay": "morning",
         "background": "corridor",
-        "character": "riin_normal",
         "next": "day5_ending_forget_epilogue_12"
     },
     "day5_ending_forget_epilogue_12": {
+        "character": "riin_pain",
         "timeOfDay": "morning",
         "background": "corridor",
-        "character": "riin_normal",
         "next": "day5_ending_forget_epilogue_13",
         "glitch": {
             "memoryFlash": {
@@ -3127,97 +3129,97 @@ Object.assign(SCENARIO[5], {
         "charOpacity": 1
     },
     "day5_archive_cycle07_13": {
+        "character": "seolhwa_warning",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_14",
         "charOpacity": 1
     },
     "day5_archive_cycle07_14": {
+        "character": "seolhwa_warning",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_15",
         "charOpacity": 1
     },
     "day5_archive_cycle07_15": {
+        "character": "seolhwa_warning",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_16",
         "charOpacity": 1
     },
     "day5_archive_cycle07_16": {
+        "character": "seolhwa_warning",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_17",
         "charOpacity": 1
     },
     "day5_archive_cycle07_17": {
+        "character": "seolhwa_warning",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_18",
         "charOpacity": 1
     },
     "day5_archive_cycle07_18": {
+        "character": "seolhwa_warning",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_19",
         "charOpacity": 1
     },
     "day5_archive_cycle07_19": {
+        "character": "seolhwa_sad",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_20",
         "charOpacity": 1
     },
     "day5_archive_cycle07_20": {
+        "character": "seolhwa_sad",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_21",
         "charOpacity": 1
     },
     "day5_archive_cycle07_21": {
+        "character": "seolhwa_sad",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_22",
         "charOpacity": 1
     },
     "day5_archive_cycle07_22": {
+        "character": "seolhwa_sad",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_23",
         "charOpacity": 1
     },
     "day5_archive_cycle07_23": {
+        "character": "seolhwa_sad",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_24",
         "charOpacity": 1
     },
     "day5_archive_cycle07_24": {
+        "character": "seolhwa_sad",
         "timeOfDay": "dark",
         "background": "basement_records_room",
-        "character": "seolhwa_normal",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_25",
         "charOpacity": 1
@@ -3308,8 +3310,8 @@ Object.assign(SCENARIO[5], {
         "charOpacity": 1
     },
     "day5_archive_cycle07_35": {
+        "character": "seolhwa_warning",
         "background": "emergency_exit",
-        "character": "seolhwa_wet",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_36",
         "charOpacity": 1,
@@ -3320,24 +3322,24 @@ Object.assign(SCENARIO[5], {
         }
     },
     "day5_archive_cycle07_36": {
+        "character": "seolhwa_warning",
         "background": "emergency_exit",
-        "character": "seolhwa_wet",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_37",
         "charOpacity": 1,
         "rain": true
     },
     "day5_archive_cycle07_37": {
+        "character": "seolhwa_warning",
         "background": "emergency_exit",
-        "character": "seolhwa_wet",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_38",
         "charOpacity": 1,
         "rain": true
     },
     "day5_archive_cycle07_38": {
+        "character": "seolhwa_warning",
         "background": "emergency_exit",
-        "character": "seolhwa_wet",
         "bgm": "cycle07_elegy.mp3",
         "next": "day5_archive_cycle07_39",
         "charOpacity": 1,
@@ -3754,23 +3756,23 @@ Object.assign(SCENARIO[5], {
         "next": "day5_archive_cycle12_12"
     },
     "day5_archive_cycle12_12": {
+        "character": "yuna_serious",
         "timeOfDay": null,
         "background": "photo_club_room",
-        "character": "yuna_normal",
         "bgm": "yuna_theme.mp3",
         "next": "day5_archive_cycle12_13"
     },
     "day5_archive_cycle12_13": {
+        "character": "yuna_serious",
         "timeOfDay": null,
         "background": "photo_club_room",
-        "character": "yuna_normal",
         "bgm": "yuna_theme.mp3",
         "next": "day5_archive_cycle12_14"
     },
     "day5_archive_cycle12_14": {
+        "character": "yuna_serious",
         "timeOfDay": null,
         "background": "photo_club_room",
-        "character": "yuna_normal",
         "bgm": "yuna_theme.mp3",
         "next": "day5_archive_cycle12_15"
     },
@@ -3965,25 +3967,25 @@ Object.assign(SCENARIO[5], {
         }
     },
     "day5_archive_cycle12_41": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "yuna_scared",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_42"
     },
     "day5_archive_cycle12_42": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "yuna_scared",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_43"
     },
     "day5_archive_cycle12_43": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "yuna_scared",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_44"
     },
     "day5_archive_cycle12_44": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "yuna_scared",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_45"
@@ -4155,31 +4157,31 @@ Object.assign(SCENARIO[5], {
         "next": "day5_archive_cycle12_70"
     },
     "day5_archive_cycle12_70": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "eunsu_cold",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_71"
     },
     "day5_archive_cycle12_71": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "eunsu_cold",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_72"
     },
     "day5_archive_cycle12_72": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "eunsu_cold",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_73"
     },
     "day5_archive_cycle12_73": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": "eunsu_cold",
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_74"
     },
     "day5_archive_cycle12_74": {
-        "background": "old_basement_door",
+        "background": "corridor_dark",
         "character": null,
         "bgm": "tension_night.mp3",
         "next": "day5_archive_cycle12_75"

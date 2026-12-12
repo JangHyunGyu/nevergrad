@@ -41,7 +41,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_sea_4"
     },
     "day1_lunch_sea_4": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_lunch_sea_5"
     },
     "day1_lunch_sea_5": {
@@ -53,7 +53,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_sea_7"
     },
     "day1_lunch_sea_7": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_lunch_sea_8"
     },
     "day1_lunch_sea_8": {
@@ -61,7 +61,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_sea_9"
     },
     "day1_lunch_sea_9": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_lunch_sea_10"
     },
     "day1_lunch_sea_10": {
@@ -99,7 +99,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_sea_18"
     },
     "day1_lunch_sea_18": {
-        character: "sea_normal",
+        character: "sea_serious",
         next: "day1_lunch_sea_19"
     },
     "day1_lunch_sea_19": {
@@ -117,7 +117,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_sea_22"
     },
     "day1_lunch_sea_22": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_lunch_sea_23"
     },
     "day1_lunch_sea_23": {
@@ -129,7 +129,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_sea_25"
     },
     "day1_lunch_sea_25": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_lunch_sea_26"
     },
     "day1_lunch_sea_26": {
@@ -141,11 +141,11 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_sea_28"
     },
     "day1_lunch_sea_28": {
-        character: "sea_normal",
+        character: "sea_shy",
         next: "day1_lunch_sea_29"
     },
     "day1_lunch_sea_29": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_lunch_end"
     },
 
@@ -192,16 +192,16 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_yuna_11"
     },
     "day1_lunch_yuna_11": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_lunch_yuna_12"
     },
     // 사진 보여주기 + 벚꽃 연작
     "day1_lunch_yuna_12": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_lunch_yuna_13"
     },
     "day1_lunch_yuna_13": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_lunch_yuna_14"
     },
     "day1_lunch_yuna_14": {
@@ -221,12 +221,12 @@ Object.assign(SCENARIO[1], {
     // ===== 루트 C: 보건실 — 리인 첫 만남 (riin_1 ~ riin_12) =====
     "day1_lunch_riin_1": {
         background: "nurse_office",
-        character: "riin_gentle",
+        character: "riin_neutral",
         sfx: "sfx_door_open.mp3",
         next: "day1_lunch_riin_2"
     },
     "day1_lunch_riin_2": {
-        character: "riin_gentle",
+        character: "riin_neutral",
         next: "day1_lunch_riin_3"
     },
     "day1_lunch_riin_3": {
@@ -242,7 +242,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_riin_6"
     },
     "day1_lunch_riin_6": {
-        character: "riin_normal",
+        character: "riin_close",
         next: "day1_lunch_riin_7"
     },
     "day1_lunch_riin_7": {
@@ -250,7 +250,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_riin_8"
     },
     "day1_lunch_riin_8": {
-        character: "riin_gentle",
+        character: "riin_serious",
         next: "day1_lunch_riin_9"
     },
     "day1_lunch_riin_9": {
@@ -279,7 +279,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_lunch_riin_15"
     },
     "day1_lunch_riin_15": {
-        character: "riin_gentle",
+        character: "riin_pleased",
         next: "day1_lunch_riin_16"
     },
     "day1_lunch_riin_16": {
@@ -413,20 +413,20 @@ Object.assign(SCENARIO[1], {
             { next: "day1_lunch_riin_chart_8", stats: { riin: { affinity: 3 } } }
         ]
     },
-    "day1_lunch_riin_chart_1": { character: "riin_normal", next: "day1_lunch_riin_chart_2" },
+    "day1_lunch_riin_chart_1": { character: "riin_serious", next: "day1_lunch_riin_chart_2" },
     "day1_lunch_riin_chart_2": { character: "riin_gentle", next: "day1_lunch_riin_chart_3" },
-    "day1_lunch_riin_chart_3": { character: "riin_normal", next: "day1_lunch_riin_chart_4" },
-    "day1_lunch_riin_chart_4": { character: "riin_smile", next: "day1_lunch_riin_chart_5" },
+    "day1_lunch_riin_chart_3": { character: "riin_serious", next: "day1_lunch_riin_chart_4" },
+    "day1_lunch_riin_chart_4": { character: "riin_pleased", next: "day1_lunch_riin_chart_5" },
     "day1_lunch_riin_chart_5": { character: "riin_gentle", next: "day1_lunch_riin_chart_6" },
     "day1_lunch_riin_chart_6": { character: "riin_smile", next: "day1_lunch_riin_chart_7" },
-    "day1_lunch_riin_chart_7": { character: "riin_gentle", next: "day1_lunch_riin_chart_13" },
+    "day1_lunch_riin_chart_7": { character: "riin_gentle", next: "day1_lunch_riin_chart_14" },
     "day1_lunch_riin_chart_8": { character: "riin_normal", next: "day1_lunch_riin_chart_9" },
     "day1_lunch_riin_chart_9": { character: "riin_gentle", next: "day1_lunch_riin_chart_10" },
     "day1_lunch_riin_chart_10": { character: "riin_smile", next: "day1_lunch_riin_chart_11" },
     "day1_lunch_riin_chart_11": { character: "riin_normal", next: "day1_lunch_riin_chart_12" },
     "day1_lunch_riin_chart_12": { character: "riin_gentle", next: "day1_lunch_riin_chart_13" },
     "day1_lunch_riin_chart_13": { character: "riin_gentle", next: "day1_lunch_riin_chart_14" },
-    "day1_lunch_riin_chart_14": { character: "riin_smile", next: "day1_lunch_riin_chart_15" },
+    "day1_lunch_riin_chart_14": { character: "riin_pleased", next: "day1_lunch_riin_chart_15" },
     "day1_lunch_riin_chart_15": { character: "riin_gentle", next: "day1_lunch_end" },
 
     "day1_lunch_alone_rail_choice": {
@@ -436,10 +436,12 @@ Object.assign(SCENARIO[1], {
             { next: "day1_lunch_alone_rail_5", stats: { yuna: { affinity: 2 } } }
         ]
     },
-    "day1_lunch_alone_rail_1": { character: null, next: "day1_lunch_alone_rail_2" },
+    "day1_lunch_alone_rail_1": {
+        background: "closeup_rooftop_etching", character: null, next: "day1_lunch_alone_rail_2" },
     "day1_lunch_alone_rail_2": { character: null, next: "day1_lunch_alone_rail_3" },
     "day1_lunch_alone_rail_3": { character: null, next: "day1_lunch_alone_rail_4" },
-    "day1_lunch_alone_rail_4": { character: null, next: "day1_lunch_alone_rail_8" },
+    "day1_lunch_alone_rail_4": {
+        background: "rooftop", character: null, next: "day1_lunch_alone_rail_8" },
     "day1_lunch_alone_rail_5": { character: null, next: "day1_lunch_alone_rail_6" },
     "day1_lunch_alone_rail_6": { character: null, next: "day1_lunch_alone_rail_7" },
     "day1_lunch_alone_rail_7": { character: null, next: "day1_lunch_alone_rail_8" },

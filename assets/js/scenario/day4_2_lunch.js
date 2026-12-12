@@ -38,7 +38,7 @@ Object.assign(SCENARIO[4], {
 
     // ── 사진부 교실 진입 ──
     "day4_lunch_yuna_1": {
-        background: "corridor",
+        background: "old_building_corridor",
         bgm: "tension_low.mp3",
         character: null,
         unskippable: true,
@@ -199,11 +199,12 @@ Object.assign(SCENARIO[4], {
         next: "day4_lunch_nurse_first"
     },
     "day4_lunch_nurse_first": {
-        character: "riin_neutral",
+        character: "riin_syringe",
         setFlags: ["met_riin"],
         next: "day4_lunch_nurse_2"
     },
     "day4_lunch_nurse_2": {
+        "background": "closeup_m13_ampoule",
         "character": null,
         "next": "day4_lunch_nurse_3"
     },
@@ -278,13 +279,13 @@ Object.assign(SCENARIO[4], {
         next: "day4_lunch_nurse_tray_1"
     },
     "day4_lunch_nurse_13": {
+        character: "riin_strained_smile",
         // "피곤해 보여"
-        character: "riin_smile",
         next: "day4_lunch_nurse_14"
     },
     "day4_lunch_nurse_14": {
+        character: "riin_syringe",
         // "약 하나 줄까?"
-        character: "riin_smile",
         next: "day4_lunch_nurse_15"
     },
     "day4_lunch_nurse_15": {
@@ -340,16 +341,19 @@ Object.assign(SCENARIO[4], {
         next: "day4_lunch_roof_2"
     },
     "day4_lunch_roof_2": {
+        "background": "closeup_rooftop_etching",
         "character": null,
         "next": "day4_lunch_roof_3"
     },
     "day4_lunch_roof_3": {
+        background: "closeup_rooftop_etching",
         character: null,
         // "나가는 방법은 하나. — 이설화"
         setFlags: ["found_seolhwa_mark"],
         next: "day4_lunch_roof_4"
     },
     "day4_lunch_roof_4": {
+        background: "closeup_rooftop_etching",
         character: null,
         // 작은 글씨: "지하에 답이 있어"
         choices: [
@@ -358,6 +362,7 @@ Object.assign(SCENARIO[4], {
         ]
     },
     "day4_lunch_roof_5": {
+        background: "rooftop",
         character: null,
         // 손가락으로 만짐, 금속 난간, 오래된 흔적
         next: "day4_lunch_roof_6"
@@ -576,7 +581,7 @@ Object.assign(SCENARIO[4], {
         "next": "day4_lunch_yuna_breath_fail_2"
     },
     "day4_lunch_yuna_breath_fail_2": {
-        "character": "eunsu_cold",
+        "character": "eunsu_dark",
         "next": "day4_lunch_yuna_breath_fail_3"
     },
     "day4_lunch_yuna_breath_fail_3": {
@@ -650,11 +655,11 @@ Object.assign(SCENARIO[4], {
         "next": "day4_lunch_nurse_key_3"
     },
     "day4_lunch_nurse_key_3": {
-        "character": "riin_pain",
+        "character": "riin_cold",
         "next": "day4_lunch_nurse_key_4"
     },
     "day4_lunch_nurse_key_4": {
-        "character": "riin_pain",
+        "character": "riin_serious",
         "next": "day4_lunch_nurse_key_5"
     },
     "day4_lunch_nurse_key_5": {
@@ -680,11 +685,11 @@ Object.assign(SCENARIO[4], {
         "next": "day4_lunch_nurse_leave_ask"
     },
     "day4_lunch_nurse_yuna_1": {
-        "character": "riin_pain",
+        "character": "riin_serious",
         "next": "day4_lunch_nurse_yuna_2"
     },
     "day4_lunch_nurse_yuna_2": {
-        "character": "riin_pain",
+        "character": "riin_serious",
         "next": "day4_lunch_nurse_yuna_3"
     },
     "day4_lunch_nurse_yuna_3": {
@@ -692,7 +697,7 @@ Object.assign(SCENARIO[4], {
         "next": "day4_lunch_nurse_yuna_4"
     },
     "day4_lunch_nurse_yuna_4": {
-        "character": "riin_pain",
+        "character": "riin_cold",
         "next": "day4_lunch_nurse_yuna_5"
     },
     "day4_lunch_nurse_yuna_5": {
@@ -871,10 +876,11 @@ Object.assign(SCENARIO[4], {
         ]
     },
     "day4_lunch_roof_record_1": {
-        "character": "seolhwa_sad",
+        "character": "seolhwa_fade",
         "next": "day4_lunch_roof_record_2"
     },
     "day4_lunch_roof_record_2": {
+        "setFlags": ["photographed_rooftop_mark"],
         "character": null,
         "next": "day4_lunch_roof_record_3"
     },
@@ -883,7 +889,7 @@ Object.assign(SCENARIO[4], {
         "next": "day4_lunch_end"
     },
     "day4_lunch_roof_left_1": {
-        "character": "seolhwa_sad",
+        "character": "seolhwa_fade",
         "next": "day4_lunch_roof_left_2"
     },
     "day4_lunch_roof_left_2": {
@@ -927,6 +933,7 @@ Object.assign(SCENARIO[4], {
         "next": "day4_lunch_darkroom_10"
     },
     "day4_expansion_action_7_a": {
+        "setFlags": ["photographed_rooftop_mark"],
         "character": null,
         "next": "day4_lunch_roof_etch_5"
     },

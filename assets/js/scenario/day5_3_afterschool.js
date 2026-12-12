@@ -123,7 +123,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_after_cage_6"
     },
     "day5_after_cage_6": {
-        characters: { left: "sea_smile", center: "eunsu_gentle", right: "riin_smile" },
+        characters: { left: "sea_smile", center: "eunsu_gentle", right: "riin_strained_smile" },
         character: null,
         unskippable: true,
         next: "day5_after_cage_7"
@@ -140,7 +140,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_after_cage_9"
     },
     "day5_after_cage_9": {
-        characters: { left: "sea_smile", center: "eunsu_gentle", right: "riin_smile" },
+        characters: { left: "sea_smile", center: "eunsu_gentle", right: "riin_pain" },
         character: null,
         unskippable: true,
         next: "day5_after_cage_10"
@@ -385,7 +385,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_after_confront_16"
     },
     "day5_after_confront_16": {
-        character: null,
+        character: "eunsu_obsessed",
         unskippable: true,
         next: "day5_after_confront_17"
     },
@@ -543,15 +543,15 @@ Object.assign(SCENARIO[5], {
         next: "day5_after_true_10"
     },
     "day5_after_true_10": {
+        character: "seolhwa_sad",
         timeOfDay: "night",
-        character: "seolhwa_normal",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_after_true_11"
     },
     "day5_after_true_11": {
+        character: "seolhwa_fading",
         timeOfDay: "night",
-        character: "seolhwa_normal",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_after_true_11a"
@@ -794,24 +794,24 @@ Object.assign(SCENARIO[5], {
         next: "day5_after_ghost_5"
     },
     "day5_after_ghost_5": {
-        character: "seolhwa_normal",
+        character: "seolhwa_warning",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_after_ghost_6"
     },
     "day5_after_ghost_6": {
-        character: "seolhwa_normal",
+        character: "seolhwa_warning",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_after_ghost_7"
     },
     "day5_after_ghost_7": {
-        character: "seolhwa_normal",
+        character: "seolhwa_sad",
         unskippable: true,
         next: "day5_after_ghost_8"
     },
     "day5_after_ghost_8": {
-        character: "seolhwa_normal",
+        character: "seolhwa_sad",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_after_ghost_9"
@@ -829,8 +829,8 @@ Object.assign(SCENARIO[5], {
         next: "day5_after_ghost_11"
     },
     "day5_after_ghost_11": {
+        character: "seolhwa_fading",
         timeOfDay: "night",
-        character: "seolhwa_normal",
         charOpacity: 0.9,
         unskippable: true,
         next: "day5_after_ghost_12"

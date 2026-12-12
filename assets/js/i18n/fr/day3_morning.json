@@ -6,7 +6,7 @@
         "text": "*Mes épaules pèsent comme du plomb. À peine le réveil coupé, ma main retombe sur la couette.*"
     },
     "day3_morning_wake_3": {
-        "text": "*Je m'arrête devant le lavabo. Dans l'air refroidi de la nuit, le miroir de la salle de bains est tout embué. Juste avant de toucher la vitre pour l'essuyer, ma main se fige.*"
+        "text": "*Je me suis arrêté devant le lavabo. Je n'avais même pas encore ouvert l'eau chaude que le miroir était légèrement embué. Ma main s'est figée juste avant de toucher la vitre pour l'essuyer.*"
     },
     "day3_morning_mirror_1": {
         "text": "*Une goutte d'eau glisse le long du verre, dégageant un mince sillon clair à hauteur de mes yeux. Avant même d'oser y jeter un regard, j'ouvre le robinet.*"
@@ -15,13 +15,13 @@
         "text": "*Je me contente de m'asperger le visage d'eau avant de sortir.*"
     },
     "day3_morning_mirror_3": {
-        "text": "*En ouvrant le réfrigérateur, je remarque que la brique de lait achetée hier a changé d'étagère.*"
+        "text": "*En ouvrant le réfrigérateur, la brique de lait n'est plus à sa place habituelle.*"
     },
     "day3_morning_milk_1": {
         "text": "*À l'endroit exact où j'avais posé la brique de lait, il ne reste qu'un rond d'humidité.*"
     },
     "day3_morning_milk_2": {
-        "text": "*Le lait est sur l'étagère du haut, et la tasse d'eau a l'anse tournée vers la gauche. Les deux sont placés à portée de ma main gauche.*"
+        "text": "*Le lait est tout à gauche dans la porte, et le verre d'eau a son anse tournée vers la gauche. Les deux sont placés à portée immédiate de la main gauche.*"
     },
     "day3_morning_commute_1": {
         "text": "*Je quitte la maison en direction du lycée. Le vent du matin est froid.*"
@@ -42,7 +42,7 @@
         "text": "*Même ruelle, même heure. Un rire résonne d'abord dans ma tête, puis une demi-seconde plus tard, l'une des deux filles devant moi éclate exactement du même rire.*"
     },
     "day3_morning_commute_7": {
-        "text": "*Le polycopié de maths glissé dans la poche latérale du sac devant moi est plié exactement sous le même angle qu'hier.*"
+        "text": "*Le polycopié de maths glissé dans la poche latérale du sac devant moi. Même l'angle du pliage me semble bizarrement familier.*"
     },
     "day3_morning_commute_8": {
         "text": "*Mon pas s'accélère malgré moi, et mon sac vient heurter mon dos à chaque foulée.*"
@@ -51,7 +51,7 @@
         "text": "*J'arrive au lycée. Aujourd'hui, aucune trace de Sea.*"
     },
     "day3_morning_gate_2": {
-        "text": "*Contre le pilier de briques, la place où Sea se tenait appuyée est vide. Sur le sol, seuls les pétales de cerisier sont écrasés en forme de semelles.*"
+        "text": "*Sous le cerisier à l'intérieur du portail principal, la place où Sea se tenait hier est vide. Au sol, seuls les pétales de cerisier sont écrasés en empreinte de chaussure.*"
     },
     "day3_morning_gate_3": {
         "text": "*Je franchis le portail au milieu des autres élèves. Une voix brève dans mon dos me fait me retourner.*"
@@ -75,14 +75,14 @@
         "text": "*Je tire sur la poignée et la porte s'ouvre sans résistance. Une épaisse couche de poussière grise tapisse le fond.*"
     },
     "day3_morning_locker_4": {
-        "text": "*Coincé dans un recoin du fond, un morceau de photo d'identité déchirée en deux attire mon œil. On ne voit que la moitié restante du visage.*"
+        "text": "*Coincé dans un coin au fond gît un morceau de photo tirée sur papier, déchirée en deux. On ne distingue que la moitié du visage restante.*"
     },
     "day3_morning_locker_5": {
-        "text": "*Ce regard me dit quelque chose. J'effleure du pouce le bord déchiré.*",
+        "text": "*Ce regard m'est familier. J'ai posé le pouce le long du bord déchiré.*",
         "choices": [
             "Garder le fragment de photo",
             "Examiner le verso",
-            "Vérifier s'il y a des témoins"
+            "Regarder autour s'il y a des témoins"
         ]
     },
     "day3_morning_photo_1": {
@@ -92,7 +92,7 @@
         "text": "*Sur la paroi intérieure du casier, une inscription encore plus petite est gravée.*"
     },
     "day3_morning_inscription_1": {
-        "text": "*Ce trait qui casse vers la gauche. Ce point final qui s'affaiblit en bout de course. C'est exactement la même marque que celle vue sous mon bureau le premier jour.*"
+        "text": "*Les lettres sont usées et difficiles à lire, mais les traits restent nets. Une barre qui casse vers la gauche, une fin de geste où la pression faiblit. C'est identique à la marque vue sous mon bureau le premier jour.*"
     },
     "day3_morning_inscription_2": {
         "text": "*Je baisse les yeux sur le bout de mes ongles. La poussière qui s'y était glissée le premier jour, quand j'avais gratté sous le bureau, est déjà partie au lavage.*"
@@ -110,11 +110,11 @@
         "text": "Non, je suis droitier. Pourquoi cette question tout à coup ?"
     },
     "day3_morning_seolhwa_5": {
-        "text": "*Seolhwa ne répond pas et pose tour à tour son regard sur ma main gauche puis sur mon visage.*",
+        "text": "*Seolhwa ne répond pas et regarde tour à tour ma main gauche et mon visage.*",
         "choices": [
             "Baisser les yeux sur ma main gauche",
             "Demander pourquoi elle veut savoir ça",
-            "Faire semblant de ne pas avoir entendu"
+            "Détourner le regard sans répondre"
         ]
     },
     "day3_morning_seolhwa_6": {
@@ -127,7 +127,7 @@
         "text": "*Seolhwa tourne les talons sans répondre et s'éloigne.*\n\nAttends, faire attention à quoi ?"
     },
     "day3_morning_seolhwa_9": {
-        "text": "*Les doigts de ma main gauche se replient et se déplient tout seuls. Pourtant, j'ai toujours agi comme un droitier.*"
+        "text": "*Les doigts de ma main gauche se sont repliés puis tendus tout seuls. Pourtant, j'avais toujours vécu jusqu'ici en me servant uniquement de la main droite.*"
     },
     "day3_morning_classroom_1": {
         "text": "*Je longe le couloir et m'arrête devant la classe. Un brouhaha de voix filtre de l'autre côté de la porte.*"
@@ -145,7 +145,7 @@
         "text": "*Au premier rang, deux garçons échangent un regard en coin. Au fond, une fille détourne les yeux vers la fenêtre. Sous un bureau, quelqu'un bloque du bout du pied une chaise qui commençait à bouger.*"
     },
     "day3_morning_goosebumps": {
-        "text": "*Je me frotte l'avant-bras. Même fenêtre fermée, un froid me glace sous la manche. Seul le tic-tac de la trotteuse au mur accroche mon attention.*"
+        "text": "*Même fenêtre fermée, mes avant-bras étaient glacés. Seule la trotteuse de l'horloge murale résonnait dans mes oreilles.*"
     },
     "day3_morning_sea_1a": {
         "text": "*Assise à sa place, Sea sourit, mais ses yeux restent parfaitement immobiles.*"
@@ -157,13 +157,13 @@
         "text": "Un peu."
     },
     "day3_morning_sea_4": {
-        "text": "Tu n'as pas bonne mine. Tu as mal dormi cette nuit ?"
+        "text": "Tu t'es couché plutôt tard hier soir, non ? Tu as des cernes sous les yeux."
     },
     "day3_morning_sea_5": {
-        "text": "*La voix de Sea sonne aussi enjouée que d'habitude. Seul le bout de ses doigts, qui tapotait le bureau, se fige à deux reprises.*\n\nTout le monde s'est tu d'un coup quand je suis entré ce matin. Vous parliez de quoi ?"
+        "text": "*La voix de Sea reste aussi enjouée que d'habitude. Seul le bout des doigts dont elle tapotait le bureau s'est arrêté deux fois.*\n\nTout à l'heure avant l'appel, pourquoi tout le monde s'est tu d'un coup ?"
     },
     "day3_morning_sea_6": {
-        "text": "*Le regard de Sea glisse du coin de mes yeux jusqu'à ma nuque et ma main gauche avant de remonter.*\n\nRien de spécial, le cours allait commencer alors tout le monde faisait profil bas. Mais toi, tu as les yeux bien cernés, ça va ?"
+        "text": "*Le regard de Sea a glissé du coin de mes yeux vers ma nuque et ma main gauche avant de remonter.*\n\nCe n'était rien du tout. Comme la prof allait entrer, tout le monde faisait attention."
     },
     "day3_morning_sea_6b": {
         "text": "*Dans la marge du cahier de Sea, trois petites cases vides sont dessinées à côté de la date du jour.*"
@@ -178,10 +178,10 @@
         "text": "Je vois. Ne force pas trop quand même."
     },
     "day3_morning_sea_9": {
-        "text": "*Sea se détourne en redressant les épaules. Dans l'une des petites cases vides de sa marge, elle trace une courte coche.*\n\n…Qu'est-ce que tu viens de noter ?"
+        "text": "*Sea s'est retournée vers l'avant sans un mot. Dans l'une des cases vides en marge de son cahier est apparue une courte coche.*"
     },
     "day3_morning_pencil_1": {
-        "text": "*Je m'assois à ma place et ouvre le tiroir du bureau. Ma trousse est alignée avec soin tout à droite.*"
+        "text": "*La cloche a sonné et j'ai glissé la main dans le tiroir. La trousse était posée bien droite tout à droite du tiroir.*"
     },
     "day3_morning_pencil_2": {
         "text": "*Je l'avais pourtant poussée dans le coin gauche. Même le sens de la fermeture éclair est parfaitement aligné.*"
@@ -202,7 +202,7 @@
         "text": "*En retournant le papier, un peu de poussière de crayon se dépose sur mes doigts. Une courte note a été appuyée au verso de la photo.*"
     },
     "day3_morning_photo_back_detail_2": {
-        "text": "*« #11 — Rebut. » Le trait qui souligne le chiffre remonte brusquement au bout. Quand j'inscris la date dans mon cahier, ma main casse exactement au même endroit.*"
+        "text": "*11 — 4/28. Le bout du trait sous le chiffre rebiquait en pointe vers le haut. Quand je notais la date dans mon cahier, mon tracé cassait exactement au même endroit.*"
     },
     "day3_morning_photo_back_detail_3": {
         "text": "*Je sors mon carnet et place la photo à côté de l'emploi du temps noté hier. Même l'angle selon lequel la barre du chiffre 1 est cassée est similaire.*"
@@ -214,11 +214,11 @@
         "text": "*Je suis de l'ongle le sillon tracé à la mine de crayon. Le papier est si fin que le relief des traits traverse jusqu'au recto.*"
     },
     "day3_morning_photo_back_detail_6": {
-        "text": "*De peur d'étaler davantage la poussière de crayon sur le bord du cliché, j'arrête mon geste.*",
+        "text": "*J'ai retenu ma main avant que la poussière de crayon sur le bord de la photo ne s'étale davantage sur mes doigts.*",
         "choices": [
             "Garder l'original tel quel",
             "Recopier la note à part",
-            "La prendre d'abord en photo avec mon téléphone"
+            "La ranger simplement dans ma poche"
         ]
     },
     "day3_morning_photo_back_detail_7": {
@@ -231,33 +231,33 @@
         "text": "*En reculant d'un pas derrière le battant du casier pour lever les yeux, je vois la porte ouverte du casier se refléter en miniature sur le dôme noir de la caméra.*"
     },
     "day3_morning_photo_look_detail_1": {
-        "text": "*Les deux bouts du couloir sont déserts. Quand j'incline le fragment vers la clarté de la fenêtre, la déchirure révèle des fibres blanches et des traces de colle.*"
+        "text": "*Les deux bouts du couloir étaient déserts. En inclinant le fragment de photo vers la clarté de la fenêtre, des fibres blanches de papier se soulevaient le long de la déchirure.*"
     },
     "day3_morning_photo_look_detail_2": {
-        "text": "*On l'a arrachée d'un album. Au verso, seul le centre est resté curieusement lisse.*"
+        "text": "*C'était un morceau arraché d'un petit tirage photo. Seul le centre du verso était lustré par le frottement des doigts.*"
     },
     "day3_morning_photo_look_detail_3": {
         "text": "*À côté du visage tranché apparaît le panneau d'affichage de la classe. L'emploi du temps compte exactement le même nombre de colonnes que le nôtre aujourd'hui.*"
     },
     "day3_morning_photo_look_detail_4": {
-        "text": "*En me remémorant celui de notre salle vu hier, jusqu'à la tache brune dans le coin qui tombe au même endroit.*"
+        "text": "*Même l'emplacement de la tache dans le coin du panneau de notre classe se superposait exactement.*"
     },
     "day3_morning_photo_look_detail_5": {
         "text": "*Aucune date n'apparaît sur le cliché. L'horloge est elle aussi masquée par la personne debout devant.*"
     },
     "day3_morning_photo_look_detail_6": {
-        "text": "*De peur que la sueur de mes doigts n'abîme le papier, je change ma prise pour ne plus le tenir que par l'extrême bord.*",
+        "text": "*De peur que la sueur de mes mains n'humidifie le coin de la photo, je l'ai reprise par l'extrémité du bord.*",
         "choices": [
-            "La regarder de plus près devant la fenêtre",
-            "La glisser dans ma poche et aller en classe",
-            "Se cacher derrière la porte du casier"
+            "La regarder encore près de la fenêtre",
+            "Dissimuler la photo et quitter les lieux",
+            "Baisser silencieusement la tête pour l'examiner"
         ]
     },
     "day3_morning_photo_look_detail_7": {
         "text": "*Un bref bruit mécanique retentit au bout du couloir. L'objectif de la caméra s'incline très légèrement vers le bas.*"
     },
     "day3_morning_photo_look_detail_8": {
-        "text": "*Le mouvement s'immobilise pile au-dessus de mon casier. Le voyant rouge autour de l'objectif reste allumé.*"
+        "text": "*Le mouvement s'est arrêté juste au-dessus du casier ouvert. Le voyant rouge autour de l'objectif restait allumé.*"
     },
     "day3_morning_photo_look_detail_9": {
         "text": "*Je détourne les yeux de l'objectif et me penche un peu plus vers l'intérieur du casier.*"
@@ -278,7 +278,7 @@
         "text": "Te voilà. J'ai sorti tes livres pour toi."
     },
     "day3_morning_class_silence_6": {
-        "text": "*Au bord droit de mon bureau repose ma trousse, posée bien droite.*"
+        "text": "*Au bord droit de mon bureau, les manuels et le cahier du jour étaient posés bien droit.*"
     },
     "day3_morning_class_silence_7": {
         "text": "*Mon voisin de table plie, déplie, puis replie sans cesse le même coin de son manuel.*"
@@ -307,7 +307,7 @@
         "text": "Je n'ai rien dit. Je me préparais pour le cours."
     },
     "day3_morning_class_ask_5": {
-        "text": "*Cette fois, quand je l'appelle par son nom, son regard remonte brièvement de mon badge jusqu'à mes lèvres.*"
+        "text": "*Quand je lui ai demandé son nom, le regard du garçon est remonté un instant de mon badge jusqu'à mes lèvres.*"
     },
     "day3_morning_class_ask_6": {
         "text": "Tu n'as qu'à dire ton nom pendant l'appel."
@@ -319,31 +319,31 @@
         "text": "Il est toujours silencieux le matin. Ouvre plutôt ton livre, on vérifie aujourd'hui."
     },
     "day3_morning_class_ask_9": {
-        "text": "*Sous mon bureau, je sors mon carnet et garde la paume posée sur la page où j'ai glissé la photo, sans l'ouvrir.*"
+        "text": "*De peur que le bout de photo dans ma poche ne se froisse, j'ai appuyé doucement la paume à travers le tissu.*"
     },
     "day3_morning_class_sea_1": {
-        "text": "*Le sourire de Sea s'efface un instant. Elle regarde tour à tour ma main et la trousse, puis ses lèvres esquissent de nouveau un sourire.*"
+        "text": "*Le sourire de Sea s'est effacé un instant. Elle a regardé tour à tour ma main et le cahier sur le bureau, puis a esquissé de nouveau un sourire.*"
     },
     "day3_morning_class_sea_2": {
         "text": "Quoi ? J'ai quelque chose sur le visage ?"
     },
     "day3_morning_class_sea_3": {
-        "text": "*Je désigne la trousse du doigt. Avant même de répondre, Sea la décale légèrement vers la droite.*"
+        "text": "*J'ai pointé du doigt le coin du cahier. Avant même de répondre, Sea a légèrement poussé les livres vers la droite.*"
     },
     "day3_morning_class_sea_4": {
         "text": "*À deux phalanges à peine du bord du bureau, posée avec une rectitude troublante.*"
     },
     "day3_morning_class_sea_5": {
-        "text": "Comme ça, ton bras ne l'accrochera pas. Hier déjà, tu as failli la faire tomber."
+        "text": "Posés ici, ton bras ne gêne pas pour écrire. Hier déjà, tu as failli cogner ton coude dedans."
     },
     "day3_morning_class_sea_6": {
-        "text": "*C'est la trousse qu'elle m'avait donnée hier en me disant qu'elle était neuve. Avant que je ne puisse ouvrir la bouche, Sea remonte jusqu'au bout la fermeture éclair de mon sac.*"
+        "text": "*J'ai failli parler de la nouvelle trousse offerte en cadeau, puis je me suis arrêté. Pendant ce temps, Sea a fini de fermer la glissière de mon sac.*"
     },
     "day3_morning_class_sea_7": {
-        "text": "Je parle du stylo que je t'ai prêté. Tu t'en souviens pas ?"
+        "text": "Je parle du stylo que je t'ai donné hier. Tu t'en souviens pas ?"
     },
     "day3_morning_class_sea_8": {
-        "text": "*Pourtant, ce stylo, je l'avais laissé sur le bureau. Malgré ça, mes doigts ne lâchent pas la lanière de mon sac.*"
+        "text": "*J'avais pourtant laissé sur le bureau la trousse qu'elle m'avait préparée hier, mais je ne sais comment elle s'était retrouvée dans le compartiment latéral de mon sac.*"
     },
     "day3_morning_class_sea_9": {
         "text": "*Sea détourne la tête la première vers l'estrade. Ce n'est qu'en voyant sa nuque que je finis par m'asseoir.*"
@@ -361,7 +361,7 @@
         "text": "*Je tourne deux pages sans rien dire ; Sea attend que j'aie trouvé la bonne avant d'ouvrir son propre livre.*"
     },
     "day3_morning_class_book_5": {
-        "text": "*Un petit rire fuse du côté de la porte du couloir. Quand je me retourne, l'élève assis derrière moi fixe simplement le tableau vide.*"
+        "text": "*Entendant un petit rire derrière moi, je me suis retourné : l'élève assis derrière fixait simplement le tableau vide.*"
     },
     "day3_morning_class_book_6": {
         "text": "*J'efface la date écrite en haut de mon cahier et la réécris. Ce sont les mêmes chiffres, et pourtant leur tracé semble différent.*"
@@ -370,31 +370,31 @@
         "text": "*Un peu de poussière blanche tombe sur le rebord à craies. Derrière la porte, le claquement des talons de la professeure approche.*"
     },
     "day3_morning_class_resume_1": {
-        "text": "*Quand la porte s'ouvre, toute la classe salue d'une seule voix, sans le moindre décalage.*"
+        "text": "*À l'ouverture de la porte, tous les élèves ont salué d'une seule voix, tombant ensemble sans le moindre décalage.*"
     },
     "day3_morning_class_resume_2": {
         "text": "*La professeure ouvre le registre d'appel et balaie les rangées du regard. En passant devant ma table, ses yeux s'abaissent légèrement.*"
     },
     "day3_morning_class_resume_3": {
-        "text": "On commence le cours. Aujourd'hui, n'effacez pas ce que vous avez noté, laissez-le tel quel."
+        "text": "Commençons le cours. Aujourd'hui, n'effacez pas vos notes, laissez-les telles quelles."
     },
     "day3_morning_class_resume_4": {
-        "text": "*Je pose ma gomme sur le cahier. En haut de la page, dans la case de la date, la trace de crayon mal effacée accroche sans cesse mon regard.*"
+        "text": "*J'ai réajusté ma prise sur le stylo. En ouvrant le cahier, dans la case de la date tout en haut, ma propre écriture brisée sous cet angle familier m'a sauté aux yeux.*"
     },
     "day3_history_callback_10": {
-        "text": "*Je sors le papier qui avait pris l'eau à la fin de mon cahier, place les traits baveux et la note de la photo côte à côte sur la même page, et prends le tout en photo.*"
+        "text": "*J'ai sorti le papier mouillé du fond de mon cahier et mis côte à côte les traits brouillés et les chiffres au dos de la photo pour les comparer.*"
     },
     "day3_history_callback_11": {
-        "text": "*Je rapproche la photo de la bibliothèque que Yuna m'avait donnée le premier jour. Même texture de papier, même découpe sur les bords.*"
+        "text": "*J'ai repensé au Polaroid de la bibliothèque que Yuna m'avait donné le premier jour. La lumière de la fenêtre comme l'angle de cadrage semblaient sortir tout droit de la même main.*"
     },
     "day3_history_callback_12": {
         "text": "*Le premier jour déjà, Sea avait éludé une question pareille. Cette fois, je ne laisse pas passer par un sourire : je continue de la fixer.*"
     },
     "day3_history_callback_13": {
-        "text": "*Le stylo que j'avais saisi de la main gauche roule à l'intérieur de la trousse. Sea garde la main posée dessus jusqu'à ce que tout bruit cesse.*"
+        "text": "*Le stylo que j'avais pris de la main gauche hier a roulé légèrement dans la trousse. Sea a gardé la main posée dessus jusqu'à ce que le bruit cesse.*"
     },
     "day3_history_callback_14": {
-        "text": "*Au moment de sortir le fragment de photo de ma poche, je me fige, rattrapé par le souvenir du mot humide retrouvé hier soir dans la poche de ma chemise.*"
+        "text": "*J'ai failli sortir le morceau de photo de ma poche puis je me suis arrêté. Le souvenir du mot qui avait bavé dans la lessive hier soir m'a traversé l'esprit.*"
     },
     "day3_expansion_action_4_a": {
         "text": "*Je ne touche pas à l'original. Pour ne pas faire baver la poussière de crayon, je saisis le cliché avec précaution par l'extrême bord.*"
@@ -406,6 +406,6 @@
         "text": "*L'ombre du châssis de la fenêtre balaie la photo. En changeant d'angle sous la lumière, une punaise jusque-là invisible apparaît sur le panneau d'affichage, derrière la silhouette.*"
     },
     "day3_expansion_action_5_b": {
-        "text": "*Je referme ma paume sur la photo et rajuste la bretelle de mon sac. Au moment où je m'apprête à avancer, un bruit résonne au fond du couloir.*"
+        "text": "*Au moment où j'ai dissimulé la photo au creux de ma paume pour faire un pas, un bruit a retenti au bout du couloir.*"
     }
 }

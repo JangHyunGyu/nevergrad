@@ -856,13 +856,13 @@ class DeviceGimmickSystem {
             letter-spacing: 2px;
         `;
         killText.textContent = this._pickLocalized({
-            ko: "[\ud55c\uc6b8 \uc548\uc804 \uc571 \uc7ac\uc2dc\uc791 \uc911\u2026]",
-            en: "[Restarting Hanul Safety App...]",
-            ja: "[\u30cf\u30cc\u30eb\u5b89\u5168\u30a2\u30d7\u30ea\u3092\u518d\u8d77\u52d5\u4e2d\u2026\u2026]",
-            es: "[Reiniciando App de Seguridad Hanul...]",
-            fr: "[Redémarrage de l'app Sécurité Hanul...]",
-            de: "[Hanul Sicherheits-App wird neu gestartet...]",
-            pt: "[Reiniciando App de Segurança Hanul...]",
+            ko: "[\ud574\ub3cb\uc774 \uc548\uc804 \uc571 \uc7ac\uc2dc\uc791 \uc911\u2026]",
+            en: "[Restarting Haedoji Safety App...]",
+            ja: "[\u30d8\u30c9\u30b8\u5b89\u5168\u30a2\u30d7\u30ea\u3092\u518d\u8d77\u52d5\u4e2d\u2026\u2026]",
+            es: "[Reiniciando App de Seguridad Haedoji...]",
+            fr: "[Redémarrage de l'app Sécurité Haedoji...]",
+            de: "[Haedoji Sicherheits-App wird neu gestartet...]",
+            pt: "[Reiniciando App de Segurança Haedoji...]",
             zh: "[学生安全App 重新启动中……]"
         ,
             'zh-tw': "[學生安全App 重新啟動中……]"
@@ -885,13 +885,13 @@ class DeviceGimmickSystem {
      */
     flashPhoneNotification(text = null, duration = 300) {
         const displayText = text || this._pickLocalized({
-            ko: "[\ud55c\uc6b8 \uc548\uc804 \uc571] \ubaa8\ub2c8\ud130\ub9c1 \ud65c\uc131\ud654 \uc911\u2026",
-            en: "[Hanul Safety App] Monitoring active...",
-            ja: "[\u30cf\u30cc\u30eb\u5b89\u5168\u30a2\u30d7\u30ea] \u30e2\u30cb\u30bf\u30ea\u30f3\u30b0\u6709\u52b9\u5316\u4e2d\u2026\u2026",
-            es: "[App de Seguridad Hanul] Monitoreo activo...",
-            fr: "[App Sécurité Hanul] Surveillance active...",
-            de: "[Hanul Sicherheits-App] Überwachung aktiv...",
-            pt: "[App de Segurança Hanul] Monitoramento ativo...",
+            ko: "[\ud574\ub3cb\uc774 \uc548\uc804 \uc571] \ubaa8\ub2c8\ud130\ub9c1 \ud65c\uc131\ud654 \uc911\u2026",
+            en: "[Haedoji Safety App] Monitoring active...",
+            ja: "[\u30d8\u30c9\u30b8\u5b89\u5168\u30a2\u30d7\u30ea] \u30e2\u30cb\u30bf\u30ea\u30f3\u30b0\u6709\u52b9\u5316\u4e2d\u2026\u2026",
+            es: "[App de Seguridad Haedoji] Monitoreo activo...",
+            fr: "[App Sécurité Haedoji] Surveillance active...",
+            de: "[Haedoji Sicherheits-App] Überwachung aktiv...",
+            pt: "[App de Segurança Haedoji] Monitoramento ativo...",
             zh: "[学生安全App] 监测已启动……"
         ,
             'zh-tw': "[學生安全App] 監測已啟動……"

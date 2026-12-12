@@ -40,7 +40,7 @@
     },
     "day1_break_5": {
       "fields": {
-        "character": "sea_serious"
+        "character": "sea_normal"
       },
       "reason": "Sea is beside the protagonist correcting classmates who mispronounce his name"
     },
@@ -287,7 +287,7 @@
     },
     "day4_after_sea_12loop_4": {
       "fields": {
-        "character": "sea_sad"
+        "character": "sea_hurt"
       },
       "reason": "The protagonist is questioning Sea while she still grips his sleeve"
     },
@@ -429,7 +429,7 @@
     },
     "day5_lunch_right_5": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
@@ -447,31 +447,31 @@
     },
     "day5_lunch_right_11": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
     "day5_lunch_right_12": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
     "day5_lunch_right_13": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
     "day5_lunch_pills_0": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
     "day5_lunch_pills_black_1": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
@@ -483,13 +483,13 @@
     },
     "day5_lunch_right_14": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
     "day5_lunch_right_15": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
@@ -585,19 +585,19 @@
     },
     "day5_lunch_right_34": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
     "day5_lunch_right_35": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
     "day5_lunch_right_38": {
       "fields": {
-        "character": "riin_casual"
+        "character": "riin_casual_pain"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
@@ -621,7 +621,7 @@
     },
     "day5_lunch_right_c3_2": {
       "fields": {
-        "character": "riin_casual_pain"
+        "character": "riin_casual_syringe"
       },
       "reason": "Riin explicitly removed her lab coat for this uninterrupted infirmary scene"
     },
@@ -698,7 +698,7 @@
         "characters": {
           "left": "sea_smile",
           "center": "eunsu_gentle",
-          "right": "riin_smile"
+          "right": "riin_strained_smile"
         }
       },
       "reason": "All three named characters are explicitly present and smiling in the classroom"
@@ -709,7 +709,7 @@
         "characters": {
           "left": "sea_smile",
           "center": "eunsu_gentle",
-          "right": "riin_smile"
+          "right": "riin_pain"
         }
       },
       "reason": "All three named characters are explicitly present and smiling in the classroom"
@@ -911,7 +911,7 @@
     },
     "day5_ending_forget_2": {
       "fields": {
-        "character": "eunsu_normal"
+        "character": "eunsu_syringe"
       },
       "reason": "Eunsu is explicitly approaching with the syringe"
     },
@@ -979,7 +979,7 @@
           "left": "eunsu_normal",
           "right": "seolhwa_quiet"
         },
-        "character": null
+        "character": "eunsu_obsessed"
       },
       "reason": "Eunsu watches from behind while Seolhwa stands at the corridor's end"
     },

@@ -595,7 +595,7 @@ class GlitchSystemAdvanced {
             9: 'Han Jiho',
             10: 'Song Yejun',
             11: 'Oh Taehyun',
-            12: 'Lim Seoyul'
+            12: 'Lee Junho'
         };
         const namesByLang = {
             ko: {
@@ -610,7 +610,7 @@ class GlitchSystemAdvanced {
                 9: '한지호',
                 10: '송예준',
                 11: '오태현',
-                12: '임서율'
+                12: '이준호'
             },
             en: romanizedNames,
             ja: {
@@ -625,7 +625,7 @@ class GlitchSystemAdvanced {
                 9: 'ハン・ジホ',
                 10: 'ソン・イェジュン',
                 11: 'オ・テヒョン',
-                12: 'イム・ソユル'
+                12: 'イ・ジュノ'
             },
             es: romanizedNames,
             fr: romanizedNames,
@@ -643,7 +643,7 @@ class GlitchSystemAdvanced {
                 9: '韩志浩',
                 10: '宋艺俊',
                 11: '吴泰贤',
-                12: '林瑞律'
+                12: '李俊浩'
             }
         ,
             'zh-tw': {
@@ -658,7 +658,7 @@ class GlitchSystemAdvanced {
                 9: '韓志浩',
                 10: '宋藝俊',
                 11: '吳泰賢',
-                12: '林瑞律'
+                12: '李俊浩'
             }
         };
         const copyByLang = {
@@ -855,7 +855,7 @@ class GlitchSystemAdvanced {
         };
         const names = namesByLang[lang] || namesByLang.en;
         const copy = copyByLang[lang] || copyByLang.en;
-        const dates = ['04.03', '04.08', '04.13', '04.18', '04.23', '04.28', '05.03', '05.08', '05.13', '05.18', '05.23', '05.28'];
+        const dates = ['2021.09.04', '2021.11.18', '2022.04.12', '2022.06.27', '2022.09.15', '2022.11.21', '2023.04.19', '2023.07.08', '2023.09.22', '2023.11.14', '2024.02.05', '2024.04.01'];
         const photos = dates.map((date, index) => { var __oc28; return (
 ({
             slot: index + 1,
@@ -1700,7 +1700,7 @@ class GlitchSystemAdvanced {
             9: '한지호',
             10: '송예준',
             11: '오태현',
-            12: '임서율'
+            12: '이준호'
         };
         const romanizedNames = {
             1: 'Kim Dojin',
@@ -1714,7 +1714,7 @@ class GlitchSystemAdvanced {
             9: 'Han Jiho',
             10: 'Song Yejun',
             11: 'Oh Taehyun',
-            12: 'Lim Seoyul'
+            12: 'Lee Junho'
         };
         const namesByLang = {
             ko: koreanNames,
@@ -1731,7 +1731,7 @@ class GlitchSystemAdvanced {
                 9: 'ハン・ジホ',
                 10: 'ソン・イェジュン',
                 11: 'オ・テヒョン',
-                12: 'イム・ソユル'
+                12: 'イ・ジュノ'
             },
             es: romanizedNames,
             fr: romanizedNames,
@@ -1749,7 +1749,7 @@ class GlitchSystemAdvanced {
                 9: '韩志浩',
                 10: '宋艺俊',
                 11: '吴泰贤',
-                12: '林瑞律'
+                12: '李俊浩'
             }
         ,
             'zh-tw': {
@@ -1764,7 +1764,7 @@ class GlitchSystemAdvanced {
                 9: '韓志浩',
                 10: '宋藝俊',
                 11: '吳泰賢',
-                12: '林瑞律'
+                12: '李俊浩'
             }
         };
         const names = namesByLang[this._lang()] || namesByLang.en;
@@ -3012,7 +3012,7 @@ class GlitchSystemAdvanced {
             ,
                 'zh-tw': '那個笑容，好像在哪裡見過。又好像沒有。'
             }),
-            'day2_morning_gate_1': this._pickLocalized({
+            'day2_morning_walk_1': this._pickLocalized({
                 ko: '세아 걷는 게 낯익어. 기분 탓이겠지.',
                 en: "...The way Sea walks feels familiar. Must be my imagination.",
                 ja: '……セアの歩き方が見覚えある。気のせいだろう。',
@@ -3624,11 +3624,24 @@ class GlitchSystemAdvanced {
 
         // 나레이션 씬이라 숨겨진 상태면 강제 노출 (장르 전환 연출의 핵심)
         statEl.classList.remove('hidden', 'stat-hidden');
-        if (!statEl.textContent.trim()) {
-            // 호감도 UI가 아직 한 번도 표시된 적 없으면 기본값으로 표시
-            const last = (((__oc89 = (__oc88 = this.engine) === null || __oc88 === void 0 ? void 0 : __oc88.state) === null || __oc89 === void 0 ? void 0 : __oc89._lastCharLabel));
-            const aff = (((__oc90 = this.engine) === null || __oc90 === void 0 ? void 0 : __oc90.state)) ? (((__oc92 = (__oc91 = this.engine.state).getDisplayAffinity) === null || __oc92 === void 0 ? void 0 : __oc92.call(__oc91, 'sea'))) : 0;
-            statEl.textContent = ((last === null || last === void 0 ? void 0 : last.text)) || `♡ ${this._localizedRomanceLabel()} ${((aff !== null && aff !== void 0 ? aff : ''))}`.trim();
+        // Always peel top threat (Sea or Eunsu), never Seolhwa's previous hallucination label
+        const state = this.engine && this.engine.state;
+        const threatId = state && state.getDisplayAffinity
+            ? (state.getDisplayAffinity('eunsu') > state.getDisplayAffinity('sea') ? 'eunsu' : 'sea')
+            : 'sea';
+        const threatAff = state && state.getDisplayAffinity ? state.getDisplayAffinity(threatId) : 0;
+        const romLabel = state && this.engine.i18n && this.engine.i18n.getStatLabel
+            ? this.engine.i18n.getStatLabel('romance', threatId)
+            : null;
+        const seedText = (romLabel && romLabel.primary)
+            ? `${romLabel.icon} ${romLabel.primary} ${threatAff}`
+            : `♡ ${this._localizedRomanceLabel()} ${threatAff}`;
+        if (!statEl.textContent.trim() || /seolhwa|설화|ソルファ|雪花|☆/i.test(statEl.textContent)) {
+            statEl.textContent = seedText;
+        }
+        // Also ensure bleed_9 -> stat_crack_4 always reflects threat stat rather than Seolhwa sync
+        if (state && state.currentScene === 'day3_night_stat_crack_4') {
+            statEl.textContent = seedText;
         }
 
         const original = statEl.textContent;

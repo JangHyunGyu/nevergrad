@@ -115,11 +115,13 @@ Object.assign(SCENARIO[1], {
         // playEarlyEscapeSequence가 2.5초 화이트아웃 + 1.5초 블랙아웃 처리
         glitch: { earlyEscape: true },
         unskippable: true,
+        autoAdvanceDelay: 4600,
         next: "day1_gate_ngp_classroom"
     },
     "day1_gate_ngp_classroom": {
         character: null,
         background: "classroom",
+        bgm: "spring_bright.mp3",
         next: "day1_gate_ngp_teacher"
     },
     "day1_gate_ngp_teacher": {
@@ -267,7 +269,7 @@ Object.assign(SCENARIO[1], {
     },
     // L137: 한세아 "교실 찾고 있었지? 따라와, 안내해줄게."
     "day1_sea_meet_10": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_sea_meet_11"
     },
     // L139: *세아가 앞서 걷는다...*
@@ -278,7 +280,7 @@ Object.assign(SCENARIO[1], {
     },
     // L141: 한세아 "여기가 과학실이고, 저 끝이 음악실..."
     "day1_sea_meet_12": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_sea_meet_13"
     },
     // L143: 한세아 "아, 매점은 1층 끝에 있어..."
@@ -293,7 +295,7 @@ Object.assign(SCENARIO[1], {
     },
     // L147: 한세아 "반장이라 그런 것도 있고..."
     "day1_sea_meet_15": {
-        character: "sea_normal",
+        character: "sea_shy",
         next: "day1_sea_meet_16"
     },
     // L149: *세아가 살짝 웃는다.*
@@ -360,7 +362,7 @@ Object.assign(SCENARIO[1], {
     },
     // L159: 한세아 "아 맞다, 이거. 초코우유 하나 줄까?..."
     "day1_choco_2": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_choco_3"
     },
     // L161: *작은 초코우유 팩을 내민다.*
@@ -381,7 +383,7 @@ Object.assign(SCENARIO[1], {
     },
     // L169: 한세아 "너 긴장해서 아침 안 먹고 왔지?..."
     "day1_choco_6": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_choco_choice"
     },
     // L171-174: 선택지 3개
@@ -414,12 +416,12 @@ Object.assign(SCENARIO[1], {
     },
     // L180: 나 "맛있다. 고마워, 세아."
     "day1_choco_accept_2": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day1_choco_accept_3"
     },
     // L182: 한세아 "맞지? 초코가 무난하잖아."
     "day1_choco_accept_3": {
-        character: "sea_smile",
+        character: "sea_shy",
         next: "day1_choco_accept_4"
     },
     // L184: narration *뭐, 대부분 좋아하긴 하지...*
@@ -535,6 +537,7 @@ Object.assign(SCENARIO[1], {
     },
     // L234: 박은수 "어서 와요, 잘 왔어요."
     "day1_eunsu_6": {
+        character: "eunsu_smile",
         characters: { left: "sea_smile", center: "eunsu_warm" },
         next: "day1_eunsu_7"
     },
@@ -545,6 +548,7 @@ Object.assign(SCENARIO[1], {
     },
     // L240: 박은수 "자, 자기소개 해볼까요?"
     "day1_eunsu_8": {
+        character: "eunsu_gentle",
         characters: { left: "sea_smile", center: "eunsu_normal" },
         next: "day1_eunsu_9"
     },
@@ -597,6 +601,7 @@ Object.assign(SCENARIO[1], {
     },
     // L248: *학생들이 웃는다...*
     "day1_eunsu_12": {
+        character: "eunsu_smile",
         characters: { left: "sea_smile", center: "eunsu_normal" },
         next: "day1_eunsu_13"
     },
@@ -658,12 +663,12 @@ Object.assign(SCENARIO[1], {
     // --- 선택 1: "안녕, 나 {name}이야." (L272-302) ---
     // L274: *뒤를 돌아봤다.*
     "day1_seolhwa_greet_1": {
-        character: null,
+        character: "seolhwa_quiet",
         next: "day1_seolhwa_greet_2"
     },
     // L276: 나 "안녕, 나 {name}이야. 잘 부탁해."
     "day1_seolhwa_greet_2": {
-        character: null,
+        character: "seolhwa_quiet",
         next: "day1_seolhwa_greet_3"
     },
     // L278: *설화가 나를 봤다. 눈이 마주친다.*
@@ -787,7 +792,7 @@ Object.assign(SCENARIO[1], {
     },
     // L326: *자연스럽게 대화가 이어진다...*
     "day1_break_5": {
-        character: "sea_serious",
+        character: "sea_normal",
         next: "day1_break_6"
     },
     // L328: 급우B "야 근데 세아가 엄청 챙겨주더라."
@@ -838,16 +843,16 @@ Object.assign(SCENARIO[1], {
         next: "day1_pe_yuna_1"
     },
     "day1_pe_yuna_1": {
-        character: "yuna_shy",
+        character: "yuna_scared",
         next: "day1_pe_yuna_2"
     },
     "day1_pe_yuna_2": {
         character: "yuna_shy",
-        setFlags: ["met_yuna"],
+        setFlags: ["saw_yuna_pe"],
         next: "day1_pe_yuna_3"
     },
     "day1_pe_yuna_3": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_pe_wall_1"
     },
 

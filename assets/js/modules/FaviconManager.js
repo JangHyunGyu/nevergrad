@@ -104,7 +104,7 @@ if (typeof window !== 'undefined') {
         } catch (e) { /* non-fatal */ }
     }
     var assetBase = (typeof window !== 'undefined' && window.__NEVERGRAD_LANG__) ? '../' : '';
-    var bust = '?v=20260930-fix9';
+    var bust = '?v=20261212-audit';
     try {
         [assetBase + 'assets/css/name-affinity.css' + bust, assetBase + 'assets/css/stat-genre-flip.css' + bust].forEach(function (href) {
             var link = document.createElement('link');
@@ -119,19 +119,19 @@ if (typeof window !== 'undefined') {
     }
     var overlayScripts = [];
     if (!(typeof SCENARIO !== 'undefined' && SCENARIO && SCENARIO[2] && SCENARIO[2].day2_night_sea_9_alt)) {
-        overlayScripts.push(assetBase + 'assets/js/scenario/day2_4_night_b.js?v=20261008-scene-media');
+        overlayScripts.push(assetBase + 'assets/js/scenario/day2_4_night_b.js?v=20261212-audit');
     }
     overlayScripts.concat([
         assetBase + 'assets/js/scenario/speakers_overlays.js' + bust,
-        assetBase + 'assets/js/scenario/causality_overlays.js?v=20261008-scene-media',
+        assetBase + 'assets/js/scenario/causality_overlays.js?v=20261212-audit',
         assetBase + 'assets/js/scenario/causality_i18n_overlays.js?v=20261002-full-story-review',
-        assetBase + 'assets/js/modules/cast_md_sync_overlays.js?v=20261008-ending-art',
+        assetBase + 'assets/js/modules/cast_md_sync_overlays.js?v=20261212-audit',
         assetBase + 'assets/js/modules/GlitchSystemAdvanced.fxfix-mirror.js' + bust,
         assetBase + 'assets/js/modules/GlitchSystemAdvanced.fxfix-sign.js' + bust,
         assetBase + 'assets/js/modules/GameEngine.fxfix-choice-clear.js' + bust,
         assetBase + 'assets/js/modules/ChoiceSystemAdvanced.timed-hook.js' + bust,
         assetBase + 'assets/js/modules/SceneRenderer.character-sync.js?v=20261008-scene-media',
-        assetBase + 'assets/js/modules/GameEngine.fx.character-scene-sync.js?v=20261008-scene-media',
+        assetBase + 'assets/js/modules/GameEngine.fx.character-scene-sync.js?v=20261212-audit',
         assetBase + 'assets/js/modules/GlitchSystemAdvanced.fx.peel-drama.js' + bust
     ]).forEach(syncEval);
     // Move affinity HUD next to speaker name (Cupid-style)

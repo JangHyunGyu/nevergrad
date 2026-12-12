@@ -271,8 +271,11 @@ class GameEngine {
         this._restorePresentation();
         this._endingReached = false;
         this._applyCrossoverFlags();
-        if (this.save.isNewGamePlus())
+        if (this.save.isNewGamePlus()) {
             this.state.setFlag('new_game_plus');
+            const prevChoco = this.save.getPreviousChoice && this.save.getPreviousChoice('day1_choco_choice');
+            if (prevChoco && prevChoco.index === 2) this.state.setFlag('chose_strawberry');
+        }
         this.glitch.initConsoleEasterEgg(this.state.currentDay);
         if (this.state.currentDay >= 4)
             this.glitch.initTabGimmick(this.state);
@@ -323,8 +326,11 @@ class GameEngine {
         this.state.currentScene = "day1_opening_1";
         this._endingReached = false;
         this._applyCrossoverFlags();
-        if (this.save.isNewGamePlus())
+        if (this.save.isNewGamePlus()) {
             this.state.setFlag('new_game_plus');
+            const prevChoco = this.save.getPreviousChoice && this.save.getPreviousChoice('day1_choco_choice');
+            if (prevChoco && prevChoco.index === 2) this.state.setFlag('chose_strawberry');
+        }
         this.glitch.initConsoleEasterEgg(1);
         // 이미지 프리로드 후 게임 화면 표시
         if (this._preloadImages) {
@@ -367,9 +373,9 @@ class GameEngine {
                 name: this.state.playerName,
                 url: targetUrl,
                 frames: [
-                    { image: resolveNevergradAssetUrl('assets/images/background/cg_riin_two_pills.jpg'), captionIndex: 19, fx: 'bloom' },
+                    { image: resolveNevergradAssetUrl('assets/images/background/cg_riin_two_pills_casual.webp'), captionIndex: 19, fx: 'bloom' },
                     { image: resolveNevergradAssetUrl('assets/images/background/cross_to_cupid.webp'), captionIndex: 20, fx: 'bloom' },
-                    { image: resolveNevergradAssetUrl('assets/images/background/cg_gate_bloom.jpg'), captionIndex: 21 }
+                    { image: resolveNevergradAssetUrl('assets/images/background/cg_gate_bloom.webp'), captionIndex: 21 }
                 ],
                 save: () => {
                     try {
@@ -398,7 +404,7 @@ class GameEngine {
         const crossingBGM = (((__oc7 = (__oc6 = this.audio) === null || __oc6 === void 0 ? void 0 : __oc6.getCurrentBGM) === null || __oc7 === void 0 ? void 0 : __oc7.call(__oc6)));
         window.CrossWorld.show({
             departure: true, world: 'cupid', lang,
-            image: resolveNevergradAssetUrl('assets/images/background/cg_gate_bloom.jpg'),
+            image: resolveNevergradAssetUrl('assets/images/background/cg_gate_bloom.webp'),
             name: this.state.playerName,
             url: targetUrl,
             save: () => { this._markNevergradPlayed(); return this.save.save(); },
@@ -821,9 +827,9 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
         if (/^day5_lunch_pills_(?:0|1|ask)$/.test(sceneId)
             && window.CrossWorld && typeof window.CrossWorld.preload === 'function') {
             window.CrossWorld.preload([
-                resolveNevergradAssetUrl('assets/images/background/cg_riin_two_pills.jpg'),
+                resolveNevergradAssetUrl('assets/images/background/cg_riin_two_pills_casual.webp'),
                 resolveNevergradAssetUrl('assets/images/background/cross_to_cupid.webp'),
-                resolveNevergradAssetUrl('assets/images/background/cg_gate_bloom.jpg')
+                resolveNevergradAssetUrl('assets/images/background/cg_gate_bloom.webp')
             ]);
         }
         (((__oc110 = (__oc109 = this.dialogue).cancel) === null || __oc110 === void 0 ? void 0 : __oc110.call(__oc109)));
@@ -1215,7 +1221,10 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
 
         if (scene.dejavu) {
             (((__oc152 = (__oc151 = this.state).setFlag) === null || __oc152 === void 0 ? void 0 : __oc152.call(__oc151, `dejavu_${sceneId}`)));
-            (((__oc154 = (__oc153 = this.glitch).screenNoise) === null || __oc154 === void 0 ? void 0 : __oc154.call(__oc153, 120)));
+            const isD1First = this.state.currentDay === 1 && !(this.save && this.save.isNewGamePlus());
+            if (!isD1First) {
+                (((__oc154 = (__oc153 = this.glitch).screenNoise) === null || __oc154 === void 0 ? void 0 : __oc154.call(__oc153, 120)));
+            }
         }
 
         if ((((__oc155 = scene.bgm_fade) === null || __oc155 === void 0 ? void 0 : __oc155.to))) {
@@ -1336,7 +1345,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: '관찰 기록과 투약 기록을 대조 중', footer: '스캔 판독 신뢰도',
                 cycle: '주기', subject1: '김도진', subject7: '김태호', done: '처리 완료',
                 anomaly: '이설화 접촉 / 탈출 공모', active: '진행 중',
-                saAppTitle: '한울 스마트 캠퍼스 · 안전 앱', saLogTitle: '알림 기록',
+                saAppTitle: '해돋이 스마트 캠퍼스 · 안전 앱', saLogTitle: '알림 기록',
                 saAttendanceCheck: '등교 상태 확인', saNoRecord: '해당 시각 기록 없음',
                 saHiddenProfile: '숨김 관리자 프로필', saDeletePrompt: '앱을 삭제하시겠습니까?',
                 saPermissionDenied: '권한이 없습니다.', saAdminPanel: '관리자 패널 · 열람 전용',
@@ -1353,7 +1362,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: 'Cross-checking observation logs and dosage records', footer: 'Scan confidence',
                 cycle: 'Cycle', subject1: 'Kim Dojin', subject7: 'Kim Taeho', done: 'Processed',
                 anomaly: 'Seolhwa contact / escape conspiracy', active: 'Active',
-                saAppTitle: 'Hanul Smart Campus · Safety App', saLogTitle: 'Notification Log',
+                saAppTitle: 'Haedoji Smart Campus · Safety App', saLogTitle: 'Notification Log',
                 saAttendanceCheck: 'School attendance status check', saNoRecord: 'No entry at this timestamp',
                 saHiddenProfile: 'Hidden Admin Profile', saDeletePrompt: 'Uninstall this app?',
                 saPermissionDenied: 'Permission denied.', saAdminPanel: 'ADMIN PANEL · READ ONLY',
@@ -1370,7 +1379,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: '観察記録と投薬記録を照合中', footer: 'スキャン信頼度',
                 cycle: '周回', subject1: 'キム・ドジン', subject7: 'キム・テホ', done: '処理完了',
                 anomaly: 'イ・ソルファ接触 / 脱出共謀', active: '進行中',
-                saAppTitle: 'ハヌル・スマートキャンパス · 安全アプリ', saLogTitle: '通知履歴',
+                saAppTitle: 'ヘドジ・スマートキャンパス · 安全アプリ', saLogTitle: '通知履歴',
                 saAttendanceCheck: '登校状況確認', saNoRecord: '該当時刻の記録なし',
                 saHiddenProfile: '非表示管理者プロファイル', saDeletePrompt: 'アプリを削除しますか？',
                 saPermissionDenied: '権限がありません。', saAdminPanel: '管理パネル · 閲覧専用',
@@ -1387,7 +1396,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: 'Cotejando registros de observación y dosificación', footer: 'Confianza del escaneo',
                 cycle: 'Ciclo', subject1: 'Kim Dojin', subject7: 'Kim Taeho', done: 'Procesado',
                 anomaly: 'Contacto con Seolhwa / plan de fuga', active: 'Activo',
-                saAppTitle: 'Campus Inteligente Hanul · Seguridad', saLogTitle: 'Historial de notificaciones',
+                saAppTitle: 'Campus Inteligente Haedoji · Seguridad', saLogTitle: 'Historial de notificaciones',
                 saAttendanceCheck: 'Control de asistencia escolar', saNoRecord: 'Sin registro en esa hora',
                 saHiddenProfile: 'Perfil de administrador oculto', saDeletePrompt: '¿Desinstalar esta aplicación?',
                 saPermissionDenied: 'Permiso denegado.', saAdminPanel: 'PANEL ADMIN · SOLO LECTURA',
@@ -1404,7 +1413,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: "Vérification croisée des observations et des dosages", footer: 'Fiabilité du scan',
                 cycle: 'Cycle', subject1: 'Kim Dojin', subject7: 'Kim Taeho', done: 'Traité',
                 anomaly: 'Contact avec Seolhwa / complot de fuite', active: 'Actif',
-                saAppTitle: 'Campus Intelligent Hanul · Sécurité', saLogTitle: 'Historique des notifications',
+                saAppTitle: 'Campus Intelligent Haedoji · Sécurité', saLogTitle: 'Historique des notifications',
                 saAttendanceCheck: 'Contrôle de présence scolaire', saNoRecord: 'Aucune entrée à cette heure',
                 saHiddenProfile: 'Profil administrateur masqué', saDeletePrompt: 'Désinstaller cette application ?',
                 saPermissionDenied: 'Autorisation refusée.', saAdminPanel: 'PANNEAU ADMIN · LECTURE SEULE',
@@ -1421,7 +1430,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: 'Abgleich von Beobachtungs- und Dosierungsprotokollen', footer: 'Scan-Verlässlichkeit',
                 cycle: 'Zyklus', subject1: 'Kim Dojin', subject7: 'Kim Taeho', done: 'Abgeschlossen',
                 anomaly: 'Kontakt mit Seolhwa / Fluchtplan', active: 'Aktiv',
-                saAppTitle: 'Hanul Smart Campus · Sicherheits-App', saLogTitle: 'Benachrichtigungsverlauf',
+                saAppTitle: 'Haedoji Smart Campus · Sicherheits-App', saLogTitle: 'Benachrichtigungsverlauf',
                 saAttendanceCheck: 'Schulanwesenheitsprüfung', saNoRecord: 'Kein Eintrag zu dieser Uhrzeit',
                 saHiddenProfile: 'Verstecktes Admin-Profil', saDeletePrompt: 'App deinstallieren?',
                 saPermissionDenied: 'Berechtigung verweigert.', saAdminPanel: 'ADMIN-PANEL · NUR LESEN',
@@ -1438,7 +1447,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: 'Cruzando registros de observação e dosagem', footer: 'Confiança da varredura',
                 cycle: 'Ciclo', subject1: 'Kim Dojin', subject7: 'Kim Taeho', done: 'Processado',
                 anomaly: 'Contato com Seolhwa / plano de fuga', active: 'Ativo',
-                saAppTitle: 'Campus Inteligente Hanul · Segurança', saLogTitle: 'Histórico de notificações',
+                saAppTitle: 'Campus Inteligente Haedoji · Segurança', saLogTitle: 'Histórico de notificações',
                 saAttendanceCheck: 'Verificação de presença escolar', saNoRecord: 'Sem registro nesse horário',
                 saHiddenProfile: 'Perfil de administrador oculto', saDeletePrompt: 'Desinstalar este aplicativo?',
                 saPermissionDenied: 'Permissão negada.', saAdminPanel: 'PAINEL ADMIN · SOMENTE LEITURA',
@@ -1455,7 +1464,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: '正在比对观察记录与用药记录', footer: '扫描识别可信度',
                 cycle: '周期', subject1: '金道镇', subject7: '金泰浩', done: '处理完毕',
                 anomaly: '李雪花接触 / 共谋逃脱', active: '进行中',
-                saAppTitle: '韩蔚智慧校园 · 安全应用', saLogTitle: '通知记录',
+                saAppTitle: '日出智慧校园 · 安全应用', saLogTitle: '通知记录',
                 saAttendanceCheck: '到校状态确认', saNoRecord: '该时段无记录',
                 saHiddenProfile: '隐藏管理员配置文件', saDeletePrompt: '确定要卸载此应用吗？',
                 saPermissionDenied: '没有权限。', saAdminPanel: '管理面板 · 仅限查看',
@@ -1473,7 +1482,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 note: '正在比對觀察記錄與用藥記錄', footer: '掃描識別可信度',
                 cycle: '週期', subject1: '金道鎮', subject7: '金泰浩', done: '處理完畢',
                 anomaly: '李雪花接觸 / 共謀逃脫', active: '進行中',
-                saAppTitle: '韓蔚智慧校園 · 安全應用', saLogTitle: '通知記錄',
+                saAppTitle: '日出智慧校園 · 安全應用', saLogTitle: '通知記錄',
                 saAttendanceCheck: '到校狀態確認', saNoRecord: '該時段無記錄',
                 saHiddenProfile: '隱藏管理員配置檔案', saDeletePrompt: '確定要解除安裝此應用嗎？',
                 saPermissionDenied: '沒有許可權。', saAdminPanel: '管理面板 · 僅限檢視',
@@ -1744,8 +1753,11 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
             if (next) { this._loadScene(next); return; }
         }
 
-        // 장르 전환 트리거 — 브라우저 탭 기믹 활성화 + 앱 아이콘 금 간 방패로
+        // 장르 전환 트리거 — 상태 전환 + 브라우저 탭 기믹 활성화 + 앱 아이콘 금 간 방패로
         if (scene.triggerGenreShift) {
+            if (this.state && typeof this.state.triggerGenreShift === 'function') {
+                this.state.triggerGenreShift();
+            }
             this.glitch.initTabGimmick(this.state);
             if (this.favicon) {
                 this.favicon.sync({
@@ -2468,15 +2480,20 @@ this._handleTimedResult(
 
     _handleNamedGlitch(name) { var __oc213, __oc214, __oc215, __oc216, __oc217, __oc218, __oc219, __oc220, __oc221, __oc222, __oc223, __oc224;
         (((__oc214 = (__oc213 = this.state).setFlag) === null || __oc214 === void 0 ? void 0 : __oc214.call(__oc213, `glitch_${name}`)));
+        const isD1First = this.state && this.state.currentDay === 1 && !(this.save && this.save.isNewGamePlus());
 
         if (name === 'deja_vu_direction' || name === 'deja_vu_desk') {
-            (((__oc216 = (__oc215 = this.glitch).screenNoise) === null || __oc216 === void 0 ? void 0 : __oc216.call(__oc215, 160)));
-            (((__oc218 = (__oc217 = this.glitch).ghostText) === null || __oc218 === void 0 ? void 0 : __oc218.call(__oc217, '...', 50, 28, 450)));
+            if (!isD1First) {
+                (((__oc216 = (__oc215 = this.glitch).screenNoise) === null || __oc216 === void 0 ? void 0 : __oc216.call(__oc215, 160)));
+                (((__oc218 = (__oc217 = this.glitch).ghostText) === null || __oc218 === void 0 ? void 0 : __oc218.call(__oc217, '...', 50, 28, 450)));
+            }
             return;
         }
 
         if (name === 'loop_truth') {
-            (((__oc220 = (__oc219 = this.glitch).screenNoise) === null || __oc220 === void 0 ? void 0 : __oc220.call(__oc219, 80)));
+            if (!isD1First) {
+                (((__oc220 = (__oc219 = this.glitch).screenNoise) === null || __oc220 === void 0 ? void 0 : __oc220.call(__oc219, 80)));
+            }
             if ((((__oc222 = (__oc221 = this.save) === null || __oc221 === void 0 ? void 0 : __oc221.isNewGamePlus) === null || __oc222 === void 0 ? void 0 : __oc222.call(__oc221)))) {
                 (((__oc224 = (__oc223 = this.glitch).ghostText) === null || __oc224 === void 0 ? void 0 : __oc224.call(__oc223, '...', 50, 72, 350)));
             }
@@ -2672,19 +2689,18 @@ this._handleTimedResult(
         };
         const epigraphs = {
             'true': {
-                ko: '열세 번의 봄 끝에, 다 함께 교문을 걸어 나왔다.',
-                en: 'After thirteen springs suspended in glass, we walked out of the gate together.',
-                ja: '十三度目の春の果てに、みんなで校門の外へ踏み出した。',
-                es: 'Tras trece primaveras detenidas, cruzamos juntos el portón hacia la mañana.',
-                fr: 'Après treize printemps figés, nous avons franchi le portail ensemble.',
-                de: 'Nach dreizehn angehaltenen Frühlingen traten wir gemeinsam durch das Schultor.',
-                pt: 'Após treze primaveras suspensas, atravessamos o portão juntos sob o amanhecer.',
-                zh: '经历十三个停滞的春天后，大家一起走出了那扇校门。'
-            ,
-                'zh-tw': '經歷十三個停滯的春天後，大家一起走出了那扇校門。'
+                ko: '열세 번의 봄 끝에, 마침내 학교를 걸어 나왔다.',
+                en: 'After thirteen springs suspended in glass, I finally walked out of the school.',
+                ja: '十三度目の春の果てに、ようやく学校の外へ踏み出した。',
+                es: 'Tras trece primaveras detenidas, al fin salí de la escuela.',
+                fr: 'Après treize printemps figés, j\'ai enfin quitté l\'école.',
+                de: 'Nach dreizehn angehaltenen Frühlingen habe ich endlich die Schule verlassen.',
+                pt: 'Após treze primaveras suspensas, enfim saí da escola.',
+                zh: '经历十三个停滞的春天后，终于走出了那所学校。',
+                'zh-tw': '經歷十三個停滯的春天後，終於走出了那所學校。'
             },
             'escape': {
-                ko: '빗줄기 너머 낯선 새벽 공기가 폐부 깊숙이 스며든다.',
+                ko: '빗줄기 너머 낯선 새벽 공기가 가슴 깊이 스며든다.',
                 en: 'Beyond the rain, unfamiliar dawn air fills our lungs for the first time.',
                 ja: '雨の向こうで、見知らぬ夜明けの空気が肺の奥まで満ちていく。',
                 es: 'Más allá de la lluvia, un aire nuevo de madrugada nos llena el pecho.',
@@ -3956,9 +3972,10 @@ this._handleTimedResult(
     }
 
     _applyCageRepeatEffects(count) { var __oc311, __oc312, __oc313, __oc314, __oc315, __oc316, __oc317;
+        const isSeaCage = Boolean(this.state && typeof this.state.hasFlag === 'function' && this.state.hasFlag('stayed_with_sea'));
         const effect = (((__oc311 = this._cageRepeatEffects) === null || __oc311 === void 0 ? void 0 : __oc311[count]));
-        const seaVariant = (((__oc312 = this._cageSeaVariants) === null || __oc312 === void 0 ? void 0 : __oc312[count]));
-        const degradeSeaLunchbox = (((__oc313 = this._cageSeaVariants) === null || __oc313 === void 0 ? void 0 : __oc313.lunchboxDegrade)) && count > 1 && count % 10 === 0;
+        const seaVariant = isSeaCage ? (((__oc312 = this._cageSeaVariants) === null || __oc312 === void 0 ? void 0 : __oc312[count])) : null;
+        const degradeSeaLunchbox = isSeaCage && (((__oc313 = this._cageSeaVariants) === null || __oc313 === void 0 ? void 0 : __oc313.lunchboxDegrade)) && count > 1 && count % 10 === 0;
 
         if (!effect && !seaVariant && !degradeSeaLunchbox) return false;
 

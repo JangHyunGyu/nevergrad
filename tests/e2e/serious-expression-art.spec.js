@@ -4,7 +4,7 @@ const scenes = [
     ['day1_after_yuna_back_12', 'yuna', 1086, 1448, 'day1_after_yuna_1'],
     ['day2_lunch_yuna_map_11', 'yuna', 1086, 1448, 'day2_lunch_yuna_1'],
     ['day2_after_detour_lib_12', 'yuna', 1086, 1448, 'day2_after_detour_lib_1'],
-    ['day2_after_detour_lib_13', 'yuna', 1086, 1448, 'day2_after_detour_lib_1'],
+    ['day3_lunch_rooftop_4', 'yuna', 1086, 1448, 'day3_lunch_rooftop_1'],
     ['day2_lunch_riin_pls_9', 'riin', 1024, 1536, 'day2_lunch_riin_1'],
     ['day2_lunch_riin_pls_10', 'riin', 1024, 1536, 'day2_lunch_riin_1']
 ];

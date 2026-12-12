@@ -31,7 +31,6 @@ Object.assign(SCENARIO[2], {
     "day2_night_phone_4": {
         character: null,
         night: true,
-        messengerDelay: 5000,
         next: "day2_night_phone_5"
     },
     "day2_night_phone_5": {
@@ -42,6 +41,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_night_phone_6"
     },
     "day2_night_phone_6": {
+        messengerDelay: 2200,
         character: null,
         night: true,
         next: "day2_night_phone_7"
@@ -117,10 +117,10 @@ Object.assign(SCENARIO[2], {
     "day2_night_ft_messenger_2": {
         character: null,
         night: true,
-        messengerDelay: 2200,
         next: "day2_night_ft_messenger_3"
     },
     "day2_night_ft_messenger_3": {
+        messengerDelay: 2500,
         character: null,
         night: true,
         next: "day2_night_ft_messenger_4"
@@ -138,56 +138,63 @@ Object.assign(SCENARIO[2], {
 
     // ===== 세아와의 카톡 =====
     "day2_night_sea_1": {
+        noTimeFilter: true,
         character: "sea_smile",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         sfx: "sfx_phone_vibrate.mp3",
-        messengerDelay: 1200,
         next: "day2_night_sea_2"
     },
     "day2_night_sea_2": {
-        character: "sea_normal",
-        charOpacity: 0.7,
+        noTimeFilter: true,
+        character: "sea_smile",
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_3"
     },
     "day2_night_sea_3": {
+        noTimeFilter: true,
         character: "sea_smile",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_4"
     },
     "day2_night_sea_4": {
+        noTimeFilter: true,
         character: "sea_smile",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         next: "day2_night_sea_5"
     },
     "day2_night_sea_5": {
-        character: "sea_normal",
-        charOpacity: 0.7,
+        noTimeFilter: true,
+        character: "sea_smile",
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_6"
     },
     "day2_night_sea_6": {
+        noTimeFilter: true,
         character: "sea_normal",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_7"
     },
     "day2_night_sea_7": {
+        noTimeFilter: true,
         character: "sea_normal",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         next: "day2_night_sea_8"
     },
     "day2_night_sea_8": {
+        noTimeFilter: true,
         character: "sea_normal",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_promise_branch"
@@ -200,8 +207,9 @@ Object.assign(SCENARIO[2], {
         next: "day2_night_sea_9_alt"
     },
     "day2_night_sea_9": {
-        character: "sea_normal",
-        charOpacity: 0.7,
+        noTimeFilter: true,
+        character: "sea_shy",
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_10"

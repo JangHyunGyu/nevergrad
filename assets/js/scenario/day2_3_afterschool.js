@@ -86,11 +86,11 @@ Object.assign(SCENARIO[2], {
         next: "day2_after_limit_2"
     },
     "day2_after_limit_2": {
-        character: "eunsu_normal",
+        character: "eunsu_serious",
         next: "day2_after_limit_3"
     },
     "day2_after_limit_3": {
-        character: "eunsu_normal",
+        character: "eunsu_serious",
         next: "day2_after_limit_4"
     },
     "day2_after_limit_4": {
@@ -146,7 +146,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_after_sea_paper_1"
     },
     "day2_after_sea_10": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day2_after_sea_11"
     },
     "day2_after_sea_11": {
@@ -162,7 +162,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_after_sea_14"
     },
     "day2_after_sea_14": {
-        character: "sea_normal",
+        character: "sea_sad",
         next: "day2_after_sea_15"
     },
     "day2_after_sea_15": {
@@ -170,7 +170,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_after_sea_16"
     },
     "day2_after_sea_16": {
-        character: "sea_normal",
+        character: "sea_shy",
         next: "day2_after_sea_17"
     },
     "day2_after_sea_17": {
@@ -335,12 +335,12 @@ Object.assign(SCENARIO[2], {
         next: "day2_after_seolhwa_4"
     },
     "day2_after_seolhwa_4": {
-        character: "seolhwa_sad",
+        character: "seolhwa_warning",
         charOpacity: 0.72,
         next: "day2_after_seolhwa_5"
     },
     "day2_after_seolhwa_5": {
-        character: "seolhwa_sad",
+        character: "seolhwa_fade",
         charOpacity: 0.72,
         next: "day2_after_seolhwa_6"
     },
@@ -359,13 +359,12 @@ Object.assign(SCENARIO[2], {
 
     // ===== 방과후 종료 =====
     "day2_after_end": {
-        background: "school_gate",
         character: null,
         changeSlot: "night",
         next: "day2_night_start"
     },
     "day2_after_sea_paper_1": {
-        character: "sea_smile",
+        character: "sea_shy",
         next: "day2_after_sea_paper_2"
     },
     "day2_after_sea_paper_2": {
@@ -400,7 +399,7 @@ Object.assign(SCENARIO[2], {
         character: null,
         choices: [
             { next: "day2_after_detour_hall_1", stats: { sea: { affinity: 2 } } },
-            { next: "day2_after_detour_lib_1", setFlags: ["saw_board_window_photo"], stats: { yuna: { affinity: 3 }, seolhwa: { affinity: 2 } } },
+            { next: "day2_after_detour_lib_1", setFlags: ["saw_board_window_photo", "yuna_route_started", "met_yuna"], stats: { yuna: { affinity: 3 }, seolhwa: { affinity: 2 } } },
             { next: "day2_after_detour_nur_1", condition: "met_riin", setFlags: ["overheard_riin_day2_call"], stats: { riin: { affinity: 2 }, seolhwa: { affinity: 2 } } }
         ]
     },
@@ -422,28 +421,28 @@ Object.assign(SCENARIO[2], {
     "day2_after_detour_lib_3": { character: null, next: "day2_after_detour_lib_4" },
     "day2_after_detour_lib_4": { character: null, next: "day2_after_detour_lib_5" },
     "day2_after_detour_lib_5": { character: "yuna_shy", next: "day2_after_detour_lib_6" },
-    "day2_after_detour_lib_6": { character: "yuna_normal", next: "day2_after_detour_lib_7" },
+    "day2_after_detour_lib_6": { character: "yuna_shy", next: "day2_after_detour_lib_7" },
     "day2_after_detour_lib_7": { character: "yuna_normal", next: "day2_after_detour_lib_8" },
     "day2_after_detour_lib_8": { character: "yuna_scared", next: "day2_after_detour_lib_9" },
     "day2_after_detour_lib_9": { character: "yuna_shy", next: "day2_after_detour_lib_10" },
     "day2_after_detour_lib_10": { character: "yuna_normal", next: "day2_after_detour_lib_11" },
     "day2_after_detour_lib_11": { character: "yuna_shy", next: "day2_after_detour_lib_12" },
     "day2_after_detour_lib_12": { character: "yuna_serious", next: "day2_after_detour_lib_13" },
-    "day2_after_detour_lib_13": { character: "yuna_serious", next: "day2_after_detour_lib_14" },
+    "day2_after_detour_lib_13": { character: "yuna_determined", next: "day2_after_detour_lib_14" },
     "day2_after_detour_lib_14": { character: null, next: "day2_after_hallway_1" },
 
     "day2_after_detour_nur_1": { background: "corridor", character: null, next: "day2_after_detour_nur_2" },
     "day2_after_detour_nur_2": { character: null, next: "day2_after_detour_nur_3" },
     "day2_after_detour_nur_3": { character: null, next: "day2_after_detour_nur_4" },
     "day2_after_detour_nur_4": { character: null, next: "day2_after_detour_nur_5" },
-    "day2_after_detour_nur_5": { character: "riin_normal", next: "day2_after_detour_nur_6" },
-    "day2_after_detour_nur_6": { character: "riin_smile", next: "day2_after_detour_nur_7" },
-    "day2_after_detour_nur_7": { character: "riin_normal", next: "day2_after_detour_nur_8" },
-    "day2_after_detour_nur_8": { character: "riin_gentle", next: "day2_after_detour_nur_9" },
-    "day2_after_detour_nur_9": { character: "riin_gentle", next: "day2_after_detour_nur_10" },
-    "day2_after_detour_nur_10": { character: "riin_smile", next: "day2_after_detour_nur_11" },
-    "day2_after_detour_nur_11": { character: "riin_gentle", next: "day2_after_detour_nur_12" },
-    "day2_after_detour_nur_12": { character: "riin_smile", next: "day2_after_detour_nur_13" },
+    "day2_after_detour_nur_5": { character: "riin_casual", next: "day2_after_detour_nur_6" },
+    "day2_after_detour_nur_6": { character: "riin_casual", next: "day2_after_detour_nur_7" },
+    "day2_after_detour_nur_7": { character: "riin_serious", next: "day2_after_detour_nur_8" },
+    "day2_after_detour_nur_8": { character: "riin_casual", next: "day2_after_detour_nur_9" },
+    "day2_after_detour_nur_9": { character: "riin_casual", next: "day2_after_detour_nur_10" },
+    "day2_after_detour_nur_10": { character: "riin_casual", next: "day2_after_detour_nur_11" },
+    "day2_after_detour_nur_11": { character: "riin_casual", next: "day2_after_detour_nur_12" },
+    "day2_after_detour_nur_12": { character: "riin_casual", next: "day2_after_detour_nur_13" },
     "day2_after_detour_nur_13": { character: null, next: "day2_after_detour_nur_14" },
     "day2_after_detour_nur_14": { character: null, next: "day2_after_hallway_1" },
 

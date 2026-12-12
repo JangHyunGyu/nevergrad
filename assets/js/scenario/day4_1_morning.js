@@ -117,7 +117,7 @@ Object.assign(SCENARIO[4], {
     "day4_morning_start_16": {
         character: null,
         branches: [
-            { condition: "met_yuna", next: "day4_morning_start_16_yuna" }
+            { condition: "yuna_memory_card", next: "day4_morning_start_16_yuna" }
         ],
         next: "day4_morning_start_17"
     },
@@ -323,13 +323,13 @@ Object.assign(SCENARIO[4], {
     },
     // 팔짱을 끼고 내 옆에 선다
     "day4_morning_eunsu_3": {
-        character: "eunsu_gentle",
+        character: "eunsu_close",
         next: "day4_morning_eunsu_choice"
     },
 
     // 타이머 선택지 8초: 같이 걷는다 / 먼저 가겠다고 한다
     "day4_morning_eunsu_choice": {
-        character: "eunsu_gentle",
+        character: "eunsu_close",
         timedChoice: 8000,
         unskippable: true,
         vibrate: "timer_tick",
@@ -348,25 +348,25 @@ Object.assign(SCENARIO[4], {
 
     // 선택1: 같이 걷는다
     "day4_morning_eunsu_comply": {
+        character: "eunsu_close",
         background: "corridor",
-        character: "eunsu_smile",
         next: "day4_morning_classroom"
     },
 
     // 선택2: 먼저 가겠다고 한다
     "day4_morning_eunsu_refuse": {
-        character: "eunsu_gentle",
+        character: "eunsu_serious",
         next: "day4_morning_eunsu_refuse_2"
     },
     "day4_morning_eunsu_refuse_2": {
-        character: "eunsu_cold",
+        character: "eunsu_serious",
         glitch: { noise: true, noiseDuration: 300 },
         unskippable: true,
         next: "day4_morning_eunsu_refuse_3"
     },
     // '위험하니까'
     "day4_morning_eunsu_refuse_3": {
-        character: "eunsu_cold",
+        character: "eunsu_dark",
         unskippable: true,
         next: "day4_morning_eunsu_refuse_4"
     },
@@ -395,11 +395,12 @@ Object.assign(SCENARIO[4], {
                 "next": "day4_morning_classroom_met"
             }
         ],
-        "next": "day4_morning_sea_watch_branch"
+        "next": "day4_morning_classroom_notmet"
     },
 
     // ── met_yuna = true: 유나를 알고 있는 경우 ──
     "day4_morning_classroom_met": {
+        background: "corridor",
         character: null,
         glitch: { silence: true, silenceDuration: 1500 },
         unskippable: true,
@@ -407,16 +408,19 @@ Object.assign(SCENARIO[4], {
     },
     // 책상이 너무 깨끗하다
     "day4_morning_classroom_met_2": {
+        background: "corridor",
         character: null,
         next: "day4_morning_classroom_met_3"
     },
     // 스티커도 없다
     "day4_morning_classroom_met_3": {
-        character: null,
-        next: "day4_morning_classroom_met_4"
-    },
+        background: "corridor",
+        next: "day4_morning_sea_watch_branch",
+        character: null
+},
     // 세아: '전학 갔대'
     "day4_morning_classroom_met_4": {
+        background: "classroom",
         character: "sea_smile",
         next: "day4_morning_sea"
     },
@@ -433,7 +437,7 @@ Object.assign(SCENARIO[4], {
     },
     // 어제 유나는 3년간의 증거를 보여줬다 (유나 메모리카드 받았을 때)
     "day4_morning_sea_3": {
-        character: "sea_smile",
+        character: "sea_stare",
         next: "day4_morning_sea_4"
     },
     // 유나를 만났지만 메모리카드는 없을 때
@@ -443,7 +447,7 @@ Object.assign(SCENARIO[4], {
     },
     // yuna_memory_card=false 반응 (MD 2787)
     "day4_morning_sea_3a_react": {
-        character: "sea_smile",
+        character: "sea_broken_smile",
         next: "day4_morning_sea_5"
     },
     // 앞자리 남학생에게 질문 (sea_3 → sea_4는 yuna_memory_card=true 전용)
@@ -514,12 +518,12 @@ Object.assign(SCENARIO[4], {
     // ═══════════════════════════════════════════════════
 
     "day4_morning_class_start": {
-        characters: { left: "sea_smile", center: "eunsu_gentle" },
+        characters: { left: "sea_stare", center: "eunsu_gentle" },
         next: "day4_morning_class_2"
     },
     // 분필로 '소속' 쓴다
     "day4_morning_class_2": {
-        characters: { left: "sea_smile", center: "eunsu_gentle" },
+        characters: { left: "sea_serious", center: "eunsu_gentle" },
         next: "day4_morning_class_3"
     },
     // 출석부 — met_yuna에 따라 유나 이름 언급 여부 분기
@@ -554,7 +558,7 @@ Object.assign(SCENARIO[4], {
     },
     // '이 학교를 떠나려는 건... 쉬운 일이 아니야'
     "day4_morning_class_6": {
-        character: "eunsu_gentle",
+        character: "eunsu_serious",
         unskippable: true,
         next: "day4_morning_class_7"
     },
@@ -566,13 +570,13 @@ Object.assign(SCENARIO[4], {
     },
     // '떠나려고 한 사람은... 대부분 후회하더라'
     "day4_morning_class_8": {
-        character: "eunsu_serious",
+        character: "eunsu_cold",
         unskippable: true,
         next: "day4_morning_class_9"
     },
     // '그렇지, {name}?'
     "day4_morning_class_9": {
-        character: "eunsu_serious",
+        character: "eunsu_dark",
         unskippable: true,
         glitch: { corruptText: true, corruptIndices: [3, 7, 12] },
         choices: [
@@ -583,7 +587,7 @@ Object.assign(SCENARIO[4], {
     },
     // 30쌍의 눈 — 전부 웃고 있다
     "day4_morning_class_10": {
-        character: "eunsu_gentle",
+        character: "eunsu_obsessed",
         unskippable: true,
         next: "day4_morning_class_11"
     },
@@ -630,6 +634,7 @@ Object.assign(SCENARIO[4], {
         ]
     },
     "day4_morning_sea_watch_high_1": {
+        "background": "classroom",
         "character": "sea_stare",
         "glitch": {
             "temperatureDrop": true
@@ -693,6 +698,7 @@ Object.assign(SCENARIO[4], {
         "next": "day4_morning_sea_watch_choice"
     },
     "day4_morning_sea_watch_low_1": {
+        "background": "classroom",
         "character": "sea_serious",
         "next": "day4_morning_sea_watch_low_2"
     },
@@ -715,9 +721,9 @@ Object.assign(SCENARIO[4], {
         ]
     },
     "day4_morning_sea_watch_low_5": {
-        "character": "sea_serious",
-        "next": "day4_morning_classroom_notmet"
-    },
+        "next": "day4_morning_classroom_met_4",
+        "character": "sea_serious"
+},
     "day4_morning_sea_watch_choice": {
         "choices": [
             {
@@ -750,21 +756,21 @@ Object.assign(SCENARIO[4], {
         "next": "day4_morning_sea_watch_remove_3"
     },
     "day4_morning_sea_watch_remove_3": {
-        "character": "sea_broken_smile",
-        "next": "day4_morning_classroom_notmet"
-    },
+        "character": "sea_vulnerable",
+        "next": "day4_morning_classroom_met_4"
+},
     "day4_morning_sea_watch_when_1": {
         "character": "sea_broken_smile",
         "next": "day4_morning_sea_watch_when_2"
     },
     "day4_morning_sea_watch_when_2": {
-        "character": "sea_broken_smile",
+        "character": "sea_hurt",
         "next": "day4_morning_sea_watch_when_3"
     },
     "day4_morning_sea_watch_when_3": {
-        "character": "sea_broken_smile",
-        "next": "day4_morning_classroom_notmet"
-    },
+        "character": "sea_stare",
+        "next": "day4_morning_classroom_met_4"
+},
     "day4_history_callback_25": {
         "character": "sea_stare",
         "next": "day4_morning_sea_watch_high_7"

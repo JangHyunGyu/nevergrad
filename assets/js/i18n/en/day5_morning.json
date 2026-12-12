@@ -87,37 +87,37 @@
         "text": "*My phone's beam sweeps the basement. Pipes, filing cabinets, dated medical gear—and in the corner, a bed.*"
     },
     "day5_morning_rescue_2": {
-        "text": "*Yuna is tied to the bed. Her eyes are open, though her focus drifts; the leather straps around her wrists have rubbed her skin red.*\n\nYuna, I'm here. Let me undo these straps first."
+        "text": "*Leaning slumped against the bed, Yuna's wrists are rubbed raw and red. I hurry to untie the loosened leather straps first.*\n\nYuna, I'm here. Are you hurt anywhere badly?"
     },
     "day5_morning_rescue_2_unknown": {
-        "text": "*An unfamiliar girl is tied to the bed. Her eyes are open, though her focus drifts; the leather straps around her wrists have rubbed her skin red.*\n\nAre you okay? I'll undo the straps first."
+        "text": "*Leaning slumped against the bed, the girl's wrists show clear red chafe marks. I hurry to undo the loosened leather straps.*\n\nAre you okay? Let me check your wrists first."
     },
     "day5_morning_rescue_3_unknown": {
-        "text": "Who's there? Are you a student?"
+        "text": "Who's there? Are you a student? Oh... you're the second-year Sunbae."
     },
     "day5_morning_rescue_4_unknown": {
-        "text": "*On the floor beside the bed lies a bag with a photography club tag. I reach for the leather straps first.*\n\nSave your breath for later. Relax your wrists."
+        "text": "*On the floor beside the bed lies a bag with a photo club name tag. I push the undone straps aside.*\n\nThink you can move for now? Catch your breath for a second."
     },
     "day5_morning_rescue_5_unknown": {
-        "text": "I'm Choi Yuna. Photography club. Please grab my camera from under the bed first."
+        "text": "I'm Choi Yuna, first-year photo club. Please grab my camera from under the bed first."
     },
     "day5_morning_rescue_3": {
-        "text": "Found you. I'm right here."
+        "text": "*Feeling under the bed and pulling out the camera first,* Found it. Here it is."
     },
     "day5_morning_rescue_4": {
-        "text": "*Yuna's eyes refocus. She draws a ragged breath and opens her mouth.*\n\nAre you with me? I'll undo the straps. Where does it hurt worst?"
+        "text": "*Focus returns to Yuna's eyes. Drawing ragged breaths, she rubs her freshly freed wrists.*\n\nAre you back with me? Where does it hurt worst?"
     },
     "day5_morning_rescue_5": {
         "text": "Sunbae. Look at record number seven."
     },
     "day5_morning_rescue_5a": {
-        "text": "*Yuna's trembling finger points toward a pile of papers scattered across the floor.*\n\nThat stack over there? Got it—hold still for a second."
+        "text": "*Yuna lifts her newly freed hand and points toward a stack of papers scattered across the floor.*\n\nThat pile of papers? Got it—just stay still for a second."
     },
     "day5_morning_rescue_6": {
-        "text": "Okay. Please undo the straps first."
+        "text": "Yes. You have to take those along with the camera too."
     },
     "day5_morning_rescue_7": {
-        "text": "*I yank at the tight leather knots until my fingertips scrape raw, finally working them loose. Her bound wrists and my own hands feel equally cold.*\n\nThere. Try moving your hands. Tell me if anything hurts."
+        "text": "*Checking her trembling wrists once more, I kick the fallen leather straps aside off the floor. My own hands are cold too.*\n\nHow are your wrists? Tell me if it hurts, and let's try getting up slowly."
     },
     "day5_morning_rescue_8": {
         "text": "The first one I photographed was number eight. Back then, I thought he was just a sunbae I didn't know."
@@ -159,7 +159,7 @@
         "text": "My hands shook so badly the frames kept tilting. Still, I couldn't let go of the shutter."
     },
     "day5_morning_rescue_21": {
-        "text": "*Deep red marks ring Yuna's wrist where the camera strap digs into her skin.*"
+        "text": "*Bright red marks stand out clearly across Yuna's wrists where the leather straps chafed. Over them, Yuna adjusts her grip on the camera strap.*"
     },
     "day5_morning_rescue_22": {
         "text": "*I help Yuna to her feet. When her legs give out and she stumbles, I pull her arm across my shoulder.*\n\nLean on me. Don't walk on your own—falling will only slow us down."
@@ -314,7 +314,7 @@
         "text": "*As I climb the stairs, Ms. Eunsu stands waiting—blocking the hallway toward the old wing's exit.*"
     },
     "day5_morning_true_exit_2": {
-        "text": "{name}. Where did you get that camera?"
+        "text": "*Just then, a dull thud of a shutter coming down echoes from the floor above. In that moment, Ms. Eunsu steps forward and grabs my wrist.*\n\n{name}. Where did you get that camera?"
     },
     "day5_morning_true_ft": {
         "text": "*She smiles without missing a beat. Yuna keeps the camera hidden in the palm of her hand.*",
@@ -483,7 +483,7 @@
         "text": "*Instead of answering, she presses a finger over the corner of the photo to hide it.*\n\nWhy are you hiding it? Who is that girl?"
     },
     "day5_morning_grad_21a": {
-        "text": "*Inside the half-open lectern drawer rests a letter: \"Thank you for giving me such good school days, Ms. Eunsu.\" Signed Song Yejun. Dated the night of Day 5, Cycle 10.*\n\nHe wrote thank you, and you erased him that same night?"
+        "text": "*A letter pokes out from a white envelope resting in front of the lectern drawer: 'Thank you for giving me such a good school life, Ms. Eunsu.' On the outer sorting label it reads '#10 — Song Yejun (4/19, Day 5 Night).'*\n\nHe wrote thank you, and you erased him that same night?"
     },
     "day5_morning_grad_22": {
         "text": "*And a small checklist.*"
@@ -640,10 +640,10 @@
         ]
     },
     "day5_morning_escape_ally_riin": {
-        "text": "There's another way past the front gate besides the paperwork. I grabbed the emergency stairwell key—follow me."
+        "text": "Besides the paperwork, there's one more route to slip past the front gate. I brought the emergency stairwell key along with the cash envelope from the nurse's office, towels, and copies of the prescriptions—follow me."
     },
     "day5_morning_escape_ally_sea": {
-        "text": "I didn't wait around just to send you out alone. I grabbed the council backup too—I'm coming with you as far as the back gate."
+        "text": "I didn't wait around just to send you out on your own. I even brought door wedges for the emergency exit and a walkie-talkie. I'll draw the pursuers off, so come with me at least as far as the back gate."
     },
     "day5_morning_escape_ally_alone": {
         "text": "*Keeping our breathing quiet, I grip Yuna's wrist and head toward the narrow rear wall.*"

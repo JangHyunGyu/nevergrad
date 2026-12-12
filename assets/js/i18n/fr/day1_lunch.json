@@ -54,7 +54,7 @@
         "text": "*Du bout de ses baguettes, Sea pousse encore un peu la boîte vers moi.*\n\nPrends ton temps et ressers-toi. Il reste encore des saucisses et des boulettes de riz."
     },
     "day1_lunch_sea_15": {
-        "text": "Tu apportes toujours un bento comme ça, Sea ?"
+        "text": "Tout à l'heure, les autres disaient que c'était la première fois qu'ils te voyaient apporter un bento. Tu en prépares souvent ?"
     },
     "day1_lunch_sea_16": {
         "text": "Oui. La cantine n'est pas mauvaise, mais le fait maison est bien meilleur."
@@ -63,16 +63,16 @@
         "text": "Il faut être drôlement courageuse pour tout préparer soi-même chaque matin."
     },
     "day1_lunch_sea_18": {
-        "text": "*Les baguettes de Sea s'arrêtent au-dessus d'un compartiment vide.*\n\nC'est déjà presque vide. J'ai dû en manger beaucoup trop."
+        "text": "*Les baguettes de Sea s'arrêtent au-dessus d'un compartiment presque vide.*\n\nTiens, il est déjà presque vide. J'espère que je ne t'en ai pas trop pris."
     },
     "day1_lunch_sea_19": {
         "text": "*Sea pose soigneusement ses baguettes et sourit.*"
     },
     "day1_lunch_sea_20": {
-        "text": "J'en avais fait beaucoup aujourd'hui. Je suis contente que tu aies bien voulu en manger."
+        "text": "*Elle commence à empiler les boîtes vides.*\n\nJ'en avais préparé largement assez aujourd'hui. Ça me fait plaisir que tu aies tout mangé."
     },
     "day1_lunch_sea_21": {
-        "text": "*Une fois le bento rangé et poussé sur le côté, il reste encore un peu de temps avant la reprise.*\n\nMerci encore, je me suis vraiment régalé."
+        "text": "*Une fois le bento rangé sur le côté, il restait encore un peu de temps sur la pause déjeuner.*"
     },
     "day1_lunch_sea_22": {
         "text": "Ah, au fait, pour aider à digérer, écoute un peu ça."
@@ -81,7 +81,7 @@
         "text": "*Sea me tend l'un de ses écouteurs. Un morceau de guitare tout en douceur.*"
     },
     "day1_lunch_sea_24": {
-        "text": "Ah, c'est tout doux. Au début, je n'avais même pas remarqué que ça avait commencé."
+        "text": "Ah, c'est tout calme. Au début, je n'avais même pas remarqué qu'il y avait de la musique."
     },
     "day1_lunch_sea_25": {
         "text": "C'est un morceau que j'écoute souvent ces jours-ci. Parce qu'il n'y a pas de paroles."
@@ -117,10 +117,10 @@
         "text": "Excusez-moi ! Je vais l'effacer tout de suite."
     },
     "day1_lunch_yuna_7": {
-        "text": "Désolé si je t'ai fait peur. Tout à l'heure on était loin, je n'ai même pas pu te saluer correctement."
+        "text": "Désolé si je t'ai fait peur. Tout à l'heure on était en plein cours, je n'ai même pas pu te saluer comme il faut."
     },
     "day1_lunch_yuna_8": {
-        "text": "Non, c'est moi qui ai sursauté. C'est bien vous, le nouvel élève que j'ai vu sur le terrain tout à l'heure, Sunbae ?"
+        "text": "Non, c'est moi qui ai eu le plus peur. J'allais effacer la photo tout de suite…"
     },
     "day1_lunch_yuna_9": {
         "text": "Oui, je m'appelle {name}. Enchanté."
@@ -141,7 +141,7 @@
         "text": "Tu as pris le même arbre quatre fois ?"
     },
     "day1_lunch_yuna_15": {
-        "text": "Les couleurs changent selon l'heure. J'y ai passé un mois entier."
+        "text": "Je le prends en photo depuis plus d'un mois, dès l'apparition des premiers bourgeons."
     },
     "day1_lunch_yuna_16": {
         "text": "*Sur chaque cliché, l'heure de prise de vue est inscrite en petit. Yuna s'apprête à passer à la suivante, puis revient précipitamment à la photo précédente.*"
@@ -153,7 +153,7 @@
         "text": "*Carré court violet foncé, blouse blanche, lunettes à monture fine. Appuyée contre le dossier de sa chaise, elle parcourt quelques feuillets.*"
     },
     "day1_lunch_riin_3": {
-        "text": "Tiens donc, à l'infirmerie dès le premier jour ? Quelque chose ne va pas ?"
+        "text": "À l'infirmerie dès le premier jour ? Tu as mal quelque part ?"
     },
     "day1_lunch_riin_4": {
         "text": "J'ai un peu mal à la tête. Je pourrais me reposer ici un moment ?"
@@ -162,7 +162,7 @@
         "text": "Ah oui ? Assieds-toi."
     },
     "day1_lunch_riin_6": {
-        "text": "*Sur la poche de sa blouse blanche, son badge affiche « Kang Riin ». Elle s'approche et pose la main sur mon front.*\n\nOh, vous avez les mains plutôt froides."
+        "text": "*Des doigts frais effleurent mon front avant de se retirer. Sur la plaque posée sur le bureau est inscrit « Kang Riin ».*"
     },
     "day1_lunch_riin_7": {
         "text": "Pas de fièvre. Le premier jour, beaucoup d'élèves sont dans ce cas."
@@ -219,13 +219,13 @@
         "text": "*La pause déjeuner est terminée. C'est l'heure des cours de l'après-midi.*"
     },
     "day1_lunch_sea_share_1": {
-        "text": "Tu me passes une des saucisses devant toi ? C'est moi qui les ai faites, mais la tienne a l'air meilleure."
+        "text": "Tu peux me passer une saucisse de ton côté ? C'est exactement la même chose, mais bizarrement celle-là a l'air plus appétissante."
     },
     "day1_lunch_sea_share_2": {
         "text": "Même la déléguée lorgne sur ce qu'elle a préparé elle-même, alors."
     },
     "day1_lunch_sea_share_3": {
-        "text": "La déléguée est en pause déjeuner. Là, je suis juste Han Sea."
+        "text": "Pendant la pause de midi, la déléguée est en congé. À cette heure-ci, appelle-moi simplement Han Sea."
     },
     "day1_lunch_sea_share_4": {
         "text": "*Quand je lui passe la saucisse, Sea glisse une serviette sous le bord de mon couvercle. Ce n'est qu'en m'essuyant la sauce sur les doigts que je réalise que je n'en avais pas.*"
@@ -262,13 +262,13 @@
         "text": "Je ne sais pas si tu es juste très observatrice, ou si tu ne regardais que moi."
     },
     "day1_lunch_sea_menu_6": {
-        "text": "Tu viens d'arriver, normal que je garde un œil sur toi. Demain, tu veux que je mette moins de sucre ?"
+        "text": "C'est ton premier jour d'élève transféré, normal que je veille un peu sur toi. La prochaine fois aussi, j'en prépare dans ce genre ?"
     },
     "day1_lunch_sea_menu_7": {
-        "text": "Non, fais exactement comme aujourd'hui. C'était délicieux."
+        "text": "Oui, tous les plats d'accompagnement étaient délicieux aujourd'hui. J'ai déjà hâte de voir la prochaine fois."
     },
     "day1_lunch_sea_menu_8": {
-        "text": "Tiens, on dirait des initiales gravées sous la boîte. Ça fait longtemps que tu l'utilises ?"
+        "text": "*Au moment d'empiler les boîtes vides, mon regard tombe sur le dessous.* Tiens, on dirait des initiales gravées sous la boîte. Ça fait longtemps que tu l'utilises ?"
     },
     "day1_lunch_sea_menu_9": {
         "text": "*Par réflexe, Sea glisse sa paume sous la boîte pour masquer la marque.*"
@@ -286,7 +286,7 @@
         "text": "*Sea plie une serviette et la pose proprement à côté du bento.*"
     },
     "day1_lunch_sea_menu_14": {
-        "text": "Si tu as fini, je referme. Tu risques de te tacher les doigts avec le gras."
+        "text": "Je ferme ce couvercle-là, histoire que tu ne te mettes pas de sauce sur les doigts."
     },
     "day1_lunch_yuna_lens_choice": {
         "text": "*Les doigts de Yuna tremblent légèrement au-dessus des flèches de l'appareil photo.*",
@@ -302,7 +302,7 @@
         "text": "J'avais raté l'exposition. J'ai honte de vous montrer une photo toute surexposée."
     },
     "day1_lunch_yuna_lens_3": {
-        "text": "*Dans le coin de l'écran furtivement apparu, ce n'était pas une fenêtre de la bibliothèque qu'on voyait, mais la plaque du portail de l'école.*"
+        "text": "*Sous le cerisier légèrement agrandi, au lieu de la bordure du massif de fleurs, c'était la plaque du portail de l'école qui figurait sur le cliché.*"
     },
     "day1_lunch_yuna_lens_4": {
         "text": "On aurait dit une photo prise au portail. Tu photographiais les élèves qui arrivaient ce matin ?"
@@ -326,7 +326,7 @@
         "text": "Je l'ai prise juste au moment où quelqu'un se levait. Le banc était couvert de pétales, sauf à l'endroit exact où cette personne était assise."
     },
     "day1_lunch_yuna_lens_11": {
-        "text": "Qui était assis là ?"
+        "text": "Et qui était assis là ? *À ne voir que l'écran, impossible de savoir de qui il s'agissait.*"
     },
     "day1_lunch_yuna_lens_12": {
         "text": "Je l'ignore. Quand je me suis retournée, elle était déjà partie vers l'escalier."
@@ -390,7 +390,7 @@
         "text": "*Elle balaie de la paume les résidus de gomme restés sur la feuille et les jette à la poubelle.*"
     },
     "day1_lunch_riin_chart_14": {
-        "text": "Pense bien à manger la barre que je t'ai donnée, et prends au moins une brique de lait avant que la cantine ne ferme."
+        "text": "Pense bien à manger la barre énergétique que je t'ai donnée, et en redescendant, prends au moins une brique de lait à la cafétéria."
     },
     "day1_lunch_riin_chart_15": {
         "text": "Oui, je vais faire ça. Merci de m'avoir laissé me reposer."
@@ -418,7 +418,7 @@
         "text": "*Je me penche par-dessus le garde-corps et scrute l'ombre à côté du gymnase, là où quelque chose a brillé tout à l'heure.*"
     },
     "day1_lunch_alone_rail_6": {
-        "text": "*Entre les branches d'un platane, le bout d'une sangle noire disparaît aussitôt.*"
+        "text": "*De l'autre côté de la cour, une petite silhouette portant un appareil photo noir sort de l'ombre des platanes et disparaît derrière le bâtiment.*"
     },
     "day1_lunch_alone_rail_7": {
         "text": "Le club photo ? Pourtant, il n'y a rien à photographier sur le toit."

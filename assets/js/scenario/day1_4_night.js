@@ -82,7 +82,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_night_sea_3"
     },
     "day1_night_sea_3": {
-        character: "sea_normal",
+        character: "sea_shy",
         charOpacity: 0.85,
         noTimeFilter: true,
         next: "day1_night_sea_4"
@@ -289,7 +289,7 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_app_12",
         "branches": [
             {
-                "condition": "met_yuna",
+                "condition": "yuna_route_started",
                 "next": "day1_history_callback_3"
             }
         ]
@@ -369,12 +369,12 @@ Object.assign(SCENARIO[1], {
     "day1_night_app_kill_2": {
         "night": true,
         "character": null,
-        "next": "day1_night_app_kill_3",
         "glitch": {
             "phoneFlash": true,
             "phoneFlashText": "day1_night_app_flash_aux",
-            "phoneFlashDuration": 280
-        }
+            "phoneFlashDuration": 240
+        },
+        "next": "day1_night_app_kill_3"
     },
     "day1_night_app_kill_3": {
         "night": true,
@@ -459,7 +459,7 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_riin_msg_2"
     },
     "day1_night_riin_msg_2": {
-        "character": "riin_smile",
+        character: "riin_gentle",
         "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1000,
@@ -472,7 +472,7 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_riin_msg_4"
     },
     "day1_night_riin_msg_4": {
-        "character": "riin_smile",
+        character: "riin_pleased",
         "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1000,
@@ -556,8 +556,8 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_yuna_msg_2"
     },
     "day1_night_yuna_msg_2": {
+        character: "yuna_serious",
         "noTimeFilter": true,
-        "character": "yuna_normal",
         "charOpacity": 0.85,
         "messengerDelay": 1100,
         "next": "day1_night_yuna_msg_3"
@@ -569,8 +569,8 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_yuna_msg_4"
     },
     "day1_night_yuna_msg_4": {
+        character: "yuna_shy",
         "noTimeFilter": true,
-        "character": "yuna_normal",
         "charOpacity": 0.85,
         "messengerDelay": 1100,
         "next": "day1_night_yuna_msg_5"
@@ -632,14 +632,14 @@ Object.assign(SCENARIO[1], {
         ]
     },
     "day1_night_yuna_msg_ask_1": {
-        "character": "yuna_normal",
+        character: "yuna_smile",
         "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
         "next": "day1_night_sleep_1"
     },
     "day1_night_yuna_msg_time_1": {
-        "character": "yuna_normal",
+        character: "yuna_shy",
         "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,
@@ -671,8 +671,8 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_eunsu_msg_4"
     },
     "day1_night_eunsu_msg_4": {
+        character: "eunsu_smile",
         "noTimeFilter": true,
-        "character": "eunsu_gentle",
         "charOpacity": 0.85,
         "messengerDelay": 1100,
         "next": "day1_night_eunsu_msg_5"
@@ -684,8 +684,8 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_eunsu_msg_6"
     },
     "day1_night_eunsu_msg_6": {
+        character: "eunsu_warm",
         "noTimeFilter": true,
-        "character": "eunsu_gentle",
         "charOpacity": 0.85,
         "messengerDelay": 1100,
         "next": "day1_night_eunsu_msg_7"
@@ -732,7 +732,7 @@ Object.assign(SCENARIO[1], {
         ]
     },
     "day1_night_eunsu_msg_kind_1": {
-        "character": "eunsu_gentle",
+        character: "eunsu_close",
         "charOpacity": 0.85,
         "noTimeFilter": true,
         "messengerDelay": 1100,

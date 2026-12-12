@@ -21,7 +21,7 @@
         "text": "*Frau Eunsu legte den Arm um meine Schultern und drehte mich zu meinem Platz um. Ihre Fingerspitzen waren eiskalt.*"
     },
     "day5_after_cage_6": {
-        "text": "*Kaum habe ich mich gesetzt, tritt Sea heran und schiebt mir eine Teetasse zu. Sowohl Frau Riin als auch Frau Eunsu lächeln.*\n\nTrink einen Tee. Bleib einfach hier – dein Platz hat sich schließlich nicht geändert."
+        "text": "*Als ich mich setze, rückt Sea an meine Seite und schiebt mir eine Teetasse zu. Frau Eunsu lächelt still, und auch Frau Riin zwingt ihre versteiften Mundwinkel mühsam zu einem Lächeln.*\n\nTrink den Tee. Du kannst einfach hier bleiben – dein Platz hat sich doch gar nicht geändert."
     },
     "day5_after_cage_7": {
         "text": "{name}, bleib einfach hier. Genau auf dem Platz, der im Klassenbuch steht."
@@ -30,7 +30,7 @@
         "text": "*Ich nahm einen Schluck Tee und stellte die Tasse ab. Im Klappern des Porzellans auf dem Tisch streifte ein leises ‚Lauf weg.‘ mein Ohr und verklang.*"
     },
     "day5_after_cage_9": {
-        "text": "*Alle lächeln beinahe im selben Moment. Ein seltsamer Anblick – und doch löst sich mein Griff um die Tasse.*"
+        "text": "*Sea und Frau Eunsu lächeln Seite an Seite. Nur der Blick von Frau Riin, die ihre Teetasse einen Takt später absetzt, sinkt zu Boden.*"
     },
     "day5_after_cage_10": {
         "text": "*Was ich eigentlich sagen wollte, habe ich schon wieder vergessen. Im Klassenbuch steht mein Name.*"
@@ -73,7 +73,7 @@
         "text": "Wenn du zappelst, wird es gefährlich. Halt still—"
     },
     "day5_after_caught_resist_4": {
-        "text": "*Als der Strom ausfiel, erloschen die Leuchtstoffröhren.*"
+        "text": "*Als Frau Riin, die vor dem Sicherungskasten neben der Tür stand, den Hebel umlegte, wurde der Strom unterbrochen und alle Leuchtstoffröhren erloschen auf einen Schlag. Während ich mich sträubte, lockerte sich der Riemen um mein Handgelenk spürbar.*"
     },
     "day5_after_caught_resist_5": {
         "text": "*Im Dunkeln streifte ein kühler Hauch mein Handgelenk. Seolhwas Nachbild schob sich darüber, doch die Hand, die nach den Lederriemen tastete, war meine eigene.*"
@@ -121,7 +121,7 @@
         "text": "Auf jedem Protokollblatt gab es dieselben vier Spalten: Ausbruch. Verfolgung. Rückholung. Reset."
     },
     "day5_after_confront_9": {
-        "text": "Beim ersten Mal war ich wütend. Beim zweiten Mal habe ich nach der Ursache gesucht."
+        "text": "Beim ersten Mal habe ich zuerst geschrien. Beim zweiten Mal habe ich versucht, die Ursache zu finden."
     },
     "day5_after_confront_10": {
         "text": "Ab dem dritten Mal habe ich den nächsten Morgen mehr gefürchtet als den Tag deiner Flucht. Weil du mich dann nicht mehr erkannt hast."
@@ -157,11 +157,11 @@
         "text": "*Der Tropfen an der Nadelspitze zittert. Vom Notausgang strömt kalte Luft herein. Unten auf der Treppe steht Seolhwa reglos und blickt zu uns herauf.*"
     },
     "day5_after_final_choice": {
-        "text": "*Die Ränder meines Blickfelds verschwimmen rot. Die Wanduhr zeigt 22:58. Noch zwei Minuten bis zum Reset um 23 Uhr.*\n\n*Die Buchstaben verwischen, nur eine Zeile in der Mitte bleibt gestochen scharf.*\n\n***‚Bitte löschen Sie es.‘***\n\n*Die Zeilen darüber und darunter bleiben endgültig verschwommen.*",
+        "text": "*Die Ränder meines Blickfelds färben sich rot. In meinen Ohren hallt nur Frau Eunsus Stimme gestochen scharf wider: ‚Wenn du alles vergisst, wird es leichter.‘*",
         "choices": [
-            "„Nein. Ich werde mich erinnern.“",
-            "„Bitte löschen Sie es.“",
-            "„Kommen Sie mit raus, Frau Eunsu.“"
+            "Nein. Ich werde mich erinnern.",
+            "Bitte löschen Sie es.",
+            "Kommen Sie mit raus, Frau Eunsu."
         ]
     },
     "day5_after_true_1": {
@@ -192,7 +192,7 @@
         "text": "Geh. Jetzt."
     },
     "day5_after_true_9": {
-        "text": "*Das Notlicht scheint durch ihr lächelndes Gesicht hindurch bis auf die Fliesen dahinter.*"
+        "text": "*Unter dem Licht der Notleuchte flimmerte Seolhwas Umriss kaum merklich. Nach einem einzigen Wimpernschlag schimmerte durch sie hindurch bereits die Fliese des leeren Flurs.*"
     },
     "day5_after_true_10": {
         "text": "Sechsmal war hier Schluss. Geh heute einfach weiter."
@@ -207,7 +207,7 @@
         "text": "*Als Seolhwa verblasst, steigen eine verregnete Treppe, nasse Uniformärmel und eine kalte Hand, die meine Linke umklammert, vor mir auf.*"
     },
     "day5_after_forget_1": {
-        "text": "Bitte löschen Sie es."
+        "text": "*Ich schloss die Augen und öffnete sie wieder. Zwischen den Unterlagen auf dem Lehrerpult vorn im Klassenzimmer blieb nur noch Frau Eunsus Stimme zurück.*\n\n…Bitte löschen Sie es."
     },
     "day5_after_forget_2": {
         "text": "Bist du dir sicher?"
@@ -285,7 +285,7 @@
         "text": "Ich könnte ins Gefängnis kommen."
     },
     "day5_after_resist_13b": {
-        "text": "Ich weiß."
+        "text": "So weit hätte es doch gar nicht kommen müssen."
     },
     "day5_after_resist_13c": {
         "text": "Der elfte, Oh Taehyun, hat gesagt, er vertraue mir. Dass schon alles gut werde, weil ich schließlich seine Lehrerin sei."

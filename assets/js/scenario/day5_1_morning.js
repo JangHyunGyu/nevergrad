@@ -224,30 +224,30 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_rescue_4"
     },
     "day5_morning_rescue_4": {
+        character: "yuna_weak",
         timeOfDay: null,
-        character: "yuna_bound",
         unskippable: true,
         next: "day5_morning_rescue_5"
     },
     "day5_morning_rescue_5": {
-        character: "yuna_bound",
+        character: "yuna_weak",
         unskippable: true,
         next: "day5_morning_rescue_5a"
     },
     "day5_morning_rescue_5a": {
-        character: "yuna_bound",
+        character: "yuna_weak",
         unskippable: true,
         next: "day5_morning_rescue_6"
     },
     "day5_morning_rescue_6": {
+        character: "yuna_weak",
         timeOfDay: null,
-        character: "yuna_bound",
         unskippable: true,
         next: "day5_morning_rescue_7"
     },
     "day5_morning_rescue_7": {
+        character: "yuna_weak",
         timeOfDay: null,
-        character: "yuna_bound",
         unskippable: true,
         next: "day5_morning_rescue_8"
     },
@@ -375,13 +375,13 @@ Object.assign(SCENARIO[5], {
         ]
     },
     "day5_morning_escape_ally_riin": {
+        character: "riin_casual_pain",
         background: "old_stairway",
-        character: "riin_normal",
         next: "day5_after_start"
     },
     "day5_morning_escape_ally_sea": {
+        character: "sea_serious",
         background: "old_stairway",
-        character: "sea_normal",
         next: "day5_after_start"
     },
     "day5_morning_escape_ally_alone": {
@@ -647,7 +647,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_true_exit_2"
     },
     "day5_morning_true_exit_2": {
-        characters: { left: "yuna_weak", center: "eunsu_gentle" },
+        characters: { left: "yuna_weak", center: "eunsu_serious" },
         unskippable: true,
         next: "day5_morning_true_ft"
     },
@@ -680,17 +680,17 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_true_post_ft_1"
     },
     "day5_morning_true_post_ft_1": {
-        characters: { left: "yuna_weak", center: "eunsu_gentle" },
+        characters: { left: "yuna_weak", center: "eunsu_cold" },
         unskippable: true,
         next: "day5_morning_true_post_ft_2"
     },
     "day5_morning_true_post_ft_2": {
-        characters: { left: "yuna_weak", center: "eunsu_gentle" },
+        characters: { left: "yuna_weak", center: "eunsu_dark" },
         unskippable: true,
         next: "day5_morning_true_post_ft_3"
     },
     "day5_morning_true_post_ft_3": {
-        characters: { left: "yuna_weak", center: "eunsu_gentle" },
+        characters: { left: "yuna_weak", center: "eunsu_dark" },
         unskippable: true,
         next: "day5_morning_blockade_1"
     },
@@ -888,39 +888,39 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_grad_13"
     },
     "day5_morning_grad_13": {
-        character: "eunsu_gentle",
+        character: "eunsu_serious",
         unskippable: true,
         next: "day5_morning_grad_14"
     },
 
     // ── 은수 독백: 과거 시행들 (감정적 핵심) ──
     "day5_morning_grad_14": {
-        character: "eunsu_gentle",
+        character: "eunsu_serious",
         unskippable: true,
         next: "day5_morning_grad_15"
     },
     "day5_morning_grad_15": {
-        character: "eunsu_gentle",
+        character: "eunsu_serious",
         unskippable: true,
         next: "day5_morning_grad_16"
     },
     "day5_morning_grad_16": {
-        character: "eunsu_gentle",
+        character: "eunsu_serious",
         unskippable: true,
         next: "day5_morning_grad_17"
     },
     "day5_morning_grad_17": {
-        character: "eunsu_gentle",
+        character: "eunsu_cold",
         unskippable: true,
         next: "day5_morning_grad_18"
     },
     "day5_morning_grad_18": {
-        character: "eunsu_gentle",
+        character: "eunsu_cold",
         unskippable: true,
         next: "day5_morning_grad_19"
     },
     "day5_morning_grad_19": {
-        character: "eunsu_gentle",
+        character: "eunsu_cold",
         unskippable: true,
         next: "day5_morning_grad_20"
     },
@@ -935,12 +935,12 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_grad_21a"
     },
     "day5_morning_grad_21a": {
-        character: "eunsu_gentle",
+        character: "eunsu_dark",
         unskippable: true,
         next: "day5_morning_grad_22"
     },
     "day5_morning_grad_22": {
-        character: "eunsu_gentle",
+        character: "eunsu_dark",
         unskippable: true,
         next: "day5_morning_grad_23"
     },
@@ -1064,7 +1064,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_proposal_4"
     },
     "day5_morning_proposal_4": {
-        character: "eunsu_crying",
+        character: "eunsu_shaking",
         unskippable: true,
         next: "day5_morning_proposal_5"
     },
@@ -1084,7 +1084,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_proposal_8"
     },
     "day5_morning_proposal_8": {
-        character: "eunsu_crying",
+        character: "eunsu_obsessed",
         unskippable: true,
         next: "day5_morning_proposal_9"
     },
@@ -1104,7 +1104,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_morning_proposal_12"
     },
     "day5_morning_proposal_12": {
-        character: "eunsu_dark",
+        character: "eunsu_shaking",
         unskippable: true,
         next: "day5_morning_proposal_13"
     },

@@ -36,7 +36,8 @@ for (const { lang, width, height } of cases) {
             await expect(page.locator('#title-screen')).toHaveClass(/title-intro-complete/);
             await expect(page.locator('.archerlab-link')).toHaveCSS('position', /^(absolute|fixed)$/);
             await expect(page.locator('.lang-switcher')).toBeVisible();
-            await expect(page.locator('.archerlab-link')).toHaveCSS('border-image-source', /glass-frame\.webp/);
+            await expect(page.locator('.archerlab-link')).toHaveCSS('border-style', 'solid');
+            await expect(page.locator('.archerlab-link')).toHaveCSS('backdrop-filter', /blur\(/);
             await page.screenshot({ path: testInfo.outputPath('styled-title.png') });
         } finally {
             releaseStyles();

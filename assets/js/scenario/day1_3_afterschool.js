@@ -93,7 +93,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_sea_15"
     },
     "day1_after_sea_15": {
-        character: "sea_smile",
+        character: "sea_shy",
         next: "day1_after_sea_16"
     },
     "day1_after_sea_16": {
@@ -104,11 +104,11 @@ Object.assign(SCENARIO[1], {
     // ===== 유나 — 도서관 (lines 565-587) =====
     "day1_after_yuna_1": {
         background: "library",
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_after_yuna_2"
     },
     "day1_after_yuna_2": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_after_yuna_3"
     },
     "day1_after_yuna_3": {
@@ -116,7 +116,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_yuna_4"
     },
     "day1_after_yuna_4": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_after_yuna_cat_1"
     },
     "day1_after_yuna_5": {
@@ -132,7 +132,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_yuna_8"
     },
     "day1_after_yuna_8": {
-        character: "yuna_shy",
+        character: "yuna_serious",
         next: "day1_after_yuna_9"
     },
     "day1_after_yuna_9": {
@@ -186,7 +186,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_riin_5"
     },
     "day1_after_riin_5": {
-        character: "riin_smile",
+        character: "riin_neutral",
         noTimeFilter: true,
         next: "day1_after_riin_6"
     },
@@ -223,20 +223,19 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_riin_tea_choice"
     },
     "day1_after_riin_12": {
-        character: "riin_gentle",
+        character: "riin_smile",
         background: "corridor",
-        noTimeFilter: true,
         next: "day1_after_home_1"
     },
 
     // ===== 은수 — 교무실 (lines 605-621) =====
     "day1_after_eunsu_1": {
         background: "teacher_office",
-        character: "eunsu_warm",
+        character: "eunsu_writing",
         next: "day1_after_eunsu_2"
     },
     "day1_after_eunsu_2": {
-        character: "eunsu_warm",
+        character: "eunsu_writing",
         next: "day1_after_eunsu_3"
     },
     "day1_after_eunsu_3": {
@@ -265,7 +264,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_eunsu_9"
     },
     "day1_after_eunsu_9": {
-        character: "eunsu_warm",
+        character: "eunsu_smile",
         next: "day1_after_eunsu_counsel_1"
     },
     "day1_after_eunsu_10": {
@@ -310,21 +309,18 @@ Object.assign(SCENARIO[1], {
     "day1_after_sea_walk_1": {
         background: "corridor",
         character: "sea_smile",
-        noTimeFilter: true,
         next: "day1_after_sea_walk_2"
     },
     "day1_after_sea_walk_2": {
         character: "sea_smile",
-        noTimeFilter: true,
         next: "day1_after_sea_walk_3"
     },
     "day1_after_sea_walk_3": {
-        character: "sea_smile",
-        noTimeFilter: true,
+        character: "sea_shy",
         next: "day1_after_sea_walk_4"
     },
     "day1_after_sea_walk_4": {
-        background: "school_gate_evening",
+        background: "corridor",
         character: "sea_smile",
         next: "day1_after_home_1"
     },
@@ -337,7 +333,7 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_eunsu_counsel_3"
     },
     "day1_after_eunsu_counsel_3": {
-        character: "eunsu_warm",
+        character: "eunsu_smile",
         next: "day1_after_eunsu_10"
     },
     "day1_after_yuna_cat_1": {
@@ -345,11 +341,11 @@ Object.assign(SCENARIO[1], {
         next: "day1_after_yuna_cat_2"
     },
     "day1_after_yuna_cat_2": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_after_yuna_cat_3"
     },
     "day1_after_yuna_cat_3": {
-        character: "yuna_shy",
+        character: "yuna_smile",
         next: "day1_after_yuna_5"
     }
 });
@@ -413,9 +409,9 @@ Object.assign(SCENARIO[1], {
     "day1_after_riin_tea_2": { character: "riin_gentle", noTimeFilter: true, next: "day1_after_riin_tea_3" },
     "day1_after_riin_tea_3": { character: "riin_gentle", noTimeFilter: true, next: "day1_after_riin_tea_4" },
     "day1_after_riin_tea_4": { character: "riin_normal", noTimeFilter: true, next: "day1_after_riin_tea_5" },
-    "day1_after_riin_tea_5": { character: "riin_normal", noTimeFilter: true, next: "day1_after_riin_tea_6" },
+    "day1_after_riin_tea_5": { character: "riin_serious", noTimeFilter: true, next: "day1_after_riin_tea_6" },
     "day1_after_riin_tea_6": { character: "riin_smile", noTimeFilter: true, next: "day1_after_riin_tea_7" },
-    "day1_after_riin_tea_7": { character: "riin_gentle", noTimeFilter: true, next: "day1_after_riin_tea_13" },
+    "day1_after_riin_tea_7": { character: "riin_strained_smile", noTimeFilter: true, next: "day1_after_riin_tea_13" },
     "day1_after_riin_tea_8": { character: "riin_normal", noTimeFilter: true, next: "day1_after_riin_tea_9" },
     "day1_after_riin_tea_9": { character: "riin_gentle", noTimeFilter: true, next: "day1_after_riin_tea_10" },
     "day1_after_riin_tea_10": { character: "riin_gentle", noTimeFilter: true, next: "day1_after_riin_tea_11" },
@@ -443,7 +439,7 @@ Object.assign(SCENARIO[1], {
     "day1_after_eunsu_file_9": { character: "eunsu_normal", next: "day1_after_eunsu_file_10" },
     "day1_after_eunsu_file_10": { character: "eunsu_gentle", next: "day1_after_eunsu_file_11" },
     "day1_after_eunsu_file_11": { character: "eunsu_warm", next: "day1_after_eunsu_file_12" },
-    "day1_after_eunsu_file_12": { character: "eunsu_warm", next: "day1_after_eunsu_file_13" },
+    "day1_after_eunsu_file_12": { character: "eunsu_close", next: "day1_after_eunsu_file_13" },
     "day1_after_eunsu_file_13": { character: "eunsu_normal", next: "day1_after_eunsu_file_14" },
     "day1_after_eunsu_file_14": { character: "eunsu_warm", next: "day1_after_eunsu_file_15" },
     "day1_after_eunsu_file_15": { character: "eunsu_warm", next: "day1_after_home_1" }

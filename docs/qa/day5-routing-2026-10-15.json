@@ -55,7 +55,7 @@
   ],
   "sceneContracts": {
     "day5_lunch_seolhwa_1": {
-      "background": "hidden_service_passage",
+      "background": "old_corridor_dark",
       "bgm": "chase.mp3",
       "characters": {
         "left": "yuna_weak",
@@ -114,7 +114,7 @@
     "day5_lunch_complicit_1": {
       "background": "faculty_office",
       "bgm": "ending_dark.mp3",
-      "character": "eunsu_normal"
+      "character": "eunsu_cold"
     },
     "day5_lunch_complicit_2": {
       "character": null

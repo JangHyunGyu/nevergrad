@@ -65,12 +65,12 @@
     Object.assign(SCENARIO[day][id], fields);
   }
   function run() {
-    patch(1, 'day1_lunch_riin_1', { character: 'riin_gentle' });
+    patch(1, 'day1_lunch_riin_1', { character: 'riin_neutral' });
     patch(1, 'day1_lunch_riin_2', { character: 'riin_gentle' });
     patch(1, 'day1_after_riin_1', { character: 'riin_gentle' });
     // MD: riin_gentle on hallway exit — do not null (was undoing day1 bake)
-    patch(1, 'day1_after_riin_12', { character: 'riin_gentle', background: 'corridor' });
-    patch(1, 'day1_after_yuna_1', { character: 'yuna_shy' });
+    patch(1, 'day1_after_riin_12', { character: 'riin_smile', background: 'corridor' });
+    patch(1, 'day1_after_yuna_1', { character: 'yuna_smile' });
     patch(3, 'day3_lunch_sea_3', { character: 'sea_smile' });
     patch(4, 'day4_after_sea_route', { character: 'sea_smile' });
   }

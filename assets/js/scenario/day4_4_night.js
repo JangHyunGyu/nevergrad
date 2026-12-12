@@ -194,7 +194,7 @@ Object.assign(SCENARIO[4], {
                 { id: 9,  name: "한지호", status: "종료", note: "Day 3 조기 발각" },
                 { id: 10, name: "송예준", status: "종료" },
                 { id: 11, name: "오태현", status: "종료" },
-                { id: 12, name: "임서율", status: "종료" },
+                { id: 12, name: "이준호", status: "종료" },
                 { id: 13, name: "{name}", status: "진행 중" }
             ]
         },
@@ -629,7 +629,7 @@ Object.assign(SCENARIO[4], {
                 { slot: 9,  name: "한지호", hair: "short_dark" },
                 { slot: 10, name: "송예준", hair: "medium_dark" },
                 { slot: 11, name: "오태현", hair: "short_brown" },
-                { slot: 12, name: "임서율", hair: "medium_black" },
+                { slot: 12, name: "이준호", hair: "medium_black" },
                 { slot: 13, name: "{name}", hair: "current" }
             ],
             photoInterval: 400,
@@ -857,7 +857,6 @@ Object.assign(SCENARIO[4], {
     "day4_night_truth_sea_2": {
         "background": "room_night",
         "character": null,
-        "bgm": "complicit_cold_pulse.mp3",
         "choices": [
             {
                 "next": "day4_expansion_action_8_a"
@@ -873,7 +872,6 @@ Object.assign(SCENARIO[4], {
     "day4_night_truth_sea_3": {
         "background": "room_night",
         "character": null,
-        "bgm": "complicit_cold_pulse.mp3",
         "next": "day4_night_truth_sea_4",
         "branches": [
             {
@@ -885,7 +883,6 @@ Object.assign(SCENARIO[4], {
     "day4_night_truth_sea_4": {
         "background": "room_night",
         "character": null,
-        "bgm": "complicit_cold_pulse.mp3",
         "next": "day4_night_truth_sea_choice"
     },
     "day4_night_truth_sea_choice": {

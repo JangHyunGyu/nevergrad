@@ -225,12 +225,12 @@ Object.assign(SCENARIO[3], {
     // CRITICAL: "전 학교가 진짜 있긴 했나?"
     "day3_night_bleed_13": {
         character: null,
-        sfx: { file: "memory_reveal_stinger.mp3", volume: 0.72 },
-        glitch: { screenShake: true, noise: true, noiseDuration: 300 },
-        unskippable: true,
         next: "day3_night_bleed_14"
     },
     "day3_night_bleed_14": {
+        unskippable: true,
+        glitch: { screenShake: true, noise: true, noiseDuration: 300 },
+        sfx: { file: "memory_reveal_stinger.mp3", volume: 0.72 },
         character: null,
         next: "day3_night_bleed_15"
     },
@@ -296,12 +296,13 @@ Object.assign(SCENARIO[3], {
     // "여기서 나가"
     "day3_night_wall_4": {
         character: null,
-        sfx: "sfx_static.mp3",
-        glitch: { screenShake: true, noise: true, noiseDuration: 500 },
-        unskippable: true,
         next: "day3_night_wall_5"
     },
     "day3_night_wall_5": {
+        unskippable: true,
+        glitch: { screenShake: true, noise: true, noiseDuration: 500 },
+        sfx: "sfx_static.mp3",
+        background: "closeup_wall_scratches",
         character: null,
         next: "day3_night_wall_6"
     },
@@ -331,7 +332,6 @@ Object.assign(SCENARIO[3], {
     "day3_night_wall_10": {
         noTimeFilter: true,
         character: null,
-        sfx: { file: "sfx_wall_scratch.mp3", volume: 0.5 },
         unskippable: true,
         next: "day3_night_wall_11"
     },
@@ -498,14 +498,14 @@ Object.assign(SCENARIO[3], {
     },
     "day3_night_seolhwa_9": {
         noTimeFilter: true,
-        character: "seolhwa_normal",
+        character: "seolhwa_sad",
         charOpacity: 0.82,
         unskippable: true,
         next: "day3_night_seolhwa_10"
     },
     "day3_night_seolhwa_10": {
         noTimeFilter: true,
-        character: "seolhwa_normal",
+        character: "seolhwa_sad",
         charOpacity: 0.82,
         unskippable: true,
         next: "day3_night_seolhwa_11"
@@ -518,7 +518,7 @@ Object.assign(SCENARIO[3], {
     },
     "day3_night_seolhwa_11a": {
         noTimeFilter: true,
-        character: "seolhwa_fading",
+        character: "seolhwa_wet",
         unskippable: true,
         next: "day3_night_seolhwa_12"
     },
@@ -560,31 +560,26 @@ Object.assign(SCENARIO[3], {
     "day3_night_seolhwa_14": {
         noTimeFilter: true,
         character: null,
-        unskippable: true,
         next: "day3_night_seolhwa_15"
     },
     "day3_night_seolhwa_15": {
         noTimeFilter: true,
         character: null,
-        unskippable: true,
         next: "day3_night_seolhwa_16"
     },
     "day3_night_seolhwa_16": {
         noTimeFilter: true,
         character: null,
-        unskippable: true,
         next: "day3_night_seolhwa_17"
     },
     "day3_night_seolhwa_17": {
         noTimeFilter: true,
         character: null,
-        unskippable: true,
         next: "day3_night_seolhwa_18"
     },
     "day3_night_seolhwa_18": {
         noTimeFilter: true,
         character: null,
-        unskippable: true,
         next: "day3_night_choice"
     },
 
@@ -629,16 +624,19 @@ Object.assign(SCENARIO[3], {
         next: "day3_night_deny_2"
     },
     "day3_night_deny_2": {
+        noTimeFilter: true,
         character: null,
         next: "day3_night_deny_3"
     },
     "day3_night_deny_3": {
+        noTimeFilter: true,
         character: null,
         glitch: { ghostText: "day3_night_ghost_ok", ghostDuration: 1500 },
         unskippable: true,
         next: "day3_night_deny_4"
     },
     "day3_night_deny_4": {
+        noTimeFilter: true,
         character: null,
         glitch: { ghostText: "day3_night_ghost_run", ghostDuration: 1500, ghostDelay: 500 },
         unskippable: true,
@@ -865,6 +863,7 @@ Object.assign(SCENARIO[3], {
         "next": "day3_night_pressure_eunsu_4"
     },
     "day3_night_pressure_eunsu_4": {
+        "branches": [{ "condition": "saw_eunsu_documents", "next": "day3_history_callback_20" }],
         "background": "room_night",
         "character": null,
         "next": "day3_night_pressure_eunsu_5"
@@ -877,14 +876,8 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_eunsu_6": {
         "background": "room_night",
         "character": null,
-        "next": "day3_night_pressure_eunsu_7",
-        "branches": [
-            {
-                "condition": "saw_eunsu_documents",
-                "next": "day3_history_callback_20"
-            }
-        ]
-    },
+        "next": "day3_night_pressure_eunsu_7"
+},
     "day3_night_pressure_eunsu_7": {
         "background": "room_night",
         "character": null,
@@ -943,14 +936,8 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_riin_4": {
         "background": "room_night",
         "character": null,
-        "next": "day3_night_pressure_riin_5",
-        "branches": [
-            {
-                "condition": "saw_m13_ampoule",
-                "next": "day3_history_callback_22"
-            }
-        ]
-    },
+        "next": "day3_night_pressure_riin_5"
+},
     "day3_night_pressure_riin_5": {
         "background": "room_night",
         "character": null,
@@ -967,6 +954,7 @@ Object.assign(SCENARIO[3], {
         "next": "day3_night_pressure_riin_8"
     },
     "day3_night_pressure_riin_8": {
+        "branches": [{ "condition": "saw_m13_ampoule", "next": "day3_history_callback_22" }],
         "background": "room_night",
         "character": null,
         "next": "day3_night_pressure_riin_9"
@@ -1010,14 +998,8 @@ Object.assign(SCENARIO[3], {
     "day3_night_pressure_yuna_3": {
         "background": "room_night",
         "character": null,
-        "next": "day3_night_pressure_yuna_4",
-        "branches": [
-            {
-                "condition": "yuna_sd_card_copy",
-                "next": "day3_history_callback_24"
-            }
-        ]
-    },
+        "next": "day3_night_pressure_yuna_4"
+},
     "day3_night_pressure_yuna_4": {
         "background": "room_night",
         "character": null,
@@ -1034,6 +1016,7 @@ Object.assign(SCENARIO[3], {
         "next": "day3_night_pressure_yuna_7"
     },
     "day3_night_pressure_yuna_7": {
+        "branches": [{ "condition": "yuna_sd_card_copy", "next": "day3_history_callback_24" }],
         "background": "room_night",
         "character": null,
         "next": "day3_night_pressure_yuna_8"
@@ -1052,23 +1035,23 @@ Object.assign(SCENARIO[3], {
         "next": "day3_night_pressure_sea_10"
     },
     "day3_history_callback_20": {
-        "character": null,
-        "next": "day3_night_pressure_eunsu_7"
-    },
+        "next": "day3_night_pressure_eunsu_5",
+        "character": null
+},
     "day3_history_callback_21": {
         "character": null,
         "next": "day3_night_pressure_eunsu_10"
     },
     "day3_history_callback_22": {
-        "character": null,
-        "next": "day3_night_pressure_riin_5"
-    },
+        "next": "day3_night_pressure_riin_9",
+        "character": null
+},
     "day3_history_callback_23": {
         "character": null,
         "next": "day3_night_pressure_riin_10"
     },
     "day3_history_callback_24": {
-        "character": null,
-        "next": "day3_night_pressure_yuna_4"
-    }
+        "next": "day3_night_pressure_yuna_8",
+        "character": null
+}
 });

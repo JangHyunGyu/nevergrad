@@ -429,7 +429,7 @@ class SaveManager {
             { number: 9,  name: '한지호', day: 'Day 3', time: '11:20', status: '조기 발각, 강제 처리', statusClass: 'failed' },
             { number: 10, name: '송예준', day: 'Day 5', time: '23:00', status: '처리 완료', statusClass: 'completed' },
             { number: 11, name: '오태현', day: 'Day 5', time: '23:00', status: '처리 완료', statusClass: 'completed' },
-            { number: 12, name: '임서율', day: 'Day 5', time: '23:00', status: '처리 완료', statusClass: 'completed' },
+            { number: 12, name: '이준호', day: 'Day 5', time: '23:00', status: '처리 완료', statusClass: 'completed' },
             { number: 13, name: playerName, day: 'Day 4', time: '—', status: '진행 중', statusClass: 'active' }
         ];
 

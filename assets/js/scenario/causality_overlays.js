@@ -21,13 +21,4 @@ if (!SCENARIO[5]) SCENARIO[5] = {};
         });
         SCENARIO[4][swipeKey] = Object.assign({}, scene, { glitch });
     }
-
-    const seaBranch = SCENARIO[5]["day5_ending_forget_sea_branch"] || {};
-    Object.assign(SCENARIO[5], {
-        "day5_ending_forget_sea_branch": Object.assign({}, seaBranch, {
-            branches: [
-                { condition: "high_sea_affinity", next: "day5_ending_forget_sea_1" }
-            ]
-        })
-    });
 })();

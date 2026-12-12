@@ -24,7 +24,8 @@ async function audit(page) {
       menu:rect(menu),
       controls:[...document.querySelectorAll(controlSelector)].map(el=>({
         text:el.textContent.trim(),...rect(el),scrollWidth:el.scrollWidth,clientWidth:el.clientWidth,
-        scrollHeight:el.scrollHeight,clientHeight:el.clientHeight,blur:getComputedStyle(el).backdropFilter,frame:getComputedStyle(el).borderImageSource
+        scrollHeight:el.scrollHeight,clientHeight:el.clientHeight,blur:getComputedStyle(el).backdropFilter,
+        borderStyle:getComputedStyle(el).borderStyle,borderRadius:getComputedStyle(el).borderRadius
       })),
       buttons:[...menu.querySelectorAll('button')].map(rect)
     };
@@ -39,8 +40,9 @@ async function audit(page) {
     expect(b.width,b.text).toBeGreaterThanOrEqual(44);
     expect(b.scrollWidth,b.text).toBeLessThanOrEqual(b.clientWidth+1);
     expect(b.scrollHeight,b.text).toBeLessThanOrEqual(b.clientHeight+1);
-    expect(b.blur,b.text).toBe('none');
-    expect(b.frame,b.text).toContain('glass-frame.webp');
+    expect(b.blur,b.text).toMatch(/blur\(/);
+    expect(b.borderStyle,b.text).toBe('solid');
+    expect(b.borderRadius,b.text).toBe('6px');
   }
   for(const b of metrics.buttons) {
     expect(b.height).toBeLessThanOrEqual(56);
@@ -85,10 +87,13 @@ test('dynamic browser height and safe areas keep controls reachable',async({page
 });
 test('painted frame loads and keyboard activation reaches a real control',async({page})=>{
   await boot(page,'ko');
-  const frame=await page.locator('#btn-new-game').evaluate(el=>getComputedStyle(el).borderImageSource);
-  expect(frame).toContain('glass-frame.webp');
-  const frameResponse=await page.request.get('/assets/images/ui/glass-frame.webp');
-  expect(frameResponse.ok()).toBe(true);
+  const style=await page.locator('#btn-new-game').evaluate(el=>{
+    const cs=getComputedStyle(el);
+    return {blur:cs.backdropFilter,borderStyle:cs.borderStyle,borderRadius:cs.borderRadius};
+  });
+  expect(style.blur).toMatch(/blur\(/);
+  expect(style.borderStyle).toBe('solid');
+  expect(style.borderRadius).toBe('6px');
   const button=page.locator('#btn-gallery');
   await button.focus();
   await expect(button).toBeFocused();
@@ -104,15 +109,18 @@ test('painted frame loads and keyboard activation reaches a real control',async(
 // Audit native and custom controls, including hidden dialogs whose buttons are
 // revealed later. Dynamic dialog controls are checked again after UI activation.
 async function expectPaintedControls(page) {
-  const missing = await page.locator('button, input[type="button"], input[type="submit"], input[type="reset"], [role="button"]').evaluateAll((controls, asset) =>
-    controls.filter(el => !getComputedStyle(el).borderImageSource.includes(asset))
-      .map(el => el.id || el.className || el.textContent.trim()), 'glass-frame.webp');
+  const missing = await page.locator('button, input[type="button"], input[type="submit"], input[type="reset"], [role="button"]').evaluateAll(controls =>
+    controls.filter(el => {
+      const cs = getComputedStyle(el);
+      return cs.borderStyle !== 'solid' || cs.borderWidth !== '1px';
+    }).map(el => el.id || el.className || el.textContent.trim()));
   expect(missing).toEqual([]);
 }
 async function expectReachablePaintedButton(button, page) {
   await expect(button).toBeVisible();
   await button.scrollIntoViewIfNeeded();
-  await expect(button).toHaveCSS('border-image-source', /glass-frame\.webp/);
+  await expect(button).toHaveCSS('border-style', 'solid');
+  await expect(button).toHaveCSS('border-width', '1px');
   // Overlay entrance animations briefly scale a 44px button below its final size.
   await expect(async () => {
     const box = await button.boundingBox();

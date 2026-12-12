@@ -437,6 +437,7 @@ class GallerySystem {
             if (replay) {
                 let scene = GallerySystem.REPLAY_SCENES[replay];
                 if (replay === 'CAGE END'
+                    && !(this.game.state.hasFlag && this.game.state.hasFlag('stayed_with_sea'))
                     && this.game.state.stats.eunsu.affinity > this.game.state.stats.sea.affinity) {
                     scene = 'day5_ending_cage_eunsu_1';
                 }
@@ -908,16 +909,15 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             'zh-tw': '直面真相之後，畢業了。'
         },
         'RESIST END': {
-            ko: '은수와 함께 교실을 나와 기록을 넘겼다.',
-            en: 'You left the classroom with Ms. Eunsu and handed over the records.',
-            ja: 'ウンス先生と教室を出て、記録を引き渡した。',
-            es: 'Saliste del aula con la profesora Eunsu y entregaste los registros.',
-            fr: 'Tu as quitté la classe avec Mme Eunsu et remis les dossiers.',
-            de: 'Du hast mit Frau Eunsu das Klassenzimmer verlassen und die Unterlagen übergeben.',
-            pt: 'Você saiu da sala com a professora Eunsu e entregou os registros.',
-            zh: '和恩秀老师一起走出教室，交出了记录。'
-        ,
-            'zh-tw': '和恩秀老師一起走出教室，交出了記錄。'
+            ko: '은수와 함께 구관 비상구를 나와 기록을 넘겼다.',
+            en: "You exited through the old building's emergency door with Ms. Eunsu and handed over the records.",
+            ja: 'ウンス先生と旧館の非常口を出て、記録を引き渡した。',
+            es: 'Saliste por la puerta de emergencia del edificio antiguo con la profesora Eunsu y entregaste los registros.',
+            fr: "Tu es sorti par l'issue de secours de l'ancien bâtiment avec Mme Eunsu et as remis les dossiers.",
+            de: 'Du hast mit Frau Eunsu das alte Gebäude durch den Notausgang verlassen und die Unterlagen übergeben.',
+            pt: 'Você saiu pela saída de emergência do prédio antigo com a professora Eunsu e entregou os registros.',
+            zh: '和恩秀老师一起走出旧馆安全出口，交出了记录。',
+            'zh-tw': '和恩秀老師一起走出舊館安全出口，交出了記錄。'
         },
         'FORGET END': {
             ko: '모든 것을 잊고 열네 번째 등교를 시작했다.',
@@ -957,12 +957,12 @@ GallerySystem.ENDING_DESCRIPTIONS = {
         },
         'ESCAPE END': {
             ko: '탈출했지만 증거는 충분하지 않았다.',
-            en: 'You escaped. But there was a price.',
-            ja: '脱出した。けれど代償があった。',
-            es: 'Escapaste. Pero hubo un precio.',
-            fr: "Tu t'es échappé. Mais il y a eu un prix.",
-            de: 'Du bist entkommen. Aber es hatte seinen Preis.',
-            pt: 'Você escapou. Mas houve um preço.',
+            en: 'You escaped, but without enough evidence.',
+            ja: '脱出したが、証拠は十分ではなかった。',
+            es: 'Escapaste, pero sin pruebas suficientes.',
+            fr: "Tu t'es échappé, mais sans preuves suffisantes.",
+            de: 'Du bist entkommen, aber ohne ausreichende Beweise.',
+            pt: 'Você escapou, mas sem provas suficientes.',
             zh: '逃出来了，但证据并不充分。'
         ,
             'zh-tw': '逃出來了，但證據並不充分。'
@@ -1182,7 +1182,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "cg_cycle12_yuna": [
                 "제12차 주기: 암실",
-                "다음 등교를 위해 현상액 속에 남긴 유나의 필름"
+                "암실 수조 곁에 남긴 유나의 필름"
             ],
             "ending_cage_eunsu": [
                 "CAGE END: 은수의 교실",
@@ -1202,7 +1202,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "ending_cage": [
                 "CAGE END: 영원한 교실",
-                "절대 졸업하지 않는 교실에 남아 맞이하는 오후"
+                "끝내 졸업할 수 없는 교실에 남아 맞이하는 오후"
             ],
             "ending_ghost": [
                 "GHOST END: 빈자리의 흔적",
@@ -1210,7 +1210,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "ending_forget": [
                 "FORGET END: 열네 번째 등교",
-                "모든 기억을 지우고 처음처럼 다시 건너는 교문"
+                "모든 기억을 지우고 처음처럼 다시 들어서는 교문"
             ],
             "ending_resist": [
                 "RESIST END: 비상구의 기록",
@@ -1218,7 +1218,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "ending_complicit": [
                 "COMPLICIT END: 서명된 각서",
-                "시스템의 일부가 되기로 승인한 마지막 페이지"
+                "시스템의 일부가 되기로 서명한 마지막 페이지"
             ],
             "ending_cage_sea": [
                 "CAGE END: 세아의 학생회실",
@@ -1226,11 +1226,11 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "closeup_m13_ampoule_tray": [
                 "단서: M-13 앰플 트레이",
-                "1번부터 12번까지 비어 있고 13번 홈만 남은 금속 트레이"
+                "1번부터 12번까지 비어 있고 13번 자리만 채워진 금속 트레이"
             ],
             "closeup_rooftop_etching": [
                 "단서: 옥상 난간의 칼자국",
-                "회색 페인트 아래 일곱 번째마다 깊게 패인 열두 줄의 홈"
+                "회색 페인트 아래 일곱 번째 줄만 유독 깊게 파인 열두 줄의 홈"
             ]
         },
         "en": {

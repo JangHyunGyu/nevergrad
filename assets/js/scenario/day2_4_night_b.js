@@ -6,35 +6,40 @@ if (!SCENARIO[2]) SCENARIO[2] = {};
 
 Object.assign(SCENARIO[2], {
 "day2_night_sea_9_alt": {
+        noTimeFilter: true,
         character: "sea_normal",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_13"
     },
     "day2_night_sea_10": {
+        noTimeFilter: true,
         character: "sea_normal",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         next: "day2_night_sea_11"
     },
     "day2_night_sea_11": {
+        noTimeFilter: true,
         character: "sea_smile",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_12"
     },
     "day2_night_sea_12": {
-        character: "sea_normal",
-        charOpacity: 0.7,
+        noTimeFilter: true,
+        character: "sea_smile",
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_sea_13"
     },
     "day2_night_sea_13": {
+        noTimeFilter: true,
         character: "sea_smile",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         next: "day2_night_sea_14"
     },
@@ -53,28 +58,32 @@ Object.assign(SCENARIO[2], {
         next: "day2_night_eunsu_1"
     },
     "day2_night_eunsu_1": {
-        character: "eunsu_warm",
-        charOpacity: 0.7,
+        noTimeFilter: true,
+        character: "eunsu_smile",
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_eunsu_2"
     },
     "day2_night_eunsu_2": {
-        character: "eunsu_warm",
-        charOpacity: 0.7,
+        noTimeFilter: true,
+        character: "eunsu_gentle",
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 1200,
         next: "day2_night_eunsu_3"
     },
     "day2_night_eunsu_3": {
+        noTimeFilter: true,
         character: "eunsu_warm",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         next: "day2_night_eunsu_4"
     },
     "day2_night_eunsu_4": {
+        noTimeFilter: true,
         character: "eunsu_warm",
-        charOpacity: 0.7,
+        charOpacity: 0.85,
         night: true,
         messengerDelay: 800,
         next: "day2_night_eunsu_5"
@@ -243,20 +252,19 @@ Object.assign(SCENARIO[2], {
     "day2_night_wake_3": {
         character: null,
         dawn: true,
-        // SCENARIO.md 5424: Day 2 밤 핸드폰 알림 글리치 (0.3초 — 내부 시스템 노출)
+        // SCENARIO.md: Day 2 밤 핸드폰 알림 글리치 (0.3초 — 8~12% 위화감, 스포일러 없음)
         glitch: {
             phoneFlash: true,
             phoneFlashText: {
-                ko: "[\ud55c\uc6b8 \uc548\uc804 \uc571] \ud53c\ud5d8\uc790 #13 \ubaa8\ub2c8\ud130\ub9c1 - \uc218\uba74 \uac10\uc9c0",
-                en: "[Hanul Safety App] Subject #13 monitoring - sleep detected",
-                ja: "[\u30cf\u30cc\u30eb\u5b89\u5168\u30a2\u30d7\u30ea] \u88ab\u9a13\u8005 #13 \u30e2\u30cb\u30bf\u30ea\u30f3\u30b0 - \u7761\u7720\u691c\u77e5",
-                es: "[App de Seguridad Hanul] Monitoreo del sujeto #13 - sueno detectado",
-                fr: "[App Securite Hanul] Surveillance du sujet #13 - sommeil detecte",
-                de: "[Hanul Sicherheits-App] Subjekt #13 Uberwachung - Schlaf erkannt",
-                pt: "[App de Seguranca Hanul] Monitoramento do sujeito #13 - sono detectado",
-                zh: "[哈努尔智慧校园 学生安全App] 受试者 #13 监测中 - 检测到睡眠"
-            ,
-                'zh-tw': "[哈努爾智慧校園 學生安全App] 受試者 #13 監測中 - 檢測到睡眠"
+                ko: "[\ud574\ub3cb\uc774 \uc548\uc804 \uc571] \uc57c\uac04 \uc704\uce58 \ud655\uc778 \uc644\ub8cc \u2014 \uc218\uba74 \uc0c1\ud0dc \uac10\uc9c0",
+                en: "[Haedoji Safety App] Night check-in complete — sleep state detected",
+                ja: "[\u30d8\u30c9\u30b8\u5b89\u5168\u30a2\u30d7\u30ea] \u591c\u9593\u4f4d\u7f6e\u78ba\u8a8d\u5b8c\u4e86 \u2014 \u7761\u7720\u72b6\u614b\u691c\u77e5",
+                es: "[App de Seguridad Haedoji] Registro nocturno completo — estado de sue\u00f1o detectado",
+                fr: "[App S\u00e9curit\u00e9 Haedoji] Contr\u00f4le nocturne termin\u00e9 — \u00e9tat de sommeil d\u00e9tect\u00e9",
+                de: "[Haedoji Sicherheits-App] Nacht-Check abgeschlossen — Schlafzustand erkannt",
+                pt: "[App de Seguran\u00e7a Haedoji] Verifica\u00e7\u00e3o noturna conclu\u00edda — estado de sono detectado",
+                zh: "[\u65e5\u51fa\u667a\u6167\u6821\u56ed \u5b66\u751f\u5b89\u5168App] \u591c\u95f4\u4f4d\u7f6e\u5df2\u786e\u8ba4 \u2014 \u68c0\u6d4b\u5230\u7761\u7720\u72b6\u6001",
+                'zh-tw': "[\u65e5\u51fa\u667a\u6167\u6821\u5712 \u5b78\u751f\u5b89\u5168App] \u591c\u9593\u4f4d\u7f6e\u5df2\u78ba\u8a8d \u2014 \u6aa2\u6e2c\u5230\u7761\u7720\u72c0\u614b"
             },
             phoneFlashDuration: 300
         },

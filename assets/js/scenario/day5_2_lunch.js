@@ -112,8 +112,6 @@ Object.assign(SCENARIO[5], {
     },
     "day5_lunch_left_3": {
         typingSpeed: 34,
-        textPace: "fractured",
-        autoAdvance: true,
         autoAdvanceDelay: 2200,
         characters: { left: "yuna_weak", center: "sea_vulnerable" },
         unskippable: true,
@@ -130,8 +128,6 @@ Object.assign(SCENARIO[5], {
     },
     "day5_lunch_left_5": {
         typingSpeed: 34,
-        textPace: "fractured",
-        autoAdvance: true,
         autoAdvanceDelay: 1500,
         characters: { left: "yuna_weak", center: "sea_cry" },
         unskippable: true,
@@ -486,7 +482,7 @@ Object.assign(SCENARIO[5], {
     },
     // 보건실 진입
     "day5_lunch_right_5": {
-        character: "riin_casual",
+        character: "riin_casual_pain",
         unskippable: true,
         next: "day5_lunch_right_6"
     },
@@ -522,28 +518,28 @@ Object.assign(SCENARIO[5], {
     },
     // "...진정해." - 주사기를 싱크대에 내려놓음
     "day5_lunch_right_11": {
+        character: "riin_casual_pain",
         typingSpeed: 0,
-        character: "riin_casual",
         unskippable: true,
         next: "day5_lunch_right_12"
     },
     "day5_lunch_right_12": {
-        character: "riin_casual",
+        character: "riin_casual_pain",
         unskippable: true,
         next: "day5_lunch_right_13"
     },
     // 캐비넷에서 약병 꺼냄
     "day5_lunch_right_13": {
+        character: "riin_casual_pain",
         typingSpeed: 0,
-        character: "riin_casual",
         unskippable: true,
         next: "day5_lunch_pills_0"
     },
     "day5_lunch_pills_0": {
+        character: "riin_casual_pain",
         typingSpeed: 0,
         condition: "met_riin",
         fallback: "day5_lunch_right_14",
-        character: "riin_casual",
         unskippable: true,
         next: "day5_lunch_pills_1"
     },
@@ -596,8 +592,8 @@ Object.assign(SCENARIO[5], {
         next: "day5_lunch_end"
     },
     "day5_lunch_pills_black_1": {
+        character: "riin_casual_pain",
         background: "old_infirmary",
-        character: "riin_casual",
         unskippable: true,
         next: "day5_lunch_pills_black_ask"
     },
@@ -608,13 +604,13 @@ Object.assign(SCENARIO[5], {
         next: "day5_lunch_right_14"
     },
     "day5_lunch_right_14": {
-        character: "riin_casual",
+        character: "riin_casual_pain",
         unskippable: true,
         next: "day5_lunch_right_15"
     },
     // 뚜껑 열고, 냄새 맡고, 한 모금 마심
     "day5_lunch_right_15": {
-        character: "riin_casual",
+        character: "riin_casual_pain",
         unskippable: true,
         next: "day5_lunch_right_16"
     },
@@ -734,35 +730,35 @@ Object.assign(SCENARIO[5], {
     },
     // 구관 3층 비상구 설명
     "day5_lunch_right_34": {
+        character: "riin_casual_pain",
         typingSpeed: 0,
-        character: "riin_casual",
         unskippable: true,
         next: "day5_lunch_right_35"
     },
     "day5_lunch_right_35": {
+        character: "riin_casual_pain",
         typingSpeed: 0,
-        character: "riin_casual",
         unskippable: true,
         next: "day5_lunch_right_36"
     },
     // 이 구역이 조용한 이유
     "day5_lunch_right_36": {
-        character: null,
+        character: "riin_casual_pain",
         unskippable: true,
         next: "day5_lunch_right_37"
     },
     // 쿵! 방화 셔터 흔들림
     "day5_lunch_right_37": {
+        character: "riin_casual_pain",
         typingSpeed: 0,
         typingPause: 400,
-        character: null,
         glitch: { screenShake: true },
         unskippable: true,
         next: "day5_lunch_right_38"
     },
     "day5_lunch_right_38": {
+        character: "riin_casual_pain",
         typingSpeed: 0,
-        character: "riin_casual",
         unskippable: true,
         next: "day5_lunch_right_39"
     },
@@ -820,7 +816,7 @@ Object.assign(SCENARIO[5], {
     },
     // 리인이 자기 팔에 주사기를 꽂음
     "day5_lunch_right_c3_2": {
-        character: "riin_casual_pain",
+        character: "riin_casual_syringe",
         unskippable: true,
         next: "day5_lunch_right_c3_3"
     },
@@ -847,7 +843,7 @@ Object.assign(SCENARIO[5], {
     // 설화의 개입
     // ══════════════════════════════════════
     "day5_lunch_seolhwa_1": {
-        "background": "hidden_service_passage",
+        "background": "old_corridor_dark",
         "bgm": "chase.mp3",
         "characters": {
             "left": "yuna_weak",
@@ -869,7 +865,7 @@ Object.assign(SCENARIO[5], {
     },
     // "...드디어 왔어."
     "day5_lunch_seolhwa_4": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_sad" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_5"
@@ -910,27 +906,27 @@ Object.assign(SCENARIO[5], {
     },
     // 시설 학생이었다
     "day5_lunch_seolhwa_10": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_sad" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_11"
     },
     // 쪽지를 넘겼다
     "day5_lunch_seolhwa_11": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_sad" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_12"
     },
     // 같이 뛰었다, 잡혔다
     "day5_lunch_seolhwa_12": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_warning" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_13"
     },
     "day5_lunch_seolhwa_13": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_warning" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_14"
@@ -950,21 +946,21 @@ Object.assign(SCENARIO[5], {
         next: "day5_lunch_seolhwa_16"
     },
     "day5_lunch_seolhwa_16": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_quiet" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_17"
     },
     // "네 잘못이 아니야."
     "day5_lunch_seolhwa_17": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_quiet" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_18"
     },
     // 리인이 약을 줄여줬으니까
     "day5_lunch_seolhwa_18": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_quiet" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_19"
@@ -1086,7 +1082,7 @@ Object.assign(SCENARIO[5], {
 
     // ── 선택 2: "너는 어떻게 돼?" ──
     "day5_lunch_seolhwa_c2_1": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_sad" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_c2_2"
@@ -1099,14 +1095,14 @@ Object.assign(SCENARIO[5], {
     },
     // 서서히 사라질 거야
     "day5_lunch_seolhwa_c2_3": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_warning" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_c2_4"
     },
     // "하지만 괜찮아."
     "day5_lunch_seolhwa_c2_4": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_sad" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_c2_5"
@@ -1118,7 +1114,7 @@ Object.assign(SCENARIO[5], {
         next: "day5_lunch_seolhwa_c2_6"
     },
     "day5_lunch_seolhwa_c2_6": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_fading" },
         charOpacities: { center: 0.9 },
         unskippable: true,
         next: "day5_lunch_seolhwa_guide_1"
@@ -1128,7 +1124,7 @@ Object.assign(SCENARIO[5], {
     // 설화의 길 안내
     // ══════════════════════════════════════
     "day5_lunch_seolhwa_guide_1": {
-        characters: { left: "yuna_weak", center: "seolhwa_normal" },
+        characters: { left: "yuna_weak", center: "seolhwa_warning" },
         charOpacities: { center: 0.9 },
         background: "old_corridor_dark",
         unskippable: true,
@@ -1249,9 +1245,9 @@ Object.assign(SCENARIO[5], {
     },
 
     "day5_lunch_complicit_1": {
+        "character": "eunsu_cold",
         "background": "faculty_office",
         "bgm": "ending_dark.mp3",
-        "character": "eunsu_normal",
         "unskippable": true,
         "next": "day5_lunch_complicit_2"
     },

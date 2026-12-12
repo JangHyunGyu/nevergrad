@@ -32,7 +32,7 @@
         "text": "*Over two hundred photos scroll by—mostly shots around campus. Figures in suits keep showing up in the margins. Different faces, standing in the exact same spots.*"
     },
     "day4_lunch_yuna_8": {
-        "text": "*The last photo: a stairwell heading underground. Scrawled in the corner: **'Down here — Yu'***"
+        "text": "*The last photo: the entrance to stairs leading underground. Caught in the corner is a handwritten sticky note: **'Down here — Yu'***"
     },
     "day4_lunch_yuna_9": {
         "text": "*The file info reads 22:41 last night. Battery remaining: 7%. Just as I'm about to turn off the screen, the sound of dripping water echoes from the darkroom inside.*"
@@ -79,7 +79,7 @@
         "text": "*At the medicine cabinet, the school nurse is drawing clear solution into a syringe.*"
     },
     "day4_lunch_nurse_first": {
-        "text": "*The desk nameplate catches my eye first: 'Kang Riin, School Nurse.' I peer through the doorway crack into the room.*"
+        "text": "*At the corner of the desk behind her, a nameplate catches my eye: 'Kang Riin, School Nurse.'*"
     },
     "day4_lunch_nurse_2": {
         "text": "*I catch the label on the ampoule: 'M-13.' The typeface doesn't match the cold medicine sitting in the slot beside it.*"
@@ -109,10 +109,10 @@
         "text": "*Ms. Riin presses the syringe cap down once more. Click. Only after a brief silence does she speak.*"
     },
     "day4_lunch_nurse_8": {
-        "text": "Why are you staring at me like that? {name}, where have you been at lunch today?"
+        "text": "Why are you staring at me like that? {name}, where did you just come back from?"
     },
     "day4_lunch_nurse_9": {
-        "text": "*Her voice, icy for a split second, slips right back into its usual tone.*\n\nDo you know where Yuna went?"
+        "text": "Do you know where Yuna went?"
     },
     "day4_lunch_nurse_10": {
         "text": "Yuna will be fine."
@@ -130,10 +130,10 @@
         "text": "Want me to give you something to help?"
     },
     "day4_lunch_nurse_15": {
-        "text": "*She's smiling, yet one hand still grips the syringe.*",
+        "text": "*She's smiling, yet her fingertips stay resting motionless beside the syringe on the tray.*",
         "choices": [
             "Refuse flatly",
-            "Ask what the drug is",
+            "Ask the name of the medicine",
             "Bring up Yuna"
         ]
     },
@@ -172,7 +172,7 @@
         "text": "That medicine—what's it called?"
     },
     "day4_lunch_nurse_ask_name_2": {
-        "text": "Just vitamins. You don't need to read the label. Go lie down."
+        "text": "Vitamins. No need to read the label. Just lie down.\n\n*Without lying down, I look up at the red indicator light beside the door.*"
     },
     "day4_lunch_nurse_ask_yuna": {
         "text": "Did you give Yuna that too?"
@@ -181,22 +181,22 @@
         "text": "We can talk about Yuna tomorrow. Let's get you taken care of first."
     },
     "day4_lunch_nurse_leave_ask": {
-        "text": "*I walk out without waiting for an answer. Behind me, a glass ampoule clinks softly against the tray.*"
+        "text": "*Keeping only the pocket holding the key in mind, I step out into the hallway. Behind me, an ampoule clinks briefly against the tray.*"
     },
     "day4_lunch_nurse_leave_yuna": {
-        "text": "*Once I bring up Yuna's name, I can't bring myself to press further. As I step into the hallway, a low sigh drifts through the crack of the closing door.*"
+        "text": "*Turning over the blank sign-out column in the logbook, I step out into the hallway. A low sigh leaks through the gap of the closing door.*"
     },
     "day4_lunch_darkroom_1": {
         "text": "*A drop of water splashes inside the darkroom. Beside the developing tray sit two wet pairs of print tongs.*"
     },
     "day4_lunch_darkroom_2": {
-        "text": "*Contact sheets hang across the drying screen, tiny frames lined up row after row—every one showing a different face seated at that same desk.*"
+        "text": "*Switching on the red safelight, twelve small photos hanging on the print drying screen emerge into view.*"
     },
     "day4_lunch_darkroom_3": {
-        "text": "*I count down the frames with one finger. Only the twelfth square still has damp edges.*"
+        "text": "*Over the corner of the twelfth photo, water droplets drip one by one from the still-half-open faucet above the sink.*"
     },
     "day4_lunch_darkroom_4": {
-        "text": "*Under the red safelight, the faces emerge on the strip. Different hair, different uniforms—yet the way each left hand rests is identical.*"
+        "text": "*Scanning them under the light, only hair color, name tags, and uniforms across the seasons differ—the way every left hand is clenched is identical.*"
     },
     "day4_lunch_darkroom_5": {
         "text": "*The twelfth person isn't looking at the lens—they're handing something small to someone just outside the frame.*"
@@ -205,17 +205,17 @@
         "text": "*Beneath that wrist, the tip of Yuna's fingers barely made it into frame—partially hidden under one of the print tongs.*"
     },
     "day4_lunch_darkroom_7": {
-        "text": "*Moving the film clips aside, my eyes drop to the tiles—wet shoe prints right inside the door, where Yuna bolted out in a rush.*"
+        "text": "*Moving the tongs aside, my eyes fall to the floor. Wet shoe prints lead out the door across the tiles—tracks left as Yuna slipped out in a hurry.*"
     },
     "day4_lunch_darkroom_8": {
         "text": "*Leaving the prints untouched, I photograph the full sheet with my phone and snap a closer shot of the overlapping hands. Beside the sink tray rests a damp film envelope.*"
     },
     "day4_lunch_darkroom_9": {
-        "text": "*The damp envelope looks fragile enough to warp at a single touch.*",
+        "text": "*The damp envelope looks like touching it would ruin its shape.*",
         "choices": [
-            "Photograph the tongs' position too",
+            "Keep the tongs' position in a photo too",
             "Check the footprints by the door first",
-            "Wait without touching anything"
+            "Check only inside the film envelope first"
         ]
     },
     "day4_lunch_darkroom_10": {
@@ -240,10 +240,10 @@
         "text": "*As I pull the door shut, the phone in my pocket knocks against a metal shelf. I clamp a hand over it too late—a sharp clack has already echoed.*"
     },
     "day4_lunch_yuna_breath_choice": {
-        "text": "*A sliver of light from the doorway catches the back of my hand. Footsteps halt at the bottom of the stairs.*",
+        "text": "*Light from the door crack falls across the back of my hand. Footsteps stop at the bottom of the stairs.*",
         "choices": [
-            "Muffle the phone in my jacket and freeze",
-            "Step out first and say I got lost"
+            "Wrap the phone in my clothes and stay still",
+            "Push the door open and claim I took a wrong turn"
         ]
     },
     "day4_lunch_yuna_breath_safe_1": {
@@ -262,7 +262,7 @@
         "text": "*Through the narrow gap by the hinges, I caught a sliver of the rusted door at the end of the corridor.*"
     },
     "day4_lunch_yuna_breath_fail_1": {
-        "text": "*The closet door swings open. Past the slice of light, the toes of Ms. Eunsu's shoes come to a stop.*"
+        "text": "*The utility closet door opens. Past the beam of light, the tips of Ms. Eunsu's heels stop dead. Before I can make up an excuse, our eyes meet first.*"
     },
     "day4_lunch_yuna_breath_fail_2": {
         "text": "What are you doing in here? The lower floors of the old building are off-limits to students."
@@ -280,7 +280,7 @@
         "text": "*Alongside the 'M-13' vial I just spotted sit glass ampoules with their labels scraped clean off.*"
     },
     "day4_lunch_nurse_tray_2": {
-        "text": "*As Ms. Riin shoves the drawer shut, a torn edge of paper catches in the gap. Before her white coat sweeps across it, I glimpse a tiny grid.*"
+        "text": "*As Ms. Riin pushes the drawer shut, the torn corner of a sheet catches in the gap. Before her white coat hides it, a small table grid shows.*"
     },
     "day4_lunch_nurse_tray_3": {
         "text": "Wash your hands and come back. You came in from outside."
@@ -289,7 +289,7 @@
         "text": "*In the sink mirror, I catch Ms. Riin's hand sliding one ampoule aside and lining up the other two.*"
     },
     "day4_lunch_nurse_tray_5": {
-        "text": "*The capped syringe still rests on the tray. Instead of reaching for it, she washes out a cup first.*"
+        "text": "*The capped syringe still sits on the tray. Watching me out of the corner of her eye, she only straightens the alcohol swabs by hand.*"
     },
     "day4_lunch_nurse_tray_6": {
         "text": "Did you eat anything this morning? I'm not giving you anything on an empty stomach."
@@ -298,7 +298,7 @@
         "text": "*As I shut off the faucet, the ticking of the infirmary wall clock cuts through the quiet. Ms. Riin glances toward it for a fraction of a second too.*"
     },
     "day4_lunch_nurse_tray_8": {
-        "text": "*The scrap of paper stays wedged in the drawer gap. Before turning away, I count the grid squares by sight.*"
+        "text": "*The scrap of paper stays caught in the drawer gap. Before turning around, I count only the squares in the dosage chart by sight.*"
     },
     "day4_lunch_nurse_key_1": {
         "text": "*Deep shadows sink beneath her eyes, and the red indicator light from the doorway camera catches the shoulder of her white coat.*\n\nYou can't leave here either, can you, Ms. Riin?"
@@ -360,7 +360,7 @@
         ]
     },
     "day4_lunch_roof_etch_5": {
-        "text": "*Opening my left hand, the creases in my palm angle the exact same way. Even after I pull back, fine grit clings to my fingertips.*"
+        "text": "*Clenching my left hand, the slant of the scratched strokes matches the angle of my wrist exactly. Even after pulling back, sand lingers on my fingertips.*"
     },
     "day4_lunch_roof_etch_6": {
         "text": "*The chain-link fence gives a faint metallic ping behind me. I turn—and Seolhwa is standing beside the stairwell door.*"
@@ -394,7 +394,7 @@
         "text": "*The wind sweeps across Seolhwa's bangs—yet the limp cuff of her uniform sleeve doesn't stir at all.*"
     },
     "day4_lunch_roof_fence_5": {
-        "text": "The old building's emergency exit opens by hand. Padlocking the outside doesn't take away the inside latch."
+        "text": "Even when the old building's 3rd-floor emergency exit was locked from outside, on the seventh cycle it opened with the inside handle."
     },
     "day4_lunch_roof_exit_1": {
         "text": "I opened it first. Your hands were holding the papers."
@@ -409,7 +409,7 @@
         "text": "*Seolhwa mimes gripping a door handle. Her hand freezes in midair, tendons standing out along the back of her hand.*"
     },
     "day4_lunch_roof_exit_5": {
-        "text": "The details are in those records. Don't pretend you remember everything just because I told you."
+        "text": "The details are in the records there. You have to see them with your own eyes."
     },
     "day4_lunch_roof_second_choice": {
         "text": "*A gust nudges the stairwell door ajar. Seolhwa steps back toward it first.*",
@@ -419,16 +419,16 @@
         ]
     },
     "day4_lunch_roof_record_1": {
-        "text": "Good. You don't have to pretend you remember just to agree with me. Read the papers yourself."
+        "text": "Don't trust just my voice. Check the basement records with your own eyes."
     },
     "day4_lunch_roof_record_2": {
         "text": "*I pull out my phone and snap a photo of the scratches. On the screen, only the wire fence and my hand appear—Seolhwa isn't there.*"
     },
     "day4_lunch_roof_record_3": {
-        "text": "*I save the photo and look up just in time to hear the stairwell door click shut.*"
+        "text": "*Saving the photo and lifting my head, the wind drops and the half-open stairwell door slowly swings shut under its own weight.*"
     },
     "day4_lunch_roof_left_1": {
-        "text": "Left, in the basement. Don't count the stairs. Find the door with the handle that opens inward."
+        "text": "End of the old-building stairs, 3rd floor, left door. Don't count the steps—check the inside lock first."
     },
     "day4_lunch_roof_left_2": {
         "text": "*Brushing grit off my palms, I repeat just one word to myself: 'Left.'*"
@@ -437,7 +437,7 @@
         "text": "*Glancing back toward the stairwell, the rooftop door hangs half open—and nobody stands beyond it.*"
     },
     "day4_history_callback_28": {
-        "text": "*Even the photo from Day 1 caught light at that exact angle. Now it clicks why Yuna warned me not to crease the print.*"
+        "text": "*The Polaroid photo Yuna gave me on day one had the same afternoon angle of light too. What she meant by photos being all that stays finally lines up.*"
     },
     "day4_history_callback_29": {
         "text": "*The bottom of the locker where the camera was stashed, and this film envelope. Both still bear the signs of being hidden in a hurry.*"
@@ -452,13 +452,13 @@
         "text": "*The same crease pressed into my palm when holding a pen flares again—reminding me of Seolhwa saying my hands know the way before my head does.*"
     },
     "day4_history_callback_33": {
-        "text": "*I feel the scrap of paper inside my pocket. There's still no telling whether that smudged, blurry character—'roof'—actually meant the rooftop.*"
+        "text": "*The paper scrap in my pocket brushes my fingertips. After checking the railing that the character 'ok' pointed to, my heart refuses to settle.*"
     },
     "day4_expansion_action_6_a": {
         "text": "*I framed the shot to catch the shadow of the print tongs as well—a marker to line up the exact spot when I need to find it again later.*"
     },
     "day4_expansion_action_6_b": {
-        "text": "*The wet shoe prints by the door only marked the side leading in. I hug the wall to avoid stepping through them.*"
+        "text": "*The wet trail ran in a single line from the inner sink out past the door. Avoiding stepping on it, I walked along the wall.*"
     },
     "day4_expansion_action_7_a": {
         "text": "*Holding my phone low stretches the shadows inside the grooves, separating stray smudges from the real carved strokes.*"

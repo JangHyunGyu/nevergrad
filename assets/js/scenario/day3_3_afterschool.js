@@ -136,7 +136,7 @@ Object.assign(SCENARIO[3], {
 
     // 거절했을 경우
     "day3_after_riin_refuse": {
-        character: "riin_smile",
+        character: "riin_strained_smile",
         next: "day3_after_riin_refuse_2"
     },
     "day3_after_riin_refuse_2": {
@@ -158,6 +158,7 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_liin_sugar_2"
     },
     "day3_after_liin_sugar_2": {
+        background: "closeup_m13_ampoule",
         character: null,
         next: "day3_after_liin_sugar_3",
         setFlags: ["saw_m13_ampoule"]
@@ -249,15 +250,15 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_sea_noyuna_4"
     },
     "day3_after_sea_noyuna_4": {
-        character: "sea_smile",
+        character: "sea_stare",
         next: "day3_after_sea_noyuna_5"
     },
     "day3_after_sea_noyuna_5": {
-        character: "sea_smile",
+        character: "sea_broken_smile",
         next: "day3_after_sea_noyuna_6"
     },
     "day3_after_sea_noyuna_6": {
-        character: "sea_smile",
+        character: null,
         glitch: { noise: true, noiseDuration: 150 },
         next: "day3_after_yuna_check"
     },
@@ -268,19 +269,19 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_sea_truth_2"
     },
     "day3_after_sea_truth_2": {
-        character: "sea_smile",
+        character: "sea_stare",
         next: "day3_after_sea_truth_3"
     },
     "day3_after_sea_truth_3": {
-        character: "sea_smile",
+        character: "sea_stare",
         next: "day3_after_sea_truth_4"
     },
     "day3_after_sea_truth_4": {
-        character: "sea_smile",
+        character: "sea_serious",
         next: "day3_after_sea_truth_5"
     },
     "day3_after_sea_truth_5": {
-        character: "sea_smile",
+        character: "sea_cold",
         next: "day3_after_sea_truth_6"
     },
     "day3_after_sea_truth_6": {
@@ -324,19 +325,19 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_sea_lie_4"
     },
     "day3_after_sea_lie_4": {
-        character: "sea_smile",
+        character: "sea_yandere",
         next: "day3_after_sea_lie_4a"
     },
     "day3_after_sea_lie_4a": {
-        character: "sea_smile",
+        character: "sea_dark",
         next: "day3_after_sea_lie_5"
     },
     "day3_after_sea_lie_5": {
-        character: "sea_smile",
+        character: "sea_broken_smile",
         next: "day3_after_sea_lie_5a"
     },
     "day3_after_sea_lie_5a": {
-        character: "sea_smile",
+        character: "sea_broken_smile",
         glitch: { noise: true, noiseDuration: 150 },
         unskippable: true,
         next: "day3_after_yuna_check"
@@ -434,15 +435,15 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_eunsu_peek_9"
     },
     "day3_after_eunsu_peek_9": {
-        character: "eunsu_smile",
+        character: "eunsu_serious",
         next: "day3_after_eunsu_peek_10"
     },
     "day3_after_eunsu_peek_10": {
-        character: "eunsu_gentle",
+        character: "eunsu_cold",
         next: "day3_after_eunsu_peek_11"
     },
     "day3_after_eunsu_peek_11": {
-        character: "eunsu_gentle",
+        character: "eunsu_dark",
         next: "day3_after_yuna_check"
     },
 
@@ -546,7 +547,7 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_yuna_6"
     },
     "day3_after_yuna_6": {
-        character: "yuna_serious",
+        character: "yuna_desperate",
         next: "day3_after_yuna_6a"
     },
     "day3_after_yuna_6a": {
@@ -554,15 +555,15 @@ Object.assign(SCENARIO[3], {
         next: "day3_after_yuna_7"
     },
     "day3_after_yuna_7": {
-        character: "yuna_serious",
+        character: "yuna_desperate",
         next: "day3_after_yuna_8"
     },
     "day3_after_yuna_8": {
-        character: "yuna_serious",
+        character: "yuna_scared",
         next: "day3_after_yuna_9"
     },
     "day3_after_yuna_9": {
-        character: "yuna_serious",
+        character: "yuna_determined",
         next: "day3_after_yuna_9a"
     },
     "day3_after_yuna_9a": {

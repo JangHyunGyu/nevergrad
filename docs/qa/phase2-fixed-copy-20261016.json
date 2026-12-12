@@ -206,7 +206,7 @@
           ]
         },
         "day1_lunch_riin_chart_1": {
-          "character": "riin_normal",
+          "character": "riin_serious",
           "next": "day1_lunch_riin_chart_2"
         },
         "day1_lunch_riin_chart_2": {
@@ -214,11 +214,11 @@
           "next": "day1_lunch_riin_chart_3"
         },
         "day1_lunch_riin_chart_3": {
-          "character": "riin_normal",
+          "character": "riin_serious",
           "next": "day1_lunch_riin_chart_4"
         },
         "day1_lunch_riin_chart_4": {
-          "character": "riin_smile",
+          "character": "riin_pleased",
           "next": "day1_lunch_riin_chart_5"
         },
         "day1_lunch_riin_chart_5": {
@@ -231,7 +231,7 @@
         },
         "day1_lunch_riin_chart_7": {
           "character": "riin_gentle",
-          "next": "day1_lunch_riin_chart_13"
+          "next": "day1_lunch_riin_chart_14"
         },
         "day1_lunch_riin_chart_8": {
           "character": "riin_normal",
@@ -258,7 +258,7 @@
           "next": "day1_lunch_riin_chart_14"
         },
         "day1_lunch_riin_chart_14": {
-          "character": "riin_smile",
+          "character": "riin_pleased",
           "next": "day1_lunch_riin_chart_15"
         },
         "day1_lunch_riin_chart_15": {
@@ -290,6 +290,7 @@
           ]
         },
         "day1_lunch_alone_rail_1": {
+          "background": "closeup_rooftop_etching",
           "character": null,
           "next": "day1_lunch_alone_rail_2"
         },
@@ -302,6 +303,7 @@
           "next": "day1_lunch_alone_rail_4"
         },
         "day1_lunch_alone_rail_4": {
+          "background": "rooftop",
           "character": null,
           "next": "day1_lunch_alone_rail_8"
         },
@@ -377,13 +379,13 @@
           "text": "관찰력이 좋은 건지, 나만 본 건지 모르겠네."
         },
         "day1_lunch_sea_menu_6": {
-          "text": "전학생이니까 챙겨보는 거지. 내일 반찬은 덜 달게 해줄까?"
+          "text": "전학생 첫날이니까 챙겨보는 거지. 다음에도 이렇게 싸 올까?"
         },
         "day1_lunch_sea_menu_7": {
-          "text": "아니, 오늘 거랑 똑같이 해줘. 맛있었어."
+          "text": "응, 오늘 반찬 다 맛있었어. 다음에도 기대할게."
         },
         "day1_lunch_sea_menu_8": {
-          "text": "어, 도시락통 바닥에 이니셜 같은 게 긁혀 있네. 꽤 오래 쓴 통이야?"
+          "text": "*빈 통을 포개려다 잠깐 바닥을 봤다.* 어, 통 아래쪽에 이니셜 같은 게 긁혀 있네. 꽤 오래 쓴 거야?"
         },
         "day1_lunch_sea_menu_9": {
           "text": "*세아가 반사적으로 도시락통 아래에 손바닥을 받쳐 가렸다.*"
@@ -401,7 +403,7 @@
           "text": "*세아가 냅킨을 접어 도시락통 옆에 반듯하게 포갰다.*"
         },
         "day1_lunch_sea_menu_14": {
-          "text": "다 먹었으면 뚜껑은 내가 닫을게. 네 손에 기름 묻어."
+          "text": "이쪽 뚜껑은 내가 닫을게. 네 손에 양념 묻겠다."
         },
         "day1_lunch_yuna_lens_choice": {
           "text": "*유나의 손가락이 카메라 방향키 위에서 작게 떨렸다.*",
@@ -417,7 +419,7 @@
           "text": "노출이 잘못 맞아서요. 하얗게 날아간 건 보여드리기 부끄러워요."
         },
         "day1_lunch_yuna_lens_3": {
-          "text": "*잠깐 스친 화면 귀퉁이에는 도서관 창문 대신 교문 명패가 찍혀 있었다.*"
+          "text": "*작게 확대된 벚나무 아래쪽, 화단 경계 대신 교문 명패가 찍혀 있었다.*"
         },
         "day1_lunch_yuna_lens_4": {
           "text": "교문 쪽에서 찍은 것 같던데. 아침에 등교하는 애들 찍은 거야?"
@@ -441,7 +443,7 @@
           "text": "누가 막 자리에서 일어났을 때 찍었거든요. 벤치에 꽃잎이 수북했는데 그 사람이 앉았던 자리만 쏙 비어 있더라고요."
         },
         "day1_lunch_yuna_lens_11": {
-          "text": "누가 앉아 있었는데?"
+          "text": "누가 앉아 있었는데? *화면만 봐서는 누군지 알 수 없었다.*"
         },
         "day1_lunch_yuna_lens_12": {
           "text": "모르겠어요. 뒤돌아봤을 땐 이미 계단 쪽으로 가버려서."
@@ -505,7 +507,7 @@
           "text": "*종이 위에 남은 지우개 가루를 선생님이 손바닥으로 쓸어 휴지통에 털어 넣었다.*"
         },
         "day1_lunch_riin_chart_14": {
-          "text": "아까 준 에너지바 꼭 챙겨 먹고 급식실 닫기 전에 우유라도 하나 마셔."
+          "text": "아까 준 에너지바 꼭 챙겨 먹고, 내려가는 길에 매점에서 우유라도 하나 사 마셔."
         },
         "day1_lunch_riin_chart_15": {
           "text": "네, 그럴게요. 쉬게 해주셔서 감사합니다."
@@ -533,7 +535,7 @@
           "text": "*난간 너머로 고개를 내밀어 아까 빛이 반짝였던 체육관 옆 그늘을 내려다봤다.*"
         },
         "day1_lunch_alone_rail_6": {
-          "text": "*플라타너스 가지 사이로 검은 카메라 스트랩 끝자락이 스치듯 사라졌다.*"
+          "text": "*운동장 너머 플라타너스 그늘 쪽에서 검은 카메라를 멘 작은 실루엣이 걸어 나와 뒤편으로 사라졌다.*"
         },
         "day1_lunch_alone_rail_7": {
           "text": "사진부인가. 옥상까지 찍을 일은 없을 텐데."
@@ -813,7 +815,7 @@
           "next": "day1_after_riin_tea_5"
         },
         "day1_after_riin_tea_5": {
-          "character": "riin_normal",
+          "character": "riin_serious",
           "noTimeFilter": true,
           "next": "day1_after_riin_tea_6"
         },
@@ -823,7 +825,7 @@
           "next": "day1_after_riin_tea_7"
         },
         "day1_after_riin_tea_7": {
-          "character": "riin_gentle",
+          "character": "riin_strained_smile",
           "noTimeFilter": true,
           "next": "day1_after_riin_tea_13"
         },
@@ -936,7 +938,7 @@
           "next": "day1_after_eunsu_file_12"
         },
         "day1_after_eunsu_file_12": {
-          "character": "eunsu_warm",
+          "character": "eunsu_close",
           "next": "day1_after_eunsu_file_13"
         },
         "day1_after_eunsu_file_13": {
@@ -991,13 +993,13 @@
           "text": "물 준 날을 적어두는 거야. 깜빡하면 금방 시들거든."
         },
         "day1_after_sea_cab_11": {
-          "text": "어제 날짜 위로 지운 자국이 여러 줄이네. 매일 지우고 다시 쓰는 거야?"
+          "text": "오늘 날짜 아래로 지웠다 다시 쓴 자국이 여러 겹이네. 날짜마다 계속 바꿔 적는 거야?"
         },
         "day1_after_sea_cab_12": {
           "text": "팻말이 하나뿐이니까. 새로 꽂을 필요 없잖아."
         },
         "day1_after_sea_cab_13": {
-          "text": "*세아가 열쇠 꾸러미를 필통에 넣고 지퍼를 끝까지 당겼다.*"
+          "text": "*세아가 열쇠 꾸러미를 가방 안주머니에 넣고 지퍼를 끝까지 당겼다.*"
         },
         "day1_after_sea_cab_14": {
           "text": "가자. 수위 아저씨가 본관 문 잠그기 전에 나가야 해."
@@ -1019,13 +1021,13 @@
           "text": "*유나가 잠깐 걸음을 멈췄다.*"
         },
         "day1_after_yuna_back_3": {
-          "text": "아, 네… 열세 번째 팩이라서요. 쓰다 남은 건 보통 버리는데 저는 숫자를 다 적어 두거든요."
+          "text": "아, 네, 열세 번째 팩이라서요. 쓰다 남은 건 보통 버리는데 저는 숫자를 다 적어 두거든요."
         },
         "day1_after_yuna_back_4": {
           "text": "열세 번째 팩이면 사진 정말 많이 찍었네."
         },
         "day1_after_yuna_back_5": {
-          "text": "남는 게 사진밖에 없으니까요. 기억은 생각보다 빨리 흐려지잖아요."
+          "text": "사진으로 남겨 두면 나중에 꺼내 보기 좋잖아요. 필름은 손에 쥐는 느낌이 있어서 좋아요."
         },
         "day1_after_yuna_back_6": {
           "text": "*그래도 도서관 창가 사진은 선명하게 잘 나왔다.*"
@@ -1046,13 +1048,13 @@
           "text": "암실도 따로 있어? 요즘은 다 디지털로 찍지 않아?"
         },
         "day1_after_yuna_back_12": {
-          "text": "파일은 실수로 날아가면 끝이잖아요. 현상해 둔 필름은 직접 버리기 전엔 남거든요."
+          "text": "파일은 실수로 날아가면 아깝잖아요. 현상해 둔 필름은 앨범에 꽂아 두면 오래 남고요."
         },
         "day1_after_yuna_back_13": {
           "text": "*현관 신발장 앞에서 유나가 실내화 주머니를 고쳐 쥐었다.*"
         },
         "day1_after_yuna_back_14": {
-          "text": "저는 구관 들렀다 갈게요. 선배는 해 지기 전에 정문으로 나가세요."
+          "text": "저는 구관 들렀다 갈게요. 정문 쪽 가로등이 늦게 켜지니까 선배는 어두워지기 전에 나가세요."
         },
         "day1_after_yuna_back_15": {
           "text": "응, 내일 도서관에서 보자."
@@ -1104,16 +1106,16 @@
           "text": "*선생님이 빈 종이컵을 겹쳐 싱크대 옆에 놓았다.*"
         },
         "day1_after_riin_tea_14": {
-          "text": "오늘 밤에 좀 설쳐도 내일 아침엔 제시간에 눈 떠질 거야. 걱정 말고 자."
+          "text": "오늘 밤엔 좀 설쳐도 괜찮아. 전학 첫날이니까. 걱정 말고 자."
         },
         "day1_after_riin_tea_15": {
           "text": "*티백 봉투를 가방 앞주머니에 챙겨 넣고 의자에서 일어났다.*"
         },
         "day1_after_eunsu_file_choice": {
-          "text": "*은수 선생님의 책상 위 서류철 옆에 흰 지우개 가루가 뭉쳐 있다.*",
+          "text": "*선생님의 책상 위 서류철 옆에 흰 지우개 가루가 뭉쳐 있고, 탁상시계 바늘이 복도보다 앞서 가고 있다.*",
           "choices": [
             "서류철 모서리의 지우개 가루를 가리킨다",
-            "교무실 벽시계가 5분 빠른 이유를 묻는다"
+            "책상 위 시계가 5분 빠른 이유를 묻는다"
           ]
         },
         "day1_after_eunsu_file_1": {
@@ -1138,13 +1140,13 @@
           "text": "학교 시간은 생각보다 금방 가. 정신 차려보면 금요일 저녁일걸."
         },
         "day1_after_eunsu_file_8": {
-          "text": "저 벽시계는 원래 5분 빠르게 맞춰 둔 거예요? 복도 시계랑 시간이 달라서요."
+          "text": "저 탁상시계는 원래 5분 빠르게 맞춰 둔 거예요? 복도 시계랑 시간이 달라서요."
         },
         "day1_after_eunsu_file_9": {
-          "text": "*은수 선생님이 고개를 들어 벽시계 초침을 바라봤다.*"
+          "text": "*은수 선생님이 시선을 내려 탁상시계 초침을 바라봤다.*"
         },
         "day1_after_eunsu_file_10": {
-          "text": "교무실 시계만 조금 빨라. 종 치기 전에 미리 움직여야 수업에 안 늦으니까."
+          "text": "선생님 자리 시계만 조금 빨라. 종 치기 전에 미리 움직여야 수업에 안 늦으니까."
         },
         "day1_after_eunsu_file_11": {
           "text": "선생님들도 지각 걱정을 하시네요."
@@ -1153,7 +1155,7 @@
           "text": "담임이 늦으면 반 애들이 불안해하잖아. 정해진 시간에 정해진 자리에 있어야 안심하지."
         },
         "day1_after_eunsu_file_13": {
-          "text": "*선생님이 식은 커피잔을 들어 싱크대 쪽으로 옮겼다.*"
+          "text": "*선생님이 식은 커피잔을 들어 문 옆 작은 선반으로 옮겼다.*"
         },
         "day1_after_eunsu_file_14": {
           "text": "오늘 첫날이라 피곤할 텐데 일찍 들어가서 쉬어. 내일 아침 조회 때 보자."
@@ -1223,7 +1225,7 @@
           "next": "day2_lunch_sea_tkt_2"
         },
         "day2_lunch_sea_tkt_2": {
-          "character": "sea_normal",
+          "character": "sea_serious",
           "next": "day2_lunch_sea_tkt_3"
         },
         "day2_lunch_sea_tkt_3": {
@@ -1337,7 +1339,7 @@
           "next": "day2_lunch_yuna_map_10"
         },
         "day2_lunch_yuna_map_10": {
-          "character": "yuna_shy",
+          "character": "yuna_normal",
           "next": "day2_lunch_yuna_map_11"
         },
         "day2_lunch_yuna_map_11": {
@@ -1388,7 +1390,7 @@
           "next": "day2_lunch_riin_pls_3"
         },
         "day2_lunch_riin_pls_3": {
-          "character": "riin_gentle",
+          "character": "riin_strained_smile",
           "next": "day2_lunch_riin_pls_4"
         },
         "day2_lunch_riin_pls_4": {
@@ -1400,7 +1402,7 @@
           "next": "day2_lunch_riin_pls_6"
         },
         "day2_lunch_riin_pls_6": {
-          "character": "riin_smile",
+          "character": "riin_strained_smile",
           "next": "day2_lunch_riin_pls_7"
         },
         "day2_lunch_riin_pls_7": {
@@ -1589,7 +1591,7 @@
           "text": "선배는 자꾸 사진 구석만 보시네요. 다음엔 배경 깨끗한 곳에서 찍어올게요."
         },
         "day2_lunch_yuna_map_8": {
-          "text": "사진부실은 어디 있어? 본관 안내도에는 안 보이던데."
+          "text": "사진부실은 정확히 어느 쪽에 있어? 안내도에는 안 보이던데."
         },
         "day2_lunch_yuna_map_9": {
           "text": "구관 계단 아래 반지하 쪽이요. 창문이 작아서 암실로 쓰기엔 거기가 딱 좋거든요."
@@ -1598,7 +1600,7 @@
           "text": "혼자 거기 있으면 안 무서워?"
         },
         "day2_lunch_yuna_map_11": {
-          "text": "바깥보다 안쪽이 더 안전해요. 문만 잠그면 아무도 안 내려오니까요."
+          "text": "안쪽이 제일 편해요. 문만 닫아 두면 아무도 안 내려오거든요."
         },
         "day2_lunch_yuna_map_12": {
           "text": "*유나가 과자 봉지를 접어 가방 앞주머니에 넣었다.*"
@@ -1629,22 +1631,22 @@
           "text": "예시 양식인데 연필로 쓴 흔적이 있던데요."
         },
         "day2_lunch_riin_pls_6": {
-          "text": "인쇄가 흐려서 덧쓴 거야. 눈이 참 빠르네, {name}."
+          "text": "작년 기록지를 이면지로 쓰려다 섞였네. 눈이 참 빠르네, {name}."
         },
         "day2_lunch_riin_pls_7": {
           "text": "그냥 숫자가 같길래 신기해서요."
         },
         "day2_lunch_riin_pls_8": {
-          "text": "방금 말하다가 문득 떠올랐는데, 어젯밤에 어두운 학교 복도를 걷는 꿈을 꾼 것 같아요. 문마다 잠겨 있고 비상등만 켜져 있던…"
+          "text": "방금 종이 보니까 어젯밤 일이 떠올라서요. 새벽에 천장만 보고 있다가 현관 쪽에서 딸깍거리는 소리를 들은 것 같거든요…"
         },
         "day2_lunch_riin_pls_9": {
-          "text": "*리인 선생님이 찻잔을 싱크대에 내려놓다 동작을 멈췄다.*"
+          "text": "*소파에서 일어난 리인 선생님이 찻잔을 싱크대에 내려놓다 동작을 멈췄다.*"
         },
         "day2_lunch_riin_pls_10": {
           "text": "복도 끝까지 가봤어?"
         },
         "day2_lunch_riin_pls_11": {
-          "text": "아니요, 중간에 종소리가 나서 깼어요."
+          "text": "아니요, 그냥 잠결에 문 쪽 소리 듣고 깼어요."
         },
         "day2_lunch_riin_pls_12": {
           "text": "잘했어. 꿈에서라도 어두운 복도 끝까지는 가지 마. 괜히 잠만 깊어져서 아침에 일어나기 힘들어."
@@ -1669,10 +1671,10 @@
           "text": "누가 창밖으로 떨어뜨린 건가."
         },
         "day2_lunch_rooftop_stp_4": {
-          "text": "*발등 쪽에 매직으로 쓴 이름 자국이 비에 검게 번져 있었다.*"
+          "text": "*발등 쪽에 검게 번진 글씨 자국 같은 게 어렴풋이 보였다.*"
         },
         "day2_lunch_rooftop_stp_5": {
-          "text": "*더 자세히 보려는데 3층 교무실 창문이 닫히며 유리창에 햇빛이 반사됐다.*"
+          "text": "*더 자세히 보려는데 2층 교무실 창문이 닫히며 유리창에 햇빛이 반사됐다.*"
         },
         "day2_lunch_rooftop_stp_6": {
           "text": "*고개를 저으며 난간에서 물러났다. 옥상 문을 열고 아래층으로 내려가는 내내 방금 본 색 바랜 신발이 머리를 떠나지 않았다.*"
@@ -1743,7 +1745,9 @@
             {
               "next": "day2_after_detour_lib_1",
               "setFlags": [
-                "saw_board_window_photo"
+                "saw_board_window_photo",
+                "yuna_route_started",
+                "met_yuna"
               ],
               "stats": {
                 "yuna": {
@@ -1841,7 +1845,7 @@
           "next": "day2_after_detour_lib_6"
         },
         "day2_after_detour_lib_6": {
-          "character": "yuna_normal",
+          "character": "yuna_shy",
           "next": "day2_after_detour_lib_7"
         },
         "day2_after_detour_lib_7": {
@@ -1869,7 +1873,7 @@
           "next": "day2_after_detour_lib_13"
         },
         "day2_after_detour_lib_13": {
-          "character": "yuna_serious",
+          "character": "yuna_determined",
           "next": "day2_after_detour_lib_14"
         },
         "day2_after_detour_lib_14": {
@@ -1894,35 +1898,35 @@
           "next": "day2_after_detour_nur_5"
         },
         "day2_after_detour_nur_5": {
-          "character": "riin_normal",
+          "character": "riin_casual",
           "next": "day2_after_detour_nur_6"
         },
         "day2_after_detour_nur_6": {
-          "character": "riin_smile",
+          "character": "riin_casual",
           "next": "day2_after_detour_nur_7"
         },
         "day2_after_detour_nur_7": {
-          "character": "riin_normal",
+          "character": "riin_serious",
           "next": "day2_after_detour_nur_8"
         },
         "day2_after_detour_nur_8": {
-          "character": "riin_gentle",
+          "character": "riin_casual",
           "next": "day2_after_detour_nur_9"
         },
         "day2_after_detour_nur_9": {
-          "character": "riin_gentle",
+          "character": "riin_casual",
           "next": "day2_after_detour_nur_10"
         },
         "day2_after_detour_nur_10": {
-          "character": "riin_smile",
+          "character": "riin_casual",
           "next": "day2_after_detour_nur_11"
         },
         "day2_after_detour_nur_11": {
-          "character": "riin_gentle",
+          "character": "riin_casual",
           "next": "day2_after_detour_nur_12"
         },
         "day2_after_detour_nur_12": {
-          "character": "riin_smile",
+          "character": "riin_casual",
           "next": "day2_after_detour_nur_13"
         },
         "day2_after_detour_nur_13": {
@@ -2020,8 +2024,8 @@
           "text": "*학생회실 문을 나서자 노을이 길게 깔린 복도가 세 갈래로 이어졌다.*",
           "choices": [
             "자판기가 있는 중앙 복도로 바로 나간다",
-            "구관으로 이어지는 도서관 앞 게시판을 들른다",
-            "1층 보건실 앞 복도 창문을 확인하고 간다"
+            "3층 도서관 앞 게시판을 들른다",
+            "1층 보건실 앞을 지나 현관으로 내려간다"
           ]
         },
         "day2_after_detour_hall_1": {
@@ -2034,7 +2038,7 @@
           "text": "*주머니 속 휴대폰이 한 번 짧게 진동했다.*"
         },
         "day2_after_detour_hall_4": {
-          "text": "*꺼내 보니 방금 설치한 '한울 스마트 캠퍼스' 앱 상단에 '학생회실 체류 확인 완료'라는 배너가 떴다가 사라졌다.*"
+          "text": "*꺼내 보니 방금 설치한 '해돋이 스마트 캠퍼스' 앱 상단에 '학생회실 체류 확인 완료'라는 배너가 떴다가 사라졌다.*"
         },
         "day2_after_detour_hall_5": {
           "text": "출입할 때 QR 찍은 적도 없는데 방 위치까지 뜨네."
@@ -2043,22 +2047,22 @@
           "text": "*배터리 잔량이 아까보다 4퍼센트나 깎여 있었다.*"
         },
         "day2_after_detour_hall_7": {
-          "text": "*앱 설정을 열어 강제 종료를 눌렀지만 버튼이 회색으로 잠겨 먹히지 않았다.*"
+          "text": "*앱 설정을 열어 알림을 끄려는데 '학교 공지 필수 수신' 항목으로 묶여 해제가 되지 않았다.*"
         },
         "day2_after_detour_hall_8": {
-          "text": "*휴대폰 화면을 끄고 주머니에 넣었다. 모퉁이를 돌자 자판기 쪽에서 낯익은 목소리가 들려왔다.*"
+          "text": "*휴대폰 화면을 끄고 주머니에 넣었다. 모퉁이를 돌자 자판기 옆에 같은 반 애들 서넛이 모여 웃고 있었다.*"
         },
         "day2_after_detour_hall_9": {
-          "text": "*복도 형광등 불빛 아래로 같은 반 애들 서넛이 모여 웃고 있었다.*"
+          "text": "*환풍구에서 미지근한 바람이 웅웅거리며 불어 나왔다.*"
         },
         "day2_after_detour_hall_10": {
-          "text": "*자판기 위 환풍구에서 미지근한 바람이 웅웅거리며 불어 나왔다.*"
-        },
-        "day2_after_detour_hall_11": {
           "text": "*자판기에서 캔 떨어지는 소리가 퉁 하고 울렸다.*"
         },
+        "day2_after_detour_hall_11": {
+          "text": "*나는 가방끈을 고쳐 메고 그쪽으로 걸어갔다.*"
+        },
         "day2_after_detour_hall_12": {
-          "text": "*나도 굳었던 표정을 풀고 그쪽으로 걸어갔다.*"
+          "text": "*형광등 불빛 아래서 누군가 먼저 나를 발견하고 손을 흔들었다.*"
         },
         "day2_after_detour_lib_1": {
           "text": "*도서관 앞 복도 게시판에는 이달의 추천 도서 목록과 사진부 전시 안내문이 압정으로 꽂혀 있었다.*"
@@ -2118,16 +2122,16 @@
           "text": "*잠시 뒤 보건실 문이 열리고 가운을 벗어 팔에 걸친 리인 선생님이 나왔다.*"
         },
         "day2_after_detour_nur_6": {
-          "text": "어라, {name}? 아직 집에 안 갔어?"
+          "text": "어, {name}? 아직 집에 안 갔어?"
         },
         "day2_after_detour_nur_7": {
           "text": "학생회실 들렀다가 내려오는 길이에요. 방금 누구랑 통화하셨어요?"
         },
         "day2_after_detour_nur_8": {
-          "text": "응, 약품 도매상. 봄철이라 빈혈이나 어지럼증 호소하는 애들이 늘어서 영양제 추가 주문했거든."
+          "text": "응, 약품 도매상. 봄철이라 어지럽다는 애들이 늘어서 영양제 추가 주문했거든."
         },
         "day2_after_detour_nur_9": {
-          "text": "*선생님의 설명은 매끄러웠지만 손에 든 휴대폰 화면에는 메모장만 떠 있었다.*"
+          "text": "*선생님의 설명은 매끄러웠지만 손에 든 휴대폰 화면 상단에 '내선 04 — 관리동' 통화 배너가 내려가는 게 언뜻 보였다.*"
         },
         "day2_after_detour_nur_10": {
           "text": "너도 내일 낮에 머리 무거우면 참지 말고 와. 미리 챙겨둘 테니까."
@@ -2152,19 +2156,19 @@
           ]
         },
         "day2_after_seolhwa_trc_1": {
-          "text": "*설화가 서 있던 은행나무 아래 보도블록으로 걸어가 바닥을 내려다봤다.*"
+          "text": "*설화가 서 있던 벚나무 아래 보도블록으로 걸어가 바닥을 내려다봤다.*"
         },
         "day2_after_seolhwa_trc_2": {
-          "text": "*마른 보도블록 틈새에 하얀 분필 조각 하나가 반쯤 부서진 채 놓여 있었다.*"
+          "text": "*바람에 떨어진 벚꽃 잎이 보도블록 위로 소복이 깔려 있었다.*"
         },
         "day2_after_seolhwa_trc_3": {
-          "text": "*집어 들자 손끝에 하얀 가루가 묻어났다. 교실 칠판 옆에 놓여 있던 것과 같은 분필이다.*"
+          "text": "*유독 사람이 서 있던 자리만큼은 밟히거나 밀린 꽃잎 하나 없이 그대로였다.*"
         },
         "day2_after_seolhwa_trc_4": {
           "text": "방금 입 모양, 분명히 내 이름을 부른 것 같았는데."
         },
         "day2_after_seolhwa_trc_5": {
-          "text": "*내 이름을 부를 때보다 마지막 입 모양이 옆으로 길게 벌어졌다. '가지 마'였는지도 모른다. 분필 조각을 주머니 안쪽 깊숙이 넣었다.*"
+          "text": "*내 이름을 부를 때보다 마지막 입 모양이 옆으로 길게 벌어졌다. '가지 마'였는지도 모른다. 밟힌 자국 없는 꽃잎 사이로 찬 바람만 스쳤다.*"
         },
         "day2_after_seolhwa_trc_6": {
           "text": "*고개를 들어 본관 3층 왼쪽 끝 창문을 올려다봤다.*"
@@ -2307,7 +2311,7 @@
           "next": "day3_lunch_sea_try_2"
         },
         "day3_lunch_sea_try_2": {
-          "character": "sea_smile",
+          "character": "sea_normal",
           "next": "day3_lunch_sea_try_3"
         },
         "day3_lunch_sea_try_3": {
@@ -2331,7 +2335,7 @@
           "next": "day3_lunch_sea_try_8"
         },
         "day3_lunch_sea_try_8": {
-          "character": "sea_smile",
+          "character": "sea_stare",
           "next": "day3_lunch_sea_try_9"
         },
         "day3_lunch_sea_try_9": {
@@ -2455,7 +2459,7 @@
         },
         "day3_lunch_alone_chk_4": {
           "character": null,
-          "next": "day3_lunch_alone_chk_11"
+          "next": "day3_lunch_alone_chk_9"
         },
         "day3_lunch_alone_chk_5": {
           "character": null,
@@ -2510,16 +2514,16 @@
           "text": "*복도 게시판 앞으로 다가가 유리창 너머 학사일정표를 들여다봤다.*"
         },
         "day3_lunch_yuna_pkt_6": {
-          "text": "*수요일 칸은 비어 있었는데 금요일 칸에만 빨간 사인펜으로 동그라미가 크게 그려져 있었다.*"
+          "text": "*수요일 칸은 비어 있었는데 금요일 칸에만 '전학생 적응 면담'이라고 작게 적혀 있었다.*"
         },
         "day3_lunch_yuna_pkt_7": {
-          "text": "*유나가 길면 일주일이라고 했지. 금요일이면 딱 5일째다.*"
+          "text": "*유나가 길면 일주일이라고 했다. 오늘이 수요일이니 모레가 금요일이다.*"
         },
         "day3_lunch_yuna_pkt_8": {
-          "text": "*이틀 남았다. 금요일이 지나면 열세 번째 사진도 이전 열두 장처럼 정리될 것이다.*"
+          "text": "*면담이라는 글자 위에 시선이 오래 머물렀다. 모레가 오기 전에 뭔가 알아내야 했다.*"
         },
         "day3_lunch_yuna_pkt_9": {
-          "text": "*복도 끝 교무실 문이 열리는 소리에 가방을 고쳐 멨다.*"
+          "text": "*계단 쪽에서 누군가 올라오는 발소리가 들리자 주머니에서 손을 뺐다.*"
         },
         "day3_lunch_yuna_pkt_10": {
           "text": "*아무 일 없었던 사람처럼 걸음을 맞춰 교실 앞문으로 다가갔다.*"
@@ -2535,10 +2539,10 @@
           ]
         },
         "day3_lunch_sea_try_1": {
-          "text": "내 건 내가 들게. 반장한테 식판까지 맡기면 눈치 보여."
+          "text": "*세아가 손으로 내 식판을 포개려 하자 손목이 닿기 전에 먼저 잡았다.*\n\n내 건 내가 들게. 반장한테 식판까지 맡기면 눈치 보여."
         },
         "day3_lunch_sea_try_2": {
-          "text": "*세아가 손을 거두며 짧게 웃었다.*"
+          "text": "*세아가 손을 거두며 짧게 웃었지만 표정은 금세 굳었다.*"
         },
         "day3_lunch_sea_try_3": {
           "text": "그래. 대신 퇴식구까지 같이 가. 혼자 가면 또 다른 데로 새잖아."
@@ -2575,13 +2579,13 @@
           ]
         },
         "day3_lunch_riin_snk_1": {
-          "text": "*싱크대 스테인리스 바닥 가장자리에 미처 씻기지 않은 옅은 자국이 고여 있었다.*"
+          "text": "*싱크대 스테인리스 바닥 가장자리에 씻기지 않은 연보라빛 자국이 고여 있었다.*"
         },
         "day3_lunch_riin_snk_2": {
           "text": "*수도꼭지에서 떨어진 물방울이 닿자마자 보랏빛이 투명하게 풀리며 배수구로 빨려 들어갔다.*"
         },
         "day3_lunch_riin_snk_3": {
-          "text": "비타민 음료라기엔 물에 닿을 때 반응이 너무 빠르잖아."
+          "text": "*비타민 음료라기엔 물에 닿자마자 색이 빠지는 반응이 이상했다.*"
         },
         "day3_lunch_riin_snk_4": {
           "text": "*시선을 조금 내려 싱크대 아래 흰색 페달 휴지통의 벌어진 틈을 들여다봤다.*"
@@ -2599,7 +2603,7 @@
           "text": "*리인 선생님이 핸드타월로 손을 닦으며 돌아섰다. 안경알에 형광등이 하얗게 비쳤다.*"
         },
         "day3_lunch_riin_snk_9": {
-          "text": "아니요, 이제 괜찮아요. 신발 끈이 느슨해서 잠깐 봤어요."
+          "text": "아니요, 이제 괜찮아요. 잠깐 멍했어요."
         },
         "day3_lunch_riin_snk_10": {
           "text": "그래. 오후 수업 듣다가 속 메스꺼우면 참지 말고 바로 내려와."
@@ -2618,10 +2622,10 @@
           "text": "*설화의 책상 서랍 안으로 손을 넣어 보이지 않는 위쪽 나무판 뒷면을 더듬었다.*"
         },
         "day3_lunch_alone_chk_2": {
-          "text": "*손톱 끝에 거친 흠집이 걸렸다. 책상 위 글씨만큼 깊게 그어진 짧은 작대기 열두 개였다.*"
+          "text": "*손톱 끝에 거친 흠집이 걸렸다. 짧은 작대기 일곱 개. 일곱 번째 줄만 유독 깊게 패어 있다.*"
         },
         "day3_lunch_alone_chk_3": {
-          "text": "열두 번. 서랍 안쪽에도 세어놨어."
+          "text": "일곱 번째. 여기서 끊겨 있어."
         },
         "day3_lunch_alone_chk_4": {
           "text": "*손을 빼자 손등에 오래된 나무 가루가 하얗게 묻어 나왔다.*"
@@ -2630,13 +2634,13 @@
           "text": "*앞쪽 교탁으로 걸어가 펼쳐진 출석부의 맨 마지막 줄을 짚었다.*"
         },
         "day3_lunch_alone_chk_6": {
-          "text": "*'이설화' 세 글자 옆 출결 칸은 월요일부터 수요일까지 아무 기호도 없이 비어 있었다.*"
+          "text": "*맨 마지막 줄의 번호 옆 이름 칸은 수정 테이프와 지우개로 지워져 희미한 빈칸만 남아 있었다.*"
         },
         "day3_lunch_alone_chk_7": {
-          "text": "*결석이나 조퇴 표시조차 없는 완전한 공란이었다. 종이를 빛에 비춰보자 연필로 적었다가 지운 자국만 겹겹이 패어 있었다.*"
+          "text": "*종이를 빛에 비춰 보자 연필로 적었다가 지운 획이 겹쳐 보였고, 월요일부터 수요일 칸은 아예 비어 있었다.*"
         },
         "day3_lunch_alone_chk_8": {
-          "text": "출석부에서조차 지워놓고 아무도 말을 안 한다고?"
+          "text": "아예 출석부에서 지워졌어. 그런데 왜 책상은 그대로 둔 거지."
         },
         "day3_lunch_alone_chk_9": {
           "text": "*복도 쪽 창문 너머로 점심시간을 마친 아이들의 발소리가 가까워졌다.*"
@@ -2708,7 +2712,7 @@
       ],
       "cg_cycle12_yuna": [
         "제12차 주기: 암실",
-        "다음 등교를 위해 현상액 속에 남긴 유나의 필름"
+        "암실 수조 곁에 남긴 유나의 필름"
       ],
       "ending_cage_eunsu": [
         "CAGE END: 은수의 교실",
@@ -2728,7 +2732,7 @@
       ],
       "ending_cage": [
         "CAGE END: 영원한 교실",
-        "절대 졸업하지 않는 교실에 남아 맞이하는 오후"
+        "끝내 졸업할 수 없는 교실에 남아 맞이하는 오후"
       ],
       "ending_ghost": [
         "GHOST END: 빈자리의 흔적",
@@ -2736,7 +2740,7 @@
       ],
       "ending_forget": [
         "FORGET END: 열네 번째 등교",
-        "모든 기억을 지우고 처음처럼 다시 건너는 교문"
+        "모든 기억을 지우고 처음처럼 다시 들어서는 교문"
       ],
       "ending_resist": [
         "RESIST END: 비상구의 기록",
@@ -2744,7 +2748,7 @@
       ],
       "ending_complicit": [
         "COMPLICIT END: 서명된 각서",
-        "시스템의 일부가 되기로 승인한 마지막 페이지"
+        "시스템의 일부가 되기로 서명한 마지막 페이지"
       ],
       "ending_cage_sea": [
         "CAGE END: 세아의 학생회실",
@@ -2752,11 +2756,11 @@
       ],
       "closeup_m13_ampoule_tray": [
         "단서: M-13 앰플 트레이",
-        "1번부터 12번까지 비어 있고 13번 홈만 남은 금속 트레이"
+        "1번부터 12번까지 비어 있고 13번 자리만 채워진 금속 트레이"
       ],
       "closeup_rooftop_etching": [
         "단서: 옥상 난간의 칼자국",
-        "회색 페인트 아래 일곱 번째마다 깊게 패인 열두 줄의 홈"
+        "회색 페인트 아래 일곱 번째 줄만 유독 깊게 파인 열두 줄의 홈"
       ]
     },
     "bgm": {

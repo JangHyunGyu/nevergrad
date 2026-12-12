@@ -9,6 +9,7 @@ async function boot(page, lang = 'ko') {
   await page.goto(pathFor(lang), {waitUntil:'domcontentloaded'});
   await expect(page.locator('#cross-world')).toBeVisible({timeout:30000});
   await page.waitForFunction(() => document.querySelector('#cross-world img')?.complete);
+  await expect(page.locator('#cross-world button').first()).toBeEnabled({timeout:10000});
 }
 async function audit(page) {
   await page.waitForFunction(() => document.querySelector('#cross-world img')?.complete);
@@ -166,6 +167,14 @@ for (const pill of ['분홍 알약','검은 알약']) test(`pill choice follows 
   await page.setViewportSize({width:390,height:844});
   await page.emulateMedia({reducedMotion:'reduce'});
   await boot(page); await page.keyboard.press('Escape');
+  const black=pill==='검은 알약';
+  let departedUrl = null;
+  if (!black) {
+    await page.route(/^https:\/\/cupid\.archerlab\.dev\//, route => {
+      departedUrl = route.request().url();
+      return route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>Cupid</title>' });
+    });
+  }
   await page.evaluate(() => {
     game._prepareNewRun(); game.state.startNewRun();
     game.state.playerName='지민'; game.state.currentDay=5; game.state.currentSlot='lunch';
@@ -175,28 +184,24 @@ for (const pill of ['분홍 알약','검은 알약']) test(`pill choice follows 
   await expect(page.locator('#choice-panel')).toBeVisible();
   await expect(page.locator('#choice-panel .choice-btn')).toHaveText(['분홍 알약','검은 알약']);
   await page.getByRole('button',{name:pill,exact:true}).click();
-  const black=pill==='검은 알약';
-  await page.waitForFunction(black=>game.state.currentScene===(black?'day5_lunch_pills_black_1':'day5_lunch_pills_pink_1')&&!game.dialogue.isTyping&&!game._clickLocked,black);
-  await expect(page.locator('#dialogue-box')).toContainText(black?'검은 알약을 삼키자':'분홍 알약을 삼키자');
-  await page.locator('#dialogue-box').click();
-  await page.waitForFunction(()=>!game.dialogue.isTyping&&!game._clickLocked);
   if(black) {
+    await page.waitForFunction(()=>game.state.currentScene==='day5_lunch_pills_black_1'&&!game.dialogue.isTyping&&!game._clickLocked);
+    await expect(page.locator('#dialogue-box')).toContainText('검은 알약을 삼키자');
+    await page.locator('#dialogue-box').click();
+    await page.waitForFunction(()=>!game.dialogue.isTyping&&!game._clickLocked);
     await expect(page.locator('#dialogue-box')).toContainText('캐비닛 안에는 뭐가 있어요?');
     await page.locator('#dialogue-box').click();
     await page.waitForFunction(()=>game.state.currentScene==='day5_lunch_right_14');
     await expect(page.locator('#cross-world')).toHaveCount(0);
   } else {
-    await page.locator('#dialogue-box').click();
-    await page.waitForFunction(()=>game.state.currentScene==='day5_lunch_pills_pink_2'&&!game.dialogue.isTyping&&!game._clickLocked);
-    await page.locator('#dialogue-box').click();
-    await page.waitForFunction(()=>game.state.currentScene==='day5_lunch_pills_pink_3'&&!game.dialogue.isTyping&&!game._clickLocked);
-    await page.locator('#dialogue-box').click();
-    await page.waitForFunction(()=>game.state.currentScene==='day5_lunch_end'&&!game.dialogue.isTyping&&!game._clickLocked);
-    await page.locator('#dialogue-box').click();
-    await page.waitForFunction(()=>game.state.currentScene==='day5_after_start'&&!game.dialogue.isTyping&&!game._clickLocked);
-    await page.locator('#dialogue-box').click();
-    await page.waitForFunction(()=>game.state.currentScene==='day5_after_caught_1'&&!game.dialogue.isTyping);
-    expect(await page.evaluate(()=>game.state.hasFlag('caught_by_riin'))).toBe(true);
-    await expect(page.locator('#cross-world')).toHaveCount(0);
+    await expect.poll(() => departedUrl, { timeout: 10000 }).toBe('https://cupid.archerlab.dev/?gate=1');
+    const checkPage = await page.context().newPage();
+    await checkPage.route(/^https?:\/\//, route => new URL(route.request().url()).hostname === '127.0.0.1' ? route.fallback() : route.abort());
+    await checkPage.goto('/', { waitUntil: 'domcontentloaded' });
+    const saved = await checkPage.evaluate(() => JSON.parse(localStorage.getItem('nevergrad_save') || 'null'));
+    await checkPage.close();
+    expect(saved?.gameState?.currentScene).toBe('day5_lunch_end');
+    expect(saved?.gameState?.flags?.caught_by_riin).toBe(true);
+    expect(saved?.gameState?.flags?.crossed_to_cupid).toBe(true);
   }
 });

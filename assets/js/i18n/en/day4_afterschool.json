@@ -6,7 +6,7 @@
         "text": "*I write down the clues I saw at lunch.*"
     },
     "day4_after_start_3": {
-        "text": "*Sea heads down the hall toward the student council room. Ms. Eunsu should be in the faculty office, and Ms. Riin in the infirmary.*"
+        "text": "*Sea walks toward the student council room. The lights are still on in the teachers' office and the nurse's office as well.*"
     },
     "day4_after_choice": {
         "text": "*Who should I go see?*",
@@ -29,7 +29,7 @@
         "text": "*The rims of Sea's eyes are red. On the desk sits a single crumpled tissue.*"
     },
     "day4_after_sea_5": {
-        "text": "*Students drift home across the yard below the window. Through the glass, the movement of their mouths and the sound of their laughter fall half a beat out of sync.*"
+        "text": "*Out on the field beyond the window, a few students pass by. Their laughter drones muffled against the windowpane.*"
     },
     "day4_after_sea_6": {
         "text": "{name}."
@@ -50,10 +50,10 @@
         "text": "It's nothing. Forget it."
     },
     "day4_after_sea_force": {
-        "text": "*'Forget it.' Even after forcing the word out, Sea's fingertips refuse to leave the knotted bracelet around her wrist.*",
+        "text": "*'Forget it.' Even after forcing those words out, Sea's fingertips won't leave the knot of the bracelet around her wrist.*",
         "choices": [
-            "I won't ask anymore",
-            "Tell me everything right now"
+            "I'll stay here",
+            "I need to get out right now"
         ]
     },
     "day4_after_sea_accept": {
@@ -69,7 +69,7 @@
         "text": "Twelve times."
     },
     "day4_after_sea_confess_2": {
-        "text": "What do you mean, twelve times? Don't talk like I should know things I can't remember."
+        "text": "What do you mean, twelve times? I don't even remember any of it—don't talk like it's something we both know."
     },
     "day4_after_sea_confess_3": {
         "text": "I stuck your name tag on this desk twelve times. I heard you say \"I'll come back tomorrow\" twelve times."
@@ -117,7 +117,7 @@
         "text": "*Seojin. Even though it isn't my name, those two syllables catch familiarly in my ear—as if I've already been called that somewhere before.*"
     },
     "day4_after_sea_12loop_8": {
-        "text": "I shouldn't have said that."
+        "text": "That's a name I'm not supposed to bring up."
     },
     "day4_after_sea_12loop_9": {
         "text": "*She won't let go of my arm. Her fingers keep bunching up my uniform sleeve.*\n\nThen let go."
@@ -152,7 +152,7 @@
         ]
     },
     "day4_after_ft_sea_apologize": {
-        "text": "I've heard that thirteen times. I know you meant it every time."
+        "text": "This makes thirteen times for that line. I know you meant it every single time."
     },
     "day4_after_ft_sea_ask": {
         "text": "I didn't remember. I wrote it down again every time."
@@ -164,7 +164,7 @@
         "text": "Forget it. Go."
     },
     "day4_after_ft_sea_post": {
-        "text": "*Sea finally let go. Marks from her fingers remained on my forearm. She tugged the cuff of her shirt down to cover the frayed knot of the bracelet.*\n\nCovering it with your sleeve won't change that I already saw everything."
+        "text": "*Sea finally lets go. Finger marks stay pressed on my forearm. Sea tugs the hem of her shirt down to hide the frayed bracelet knot.*"
     },
     "day4_after_eunsu_route": {
         "text": "*I head for the faculty office. The envelope inside my bag taps against my ribs with every step.*"
@@ -197,7 +197,7 @@
         "text": "*Ms. Eunsu smiles. Even the handle of the cup is angled straight toward my left hand.*"
     },
     "day4_after_eunsu_10": {
-        "text": "*The desk drawer sits half open. Inside are dozens of sticky notes covered in dense handwriting—all names. Different names. Some crossed out with a single line.*"
+        "text": "*The desk drawer sits half open. Inside, twelve sticky notes are stuck layered over one another. Each sheet carries a different name and date, every one struck through with a red cancellation line.*"
     },
     "day4_after_eunsu_11": {
         "text": "*My name is written on the bottom sticky note—the only one without a line crossed through it.*\n\nWho are all those names?"
@@ -221,7 +221,7 @@
         "text": "*Sorting through papers, Ms. Riin stops the instant she sees me and covers the sheet flat under her palm. The motion is casual, yet I've already read the heading: 'S-13 Medication Log.'*"
     },
     "day4_after_riin_3": {
-        "text": "What's up? Don't sneak in quietly like that—you scared me."
+        "text": "Make some noise before you walk in. You scared me."
     },
     "day4_after_riin_4": {
         "text": "*Her hand stays pressed flat over the document, part of the heading peeking out between her fingers: 'S-13.'*"
@@ -329,13 +329,13 @@
         "text": "*When I blinked, the afterimage of Yuna closing the album scattered into the sunset at the end of the corridor.*"
     },
     "day4_xover_yuna_skip": {
-        "text": "*Stepping out of the classroom, I looked back toward the end of the hall. The corridor toward the photography club is empty.*"
+        "text": "*Stepping out of the classroom, I look back toward the end of the corridor.*"
     },
     "day4_xover_yuna_skip_met": {
-        "text": "*Stepping outside the classroom door, the end of the hall is dead quiet—even the spot by the vending machine where Yuna stood lies empty.*"
+        "text": "*Both the spot beside the vending machine where Yuna often stood and the corridor toward the photo club sit completely empty.*"
     },
     "day4_xover_yuna_skip_2": {
-        "text": "No. Let's check somewhere else first."
+        "text": "*Waiting around won't do any good. Right now, the only choice is to go find her myself.*"
     },
     "day4_xover_yuna_skip_3": {
         "text": "*I turned away. Only long stretches of evening sunlight lie across the empty hallway.*"
@@ -350,7 +350,7 @@
         ]
     },
     "day4_after_eunsu_evidence_0_1": {
-        "text": "*I pull up the photo I took from Yuna's camera and lay it on the table. Ms. Eunsu's hand freezes over her binder.*"
+        "text": "*Pulling up on my phone the photo I took in the darkroom, I set it on the table. The moment the screen comes into view, Ms. Eunsu's hand stops over the folder.*"
     },
     "day4_after_eunsu_evidence_0_2": {
         "text": "Where did you get that?"
@@ -359,13 +359,13 @@
         "text": "Tell me who's in the photo first."
     },
     "day4_after_eunsu_evidence_0_4": {
-        "text": "*Ms. Eunsu doesn't touch the photo. Instead, she brushes the tabletop with her fingertips as if checking whether the edge is damp.*"
+        "text": "*Ms. Eunsu doesn't touch the phone. Instead, she slowly rubs her fingertips only along the edge of the table lit by the screen.*"
     },
     "day4_after_eunsu_evidence_0_5": {
         "text": "If it's a copy, zoom in—let's see if the timestamp at the edge got cut off."
     },
     "day4_after_eunsu_evidence_0_6": {
-        "text": "*Before she finishes speaking, I slip it back into my pocket. Ms. Eunsu swallows whatever demand she was about to make.*"
+        "text": "*Before she finishes speaking, I turn off the screen and slip it into my pocket. Ms. Eunsu doesn't try to stop me.*"
     },
     "day4_after_eunsu_evidence_1_1": {
         "text": "That key opens the basement door too, doesn't it?"
@@ -404,11 +404,11 @@
         "text": "I'll check what you took. Until I've checked it, don't take anything anyone hands you."
     },
     "day4_after_eunsu_followup_0": {
-        "text": "*As soon as she closed her mouth, I spoke up first to press on.*",
+        "text": "*When Ms. Eunsu falls silent, this time I speak first to press on.*",
         "choices": [
             "Write down what I heard in my notebook",
-            "Ask why the answer changed",
-            "End the conversation and step back"
+            "Ask back why the names are different",
+            "Catch my breath without pressing further"
         ]
     },
     "day4_after_eunsu_followup_0_write_1": {
@@ -418,17 +418,17 @@
         "text": "*Closing the notebook into my pocket, I pin down her own version before it can shift tomorrow.*"
     },
     "day4_after_eunsu_followup_0_press_1": {
-        "text": "What's said in the faculty office and what's written in a report aren't the same. Decide first which answer you want."
+        "text": "I can't verify every single thing for a student. I'm the one who manages the report columns."
     },
     "day4_after_eunsu_followup_0_press_2": {
         "text": "*She pushed the pen on her desk toward me. Without picking it up, I slid it back to the middle of the table.*"
     },
     "day4_after_eunsu_followup_1": {
-        "text": "*Once the key chain slipped out of sight beneath her collar, I spoke again.*",
+        "text": "*After the key chain disappears beneath her collar, I open my mouth again.*",
         "choices": [
             "Write down what I heard in my notebook",
-            "Ask why the answer changed",
-            "End the conversation and step back"
+            "Ask why she changed the password",
+            "Catch my breath without pressing further"
         ]
     },
     "day4_after_eunsu_followup_1_write_1": {
@@ -438,17 +438,17 @@
         "text": "*Clipping my pen to the notebook, I make a mental note to match this basement clue with the missing blanks.*"
     },
     "day4_after_eunsu_followup_1_press_1": {
-        "text": "Answering by the safety rules and tipping you off privately aren't the same. If you want to ask everything, watch the clock while you do it."
+        "text": "I'll answer according to regulations, so stop poking around on your own."
     },
     "day4_after_eunsu_followup_1_press_2": {
         "text": "*Her fingertip tapped the corner of the file folder once. I met her gaze without looking away.*"
     },
     "day4_after_eunsu_followup_2": {
-        "text": "*Catching the pause as her hand stilled on the folder tab, I asked again.*",
+        "text": "*In the pause while her hand stops on the folder tab, I ask again.*",
         "choices": [
             "Write down what I heard in my notebook",
-            "Ask why the answer changed",
-            "End the conversation and step back"
+            "Ask why she checks it every day",
+            "Catch my breath without pressing further"
         ]
     },
     "day4_after_eunsu_followup_2_write_1": {
@@ -458,7 +458,7 @@
         "text": "*I dog-ear the page before pocketing it—now I know exactly where the infirmary story clashes with this office.*"
     },
     "day4_after_eunsu_followup_2_press_1": {
-        "text": "What I tell you as your homeroom teacher and what goes into the official record aren't the same thing. Leave it at that for today."
+        "text": "Even if having me watch over you is uncomfortable, there's no helping it until the end of this week. That's enough for today."
     },
     "day4_after_eunsu_followup_2_press_2": {
         "text": "*She pushes the binder toward the corner of the desk. I don't drop my gaze.*"
@@ -481,10 +481,10 @@
         "text": "Do you know who carved it?"
     },
     "day4_after_sea_evidence_0_4": {
-        "text": "*Sea hid her left hand behind her back and rubbed the ring mark on her finger with her thumb.*"
+        "text": "*Sea hides her left hand behind her back and rubs the knot of the bracelet around her wrist with her thumb.*"
     },
     "day4_after_sea_evidence_0_5": {
-        "text": "Where did you hear about Seolhwa? Her name wasn't even in that photo."
+        "text": "Where did you hear about Seolhwa? If it was one you took, I thought it only had a date or was wiped out."
     },
     "day4_after_sea_evidence_0_6": {
         "text": "*Sea realizes a second too late that I hadn't spoken Seolhwa's name yet. Her chair scrapes backward across the floor.*"
@@ -508,11 +508,11 @@
         "text": "When you turn it off, they question me too. They ask why I didn't stop you. I have to answer them."
     },
     "day4_after_sea_followup_0": {
-        "text": "*When Sea bit her lip and trailed off, I pressed her first this time.*",
+        "text": "*When Sea bites her lip and stops talking, this time I press her first.*",
         "choices": [
             "Write down what I heard in my notebook",
-            "Ask why the answer changed",
-            "End the conversation and step back"
+            "Ask back about Seolhwa's name she just dropped",
+            "Catch my breath without pressing further"
         ]
     },
     "day4_after_sea_followup_0_write_1": {
@@ -528,11 +528,11 @@
         "text": "*Sea glanced toward the student council room door. Outside the frosted glass, someone's shadow stood motionless.*"
     },
     "day4_after_sea_followup_1": {
-        "text": "*I spoke again to Sea as she stared down at the phone after its vibration died.*",
+        "text": "*I speak again to Sea as she stares down at her phone after the vibration stops.*",
         "choices": [
             "Write down what I heard in my notebook",
-            "Ask why the answer changed",
-            "End the conversation and step back"
+            "Ask why it was registered without me knowing",
+            "Catch my breath without pressing further"
         ]
     },
     "day4_after_sea_followup_1_write_1": {

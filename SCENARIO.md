@@ -245,7 +245,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*옷감이 아직 뻣뻣하고 풀 냄새가 배어 있다. 어제 다려 둔 바지 주름이 걸을 때마다 무릎에 걸린다.*
+*옷감이 아직 뻣뻣하고 풀 냄새가 배어 있다. 어제 다려 둔 바지가 걸을 때마다 무릎에 스친다.*
 ```
 
 ### `day1_opening_4`
@@ -318,7 +318,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*떠들며 교문을 넘는 애들 사이로 가방 열쇠고리가 짤랑거린다. 앞서가던 남학생 소매가 내 팔을 툭 스치고 지나갔다.*
+*떠들며 교문을 넘는 애들 가방마다 달린 열쇠고리가 짤랑거린다. 앞서가던 남학생 소매가 내 팔을 툭 스치고 지나갔다.*
 ```
 
 ### `day1_gate_4`
@@ -336,7 +336,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*심호흡 한 번. 전학 서류를 주머니 안쪽으로 밀어 넣고 정문을 넘었다.*
+*심호흡 한 번. 전학 서류를 주머니 안쪽으로 밀어 넣고 정문 앞에 섰다.*
 ```
 
 ### `day1_gate_ngp_choice`
@@ -359,7 +359,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 ### `day1_gate_ngp_classroom`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_배경: `classroom`_
+_배경: `classroom` / BGM: `spring_bright.mp3`_
 
 **나**
 ```text
@@ -382,7 +382,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*머리가 텅 비었다. 방금 하려던 일이 있었는데. 뭐였더라?*
+*머리가 텅 비었다. 방금 하려던 일이 있었는데. 뭐였더라? 종이 치자 고개를 젓고 복도로 나섰다.*
 ```
 
 ### `day1_gate_cctv_1`
@@ -391,7 +391,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*정문 안쪽 기둥 옆으로 CCTV가 눈에 들어온다. 담장이 꺾이는 모퉁이와 현관 입구 위에도 빨간 불빛이 일정하게 깜빡인다. 시설 관리를 꽤 꼼꼼히 하는 학교인가 보다.*
+*정문 안쪽 기둥과 담장 모퉁이에 돔형 카메라가 달려 있다. 시설 관리를 꽤 꼼꼼히 하는 학교인가 보다.*
 ```
 
 ### `day1_hallway_1`
@@ -498,7 +498,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*갈색 트윈테일. 교복 리본과 명찰까지 흐트러진 데 없이 반듯하다.*
+*밤색 트윈테일에 붉은 넥타이까지 흐트러진 데 없이 반듯하다.*
 ```
 
 ### `day1_sea_meet_4`
@@ -538,7 +538,7 @@ _캐릭터: `sea_normal`_
 
 **세아**
 ```text
-담임 선생님이 알려주셨어. 전학생이 온다고 미리 말씀해주셨거든.
+담임 선생님이 미리 귀띔해 주셨어. 오늘 전학생 온다고.
 ```
 
 ### `day1_sea_meet_8`
@@ -564,7 +564,7 @@ _캐릭터: `sea_normal`_
 ### `day1_sea_meet_10`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -586,11 +586,11 @@ _배경: `corridor` / 캐릭터: `sea_normal`_
 ### `day1_sea_meet_12`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
-여기는 과학실, 저 끝은 음악실. 2층은 3학년 쪽이라 갈 일은 별로 없을 거야.
+여기는 과학실, 저 끝은 음악실. 2층엔 교무실이 있고, 다른 학년 층이랑은 동선이 거의 안 겹쳐.
 ```
 
 ### `day1_sea_meet_13`
@@ -600,7 +600,7 @@ _캐릭터: `sea_normal`_
 
 **세아**
 ```text
-매점은 1층 끝. 점심엔 줄 길어.
+아, 매점은 1층 끝에 있어. 점심땐 줄이 꽤 길어.
 ```
 
 ### `day1_sea_meet_14`
@@ -616,7 +616,7 @@ _캐릭터: `sea_normal`_
 ### `day1_sea_meet_15`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -662,7 +662,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-아, 맞다. 이거 마셔. 아까 매점 들렀다 사 왔거든. 빈손으로 왔잖아.
+아, 맞다. 이거 마셔. 아까 매점 들렀다 사 왔거든. 아침 거르고 왔지?
 ```
 
 ### `day1_choco_ngp_2`
@@ -700,7 +700,7 @@ _캐릭터: `sea_smile`_
 ### `day1_choco_2`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -744,7 +744,7 @@ _캐릭터: `sea_normal`_
 ### `day1_choco_6`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -774,7 +774,7 @@ _캐릭터: `sea_normal`_
 ### `day1_choco_accept_2`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **나**
 ```text
@@ -784,7 +784,7 @@ _캐릭터: `sea_normal`_
 ### `day1_choco_accept_3`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -860,7 +860,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*세아는 가볍게 웃으며 자기 몫의 우유 팩에 붙은 빨대 끝만 만지작거렸다.*
+*세아는 가볍게 웃으며 자기 우유 팩 빨대 끝만 만지작거렸다.*
 
 마침 좋아하는 맛이라 반가워서 그랬어. 잘 마실게.
 ```
@@ -998,7 +998,7 @@ _캐릭터: `left: sea_smile`, `center: eunsu_warm`_
 ### `day1_eunsu_6`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `left: sea_smile`, `center: eunsu_warm`_
+_캐릭터: `eunsu_smile` / 캐릭터: `left: sea_smile`, `center: eunsu_warm`_
 
 **박은수**
 ```text
@@ -1020,7 +1020,7 @@ _캐릭터: `left: sea_smile`, `center: eunsu_warm`_
 ### `day1_eunsu_8`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `left: sea_smile`, `center: eunsu_normal`_
+_캐릭터: `eunsu_gentle` / 캐릭터: `left: sea_smile`, `center: eunsu_normal`_
 
 **은수**
 ```text
@@ -1065,7 +1065,7 @@ _배경: `classroom` / 캐릭터: `left: sea_smile`, `center: eunsu_normal`_
 ### `day1_eunsu_12`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `left: sea_smile`, `center: eunsu_normal`_
+_캐릭터: `eunsu_smile` / 캐릭터: `left: sea_smile`, `center: eunsu_normal`_
 
 **학생**
 ```text
@@ -1119,7 +1119,7 @@ _캐릭터: `seolhwa_quiet`_
 
 **나**
 ```text
-*어깨까지 내려온 흑갈색 머리가 부스스하다. 아침에 제대로 안 빗은 듯 잔머리가 뜬 채 창밖만 본다.*
+*긴 흑갈색 생머리가 교복 칼라 아래로 차분히 내려와 있다. 고개를 끄덕이는 법 없이 창밖만 보고 있다.*
 ```
 
 ### `day1_seolhwa_4`
@@ -1129,7 +1129,7 @@ _캐릭터: `seolhwa_quiet`_
 
 **나**
 ```text
-*그 자리 주변만 유독 조용하다. 턱을 괴고 눈을 내리깐 채 꼼짝도 하지 않는다.*
+*그 자리 주변만 유독 조용하다. 창가에 턱을 괸 채 꼼짝도 하지 않는다.*
 ```
 
 ### `day1_seolhwa_5`
@@ -1138,7 +1138,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*뒷자리 맨 구석에는 안경 쓴 남학생도 혼자 앉아 만화책을 읽고 있다. 그쪽 줄에서만 의자 끄는 소리가 유난히 작다.*
+*바로 대각선 뒤쪽 구석에는 안경 쓴 남학생이 혼자 앉아 만화책을 읽고 있다. 그쪽 줄에서만 의자 끄는 소리가 유난히 작다.*
 ```
 
 ### `day1_seolhwa_choice`
@@ -1152,6 +1152,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 ### `day1_seolhwa_greet_1`
 
 _source: `day1_1_morning.js / day1_morning.json`_
+_캐릭터: `seolhwa_quiet`_
 
 **나**
 ```text
@@ -1161,6 +1162,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 ### `day1_seolhwa_greet_2`
 
 _source: `day1_1_morning.js / day1_morning.json`_
+_캐릭터: `seolhwa_quiet`_
 
 **나**
 ```text
@@ -1184,7 +1186,7 @@ _캐릭터: `seolhwa_smile`_
 
 **나**
 ```text
-*잠깐 웃는가 싶더니 바로 시선을 내린다. 귀 끝이 빨갛다.*
+*입꼬리가 아주 옅게 올라갔다 곧 사라졌다.*
 ```
 
 ### `day1_seolhwa_greet_5`
@@ -1287,7 +1289,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*수업에 집중하자. 뒷자리에 신경 쓸 때가 아니다.*
+*곧 종 칠 시간이다. 교과서부터 꺼내 두자.*
 ```
 
 ### `day1_dejavu2_1`
@@ -1361,19 +1363,19 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **급우 A**
 ```text
-심심할 때 뭐 하고 놀아? 게임이나 노래 같은 거.
+전 학교랑 여기랑 뭐가 제일 달라? 동네 분위기 같은 거.
 ```
 
 ### `day1_break_5`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_normal`_
 
 **세아**
 ```text
-*동네 얘기가 요즘 듣는 음악 얘기로 넘어갈 무렵, 누군가 이름을 잘못 부르자 세아가 바로잡아 주었다.*
+*동네 얘기가 한창 오갈 무렵, 누군가 이름을 잘못 부르자 세아가 바로잡아 주었다.*
 
-야, 이름 헷갈리면 한 번 더 물어봐도 돼. 틀리게 부르지 말고.
+야, 헷갈리면 다시 물어보면 되지. 이름 틀리게 부르지 마.
 ```
 
 ### `day1_break_6`
@@ -1391,7 +1393,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **급우 A**
 ```text
-반장 모드 켜지면 저래.
+세아가 원래 저래. 반 애들 챙기는 거 좋아하는 데다 방과 후엔 늘 학생회실에 틀어박혀 있거든.
 ```
 
 ### `day1_break_8`
@@ -1400,7 +1402,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **급우 B**
 ```text
-근데 도시락까지 싸 온 건 처음 보는데?
+저기 책상 옆에 보자기 봤냐? 도시락까지 싸 온 건 처음 보는데?
 ```
 
 ### `day1_break_9`
@@ -1409,7 +1411,7 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-세아가 도시락 싸 오는 게 그렇게 신기한 일이야?
+*도시락 싸 오는 게 그렇게 신기한 일인가.*
 ```
 
 ### `day1_pe_1`
@@ -1446,13 +1448,13 @@ _source: `day1_1_morning.js / day1_morning.json`_
 
 **나**
 ```text
-*운동장 한쪽 구석에서 카메라 셔터음이 났다. 카메라를 든 작은 체구의 여학생이 움찔한다.*
+*공을 주우러 사이드라인 쪽으로 뛰어가자 벤치 옆에서 카메라 셔터음이 났다. 카메라를 든 작은 체구의 여학생이 움찔한다.*
 ```
 
 ### `day1_pe_yuna_1`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_scared`_
 
 **미상**
 ```text
@@ -1472,7 +1474,7 @@ _캐릭터: `yuna_shy`_
 ### `day1_pe_yuna_3`
 
 _source: `day1_1_morning.js / day1_morning.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -1534,7 +1536,7 @@ _캐릭터: `left: sea_smile`, `center: eunsu_normal`_
 
 **나**
 ```text
-*무심코 세아 쪽을 먼저 봤다. 세아가 자기 귀를 손끝으로 톡 가리키자 입이 떨어졌다.*
+*주춤하다 세아와 눈이 마주쳤다. 세아가 자기 귀를 슬쩍 가리켜 보이자 입이 떨어졌다.*
 
 음악이요.
 ```
@@ -1599,7 +1601,7 @@ _캐릭터: `sea_normal`_
 ### `day1_lunch_sea_4`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -1629,7 +1631,7 @@ _캐릭터: `sea_normal`_
 ### `day1_lunch_sea_7`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -1651,7 +1653,7 @@ _캐릭터: `sea_normal`_
 ### `day1_lunch_sea_9`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -1721,7 +1723,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-세아는 항상 이렇게 도시락 싸 오는 거야?
+아까 애들이 도시락 싸 온 거 처음 본다던데, 원래 자주 싸 와?
 ```
 
 ### `day1_lunch_sea_16`
@@ -1747,13 +1749,13 @@ _캐릭터: `sea_normal`_
 ### `day1_lunch_sea_18`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_serious`_
 
 **나**
 ```text
-*세아의 젓가락이 빈 도시락 칸 위에서 멈췄다.*
+*세아의 젓가락이 거의 빈 도시락 칸 위에서 멈췄다.*
 
-벌써 거의 비었네. 내가 너무 많이 먹었나 보다.
+어, 벌써 다 비었네. 내가 너무 많이 뺏어 먹었나.
 ```
 
 ### `day1_lunch_sea_19`
@@ -1773,7 +1775,9 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-오늘은 많이 만들었어. 네가 먹어줘서 다행이다.
+*빈 반찬통을 포개 담기 시작한다.*
+
+오늘은 넉넉히 만들었어. 네가 잘 먹어서 다행이다.
 ```
 
 ### `day1_lunch_sea_21`
@@ -1783,15 +1787,13 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*정리된 도시락통을 한쪽으로 치워 두자 점심시간이 아직 조금 남아 있었다.*
-
-오늘 덕분에 잘 먹었어. 고마워.
+*도시락통을 한쪽으로 치워 두자 점심시간이 아직 조금 남아 있었다.*
 ```
 
 ### `day1_lunch_sea_22`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -1815,13 +1817,13 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-어, 잔잔하네. 처음엔 시작한 줄도 몰랐어.
+어, 잔잔하네. 처음엔 노래가 나오는 줄도 몰랐어.
 ```
 
 ### `day1_lunch_sea_25`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -1853,7 +1855,7 @@ _캐릭터: `sea_normal`_
 ### `day1_lunch_sea_28`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -1863,7 +1865,7 @@ _캐릭터: `sea_normal`_
 ### `day1_lunch_sea_29`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **나**
 ```text
@@ -1938,7 +1940,7 @@ _캐릭터: `yuna_shy`_
 
 **나**
 ```text
-놀라게 했으면 미안. 아까는 멀리 있어서 인사도 제대로 못 했네.
+놀라게 했으면 미안. 아까는 수업 중이라 인사도 제대로 못 했네.
 ```
 
 ### `day1_lunch_yuna_8`
@@ -1948,7 +1950,7 @@ _캐릭터: `yuna_shy`_
 
 **유나**
 ```text
-아니에요, 제가 더 놀랐어요. 아까 운동장에서 뵌 전학생 선배 맞으시죠?
+아니에요, 제가 더 놀랐어요. 아까 사진은 바로 지우려고 했는데…
 ```
 
 ### `day1_lunch_yuna_9`
@@ -1976,7 +1978,7 @@ _캐릭터: `yuna_shy`_
 ### `day1_lunch_yuna_11`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -1986,7 +1988,7 @@ _캐릭터: `yuna_shy`_
 ### `day1_lunch_yuna_12`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **나**
 ```text
@@ -1998,7 +2000,7 @@ _캐릭터: `yuna_shy`_
 ### `day1_lunch_yuna_13`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **지문**
 ```text
@@ -2022,7 +2024,7 @@ _캐릭터: `yuna_normal`_
 
 **유나**
 ```text
-시간대마다 색이 달라져서요. 한 달 동안 찍었어요.
+꽃망울 올라올 때부터 한 달 넘게 찍었어요.
 ```
 
 ### `day1_lunch_yuna_16`
@@ -2062,7 +2064,7 @@ _캐릭터: `riin_gentle`_
 
 **미상**
 ```text
-어머, 첫날부터 보건실이네? 어디 안 좋아?
+첫날부터 보건실이네. 어디 안 좋아?
 ```
 
 ### `day1_lunch_riin_4`
@@ -2088,13 +2090,11 @@ _캐릭터: `riin_normal`_
 ### `day1_lunch_riin_6`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_close`_
 
 **나**
 ```text
-*하얀 가운 가슴팍에 '강리인'이라고 적힌 명찰이 보인다. 선생님이 다가와 내 이마를 짚었다.*
-
-어, 손이 꽤 차가우시네요.
+*서늘한 손가락이 이마에 닿았다가 떨어졌다. 책상 위 명패에 '강리인'이라고 적혀 있다.*
 ```
 
 ### `day1_lunch_riin_7`
@@ -2110,7 +2110,7 @@ _캐릭터: `riin_gentle`_
 ### `day1_lunch_riin_8`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `riin_gentle`_
+_캐릭터: `riin_serious`_
 
 **지문**
 ```text
@@ -2182,7 +2182,7 @@ _source: `day1_2_lunch.js / day1_lunch.json`_
 ### `day1_lunch_riin_15`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `riin_gentle`_
+_캐릭터: `riin_pleased`_
 
 **리인**
 ```text
@@ -2282,7 +2282,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-네 앞에 있는 소시지 하나만 이쪽으로 줄래? 내가 만든 건데 네 게 더 맛있어 보이네.
+네 쪽 칸에 있는 소시지 하나만 집어 줄래? 같은 건데 왠지 저쪽 게 더 맛있어 보이네.
 ```
 
 ### `day1_lunch_sea_share_2`
@@ -2302,7 +2302,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-반장 점심시간이잖아. 이때는 그냥 한세아야.
+점심시간엔 반장 휴무야. 이때는 그냥 한세아라고 불러.
 ```
 
 ### `day1_lunch_sea_share_4`
@@ -2418,7 +2418,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-전학생이니까 챙겨보는 거지. 내일 반찬은 덜 달게 해줄까?
+전학생 첫날이니까 챙겨보는 거지. 다음에도 이렇게 싸 올까?
 ```
 
 ### `day1_lunch_sea_menu_7`
@@ -2428,7 +2428,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-아니, 오늘 거랑 똑같이 해줘. 맛있었어.
+응, 오늘 반찬 다 맛있었어. 다음에도 기대할게.
 ```
 
 ### `day1_lunch_sea_menu_8`
@@ -2438,7 +2438,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-어, 도시락통 바닥에 이니셜 같은 게 긁혀 있네. 꽤 오래 쓴 통이야?
+*빈 통을 포개려다 잠깐 바닥을 봤다.* 어, 통 아래쪽에 이니셜 같은 게 긁혀 있네. 꽤 오래 쓴 거야?
 ```
 
 ### `day1_lunch_sea_menu_9`
@@ -2498,7 +2498,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-다 먹었으면 뚜껑은 내가 닫을게. 네 손에 기름 묻어.
+이쪽 뚜껑은 내가 닫을게. 네 손에 양념 묻겠다.
 ```
 
 ### `day1_lunch_yuna_lens_choice`
@@ -2542,7 +2542,7 @@ _캐릭터: `yuna_shy`_
 
 **지문**
 ```text
-*잠깐 스친 화면 귀퉁이에는 도서관 창문 대신 교문 명패가 찍혀 있었다.*
+*작게 확대된 벚나무 아래쪽, 화단 경계 대신 교문 명패가 찍혀 있었다.*
 ```
 
 ### `day1_lunch_yuna_lens_4`
@@ -2622,7 +2622,7 @@ _캐릭터: `yuna_normal`_
 
 **나**
 ```text
-누가 앉아 있었는데?
+누가 앉아 있었는데? *화면만 봐서는 누군지 알 수 없었다.*
 ```
 
 ### `day1_lunch_yuna_lens_12`
@@ -2692,7 +2692,7 @@ _캐릭터: `riin_gentle`_
 ### `day1_lunch_riin_chart_1`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -2712,7 +2712,7 @@ _캐릭터: `riin_gentle`_
 ### `day1_lunch_riin_chart_3`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -2722,7 +2722,7 @@ _캐릭터: `riin_normal`_
 ### `day1_lunch_riin_chart_4`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_pleased`_
 
 **지문**
 ```text
@@ -2822,11 +2822,11 @@ _캐릭터: `riin_gentle`_
 ### `day1_lunch_riin_chart_14`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_pleased`_
 
 **리인**
 ```text
-아까 준 에너지바 꼭 챙겨 먹고 급식실 닫기 전에 우유라도 하나 마셔.
+아까 준 에너지바 꼭 챙겨 먹고, 내려가는 길에 매점에서 우유라도 하나 사 마셔.
 ```
 
 ### `day1_lunch_riin_chart_15`
@@ -2855,6 +2855,7 @@ _source: `day1_2_lunch.js / day1_lunch.json`_
 ### `day1_lunch_alone_rail_1`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
+_배경: `closeup_rooftop_etching`_
 
 **지문**
 ```text
@@ -2882,6 +2883,7 @@ _source: `day1_2_lunch.js / day1_lunch.json`_
 ### `day1_lunch_alone_rail_4`
 
 _source: `day1_2_lunch.js / day1_lunch.json`_
+_배경: `rooftop`_
 
 **지문**
 ```text
@@ -2903,7 +2905,7 @@ _source: `day1_2_lunch.js / day1_lunch.json`_
 
 **지문**
 ```text
-*플라타너스 가지 사이로 검은 카메라 스트랩 끝자락이 스치듯 사라졌다.*
+*운동장 너머 플라타너스 그늘 쪽에서 검은 카메라를 멘 작은 실루엣이 걸어 나와 뒤편으로 사라졌다.*
 ```
 
 ### `day1_lunch_alone_rail_7`
@@ -3154,7 +3156,7 @@ _캐릭터: `sea_normal`_
 ### `day1_after_sea_15`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -3168,9 +3170,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*세아가 다 마신 빈 캔을 두 손으로 가볍게 굴리며 웃었다.*
-
-그래, 내일 수업 끝나면 바로 올게.
+*세아가 빈 캔을 톡 세워 놓더니 뒤쪽 캐비닛을 흘긋 봤다. 나가기 전에 정리할 게 남은 눈치다.*
 ```
 
 ### `day1_after_yuna_1`
@@ -3180,7 +3180,7 @@ _배경: `library` / 캐릭터: `yuna_shy`_
 
 **나**
 ```text
-*유나가 창가 자리에 앉아 사진을 정리하고 있다.*
+*유나가 창가 자리에 앉아 사진을 정리하고 있다. 낮에 인사했던 기억이 나서 조용히 다가갔다.*
 
 사진 정리 중이었어? 잠깐 앉아도 돼?
 ```
@@ -3188,7 +3188,7 @@ _배경: `library` / 캐릭터: `yuna_shy`_
 ### `day1_after_yuna_2`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -3204,13 +3204,13 @@ _캐릭터: `yuna_shy`_
 ```text
 *유나가 카메라 화면을 내 쪽으로 돌렸다. 방금 정리하던 사진들 사이로 노란 고양이 사진이 크게 떴다.*
 
-이 고양이도 학교에 사는 거야?
+이 고양이, 학교에 사는 애야?
 ```
 
 ### `day1_after_yuna_4`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -3252,7 +3252,7 @@ _캐릭터: `yuna_normal`_
 ### `day1_after_yuna_8`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_serious`_
 
 **유나**
 ```text
@@ -3310,7 +3310,7 @@ _캐릭터: `yuna_normal`_
 
 **유나**
 ```text
-이건 선배가 앉았던 자리예요. 빛이 잘 들어와서요. 가져가세요.
+아까 선배 오시기 전에 창가 빛이 예뻐서 먼저 찍어 둔 자리예요. 기념으로 가져가세요.
 ```
 
 ### `day1_after_yuna_14`
@@ -3368,7 +3368,7 @@ _캐릭터: `riin_smile`_
 ### `day1_after_riin_5`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_neutral`_
 
 **나**
 ```text
@@ -3394,7 +3394,7 @@ _캐릭터: `riin_gentle`_
 
 **나**
 ```text
-*선생님이 반투명한 작은 봉투를 건넨다. 허브차 티백 두 개가 들어 있다.*
+*선생님이 작은 약봉투를 건넨다. 허브차 티백 두 개가 비쳐 보인다.*
 
 집에서도 마시라고 챙겨주시는 거예요?
 ```
@@ -3438,7 +3438,7 @@ _캐릭터: `riin_gentle`_
 
 **리인**
 ```text
-다음에 이 시간에 또 편하게 들러. 차 끓여둘게.
+목마르면 언제든 들러. 허브차 종류도 몇 가지 더 있으니까.
 ```
 
 ### `day1_after_riin_12`
@@ -3456,7 +3456,7 @@ _배경: `corridor` / 캐릭터: `riin_gentle`_
 ### `day1_after_eunsu_1`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_배경: `teacher_office` / 캐릭터: `eunsu_warm`_
+_배경: `teacher_office` / 캐릭터: `eunsu_writing`_
 
 **은수**
 ```text
@@ -3466,13 +3466,13 @@ _배경: `teacher_office` / 캐릭터: `eunsu_warm`_
 ### `day1_after_eunsu_2`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_writing`_
 
 **나**
 ```text
 *은수 선생님이 커피를 내리며 돌아본다.*
 
-아침에 낸 전학 서류에 빠진 건 없나 확인하러 왔어요.
+전학 수속 중에 빠진 서류가 있나 확인하러 왔어요.
 ```
 
 ### `day1_after_eunsu_3`
@@ -3502,7 +3502,7 @@ _캐릭터: `eunsu_warm`_
 
 **은수**
 ```text
-아니야, 아까 낸 걸로 충분해.
+아니야, 아침에 확인한 걸로 충분해.
 ```
 
 ### `day1_after_eunsu_6`
@@ -3540,7 +3540,7 @@ _캐릭터: `eunsu_warm`_
 ### `day1_after_eunsu_9`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_smile`_
 
 **은수**
 ```text
@@ -3554,9 +3554,7 @@ _캐릭터: `eunsu_warm`_
 
 **나**
 ```text
-*은수 선생님이 웃으며 내 등을 가볍게 토닥였다.*
-
-네, 선생님. 내일은 좀 더 익숙해지겠죠.
+*자리에서 일어서려다 서류철 옆을 보고 발이 멈췄다.*
 ```
 
 ### `day1_after_home_1`
@@ -3566,7 +3564,7 @@ _배경: `school_gate_evening`_
 
 **지문**
 ```text
-*교문을 나서며 뒤를 돌아본다.*
+*교문 앞에 서자 붉은 노을이 운동장을 길게 가른다.*
 ```
 
 ### `day1_after_home_2`
@@ -3593,7 +3591,7 @@ _source: `day1_3_afterschool.js / day1_afterschool.json`_
 
 **지문**
 ```text
-*노을 역광에 가려 어두운 실루엣만 보인다. 맨 뒷줄 창가 자리 근처다.*
+*노을 역광에 가려 어두운 실루엣만 보인다. 3층 우리 반 뒤쪽 창문인 것 같다.*
 ```
 
 ### `day1_after_home_5`
@@ -3602,7 +3600,7 @@ _source: `day1_3_afterschool.js / day1_afterschool.json`_
 
 **지문**
 ```text
-*가볍게 손을 흔들어 봤지만 창문 너머 그림자는 미동도 없다.*
+*눈이 마주친 것 같아 잠시 올려다봤지만 창문 너머 그림자는 미동도 없다.*
 ```
 
 ### `day1_after_home_6`
@@ -3637,7 +3635,7 @@ _캐릭터: `sea_smile`_
 ### `day1_after_sea_walk_3`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -3647,11 +3645,11 @@ _캐릭터: `sea_smile`_
 ### `day1_after_sea_walk_4`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_배경: `school_gate_evening` / 캐릭터: `sea_smile`_
+_배경: `corridor` / 캐릭터: `sea_smile`_
 
 **지문**
 ```text
-*계단 앞에서 세아가 안쪽으로 비켜 줬다. 내가 가방을 고쳐 멜 때까지 난간에 기대 기다린 세아는 교문 앞에서 손을 흔들고 반대쪽 길로 걸어갔다.*
+*계단 앞에서 세아가 안쪽으로 비켜 줬다. 내가 가방을 고쳐 멜 때까지 난간에 기대 기다린 세아와 나란히 1층 현관을 나섰다.*
 ```
 
 ### `day1_after_eunsu_counsel_1`
@@ -3677,7 +3675,7 @@ _캐릭터: `eunsu_warm`_
 ### `day1_after_eunsu_counsel_3`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_smile`_
 
 **은수**
 ```text
@@ -3697,7 +3695,7 @@ _캐릭터: `yuna_shy`_
 ### `day1_after_yuna_cat_2`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -3707,7 +3705,7 @@ _캐릭터: `yuna_shy`_
 ### `day1_after_yuna_cat_3`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **지문**
 ```text
@@ -3835,7 +3833,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-어제 날짜 위로 지운 자국이 여러 줄이네. 매일 지우고 다시 쓰는 거야?
+오늘 날짜 아래로 지웠다 다시 쓴 자국이 여러 겹이네. 날짜마다 계속 바꿔 적는 거야?
 ```
 
 ### `day1_after_sea_cab_12`
@@ -3855,7 +3853,7 @@ _캐릭터: `sea_normal`_
 
 **지문**
 ```text
-*세아가 열쇠 꾸러미를 필통에 넣고 지퍼를 끝까지 당겼다.*
+*세아가 열쇠 꾸러미를 가방 안주머니에 넣고 지퍼를 끝까지 당겼다.*
 ```
 
 ### `day1_after_sea_cab_14`
@@ -3919,7 +3917,7 @@ _캐릭터: `yuna_shy`_
 
 **유나**
 ```text
-아, 네… 열세 번째 팩이라서요. 쓰다 남은 건 보통 버리는데 저는 숫자를 다 적어 두거든요.
+아, 네, 열세 번째 팩이라서요. 쓰다 남은 건 보통 버리는데 저는 숫자를 다 적어 두거든요.
 ```
 
 ### `day1_after_yuna_back_4`
@@ -3939,7 +3937,7 @@ _캐릭터: `yuna_normal`_
 
 **유나**
 ```text
-남는 게 사진밖에 없으니까요. 기억은 생각보다 빨리 흐려지잖아요.
+사진으로 남겨 두면 나중에 꺼내 보기 좋잖아요. 필름은 손에 쥐는 느낌이 있어서 좋아요.
 ```
 
 ### `day1_after_yuna_back_6`
@@ -4009,7 +4007,7 @@ _캐릭터: `yuna_serious`_
 
 **유나**
 ```text
-파일은 실수로 날아가면 끝이잖아요. 현상해 둔 필름은 직접 버리기 전엔 남거든요.
+파일은 실수로 날아가면 아깝잖아요. 현상해 둔 필름은 앨범에 꽂아 두면 오래 남고요.
 ```
 
 ### `day1_after_yuna_back_13`
@@ -4029,7 +4027,7 @@ _캐릭터: `yuna_shy`_
 
 **유나**
 ```text
-저는 구관 들렀다 갈게요. 선배는 해 지기 전에 정문으로 나가세요.
+저는 구관 들렀다 갈게요. 정문 쪽 가로등이 늦게 켜지니까 선배는 어두워지기 전에 나가세요.
 ```
 
 ### `day1_after_yuna_back_15`
@@ -4099,7 +4097,7 @@ _캐릭터: `riin_normal`_
 ### `day1_after_riin_tea_5`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_serious`_
 
 **리인**
 ```text
@@ -4119,7 +4117,7 @@ _캐릭터: `riin_smile`_
 ### `day1_after_riin_tea_7`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `riin_gentle`_
+_캐릭터: `riin_strained_smile`_
 
 **리인**
 ```text
@@ -4193,7 +4191,7 @@ _캐릭터: `riin_smile`_
 
 **리인**
 ```text
-오늘 밤에 좀 설쳐도 내일 아침엔 제시간에 눈 떠질 거야. 걱정 말고 자.
+오늘 밤엔 좀 설쳐도 괜찮아. 전학 첫날이니까. 걱정 말고 자.
 ```
 
 ### `day1_after_riin_tea_15`
@@ -4213,12 +4211,12 @@ _캐릭터: `eunsu_warm`_
 
 **지문**
 ```text
-*은수 선생님의 책상 위 서류철 옆에 흰 지우개 가루가 뭉쳐 있다.*
+*선생님의 책상 위 서류철 옆에 흰 지우개 가루가 뭉쳐 있고, 탁상시계 바늘이 복도보다 앞서 가고 있다.*
 ```
 
 **선택지**
 1. 서류철 모서리의 지우개 가루를 가리킨다
-2. 교무실 벽시계가 5분 빠른 이유를 묻는다
+2. 책상 위 시계가 5분 빠른 이유를 묻는다
 
 ### `day1_after_eunsu_file_1`
 
@@ -4297,7 +4295,7 @@ _캐릭터: `eunsu_normal`_
 
 **나**
 ```text
-저 벽시계는 원래 5분 빠르게 맞춰 둔 거예요? 복도 시계랑 시간이 달라서요.
+저 탁상시계는 원래 5분 빠르게 맞춰 둔 거예요? 복도 시계랑 시간이 달라서요.
 ```
 
 ### `day1_after_eunsu_file_9`
@@ -4307,7 +4305,7 @@ _캐릭터: `eunsu_normal`_
 
 **지문**
 ```text
-*은수 선생님이 고개를 들어 벽시계 초침을 바라봤다.*
+*은수 선생님이 시선을 내려 탁상시계 초침을 바라봤다.*
 ```
 
 ### `day1_after_eunsu_file_10`
@@ -4317,7 +4315,7 @@ _캐릭터: `eunsu_gentle`_
 
 **은수**
 ```text
-교무실 시계만 조금 빨라. 종 치기 전에 미리 움직여야 수업에 안 늦으니까.
+선생님 자리 시계만 조금 빨라. 종 치기 전에 미리 움직여야 수업에 안 늦으니까.
 ```
 
 ### `day1_after_eunsu_file_11`
@@ -4333,7 +4331,7 @@ _캐릭터: `eunsu_warm`_
 ### `day1_after_eunsu_file_12`
 
 _source: `day1_3_afterschool.js / day1_afterschool.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_close`_
 
 **은수**
 ```text
@@ -4347,7 +4345,7 @@ _캐릭터: `eunsu_normal`_
 
 **지문**
 ```text
-*선생님이 식은 커피잔을 들어 싱크대 쪽으로 옮겼다.*
+*선생님이 식은 커피잔을 들어 문 옆 작은 선반으로 옮겼다.*
 ```
 
 ### `day1_after_eunsu_file_14`
@@ -4452,7 +4450,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*휴대폰을 내려놓으려는데 학교 앱 메신저 알림이 울렸다. 반 알림방에서 넘어온 세아 메시지였다.*
+*화면을 끄려는 순간, 학교 앱 알림방에서 짧은 진동이 울렸다. 세아가 보낸 메시지였다.*
 ```
 
 ### `day1_night_sea_1`
@@ -4462,7 +4460,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-오늘 재밌었어!
+오늘 전학 첫날 어땠어? 난 재밌었어!
 ```
 
 ### `day1_night_sea_2`
@@ -4472,17 +4470,27 @@ _캐릭터: `sea_normal`_
 
 **세아**
 ```text
-참, 내일 점심엔 내가 도시락 넉넉히 싸 갈 거거든.
+참, 내일 점심땐 나랑 같이 먹을 거면 도시락 좀 넉넉히 챙겨 갈까?
 ```
 
 ### `day1_night_sea_3`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
 혹시 좋아하는 반찬 있어? 내일 메뉴 후보 받는다.
+```
+
+### `day1_night_sea_4`
+
+_source: `day1_4_night.js / day1_night.json`_
+_캐릭터: `sea_normal`_
+
+**지문**
+```text
+좋아하는 거 몇 개만 말해 주면 거기 맞춰서 싸 올게.
 ```
 
 ### `day1_night_sea_reply`
@@ -4519,6 +4527,15 @@ _캐릭터: `sea_smile`_
 알겠어. 내일 놀라지 마.
 ```
 
+### `day1_night_sea_reply_3`
+
+_source: `day1_4_night.js / day1_night.json`_
+
+**지문**
+```text
+*답장을 망설이다 결국 화면이 꺼질 때까지 그대로 두었다.*
+```
+
 ### `day1_night_sleep_1`
 
 _source: `day1_4_night.js / day1_night.json`_
@@ -4544,7 +4561,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*덮어 둔 노트 사이로 유나가 건네준 폴라로이드 끝자락이 살짝 비친다.*
+*가로등 불빛이 창문 커튼 사이로 얇게 스며든다. 책상 위 노트에 끼워 둔 폴라로이드 사진이 문득 떠올랐다.*
 ```
 
 ### `day1_night_sleep_tea`
@@ -4607,7 +4624,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*시계를 확인했다. 새벽 2시 14분. 현관 센서등이 아주 잠깐 켜졌다가 꺼진다.*
+*시계를 확인했다. 새벽 2시 14분. 현관 문틈 아래로 복도 센서등 빛이 아주 잠깐 스몄다가 꺼진다.*
 ```
 
 ### `day1_night_key_4`
@@ -4653,7 +4670,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*미등록 상태로 설정을 열어 보자 항목 세 개가 접힌 채 나왔고 옆에는 작은 체크 표시가 이미 붙어 있었다.*
+*미등록 상태로 설정을 열어 보자 항목 세 개가 접힌 채 나왔고, 전부 '정식 등록 후 활성화 예정'이라고 적혀 있었다.*
 ```
 
 ### `day1_night_app_4`
@@ -4662,7 +4679,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*첫 번째는 실시간 위치였다. 통학길 안전 확인용이라는 설명 아래에 해돋이 학교 주소가 적혀 있었다.*
+*첫 번째는 등하교 안심 위치 확인이었다. 긴급 호출 시에만 사용된다는 설명 아래에 해돋이 학교 주소가 적혀 있었다.*
 ```
 
 ### `day1_night_app_5`
@@ -4671,7 +4688,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*두 번째는 수면 패턴 마이크 감지다. 정식 등록 전인데도 체크가 켜져 있어 설명을 눌러 봤다.*
+*두 번째는 야간 안심 귀가 알림이었고, 세 번째는 체육 수업 연동용 활동량 측정이었다.*
 ```
 
 ### `day1_night_app_6`
@@ -4680,7 +4697,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*기기 안에서 주변 소음을 측정한다는 설명은 길어서 중간부터 잘려 보였다.*
+*아직 학번 등록 전이라 안내 설명만 길게 펼쳐지고 세부 옵션은 회색으로 잠겨 있었다.*
 ```
 
 ### `day1_night_app_7`
@@ -4689,7 +4706,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*심박 동기화 옆에는 연결된 기기 없음이 떠 있었다. 체육 시간에 쓰는 기능일지도 모른다.*
+*활동량 측정 옆에는 연결된 기기 없음이 떠 있었다. 내일 체육 수업이나 학생증 등록 때 쓰는 기능일지도 모른다.*
 ```
 
 ### `day1_night_app_8`
@@ -4698,7 +4715,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*권한 스위치를 밀어 봤다. 손끝은 움직였는데 회색 동그라미는 제자리에 남았다.*
+*권한 스위치를 눌러 봤지만 미등록 안내 팝업만 잠깐 뜨고 회색 동그라미는 움직이지 않았다.*
 ```
 
 ### `day1_night_app_9`
@@ -4725,7 +4742,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*충전선을 꽂자 단자 가까이에 먼지가 한 톨 붙었다. 손톱으로 떼고 화면을 다시 켰다.*
+*충전선을 꽂아 두고 공지 탭을 다시 확인했다.*
 ```
 
 ### `day1_night_app_12`
@@ -4789,7 +4806,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*학생 생활지도 안전 관리 동작 중. 작은 안내가 사라지자 방패 아이콘이 다시 나타났다.*
+*학사 알림 서비스 유지 중. 작은 안내 문구가 지나간 뒤 방패 아이콘이 다시 홈 화면에 남았다.*
 ```
 
 ### `day1_night_app_kill_3`
@@ -4834,7 +4851,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*프로필을 눌렀다. 운동장에서 찍은 얼굴 대신 회색 원이 한참 돌았다.*
+*안 읽음 숫자 1은 그대로고, 프로필을 눌러도 회색 원만 한참 돌았다.*
 ```
 
 ### `day1_night_app_minsu_3`
@@ -4843,7 +4860,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*사진 자리에 뜬 기본 실루엣은 뒤로 갔다가 다시 눌러도 같았다.*
+*결국 기본 실루엣만 다시 떴다.*
 ```
 
 ### `day1_night_app_minsu_4`
@@ -4861,7 +4878,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*답장을 재촉하는 문장은 쓰다 지웠다. 민수는 지금 학원에서 휴대폰을 냈을 시간이었다.*
+*바쁘면 내일 보겠지 싶어 재촉하는 문장은 쓰다 지웠다.*
 ```
 
 ### `day1_night_app_minsu_6`
@@ -4897,7 +4914,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*방패 아이콘의 알림 숫자는 아침에 지우기로 했다. 오늘 새로 익힌 이름이랑 교실 위치만 해도 머리가 꽉 찼다.*
+*내일은 학생증 등록부터 마치고 앱을 마저 정리하기로 했다. 오늘 새로 익힌 이름이랑 교실 위치만 해도 머리가 꽉 찼다.*
 ```
 
 ### `day1_night_riin_msg_1`
@@ -4912,7 +4929,7 @@ _source: `day1_4_night.js / day1_night.json`_
 ### `day1_night_riin_msg_2`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_gentle`_
 
 **리인**
 ```text
@@ -4926,13 +4943,13 @@ _캐릭터: `riin_smile`_
 
 **나**
 ```text
-*방금 티백 하나를 우려 마신 머그컵이 싱크대 옆에 놓여 있었다. 빈 컵 안쪽에서 은은한 꽃 향이 올라왔다.*
+*아까 라면 먹고 우려 마신 머그컵이 책상 한쪽에 놓여 있었다. 식은 찻잔에서도 옅은 꽃 향이 올라왔다.*
 ```
 
 ### `day1_night_riin_msg_4`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_pleased`_
 
 **리인**
 ```text
@@ -5035,11 +5052,11 @@ _source: `day1_4_night.js / day1_night.json`_
 ### `day1_night_yuna_msg_2`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_serious`_
 
 **유나**
 ```text
-선배, 혹시라도 늦은 시간에 구관 쪽은 가지 마세요. 밤에는 순찰 돌거든요.
+선배, 혹시라도 저녁 늦게는 구관 쪽 가지 마세요. 낡은 건물이라 해 지면 불도 다 끄고 문 잠그거든요.
 ```
 
 ### `day1_night_yuna_msg_3`
@@ -5049,13 +5066,13 @@ _캐릭터: `yuna_normal`_
 
 **나**
 ```text
-*시계를 보니 벌써 잘 시간이다. 아까 구관에 들른다고 하더니, 거기가 좀 위험해서 미리 말해 주는 모양이다.*
+*시계를 보니 벌써 잘 시간이다. 아까 구관에 들른다고 하더니, 어둡고 낡아서 미리 말해 주는 모양이다.*
 ```
 
 ### `day1_night_yuna_msg_4`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_shy`_
 
 **유나**
 ```text
@@ -5079,7 +5096,7 @@ _캐릭터: `yuna_normal`_
 
 **유나**
 ```text
-구관 가는 길은 애들한테 물어보면 헷갈리게 알려 줄 때가 많아요. 내일 낮에 저한테 물어보세요.
+구관 사진부실 가는 길은 애들한테 물어보면 헷갈리게 알려 줄 때가 많아요. 내일 낮에 저한테 물어보세요.
 ```
 
 ### `day1_night_yuna_msg_7`
@@ -5114,13 +5131,13 @@ _캐릭터: `yuna_normal`_
 
 **선택지**
 1. 길은 내일 너한테 물어볼게
-2. 순찰 끝나는 시간은 알아?
+2. 그 건물 문 몇 시에 닫는지 알아?
 3. 알려줘서 고마워. 잘 자
 
 ### `day1_night_yuna_msg_ask_1`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -5130,11 +5147,11 @@ _캐릭터: `yuna_normal`_
 ### `day1_night_yuna_msg_time_1`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_shy`_
 
 **유나**
 ```text
-그건 저도 잘 몰라요. 오늘은 늦었으니까 그냥 주무세요, 선배. 저도 이제 끌게요.
+글쎄요, 여섯 시쯤이면 잠기는 것 같긴 한데… 오늘은 늦었으니까 얼른 주무세요, 선배.
 ```
 
 ### `day1_night_yuna_msg_bye_1`
@@ -5178,7 +5195,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day1_night_eunsu_msg_4`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_smile`_
 
 **은수**
 ```text
@@ -5198,7 +5215,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day1_night_eunsu_msg_6`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_warm`_
 
 **은수**
 ```text
@@ -5236,14 +5253,14 @@ _캐릭터: `eunsu_gentle`_
 ```
 
 **선택지**
-1. 덕분에 덜 헤맸어요. 내일 뵐게요
+1. 첫날이라 정신없었는데 챙겨 주셔서 감사해요. 내일 뵐게요
 2. 안전 앱 권한은 내일 여쭤봐도 돼요?
 3. 네, 선생님도 푹 쉬세요
 
 ### `day1_night_eunsu_msg_kind_1`
 
 _source: `day1_4_night.js / day1_night.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_close`_
 
 **은수**
 ```text
@@ -5266,7 +5283,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*인사 뒤에 꽃 이모티콘이 붙었다. 알람을 맞추고 휴대폰을 뒤집었다.*
+*내 인사 아래로 선생님의 꽃 이모티콘 답장이 곧바로 떴다. 알람을 맞추고 휴대폰을 뒤집었다.*
 ```
 
 ### `day1_history_callback_1`
@@ -5275,7 +5292,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*문득 책상 위에 올려둔 캐모마일 티백 봉투에 눈이 갔다. 리인 선생님도 첫날엔 잠을 설칠 수 있다고 했었다.*
+*책상 위에 올려둔 작은 약봉투에 눈이 갔다. 하얀 종이 너머로 캐모마일 티백 두 개가 비쳐 보였다.*
 ```
 
 ### `day1_history_callback_2`
@@ -5284,7 +5301,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*잠시 화면에서 눈을 떼니 아까 라면 먹고 마신 뒤 치워 둔 빈 우유 팩이 책상 한쪽에 보였다. 아침에 세아가 건네주며 웃던 얼굴이 떠올랐다.*
+*가방 옆주머니를 정리하다 아침에 세아가 줬던 우유 빨대 껍질이 손에 잡혔다. 첫날부터 꽤 잘 챙겨 주는 애였다.*
 ```
 
 ### `day1_history_callback_3`
@@ -5293,7 +5310,7 @@ _source: `day1_4_night.js / day1_night.json`_
 
 **나**
 ```text
-*화면을 다시 켜니 낮에 학교 구석구석을 찍고 다니던 유나가 문득 떠올랐다. 학교 사정에 밝아 보이던데, 앱 쓰다 헷갈리는 게 있으면 내일 물어봐도 되겠다.*
+*화면을 다시 켜니 낮에 학교 구석구석을 찍고 다니던 유나가 떠올랐다. 사진부 일로 구관도 자주 오간다던데, 길이나 동선이 헷갈리면 내일 물어봐도 되겠다.*
 ```
 
 ### `day1_history_callback_4`
@@ -5389,7 +5406,7 @@ _source: `day2_1_morning.js / day2_morning.json`_
 
 **나**
 ```text
-*세아에게서 새벽 1시 3분에 온 메시지가 떠 있다. '잘 자' 알림이 배터리 부족 경고 바로 위에 남아 있다.*
+*세아에게서 새벽 1시 3분에 온 메시지가 떠 있다. '잘 자' 알림 바로 아래에 안전 앱 백그라운드 실행 알림도 남아 있다.*
 ```
 
 ### `day2_morning_wakeup_7`
@@ -5425,7 +5442,7 @@ _캐릭터: `sea_smile`_
 ### `day2_morning_gate_3`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -5449,7 +5466,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-*세아는 운동화 앞코를 보도블록에 툭 털더니 대답 대신 내 옆에 나란히 선다.*
+*세아는 운동화 앞코를 보도블록에 툭 털더니 아무 말 없이 내 옆에 나란히 섰다.*
 ```
 
 ### `day2_morning_walk_1`
@@ -5495,7 +5512,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_walk_5`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_serious`_
 
 **세아**
 ```text
@@ -5505,7 +5522,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_walk_6`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_serious`_
 
 **나**
 ```text
@@ -5515,11 +5532,11 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_walk_7`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
-오늘 도시락 넉넉히 싸 왔어. 점심때 같이 먹자.
+어제 얘기한 도시락 싸 왔어. 점심때 같이 먹자.
 ```
 
 ### `day2_morning_walk_8`
@@ -5529,23 +5546,23 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-이렇게까지 챙겨줘도 돼? 아침부터 기다려 준 것만으로도 고마운데.
+진짜 챙겨 온 거야? 아침부터 기다려 준 것만으로도 고마운데.
 ```
 
 ### `day2_morning_walk_9`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
-마침 양이 자꾸 남거든. 버리긴 아깝잖아.
+약속했잖아. 양도 넉넉히 싸 왔어.
 ```
 
 ### `day2_morning_walk_10`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **나**
 ```text
@@ -5575,7 +5592,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_walk_13`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -5585,7 +5602,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_walk_14`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -5617,23 +5634,25 @@ _캐릭터: `sea_smile`_
 ### `day2_morning_walk_17`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
-*세아가 재생목록을 넘기던 엄지를 화면 위에 멈춘다.*
+*세아가 재생목록을 넘기던 엄지를 화면 위에 멈췄다.*
 
-내가 하트 눌렀는지는 어떻게 알았어? 그건 네 휴대폰이잖아.
+내가 하트 눌렀는지는 어떻게 알았어? 네 휴대폰이잖아.
+
+*세아가 잠깐 뜸을 들이더니 웃으며 화면을 껐다. 어제 쉬는 시간에 내가 흥얼거리는 걸 들어서 착각한 모양이라고 둘러댔다.*
 ```
 
 ### `day2_morning_deja4_1`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_배경: `hallway` / 캐릭터: `sea_normal`_
+_배경: `corridor` / 캐릭터: `sea_normal`_
 
 **나**
 ```text
-*세아가 화면을 끄며 웃어넘겼다. 현관을 지나 복도 계단을 오르자 입안이 바짝 말랐다.*
+*세아는 대수롭지 않다는 듯 먼저 걸음을 뗐다. 현관을 지나 복도를 걷자 입안이 바짝 말랐다.*
 ```
 
 ### `day2_morning_deja4_2`
@@ -5653,7 +5672,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-*말을 꺼내기 전에 발이 먼저 2층 계단 쪽으로 꺾여 있었다.*
+*말을 꺼내기도 전에 발이 1층 복도 모퉁이 자판기 쪽으로 먼저 꺾였다.*
 ```
 
 ### `day2_morning_deja4_4`
@@ -5669,7 +5688,7 @@ _캐릭터: `sea_normal`_
 **선택지**
 1. 세아와 웃어넘긴다
 2. 자판기를 다시 확인한다
-3. 그냥 기분 탓인지 곱씹어 본다
+3. 지나온 복도를 다시 돌아본다
 
 ### `day2_morning_deja4_5`
 
@@ -5678,7 +5697,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-*복도 표지판은 반대편 벽에 붙어 있다. 그쪽을 확인하기도 전에 지갑을 꺼내고 있었다.*
+*반대편 벽의 복도 표지판을 확인하기도 전에 이미 주머니에서 지갑을 꺼내고 있었다.*
 ```
 
 ### `day2_morning_deja4_6`
@@ -5694,7 +5713,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_class_1`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_serious`_
 
 **세아**
 ```text
@@ -5728,9 +5747,7 @@ _캐릭터: `eunsu_normal`_
 
 **나**
 ```text
-*출석부가 한 장 넘어갈 때쯤 뒤쪽에서 의자 다리가 짧게 끌렸다. 돌아보자 명찰에 '설화'라고 적힌 뒷자리 여학생이 그대로 앉아 있었다.*
-
-선생님, 뒤에 한 명 이름 빠진 거 아니에요? 방금 안 부르신 것 같아서요.
+*출석부가 한 장 넘어갈 때쯤 뒤쪽에서 의자 다리가 짧게 끌렸다. 돌아보자 명찰에 '설화'라고 적힌 뒷자리 여학생이 그대로 앉아 있었지만, 막 손을 들려던 순간 종이 넘기는 소리가 겹쳤다.*
 ```
 
 ### `day2_morning_class_5`
@@ -5841,7 +5858,7 @@ _캐릭터: `sea_normal`_
 
 **세아**
 ```text
-좋다. 내가 슬라이드 만들까?
+좋아. 그럼 발표 메모는 내가 정리할까?
 ```
 
 ### `day2_morning_pres_9`
@@ -5851,7 +5868,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-그럼 내가 발표할게. 네가 슬라이드 맡고 자료는 셋이 나눠서 찾을까?
+그럼 내가 발표할게. 네가 발표 메모 맡고 자료는 셋이 나눠서 찾을까?
 ```
 
 ### `day2_morning_pres_10`
@@ -5871,9 +5888,9 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*세아가 엄지를 든다. 노트 맨 위에는 벌써 '도서관 발표 - {name}'이라고 적혀 있다.*
+*세아가 엄지를 든다. 노트 맨 위에는 '도서관 발표 - {name}' 아래로 이미 목차 세 줄이 반듯하게 적혀 있다.*
 
-제목부터 적었네? 결정 빠르다.
+언제 다 적었어? 결정 빠르다.
 ```
 
 ### `day2_morning_pres_12`
@@ -5883,7 +5900,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*준비 시간이 끝나고 우리 조 발표 차례가 왔다. 앞에 나가자마자 준비한 말이 막힘없이 나왔고, 세아는 다음 문장으로 넘어가기 전에 눈짓으로 맞춰 줬다.*
+*짧은 정리 시간이 끝나고 우리 조 차례가 왔다. 준비한 요약지를 훑으며 말하자 흐름이 막힘없이 이어졌고, 세아는 다음 문장으로 넘어가기 전에 눈짓으로 맞춰 줬다.*
 ```
 
 ### `day2_morning_deja5_1`
@@ -5938,7 +5955,7 @@ _캐릭터: `eunsu_warm`_
 ### `day2_morning_deja5_6`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_close`_
 
 **나**
 ```text
@@ -5948,7 +5965,7 @@ _캐릭터: `eunsu_warm`_
 ### `day2_morning_deja5_7`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_close`_
 
 **나**
 ```text
@@ -5968,7 +5985,7 @@ _캐릭터: `eunsu_warm`_
 ### `day2_morning_deja5_11`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_smile`_
 
 **나**
 ```text
@@ -5998,7 +6015,7 @@ _캐릭터: `seolhwa_quiet`_
 ### `day2_morning_seolhwa_4`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `seolhwa_quiet`_
+_캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -6012,7 +6029,7 @@ _캐릭터: `seolhwa_quiet`_
 
 **나**
 ```text
-*옆자리 아이가 떠들며 뒤를 흘긋 봤지만 시선은 설화보다 조금 오른쪽을 스쳐 지나갔다. 그때 들어온 선생님이 교탁을 두드리며 "자, 집중!" 하고 외쳐서 결국 다시 앞을 봤다.*
+*옆자리 아이가 장난을 치다 뒤를 흘긋 봤지만 시선은 설화보다 조금 오른쪽을 스쳐 지나갔다. 그때 들어온 선생님이 교탁을 두드리며 "자, 집중!" 하고 외쳐서 결국 다시 앞을 봤다.*
 ```
 
 ### `day2_broadcast_1`
@@ -6030,7 +6047,7 @@ _source: `day2_1_morning.js / day2_lunch.json`_
 
 **나**
 ```text
-*잡음 사이로 낮게 웅얼거리는 소리가 뚝뚝 끊겨 나왔다. 숫자 같기도, 이름 같기도 했다.*
+*잡음 사이로 낮게 웅얼거리는 소리가 세 번, 일정한 간격으로 끊겨 나왔다. 숫자 같기도, 이름 같기도 했다.*
 ```
 
 ### `day2_broadcast_3`
@@ -6066,15 +6083,15 @@ _source: `day2_1_morning.js / day2_lunch.json`_
 
 **나**
 ```text
-*스피커에서 작은 울림만 남고 교실이 다시 소란스러워졌다.
+*은수 선생님이 방송 당번인지 교실 앞 스피커에 짧은 여운만 남고 금세 소란스러워졌다.*
 
-주변 아이들은 아무 일 없었다는 듯 휴대폰을 챙겨 자리에서 일어났다. 누군가는 방금 전까지 하던 농담을 마저 이었다.*
+*주변 아이들은 아무 일 없었다는 듯 휴대폰을 챙겨 일어났다.*
 ```
 
 ### `day2_broadcast_6`
 
 _source: `day2_1_morning.js / day2_lunch.json`_
-_캐릭터: `seolhwa_quiet`_
+_캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -6104,7 +6121,7 @@ _배경: `classroom` / 캐릭터: `sea_normal`_
 ### `day2_morning_pen_2`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -6118,7 +6135,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-*세아가 필통 뚜껑을 내 쪽으로 돌려 줬다.*
+*세아가 지퍼를 열어 필통을 내 쪽으로 돌려 줬다.*
 ```
 
 **선택지**
@@ -6133,7 +6150,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-*필통 안쪽에 들어 있던 검은 볼펜을 꺼내 쥐는 순간, 엄지가 닿는 고무 그립이 안쪽으로 얇게 눌려 있는 게 느껴졌다.*
+*필통 안쪽에 놓인 검은 볼펜을 집어 드는 순간, 엄지가 닿는 고무 그립이 안쪽으로 얇게 눌려 있는 게 느껴졌다.*
 ```
 
 ### `day2_morning_pen_5`
@@ -6143,13 +6160,13 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-*세아가 쓰던 걸 섞어 넣었나. 종이 포장은 새것이라 접힌 자국도 없었다.*
+*세아가 쓰던 걸 섞어 넣었나. 볼펜 비닐 마개는 뜯긴 상태인데 필통 자체는 새것이었다.*
 ```
 
 ### `day2_morning_pen_6`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -6173,7 +6190,7 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-*볼펜 심을 눌렀다 다시 빼 종이에 이름을 적었다. 손목 각도를 맞추니 필통을 놓은 방향이 눈에 들어왔다.*
+*볼펜 끝을 눌러 심을 꺼낸 뒤 종이에 내 이름을 적었다. 손목 각도를 맞추다 보니 세아가 필통을 내 책상 왼쪽 모서리에 놓아 둔 게 눈에 들어왔다.*
 ```
 
 ### `day2_morning_pen_choice`
@@ -6213,7 +6230,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_pen_left_3`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_stare`_
 
 **세아**
 ```text
@@ -6233,7 +6250,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_pen_tease_1`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_normal`_
 
 **나**
 ```text
@@ -6283,7 +6300,7 @@ _캐릭터: `sea_normal`_
 ### `day2_morning_pen_right_2`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -6313,7 +6330,7 @@ _배경: `corridor` / 캐릭터: `yuna_normal`_
 ### `day2_morning_pen_yuna_2`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_배경: `corridor` / 캐릭터: `yuna_normal`_
+_배경: `corridor` / 캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -6333,7 +6350,7 @@ _배경: `corridor` / 캐릭터: `yuna_normal`_
 ### `day2_morning_pen_yuna_4`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_배경: `corridor` / 캐릭터: `yuna_normal`_
+_배경: `corridor` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -6343,7 +6360,7 @@ _배경: `corridor` / 캐릭터: `yuna_normal`_
 ### `day2_morning_pen_yuna_5`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_배경: `corridor` / 캐릭터: `yuna_normal`_
+_배경: `corridor` / 캐릭터: `yuna_shy`_
 
 **유나**
 ```text
@@ -6373,11 +6390,11 @@ _배경: `corridor` / 캐릭터: `yuna_normal`_
 ### `day2_morning_pen_yuna_8`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_배경: `corridor` / 캐릭터: `yuna_normal`_
+_배경: `corridor` / 캐릭터: `yuna_smile`_
 
 **유나**
 ```text
-수업 끝나고 봬요, 선배. 펜은 잃어버리지 마시고요.
+필통 잘 챙기시고요. 수업 끝나고 봬요, 선배.
 ```
 
 ### `day2_morning_pen_eunsu_1`
@@ -6387,13 +6404,13 @@ _배경: `corridor` / 캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*복도 창가에서 선생님과 마주쳤다. 출석부 위에 분필 상자를 올린 채 한 손으로 붙들고 있었다.*
+*새 필통을 사물함에 넣으러 복도로 나갔다가 창가에서 선생님과 마주쳤다. 출석부 위에 분필 상자를 올린 채 한 손으로 붙들고 있었다.*
 ```
 
 ### `day2_morning_pen_eunsu_2`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_배경: `corridor` / 캐릭터: `eunsu_gentle`_
+_배경: `corridor` / 캐릭터: `eunsu_warm`_
 
 **은수**
 ```text
@@ -6413,7 +6430,7 @@ _배경: `corridor` / 캐릭터: `eunsu_gentle`_
 ### `day2_morning_pen_eunsu_4`
 
 _source: `day2_1_morning.js / day2_morning.json`_
-_배경: `corridor` / 캐릭터: `eunsu_gentle`_
+_배경: `corridor` / 캐릭터: `eunsu_normal`_
 
 **은수**
 ```text
@@ -6447,7 +6464,7 @@ _배경: `corridor` / 캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*볼펜 끝에 붙일 종이를 얻어 이름을 다 쓰자 선생님이 가위까지 건넸다.*
+*선생님이 출석부에 끼워 둔 작은 견출지 한 장을 떼어 주셨다. 거기에 이름을 적어 펜대에 둘러 붙였다.*
 ```
 
 ### `day2_morning_pen_eunsu_8`
@@ -6457,7 +6474,7 @@ _배경: `classroom`_
 
 **나**
 ```text
-*선생님께 가위를 돌려드리고 교실 자리로 돌아왔다. 예비종이 울려 세아와 나란히 앞을 봤다.*
+*예비종이 울려 선생님께 인사하고 교실로 들어왔다. 자리로 돌아가 세아와 나란히 앞을 봤다.*
 ```
 
 ### `day2_history_callback_5`
@@ -6466,7 +6483,7 @@ _source: `day2_1_morning.js / day2_morning.json`_
 
 **나**
 ```text
-*민수 대화창을 한 번 더 열어 봤다. 아직도 숫자 1이 그대로라 바로 화면을 껐다.*
+*대화창을 올려 보자 어젯밤 마지막으로 읽어 둔 이전 내역까지 그대로 남아 있어 바로 화면을 껐다.*
 ```
 
 ### `day2_history_callback_6`
@@ -6563,7 +6580,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-먹는 사람 있으면 덜 남잖아.
+네가 어제 좋아한다고 했잖아. 일찍 눈이 떠져서 싸 봤어.
 ```
 
 ### `day2_lunch_sea_4`
@@ -6599,7 +6616,7 @@ _캐릭터: `sea_normal`_
 ### `day2_lunch_sea_7`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_sad`_
 
 **세아**
 ```text
@@ -6609,7 +6626,7 @@ _캐릭터: `sea_normal`_
 ### `day2_lunch_sea_8`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_sad`_
 
 **나**
 ```text
@@ -6619,11 +6636,11 @@ _캐릭터: `sea_normal`_
 ### `day2_lunch_sea_9`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_sad`_
 
 **세아**
 ```text
-도시락 칸 하나가 늘 비어 있거든. 오늘은 거기 채운 것뿐이야.
+어제 재료 사 둔 게 남았거든. 버리긴 아깝잖아.
 ```
 
 ### `day2_lunch_sea_10`
@@ -6715,13 +6732,13 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-안 될 거 있어?
+당연하지, 나도 좋지.
 ```
 
 ### `day2_lunch_sea_19`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -6731,7 +6748,7 @@ _캐릭터: `sea_smile`_
 ### `day2_lunch_sea_20`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_shy`_
 
 **나**
 ```text
@@ -6753,11 +6770,11 @@ _캐릭터: `sea_normal`_
 ### `day2_lunch_sea_22`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_serious`_
 
 **나**
 ```text
-*무심코 눈이 간 잠금화면 음악 위젯에 날짜로 된 재생목록 이름과 가사 한 줄이 스쳤다. '밤이 이름을 지우기 전에…' 세아가 곧장 휴대폰을 엎었다.*
+*무심코 눈이 간 잠금화면 음악 위젯에 반복되는 4월 날짜 이름의 재생목록과 가사 한 줄이 스쳤다. '4월이 지나기 전에 다시 만나…' 세아가 곧장 휴대폰을 엎었다.*
 ```
 
 ### `day2_lunch_sea_23`
@@ -6777,7 +6794,9 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
-생각보다 좋네.
+*세아가 이어폰 줄을 두 손가락에 천천히 감는다.*
+
+생각보다 좋네. 다른 곡도 궁금해졌어.
 ```
 
 ### `day2_lunch_sea_25`
@@ -6787,9 +6806,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*세아가 이어폰 줄을 두 손가락에 천천히 감는다.*
-
-노래 잘 들었어. 다른 곡도 궁금해졌네.
+*세아가 고개를 살짝 기울이며 웃었다. 도시락 가방 지퍼를 닫는 손놀림이 한결 가벼웠다.*
 ```
 
 ### `day2_lunch_yuna_1`
@@ -6799,13 +6816,13 @@ _배경: `library` / 캐릭터: `yuna_shy`_
 
 **나**
 ```text
-*도서관 구석에서 유나가 카메라를 만지작거린다. 옆에는 과자 봉지가 놓여 있다.*
+*세아에게는 잠깐 볼일이 있다고 메시지를 남기고 도서관으로 왔다. 구석 자리에서 유나가 카메라를 만지작거린다. 옆에는 과자 봉지가 놓여 있다.*
 ```
 
 ### `day2_lunch_yuna_2`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_smile`_
 
 **유나**
 ```text
@@ -6865,13 +6882,11 @@ _캐릭터: `yuna_normal`_
 ### `day2_lunch_yuna_8`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_smile`_
 
 **나**
 ```text
-*화면 속 고양이 얼굴이 둥글다.*
-
-확대하니까 더 동그랗네. 이 얼굴 찍으려고 기다린 거야?
+*화면 속 고양이 얼굴이 둥글다. 확대해 보니 볼살이 더 통통해 보인다.*
 ```
 
 ### `day2_lunch_yuna_9`
@@ -6897,7 +6912,7 @@ _캐릭터: `yuna_normal`_
 ### `day2_lunch_yuna_11`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_shy`_
 
 **유나**
 ```text
@@ -6927,7 +6942,7 @@ _캐릭터: `yuna_normal`_
 ### `day2_lunch_yuna_14`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_serious`_
 
 **나**
 ```text
@@ -6949,7 +6964,7 @@ _캐릭터: `yuna_serious`_
 ### `day2_lunch_yuna_16`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_serious`_
 
 **나**
 ```text
@@ -6981,7 +6996,7 @@ _캐릭터: `yuna_normal`_
 ### `day2_lunch_yuna_19`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_shy`_
 
 **유나**
 ```text
@@ -6991,7 +7006,7 @@ _캐릭터: `yuna_normal`_
 ### `day2_lunch_yuna_20`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_serious`_
 
 **나**
 ```text
@@ -7033,7 +7048,7 @@ _캐릭터: `yuna_normal`_
 ### `day2_lunch_yuna_24`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_shy`_
 
 **나**
 ```text
@@ -7049,6 +7064,8 @@ _배경: `nurse_office` / 캐릭터: `riin_gentle`_
 
 **리인**
 ```text
+*세아에게는 잠깐 볼일이 있다고 메시지를 남기고 보건실에 들렀다.*
+
 전학생이라 아직 건강 기록이 없네. 간단하게 검사부터 하자.
 ```
 
@@ -7059,7 +7076,7 @@ _캐릭터: `riin_gentle`_
 
 **나**
 ```text
-혈압이랑 시력, 몸무게만 재는 거죠?
+*리인 선생님이 서랍에서 새 기록지와 청진기를 꺼내 들었다.*
 ```
 
 ### `day2_lunch_riin_3`
@@ -7102,14 +7119,12 @@ _캐릭터: `riin_normal`_
 **나**
 ```text
 *선생님이 기록지 두 번째 장을 넘기고 혈압 숫자 아래 빈칸을 하나씩 채운다.*
-
-기록할 게 많네요. 검사는 금방 끝났는데.
 ```
 
 ### `day2_lunch_riin_7`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_serious`_
 
 **리인**
 ```text
@@ -7163,13 +7178,13 @@ _캐릭터: `riin_normal`_
 
 **나**
 ```text
-어제 꿈을 꾸긴 했어요. 깨고 나니 베개가 좀 축축했어요.
+꿈을 꾼 것 같기도 한데 기억이 잘 안 나요. 새벽에 현관 쪽에서 딸깍 소리가 나서 잠깐 깼던 것만 생각나요.
 ```
 
 ### `day2_lunch_riin_13`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -7179,7 +7194,7 @@ _캐릭터: `riin_normal`_
 ### `day2_lunch_riin_14`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_serious`_
 
 **리인**
 ```text
@@ -7193,7 +7208,7 @@ _캐릭터: `riin_normal`_
 
 **나**
 ```text
-네.
+검사는 다 끝난 거죠?
 ```
 
 ### `day2_lunch_riin_16`
@@ -7203,9 +7218,7 @@ _캐릭터: `riin_gentle`_
 
 **나**
 ```text
-*검사가 끝나고 나가려는데 리인 선생님이 캐비닛에서 차를 꺼냈다.*
-
-검사는 다 끝난 거죠?
+*선생님이 고개를 끄덕이며 캐비닛 쪽으로 몸을 돌렸다.*
 ```
 
 ### `day2_lunch_riin_17`
@@ -7315,7 +7328,7 @@ _캐릭터: `riin_normal`_
 ### `day2_lunch_riin_27`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
@@ -7351,13 +7364,13 @@ _배경: `stairway`_
 
 **나**
 ```text
-*옥상으로 향하는 계단을 오르는데 층계참에서 목소리가 들려왔다.*
+*세아에게는 잠깐 볼일이 있다고 메시지를 남기고 옥상으로 올라갔다. 계단 층계참 쪽에서 낮은 통화 소리가 들려왔다.*
 ```
 
 ### `day2_lunch_rooftop_2`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_serious`_
 
 **은수**
 ```text
@@ -7411,7 +7424,7 @@ _캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*은수 선생님은 가볍게 웃으며 계단 아래로 내려갔다. 손에 쥔 휴대폰 화면이 꺼지기 직전, 최근 통화 목록에 찍힌 '00:00'이 언뜻 보였다.*
+*은수 선생님은 가볍게 웃으며 계단 아래로 내려갔다. 손에 쥔 휴대폰 화면이 꺼지기 직전, 발신란 대신 통화 녹음 아이콘과 '관리팀'이라는 글자가 언뜻 보였다.*
 ```
 
 ### `day2_lunch_rooftop_8`
@@ -7421,7 +7434,7 @@ _배경: `rooftop`_
 
 **나**
 ```text
-*옥상에 올라오자 시원한 바람이 불었다. 난간에 기대 편의점 삼각김밥 포장을 뜯었다.*
+*옥상에 올라오자 시원한 바람이 불었다. 난간에 기대 아침에 매점에서 사 둔 단팥빵 봉지를 뜯었다.*
 ```
 
 ### `day2_lunch_rooftop_9`
@@ -7439,7 +7452,7 @@ _source: `day2_2_lunch.js / day2_lunch.json`_
 
 **나**
 ```text
-*아무도 없는 옥상은 바람 소리만 들릴 정도로 조용했다. 삼각김밥을 천천히 씹으며 먼 산을 바라봤다.*
+*아무도 없는 옥상은 바람 소리만 들릴 정도로 조용했다. 단팥빵을 천천히 씹으며 먼 산을 바라봤다.*
 ```
 
 ### `day2_lunch_rooftop_10`
@@ -7448,7 +7461,7 @@ _source: `day2_2_lunch.js / day2_lunch.json`_
 
 **나**
 ```text
-*다 먹은 포장지를 접다가 유통기한 칸에 찍힌 '5일'이라는 글자에 눈이 멈췄다. 아까 계단에서 들은 말도 똑같이 5일이었다.*
+*빵을 다 먹고 주머니에서 학생 안내문을 꺼내 접다가 '전학생 적응 관찰 기간: 5일'이라는 문장에 눈이 멈췄다. 아까 계단에서 들은 말도 똑같이 5일이었다.*
 ```
 
 ### `day2_lunch_rooftop_10a`
@@ -7585,7 +7598,7 @@ _캐릭터: `sea_normal`_
 ### `day2_lunch_sea_tkt_2`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_serious`_
 
 **지문**
 ```text
@@ -7793,7 +7806,7 @@ _캐릭터: `yuna_normal`_
 
 **나**
 ```text
-사진부실은 어디 있어? 본관 안내도에는 안 보이던데.
+사진부실은 정확히 어느 쪽에 있어? 안내도에는 안 보이던데.
 ```
 
 ### `day2_lunch_yuna_map_9`
@@ -7809,7 +7822,7 @@ _캐릭터: `yuna_normal`_
 ### `day2_lunch_yuna_map_10`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `yuna_shy`_
+_캐릭터: `yuna_normal`_
 
 **나**
 ```text
@@ -7823,7 +7836,7 @@ _캐릭터: `yuna_serious`_
 
 **유나**
 ```text
-바깥보다 안쪽이 더 안전해요. 문만 잠그면 아무도 안 내려오니까요.
+안쪽이 제일 편해요. 문만 닫아 두면 아무도 안 내려오거든요.
 ```
 
 ### `day2_lunch_yuna_map_12`
@@ -7883,7 +7896,7 @@ _캐릭터: `riin_normal`_
 ### `day2_lunch_riin_pls_3`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `riin_gentle`_
+_캐릭터: `riin_strained_smile`_
 
 **지문**
 ```text
@@ -7913,11 +7926,11 @@ _캐릭터: `riin_normal`_
 ### `day2_lunch_riin_pls_6`
 
 _source: `day2_2_lunch.js / day2_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **리인**
 ```text
-인쇄가 흐려서 덧쓴 거야. 눈이 참 빠르네, {name}.
+작년 기록지를 이면지로 쓰려다 섞였네. 눈이 참 빠르네, {name}.
 ```
 
 ### `day2_lunch_riin_pls_7`
@@ -7937,7 +7950,7 @@ _캐릭터: `riin_normal`_
 
 **나**
 ```text
-방금 말하다가 문득 떠올랐는데, 어젯밤에 어두운 학교 복도를 걷는 꿈을 꾼 것 같아요. 문마다 잠겨 있고 비상등만 켜져 있던…
+방금 종이 보니까 어젯밤 일이 떠올라서요. 새벽에 천장만 보고 있다가 현관 쪽에서 딸깍거리는 소리를 들은 것 같거든요…
 ```
 
 ### `day2_lunch_riin_pls_9`
@@ -7947,7 +7960,7 @@ _캐릭터: `riin_serious`_
 
 **지문**
 ```text
-*리인 선생님이 찻잔을 싱크대에 내려놓다 동작을 멈췄다.*
+*소파에서 일어난 리인 선생님이 찻잔을 싱크대에 내려놓다 동작을 멈췄다.*
 ```
 
 ### `day2_lunch_riin_pls_10`
@@ -7967,7 +7980,7 @@ _캐릭터: `riin_normal`_
 
 **나**
 ```text
-아니요, 중간에 종소리가 나서 깼어요.
+아니요, 그냥 잠결에 문 쪽 소리 듣고 깼어요.
 ```
 
 ### `day2_lunch_riin_pls_12`
@@ -8036,7 +8049,7 @@ _source: `day2_2_lunch.js / day2_lunch.json`_
 
 **지문**
 ```text
-*발등 쪽에 매직으로 쓴 이름 자국이 비에 검게 번져 있었다.*
+*발등 쪽에 검게 번진 글씨 자국 같은 게 어렴풋이 보였다.*
 ```
 
 ### `day2_lunch_rooftop_stp_5`
@@ -8045,7 +8058,7 @@ _source: `day2_2_lunch.js / day2_lunch.json`_
 
 **지문**
 ```text
-*더 자세히 보려는데 3층 교무실 창문이 닫히며 유리창에 햇빛이 반사됐다.*
+*더 자세히 보려는데 2층 교무실 창문이 닫히며 유리창에 햇빛이 반사됐다.*
 ```
 
 ### `day2_lunch_rooftop_stp_6`
@@ -8141,7 +8154,7 @@ _캐릭터: `eunsu_warm`_
 
 **은수**
 ```text
-방과 후에 잠깐 시간 괜찮니? 내일부터 급식실 QR코드가 바뀌거든.
+방과 후에 잠깐 시간 괜찮아? 내일부터 급식실 QR코드가 바뀌거든.
 ```
 
 ### `day2_after_eunsu_2`
@@ -8161,7 +8174,7 @@ _캐릭터: `eunsu_warm`_
 
 **나**
 ```text
-*앱 스토어에 '한울 스마트 캠퍼스', 별점 4.8점.*
+*앱 스토어에 '해돋이 스마트 캠퍼스', 별점 4.8점.*
 
 어제 가설치해 둔 안전 앱이랑 합쳐지는 거네요. 이거 맞죠?
 ```
@@ -8195,9 +8208,7 @@ _캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*선생님에게 받은 포스트잇에는 숫자 여섯 자리 아래 작은 체크 표시가 이미 그어져 있다. 그 번호를 앱에 입력했다.*
-
-들어왔어요. 이제 어디를 누르면 돼요?
+*선생님에게 받은 포스트잇에는 숫자 여섯 자리 아래 작은 체크 표시가 이미 그어져 있다. 번호를 입력하자 은수 선생님이 손가락으로 화면 아래를 짚었다.*
 ```
 
 ### `day2_after_eunsu_7`
@@ -8207,9 +8218,7 @@ _캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*학번을 입력하자 권한 요청이 연달아 떴다.*
-
-위치랑 알림까지 다 켜야 학생증 QR이 활성화되네요.
+*학번을 입력하자 권한 요청 창이 연달아 떴다. 위치와 알림을 켜야 학생증 QR이 활성화된다고 적혀 있다.*
 ```
 
 ### `day2_after_eunsu_8`
@@ -8219,15 +8228,20 @@ _캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*권한 창 아래 회색 스크롤 바가 남아 있다.*
+*창 아래 회색 스크롤 바가 남아 있다.*
 
-아래에 더 있네요. 이걸 다 켜야 해요?
+아래에 항목이 더 있는데, 이것도 다 켜야 해요?
 ```
 
 ### `day2_after_eunsu_choice`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
 _캐릭터: `eunsu_gentle`_
+
+**지문**
+```text
+*권한 허용 창이 떠 있다. 어떻게 설정할까?*
+```
 
 **선택지**
 1. 모든 권한 허용
@@ -8265,7 +8279,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 ### `day2_after_limit_2`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_serious`_
 
 **은수**
 ```text
@@ -8275,7 +8289,7 @@ _캐릭터: `eunsu_normal`_
 ### `day2_after_limit_3`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
@@ -8299,7 +8313,7 @@ _캐릭터: `eunsu_gentle`_
 
 **지문**
 ```text
-*결국 '항상 허용'을 눌렀다. 회색 토글이 파란색으로 바뀌자 앱 하단의 '안전 상태' 표시가 곧바로 초록색이 됐다.*
+*결국 '앱 사용 중에만 허용'을 골랐다. 은수 선생님은 더 재촉하지 않고 고개만 끄덕였고, 화면 상단에는 '등록 확인' 배지가 떴다.*
 ```
 
 ### `day2_after_sea_start`
@@ -8361,7 +8375,7 @@ _캐릭터: `sea_smile`_
 ```text
 *책상 위에 종이 뭉치가 수북하게 쌓여 있다.*
 
-이게 다 체육대회 서류야? 생각보다 양이 꽤 많네.
+이게 다 반별 신청서야? 생각보다 양이 꽤 많네.
 ```
 
 ### `day2_after_sea_6`
@@ -8391,7 +8405,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-그래? 신청서 날짜별로 정리해 줄 수 있어?
+그래? 신청서 종목별로 정리해 줄 수 있어?
 ```
 
 ### `day2_after_sea_9`
@@ -8403,13 +8417,13 @@ _캐릭터: `sea_smile`_
 ```text
 *세아는 행사 프로그램을 정리하고 나는 신청서를 분류했다. 종이 넘기는 소리가 둘 사이에서 일정하게 이어졌다.*
 
-날짜별로 나눠놓으면 되는 거지? 같은 날 건 같이 둘게.
+종목별로 나눠놓으면 되는 거지? 같은 종목끼리 묶어 둘게.
 ```
 
 ### `day2_after_sea_10`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -8449,7 +8463,7 @@ _캐릭터: `sea_normal`_
 ### `day2_after_sea_14`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_sad`_
 
 **세아**
 ```text
@@ -8465,13 +8479,13 @@ _캐릭터: `sea_normal`_
 ```text
 *세아가 신청서를 한쪽에 내려놓고 휴대폰으로 음악을 작게 틀었다. 나지막한 보컬 목소리가 귀에 익다.*
 
-아침에 같이 듣던 그 밴드 노래네.
+아침에 얘기한 그 밴드 노래네.
 ```
 
 ### `day2_after_sea_16`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -8516,8 +8530,6 @@ _캐릭터: `sea_sad`_
 **나**
 ```text
 *세아가 창밖을 본다. 노을빛이 얼굴 반쪽에 걸려 있다. 책상 가장자리에는 컵 자국 하나만 남아 있다.*
-
-컵 자국이 하나뿐이네. 다른 학생회 애들도 여기에 앉긴 하는 거야?
 ```
 
 ### `day2_after_sea_21`
@@ -8537,9 +8549,7 @@ _캐릭터: `sea_sad`_
 
 **나**
 ```text
-*세아가 웃으려다 신청서 모서리를 구겼다.*
-
-종이 끝이 접혔네. 다시 펴면 돼, 괜찮아.
+*세아가 웃으려다 신청서 모서리를 살짝 구겼다.*
 ```
 
 ### `day2_after_sea_choice`
@@ -8636,6 +8646,8 @@ _캐릭터: `sea_stare`_
 
 **나**
 ```text
+*세아의 손이 서류 위에서 멈췄다. 시선이 잠시 내 쪽에 고정됐다.*
+
 혼자 다 하려면 힘들잖아. 불편하면 안 불러도 되고.
 ```
 
@@ -8714,7 +8726,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **나**
 ```text
-학생회실에서 세아를 도와주고 있었어.
+학생회실에서 세아 좀 도와주고 왔어.
 ```
 
 ### `day2_after_hallway_4`
@@ -8723,7 +8735,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **여학생**
 ```text
-세아를 도와줘? 벌써? 온 지 이틀밖에 안 됐잖아.
+세아 일을? 온 지 이틀밖에 안 됐는데?
 ```
 
 ### `day2_after_hallway_5`
@@ -8732,7 +8744,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **남학생**
 ```text
-반장이 한 번 일을 맡기면 계속 도와주게 되지.
+반장한테 한 번 걸리면 계속 불려 다니게 돼.
 ```
 
 ### `day2_after_hallway_6`
@@ -8768,7 +8780,9 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **남학생**
 ```text
-에이, 첫 주잖아. 받아.
+*그러자 옆에 서 있던 남자애가 손에 들려 있던 캔 하나를 내밀었다.*
+
+에이, 첫 주잖아. 내가 두 개 뽑았어. 받아.
 ```
 
 ### `day2_after_hallway_10`
@@ -8788,7 +8802,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*캔을 따서 한 모금 마셨다. 달고 차가운 커피 우유. 처음 뽑아 마시는 캔인데도 끝맛이 이상하게 입에 익다.*
+*캔을 따서 한 모금 마셨다. 달고 차가운 커피 우유가 목을 적시자 방금까지 남아 있던 피로가 조금 가시는 기분이었다.*
 ```
 
 ### `day2_after_seolhwa_1`
@@ -8825,7 +8839,7 @@ _캐릭터: `seolhwa_sad`_
 ### `day2_after_seolhwa_4`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `seolhwa_sad`_
+_캐릭터: `seolhwa_warning`_
 
 **지문**
 ```text
@@ -8835,7 +8849,7 @@ _캐릭터: `seolhwa_sad`_
 ### `day2_after_seolhwa_5`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `seolhwa_sad`_
+_캐릭터: `seolhwa_fade`_
 
 **나**
 ```text
@@ -8876,7 +8890,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 ### `day2_after_sea_paper_1`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_shy`_
 
 **지문**
 ```text
@@ -8955,8 +8969,8 @@ _배경: `corridor`_
 
 **선택지**
 1. 자판기가 있는 중앙 복도로 바로 나간다
-2. 구관으로 이어지는 도서관 앞 게시판을 들른다
-3. 1층 보건실 앞 복도 창문을 확인하고 간다
+2. 3층 도서관 앞 게시판을 들른다
+3. 1층 보건실 앞을 지나 현관으로 내려간다
 
 ### `day2_after_detour_hall_1`
 
@@ -8991,7 +9005,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*꺼내 보니 방금 설치한 '한울 스마트 캠퍼스' 앱 상단에 '학생회실 체류 확인 완료'라는 배너가 떴다가 사라졌다.*
+*꺼내 보니 방금 설치한 '해돋이 스마트 캠퍼스' 앱 상단에 '학생회실 체류 확인 완료'라는 배너가 떴다가 사라졌다.*
 ```
 
 ### `day2_after_detour_hall_5`
@@ -9018,7 +9032,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*앱 설정을 열어 강제 종료를 눌렀지만 버튼이 회색으로 잠겨 먹히지 않았다.*
+*앱 설정을 열어 알림을 끄려는데 '학교 공지 필수 수신' 항목으로 묶여 해제가 되지 않았다.*
 ```
 
 ### `day2_after_detour_hall_8`
@@ -9027,7 +9041,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*휴대폰 화면을 끄고 주머니에 넣었다. 모퉁이를 돌자 자판기 쪽에서 낯익은 목소리가 들려왔다.*
+*휴대폰 화면을 끄고 주머니에 넣었다. 모퉁이를 돌자 자판기 옆에 같은 반 애들 서넛이 모여 웃고 있었다.*
 ```
 
 ### `day2_after_detour_hall_9`
@@ -9036,7 +9050,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*복도 형광등 불빛 아래로 같은 반 애들 서넛이 모여 웃고 있었다.*
+*환풍구에서 미지근한 바람이 웅웅거리며 불어 나왔다.*
 ```
 
 ### `day2_after_detour_hall_10`
@@ -9045,7 +9059,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*자판기 위 환풍구에서 미지근한 바람이 웅웅거리며 불어 나왔다.*
+*자판기에서 캔 떨어지는 소리가 퉁 하고 울렸다.*
 ```
 
 ### `day2_after_detour_hall_11`
@@ -9054,7 +9068,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*자판기에서 캔 떨어지는 소리가 퉁 하고 울렸다.*
+*나는 가방끈을 고쳐 메고 그쪽으로 걸어갔다.*
 ```
 
 ### `day2_after_detour_hall_12`
@@ -9063,7 +9077,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*나도 굳었던 표정을 풀고 그쪽으로 걸어갔다.*
+*형광등 불빛 아래서 누군가 먼저 나를 발견하고 손을 흔들었다.*
 ```
 
 ### `day2_after_detour_lib_1`
@@ -9116,7 +9130,7 @@ _캐릭터: `yuna_shy`_
 ### `day2_after_detour_lib_6`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_shy`_
 
 **유나**
 ```text
@@ -9186,7 +9200,7 @@ _캐릭터: `yuna_serious`_
 ### `day2_after_detour_lib_13`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_determined`_
 
 **유나**
 ```text
@@ -9242,7 +9256,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 ### `day2_after_detour_nur_5`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_casual`_
 
 **지문**
 ```text
@@ -9252,17 +9266,17 @@ _캐릭터: `riin_normal`_
 ### `day2_after_detour_nur_6`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_casual`_
 
 **리인**
 ```text
-어라, {name}? 아직 집에 안 갔어?
+어, {name}? 아직 집에 안 갔어?
 ```
 
 ### `day2_after_detour_nur_7`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_normal`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -9272,27 +9286,27 @@ _캐릭터: `riin_normal`_
 ### `day2_after_detour_nur_8`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_gentle`_
+_캐릭터: `riin_casual`_
 
 **리인**
 ```text
-응, 약품 도매상. 봄철이라 빈혈이나 어지럼증 호소하는 애들이 늘어서 영양제 추가 주문했거든.
+응, 약품 도매상. 봄철이라 어지럽다는 애들이 늘어서 영양제 추가 주문했거든.
 ```
 
 ### `day2_after_detour_nur_9`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_gentle`_
+_캐릭터: `riin_casual`_
 
 **지문**
 ```text
-*선생님의 설명은 매끄러웠지만 손에 든 휴대폰 화면에는 메모장만 떠 있었다.*
+*선생님의 설명은 매끄러웠지만 손에 든 휴대폰 화면 상단에 '내선 04 — 관리동' 통화 배너가 내려가는 게 언뜻 보였다.*
 ```
 
 ### `day2_after_detour_nur_10`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_casual`_
 
 **리인**
 ```text
@@ -9302,7 +9316,7 @@ _캐릭터: `riin_smile`_
 ### `day2_after_detour_nur_11`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_gentle`_
+_캐릭터: `riin_casual`_
 
 **나**
 ```text
@@ -9312,7 +9326,7 @@ _캐릭터: `riin_gentle`_
 ### `day2_after_detour_nur_12`
 
 _source: `day2_3_afterschool.js / day2_afterschool.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_casual`_
 
 **지문**
 ```text
@@ -9356,7 +9370,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*설화가 서 있던 은행나무 아래 보도블록으로 걸어가 바닥을 내려다봤다.*
+*설화가 서 있던 벚나무 아래 보도블록으로 걸어가 바닥을 내려다봤다.*
 ```
 
 ### `day2_after_seolhwa_trc_2`
@@ -9365,7 +9379,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*마른 보도블록 틈새에 하얀 분필 조각 하나가 반쯤 부서진 채 놓여 있었다.*
+*바람에 떨어진 벚꽃 잎이 보도블록 위로 소복이 깔려 있었다.*
 ```
 
 ### `day2_after_seolhwa_trc_3`
@@ -9374,7 +9388,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*집어 들자 손끝에 하얀 가루가 묻어났다. 교실 칠판 옆에 놓여 있던 것과 같은 분필이다.*
+*유독 사람이 서 있던 자리만큼은 밟히거나 밀린 꽃잎 하나 없이 그대로였다.*
 ```
 
 ### `day2_after_seolhwa_trc_4`
@@ -9392,7 +9406,7 @@ _source: `day2_3_afterschool.js / day2_afterschool.json`_
 
 **지문**
 ```text
-*내 이름을 부를 때보다 마지막 입 모양이 옆으로 길게 벌어졌다. '가지 마'였는지도 모른다. 분필 조각을 주머니 안쪽 깊숙이 넣었다.*
+*내 이름을 부를 때보다 마지막 입 모양이 옆으로 길게 벌어졌다. '가지 마'였는지도 모른다. 밟힌 자국 없는 꽃잎 사이로 찬 바람만 스쳤다.*
 ```
 
 ### `day2_after_seolhwa_trc_6`
@@ -9623,7 +9637,7 @@ _source: `day2_4_night.js / day2_night.json`_
 ```text
 *답장을 보냈다.*
 
-야 민수야, 너 맞아? 말투가 왜 그래. 무슨 일 있어?
+야 민수야, 우리 마지막으로 갔던 피시방 이름 기억나?
 ```
 
 ### `day2_night_ft_groupchat`
@@ -9711,7 +9725,7 @@ _캐릭터: `sea_smile`_
 ### `day2_night_sea_2`
 
 _source: `day2_4_night.js / day2_night.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -9725,7 +9739,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-방과 후에도 또 와.
+방과 후에도 신청서 마저 정리하자.
 ```
 
 ### `day2_night_sea_4`
@@ -9743,7 +9757,7 @@ _캐릭터: `sea_smile`_
 ### `day2_night_sea_5`
 
 _source: `day2_4_night.js / day2_night.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
@@ -9757,7 +9771,7 @@ _캐릭터: `sea_normal`_
 
 **세아**
 ```text
-내일 아침에도 기다릴게
+내일 아침에도 기다릴게.
 ```
 
 ### `day2_night_sea_7`
@@ -9783,7 +9797,7 @@ _캐릭터: `sea_normal`_
 ### `day2_night_sea_9`
 
 _source: `day2_4_night.js / day2_night.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_shy`_
 
 **세아**
 ```text
@@ -9909,7 +9923,7 @@ _source: `day2_4_night.js / day2_night.json`_
 
 **나**
 ```text
-*'옥' 자처럼 보이던 획도 가리고 보니 낯설었다.*
+*'옥' 자처럼 보이던 획도 물기에 번진 부분을 손가락으로 가리고 보니 다른 글자 같았다.*
 ```
 
 ### `day2_night_drawer_light_4`
@@ -9954,7 +9968,7 @@ _source: `day2_4_night.js / day2_night.json`_
 
 **나**
 ```text
-*세제를 덜 헹궜나 싶어 손끝에 물을 묻혀 문질러도 얼룩은 그대로였다.*
+*볼펜이 묻었나 싶어 손끝에 물을 묻혀 문질러도 자국은 그대로였다.*
 ```
 
 ### `day2_night_drawer_light_9`
@@ -10067,7 +10081,7 @@ _source: `day2_4_night.js / day2_night.json`_
 
 **선택지**
 1. 노트와 전학 서류를 정리한다
-2. 서랍과 옷걸이 방향을 마저 정리한다
+2. 셔츠 단추를 마저 채워 둔다
 3. 바로 불을 끄고 눕는다
 
 ### `day2_night_drawer_join_2`
@@ -10112,7 +10126,7 @@ _source: `day2_4_night.js / day2_night.json`_
 
 **나**
 ```text
-*어제 새벽에 떴던 세아의 알림이 떠올랐다. 오늘도 자다 깰까 봐 휴대폰을 무음으로 돌렸다.*
+*오늘 새벽에 떴던 세아의 알림이 떠올랐다. 또 자다 깰까 봐 휴대폰을 무음으로 돌렸다.*
 ```
 
 ### `day2_expansion_action_3_a`
@@ -10130,7 +10144,7 @@ _source: `day2_4_night.js / day2_night.json`_
 
 **나**
 ```text
-*열려 있던 서랍을 닫고 옷걸이 방향을 안쪽으로 돌렸다. 잘린 상표 쪽이 보이지 않자 조금 덜 신경이 쓰였다.*
+*열려 있던 서랍을 닫고 셔츠 단추를 끝까지 채웠다. 어수선하던 방 안이 조금 정돈되자 마음도 가라앉았다.*
 ```
 
 ## Day 2 - 밤 (`day2_4_night_b.js`)
@@ -10168,11 +10182,11 @@ _캐릭터: `sea_smile`_
 ### `day2_night_sea_12`
 
 _source: `day2_4_night_b.js / day2_night.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_smile`_
 
 **세아**
 ```text
-그럼 잘 자
+그럼 잘 자.
 ```
 
 ### `day2_night_sea_13`
@@ -10191,7 +10205,7 @@ _source: `day2_4_night_b.js / day2_night.json`_
 
 **나**
 ```text
-*휴대폰을 내려놓았다. 창밖에는 달이 떠 있다. 평소 메신저 알림음과 다른 소리가 울렸다.*
+*휴대폰을 내려놓았다. 창밖에는 달이 떠 있다. 조금 전 세아 메신저와는 다른 알림음이 울렸다.*
 ```
 
 ### `day2_night_sea_14a`
@@ -10206,21 +10220,21 @@ _source: `day2_4_night_b.js / day2_night.json`_
 ### `day2_night_eunsu_1`
 
 _source: `day2_4_night_b.js / day2_night.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_smile`_
 
 **은수**
 ```text
-{name}, 오늘 발표 잘했어. 적응도 빠르고.
+{name}, 오늘 첫 발표 고생했어. 앱 등록도 잘 끝났고.
 ```
 
 ### `day2_night_eunsu_2`
 
 _source: `day2_4_night_b.js / day2_night.json`_
-_캐릭터: `eunsu_warm`_
+_캐릭터: `eunsu_gentle`_
 
 **은수**
 ```text
-내일 교무실에 잠깐 들러줄 수 있을까? 확인할 서류가 있어서.
+내일 시간 될 때 교무실 한 번 들러 줘. 확인할 서류가 있어.
 ```
 
 ### `day2_night_eunsu_3`
@@ -10249,7 +10263,7 @@ _source: `day2_4_night_b.js / day2_night.json`_
 
 **나**
 ```text
-*학생 안전 앱의 프로필 사진 칸은 비어 있었다. 발신자 이름 아래에는 전화번호 대신 '담임'이라는 회색 라벨만 붙어 있었다.*
+*학생 안전 앱의 프로필 사진 칸은 비어 있었다. 오늘 정식 등록을 마쳐서인지 발신자 이름 아래 '담임'이라는 회색 라벨이 새로 붙어 있었다.*
 ```
 
 ### `day2_night_flash_1`
@@ -10359,7 +10373,7 @@ _source: `day2_4_night_b.js / day2_night.json`_
 
 **나**
 ```text
-*이미지 탭으로 넘겨 봐도 썸네일 자리마다 회색 빈칸만 줄줄이 떠 있다.*
+*이미지 탭으로 넘겨 보니 학교 건물 외관 사진 두 장만 뜰 뿐, 행사나 학생 사진은 한 장도 없었다.*
 ```
 
 ### `day2_night_search_5`
@@ -10397,7 +10411,7 @@ _source: `day2_4_night_b.js / day2_night.json`_
 
 **나**
 ```text
-*교실인데 지금 다니는 반과는 책상 배열이 달랐다. 칠판 구석에 날짜가 적혀 있었지만 글자가 뭉개져 읽히지 않았다.*
+*교실인데 지금 다니는 반과는 책상 배열이 달랐다. 칠판 구석에 낯선 날짜가 분필로 적혀 있었다.*
 ```
 
 ### `day2_night_dream_4`
@@ -10425,7 +10439,7 @@ _캐릭터: `seolhwa_smile`_
 
 **나**
 ```text
-*그 사람이 천천히 돌아봤다. 설화였다. 꿈속의 설화는 평소와 달리 입을 다문 채 희미하게 웃고 있었다.*
+*그 사람이 천천히 돌아봤다. 설화였다. 꿈속의 설화는 평소와 달리 희미하게 웃고 있었다.*
 ```
 
 ### `day2_night_dream_7`
@@ -10493,7 +10507,7 @@ _source: `day2_4_night_b.js / day2_night.json`_
 
 **나**
 ```text
-*베개 옆 충전 중인 휴대폰을 건드리자 잠금 화면 알림 너머로, 자기 전 닫지 않았던 학교 검색 창이 희미하게 비쳤다.*
+*베개 옆 충전 중인 휴대폰 화면을 켜자 알람 배너 뒤 백그라운드 탭에, 닫지 않았던 학교 검색 창이 그대로 남아 있었다.*
 ```
 
 ### `day2_night_end`
@@ -10536,7 +10550,7 @@ _배경: `bathroom`_
 
 **나**
 ```text
-*세면대 앞에 섰다. 밤새 식은 욕실 공기에 거울이 뿌옇게 흐려져 있다. 닦으려던 손이 유리에 닿기 직전 멎었다.*
+*세면대 앞에 섰다. 아직 뜨거운 물도 틀지 않았는데 거울에 희미하게 김이 서려 있다. 닦으려던 손이 유리에 닿기 직전 멎었다.*
 ```
 
 ### `day3_morning_mirror_1`
@@ -10565,7 +10579,7 @@ _배경: `room_morning`_
 
 **나**
 ```text
-*냉장고를 열자 어제 사둔 우유가 다른 칸에 놓여 있다.*
+*냉장고를 열자 우유팩이 다른 자리에 놓여 있다.*
 ```
 
 ### `day3_morning_milk_1`
@@ -10584,7 +10598,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*우유는 위 칸, 물컵은 손잡이가 왼쪽을 향한 채 놓여 있다. 둘 다 왼손이 닿기 쉬운 자리다.*
+*우유는 문짝 왼쪽 끝, 물컵은 손잡이가 왼쪽을 향한 채 놓여 있다. 둘 다 왼손이 먼저 닿는 자리다.*
 ```
 
 ### `day3_morning_commute_1`
@@ -10648,7 +10662,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*앞사람 가방 옆주머니에 꽂힌 수학 프린트가 어제 본 각도 그대로 접혀 있다.*
+*앞사람 가방 옆주머니에 꽂힌 수학 프린트. 접힌 각도까지 왠지 눈에 익다.*
 ```
 
 ### `day3_morning_commute_8`
@@ -10676,7 +10690,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*벽돌 기둥 옆, 세아가 기대 서 있던 자리가 비어 있다. 바닥의 벚꽃잎만 신발 모양으로 눌려 있다.*
+*정문 안쪽 벚나무 아래, 어제 세아가 서 있던 자리가 비어 있다. 바닥의 벚꽃잎만 신발 모양으로 눌려 있다.*
 ```
 
 ### `day3_morning_gate_3`
@@ -10749,7 +10763,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*안쪽 구석에 반으로 찢긴 증명사진 조각이 끼어 있다. 잘리고 남은 한쪽 얼굴만 보인다.*
+*안쪽 구석에 반으로 찢긴 인화 사진 조각이 끼어 있다. 찢기고 남은 한쪽 얼굴만 보인다.*
 ```
 
 ### `day3_morning_locker_5`
@@ -10758,7 +10772,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*낯익은 눈매다. 잘려 나간 자리 위로 엄지손가락을 대어 봤다.*
+*낯익은 눈매다. 찢긴 가장자리 위로 엄지손가락을 대어 봤다.*
 ```
 
 **선택지**
@@ -10809,7 +10823,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*왼쪽으로 꺾이는 획. 끝에서 힘이 빠지는 마침표. 첫날 책상 밑에서 본 자국과 같다.*
+*글자는 닳아 읽기 어렵지만 획만은 뚜렷하다. 왼쪽으로 꺾이는 선, 끝에서 힘이 빠지는 모양. 첫날 책상 밑에서 본 자국과 같다.*
 ```
 
 ### `day3_morning_inscription_2`
@@ -10874,12 +10888,12 @@ _캐릭터: `seolhwa_quiet`_
 **선택지**
 1. 내 왼손을 내려다본다
 2. 왜 알고 싶은지 묻는다
-3. 못 들은 척한다
+3. 대답 없이 시선을 피한다
 
 ### `day3_morning_seolhwa_6`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `seolhwa_sad`_
+_캐릭터: `seolhwa_warning`_
 
 **설화**
 ```text
@@ -10889,7 +10903,7 @@ _캐릭터: `seolhwa_sad`_
 ### `day3_morning_seolhwa_7`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `seolhwa_sad`_
+_캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -10899,6 +10913,7 @@ _캐릭터: `seolhwa_sad`_
 ### `day3_morning_seolhwa_8`
 
 _source: `day3_1_morning.js / day3_morning.json`_
+_캐릭터: `seolhwa_fade`_
 
 **나**
 ```text
@@ -10913,7 +10928,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*왼손 손가락이 저절로 접혔다 펴졌다. 분명 내내 오른손잡이처럼 행동했는데.*
+*왼손 손가락이 저절로 접혔다 펴졌다. 분명 지금껏 오른손만 쓰며 살았는데.*
 ```
 
 ### `day3_morning_classroom_1`
@@ -10968,13 +10983,13 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*팔뚝을 쓸어내렸다. 창문이 닫혀 있는데도 소매 안쪽이 찼다. 벽시계 초침 소리만 귀에 걸린다.*
+*창문이 닫혀 있는데도 팔뚝이 서늘했다. 벽시계 초침 소리만 귀에 걸린다.*
 ```
 
 ### `day3_morning_sea_1a`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
@@ -11008,7 +11023,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-얼굴이 안 좋아 보이네. 어젯밤에 잠 못 잤어?
+어제 꽤 늦게 잤지? 눈 밑에 그림자가 졌네.
 ```
 
 ### `day3_morning_sea_5`
@@ -11020,7 +11035,7 @@ _캐릭터: `sea_smile`_
 ```text
 *세아의 목소리는 평소처럼 밝다. 책상을 두드리던 손가락 끝만 두 번 멎었다.*
 
-아까 아침에 들어올 때 다들 갑자기 조용해졌잖아. 무슨 얘기였어?
+아까 조회 전에 다들 왜 갑자기 입을 다물었어?
 ```
 
 ### `day3_morning_sea_6`
@@ -11032,7 +11047,7 @@ _캐릭터: `sea_serious`_
 ```text
 *세아의 시선이 내 눈가에서 목덜미와 왼손으로 내려갔다가 다시 올라온다.*
 
-별거 아니었어. 수업 직전이라 다들 눈치 본 거지. 그보다 눈 밑이 좀 어두운데 괜찮아?
+별거 아니었어. 선생님 들어오실 때라 다들 눈치 본 거지.
 ```
 
 ### `day3_morning_sea_6b`
@@ -11084,9 +11099,7 @@ _캐릭터: `sea_cold`_
 
 **나**
 ```text
-*세아가 등을 돌리며 어깨를 꼿꼿이 세운다. 노트 여백의 빈 네모 하나에 짧은 체크 표시가 그어졌다.*
-
-…방금 뭐 적은 거야?
+*세아가 말없이 앞을 향해 돌아앉았다. 노트 여백의 빈 네모 하나에 짧은 체크 표시가 그어졌다.*
 ```
 
 ### `day3_morning_pencil_1`
@@ -11095,7 +11108,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*자리에 앉아 책상 서랍을 열었다. 필통이 서랍 오른쪽 끝에 가지런히 놓여 있다.*
+*종이 울리고 서랍에 손을 넣었다. 필통이 서랍 오른쪽 끝에 가지런히 놓여 있다.*
 ```
 
 ### `day3_morning_pencil_2`
@@ -11140,7 +11153,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*#11 — 폐기. 숫자 밑줄 끝이 위로 삐죽 올라가 있었다. 내가 노트에 날짜를 쓸 때도 같은 자리가 꺾였다.*
+*11 — 4/28. 숫자 밑줄 끝이 위로 삐죽 올라가 있었다. 내가 노트에 날짜를 쓸 때도 같은 자리가 꺾였다.*
 ```
 
 ### `day3_morning_photo_back_detail_3`
@@ -11182,7 +11195,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 **선택지**
 1. 원본을 그대로 보관한다
 2. 메모를 따로 베껴 쓴다
-3. 휴대폰으로 먼저 찍어 둔다
+3. 그냥 주머니에 챙긴다
 
 ### `day3_morning_photo_back_detail_7`
 
@@ -11218,7 +11231,7 @@ _배경: `hallway`_
 
 **나**
 ```text
-*복도 양끝은 비어 있었다. 창빛 쪽으로 사진 조각을 기울이자 찢긴 단면에 하얀 종이 결이 일어나 있고 풀 자국이 남아 있었다.*
+*복도 양끝은 비어 있었다. 창빛 쪽으로 사진 조각을 기울이자 찢긴 단면에 하얀 종이 결이 일어나 있었다.*
 ```
 
 ### `day3_morning_photo_look_detail_2`
@@ -11228,7 +11241,7 @@ _배경: `hallway`_
 
 **나**
 ```text
-*누군가 앨범에서 떼어 낸 사진이었다. 뒷면 한가운데만 유난히 매끈했다.*
+*작은 인화 사진에서 찢겨 나온 조각이었다. 뒷면 한가운데만 손때가 반질반질했다.*
 ```
 
 ### `day3_morning_photo_look_detail_3`
@@ -11248,7 +11261,7 @@ _배경: `hallway`_
 
 **나**
 ```text
-*어제 본 우리 반 게시판을 떠올리자 모서리의 갈색 얼룩 위치까지 겹쳤다.*
+*우리 반 게시판 귀퉁이의 얼룩 위치까지 그대로 겹쳐 보였다.*
 ```
 
 ### `day3_morning_photo_look_detail_5`
@@ -11273,8 +11286,8 @@ _배경: `hallway`_
 
 **선택지**
 1. 창가에서 다시 본다
-2. 주머니에 넣고 교실로 간다
-3. 사물함 문 뒤로 몸을 숨긴다
+2. 사진을 감춰 쥐고 자리를 뜬다
+3. 조용히 고개를 숙여 훑어본다
 
 ### `day3_morning_photo_look_detail_7`
 
@@ -11293,7 +11306,7 @@ _배경: `hallway`_
 
 **나**
 ```text
-*내 사물함 바로 위에서 움직임이 멎었다. 렌즈 둘레의 붉은 불은 계속 켜져 있었다.*
+*열려 있는 사물함 바로 위에서 움직임이 멎었다. 렌즈 둘레의 붉은 불은 계속 켜져 있었다.*
 ```
 
 ### `day3_morning_photo_look_detail_9`
@@ -11309,7 +11322,7 @@ _배경: `hallway`_
 ### `day3_morning_class_silence_1`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_배경: `classroom` / 캐릭터: `sea_stare`_
+_배경: `classroom`_
 
 **나**
 ```text
@@ -11319,7 +11332,7 @@ _배경: `classroom` / 캐릭터: `sea_stare`_
 ### `day3_morning_class_silence_2`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_배경: `classroom` / 캐릭터: `sea_stare`_
+_배경: `classroom`_
 
 **나**
 ```text
@@ -11329,7 +11342,7 @@ _배경: `classroom` / 캐릭터: `sea_stare`_
 ### `day3_morning_class_silence_3`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_배경: `classroom` / 캐릭터: `sea_stare`_
+_배경: `classroom`_
 
 **나**
 ```text
@@ -11363,7 +11376,7 @@ _배경: `classroom` / 캐릭터: `sea_stare`_
 
 **나**
 ```text
-*내 책상 오른쪽 끝에 필통이 반듯하게 놓여 있었다.*
+*내 책상 오른쪽 끝에 오늘 쓸 교과서와 공책이 반듯하게 놓여 있었다.*
 ```
 
 ### `day3_morning_class_silence_7`
@@ -11442,7 +11455,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*이번에는 이름을 부르자 남학생의 시선이 내 명찰에서 입술로 잠깐 올라왔다.*
+*이름이 뭐냐고 묻자 남학생의 시선이 내 명찰에서 입술로 잠깐 올라왔다.*
 ```
 
 ### `day3_morning_class_ask_6`
@@ -11481,17 +11494,17 @@ _캐릭터: `sea_stare`_
 
 **나**
 ```text
-*책상 밑에서 수첩을 꺼내 사진을 끼운 페이지는 펴지 않고 손바닥으로 눌러 뒀다.*
+*주머니 속 사진 조각이 구겨질까 봐 손바닥으로 천 위를 지그시 눌러 뒀다.*
 ```
 
 ### `day3_morning_class_sea_1`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_serious`_
 
 **나**
 ```text
-*세아의 웃음이 잠깐 지워졌다. 내 손과 필통을 번갈아 보고 다시 입꼬리를 올렸다.*
+*세아의 웃음이 잠깐 지워졌다. 내 손과 책상 위 공책을 번갈아 보고 다시 입꼬리를 올렸다.*
 ```
 
 ### `day3_morning_class_sea_2`
@@ -11511,7 +11524,7 @@ _캐릭터: `sea_smile`_
 
 **나**
 ```text
-*필통을 가리켰다. 세아가 대답하기 전에 필통을 오른쪽으로 조금 옮겼다.*
+*공책 모서리를 가리켰다. 세아가 대답하기 전에 책을 오른쪽으로 조금 밀어 놓았다.*
 ```
 
 ### `day3_morning_class_sea_4`
@@ -11531,37 +11544,37 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-여기 두면 팔 안 걸려. 너 어제도 떨어뜨릴 뻔했잖아.
+여기 두면 필기할 때 팔 안 걸려. 너 어제도 팔꿈치 부딪힐 뻔했잖아.
 ```
 
 ### `day3_morning_class_sea_6`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
-*어제 세아가 새것이라며 챙겨 준 필통이었다. 말하려는 사이 세아가 내 가방 지퍼를 마저 닫아 줬다.*
+*선물 받은 새 필통 얘기까지 하려다 멈췄다. 그사이 세아가 내 가방 지퍼를 마저 닫아 줬다.*
 ```
 
 ### `day3_morning_class_sea_7`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **세아**
 ```text
-빌려 준 펜 얘기야. 기억 안 나?
+어제 준 펜 얘기야. 기억 안 나?
 ```
 
 ### `day3_morning_class_sea_8`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
-*그 펜은 분명 책상 위에 뒀을 텐데. 그런데도 가방 손잡이를 쥔 손이 떨어지지 않았다.*
+*어제 챙겨 준 필통도 분명 책상 위에 뒀는데, 어느새 가방 옆칸에 들어가 있었다.*
 ```
 
 ### `day3_morning_class_sea_9`
@@ -11617,17 +11630,15 @@ _캐릭터: `sea_normal`_
 ### `day3_morning_class_book_5`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_normal`_
 
 **나**
 ```text
-*복도 문 쪽에서 작은 웃음이 들려 돌아보자 뒷자리 학생이 빈 칠판을 보고 있었다.*
+*뒤쪽에서 작은 웃음소리가 들려 돌아보자 뒷자리 학생이 빈 칠판을 보고 있었다.*
 ```
 
 ### `day3_morning_class_book_6`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_normal`_
 
 **나**
 ```text
@@ -11637,7 +11648,6 @@ _캐릭터: `sea_normal`_
 ### `day3_morning_class_book_7`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_normal`_
 
 **나**
 ```text
@@ -11651,7 +11661,7 @@ _캐릭터: `eunsu_normal`_
 
 **나**
 ```text
-*문이 열리자 애들이 한목소리로 인사했다. 한 사람도 어긋나지 않고 칼같이 맞았다.*
+*문이 열리자 애들이 한목소리로 인사했다. 박자 하나 어긋나지 않고 똑같이 떨어졌다.*
 ```
 
 ### `day3_morning_class_resume_2`
@@ -11667,11 +11677,11 @@ _캐릭터: `eunsu_normal`_
 ### `day3_morning_class_resume_3`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_serious`_
 
 **은수**
 ```text
-수업 시작할게요. 오늘은 적어 둔 걸 지우지 말고 그대로 두세요.
+수업 시작하자. 오늘은 필기한 거 지우지 말고 그대로 둬.
 ```
 
 ### `day3_morning_class_resume_4`
@@ -11681,7 +11691,7 @@ _캐릭터: `eunsu_normal`_
 
 **나**
 ```text
-*지우개를 노트 위에 올려놨다. 노트 맨 위 날짜 칸에 남은 연필 자국이 자꾸 눈에 걸렸다.*
+*펜을 고쳐 쥐었다. 노트를 펼치자 맨 위 날짜 칸에 낯익은 각도로 꺾인 내 필체가 눈에 걸렸다.*
 ```
 
 ### `day3_history_callback_10`
@@ -11690,7 +11700,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*노트 뒤의 젖었던 종이를 꺼내 번진 획과 사진의 메모를 같은 페이지에 놓고 찍어 뒀다.*
+*노트 뒤의 젖었던 종이를 꺼내 번진 획과 사진 뒷면의 숫자를 나란히 대어 봤다.*
 ```
 
 ### `day3_history_callback_11`
@@ -11699,7 +11709,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*첫날 유나에게 받은 도서관 사진을 옆에 댔다. 인화지 재질도, 가장자리 재단선도 똑같았다.*
+*첫날 유나에게 받은 도서관 폴라로이드가 떠올랐다. 창가 빛깔이나 프레임 각도가 영락없이 같은 손 같았다.*
 ```
 
 ### `day3_history_callback_12`
@@ -11715,21 +11725,20 @@ _캐릭터: `sea_stare`_
 ### `day3_history_callback_13`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
-*왼손으로 잡았던 펜이 필통 안에서 굴렀다. 세아는 그 소리가 멎을 때까지 필통을 손으로 눌렀다.*
+*어제 왼손으로 쥐어 봤던 볼펜이 필통 안에서 작게 굴렀다. 세아는 소리가 멎을 때까지 필통 위를 눌러 뒀다.*
 ```
 
 ### `day3_history_callback_14`
 
 _source: `day3_1_morning.js / day3_morning.json`_
-_캐릭터: `sea_normal`_
 
 **나**
 ```text
-*주머니 속 사진 조각을 꺼내려다 멈췄다. 어젯밤 셔츠 주머니에서 나온 젖은 쪽지까지 겹쳐 떠올랐다.*
+*주머니 속 사진 조각을 꺼내려다 멈췄다. 어젯밤 빨래에 번졌던 쪽지까지 겹쳐 떠올랐다.*
 ```
 
 ### `day3_expansion_action_4_a`
@@ -11765,7 +11774,7 @@ _source: `day3_1_morning.js / day3_morning.json`_
 
 **나**
 ```text
-*사진을 손바닥 안쪽에 감춰 쥐고 가방끈을 고쳐 멨다. 막 발을 떼려는데 복도 끝에서 소리가 났다.*
+*사진을 손바닥 안쪽에 감춰 쥐고 발을 떼려던 순간, 복도 끝에서 소리가 났다.*
 ```
 
 ## Day 3 - 점심 (`day3_2_lunch.js`)
@@ -11933,9 +11942,7 @@ _캐릭터: `yuna_serious`_
 
 **나**
 ```text
-*교문 앞에 짧은 검은 머리의 학생이 서 있다. 뻣뻣한 교복의 이름표에는 '김도진'이라고 쓰여 있다.*
-
-김도진? 이 사람도 전학생이었어?
+*첫 장부터 차분히 살펴봤다. 짧은 검은 머리의 남학생, 뻣뻣한 교복 이름표에는 '김도진'이라고 쓰여 있다.*
 ```
 
 ### `day3_lunch_rooftop_7`
@@ -11945,9 +11952,9 @@ _캐릭터: `yuna_serious`_
 
 **유나**
 ```text
-*내가 버튼을 눌러 사진을 넘기자 유나가 낮게 덧붙였다.*
+*유나가 두 번째 사진의 이름표를 가리키며 낮게 덧붙였다.*
 
-다음 것도 봐 주세요. 이름표까지요.
+사진 날짜만 보지 마세요. 이름표랑 눈매도요.
 ```
 
 ### `day3_lunch_rooftop_8`
@@ -11957,9 +11964,7 @@ _캐릭터: `yuna_serious`_
 
 **나**
 ```text
-*같은 교문, 갈색 머리. 이름표는 '박서진'.*
-
-박서진. 이름은 다른데, 이 눈매가…
+*갈색 머리의 '박서진'. 이름은 분명 다른데 눈매며 턱선이 낯설지 않다.*
 ```
 
 ### `day3_lunch_rooftop_9`
@@ -11981,9 +11986,9 @@ _캐릭터: `yuna_serious`_
 
 **나**
 ```text
-*다음 사진에는 수척한 얼굴의 긴 머리 남학생이 있다. 이름표는 '김태호'다.*
+*일곱 번째, 수척한 얼굴의 '김태호'까지 전부 같은 교문 앞이었다.*
 
-김태호. 이것도 같은 교문이야. 언제 찍은 거야?
+이 사람들 다 같은 학교 교문 앞에 서 있네. 언제 찍은 거야?
 ```
 
 ### `day3_lunch_rooftop_11`
@@ -12001,17 +12006,17 @@ _캐릭터: `yuna_serious`_
 ### `day3_lunch_rooftop_12`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_scared`_
 
 **나**
 ```text
-*마지막 사진에는 첫날 아침의 교문이 찍혀 있다.*
+*열세 번째 사진에는 사흘 전 아침 내가 밟고 선 정문이 찍혀 있었다.*
 ```
 
 ### `day3_lunch_rooftop_13`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -12021,7 +12026,7 @@ _캐릭터: `yuna_serious`_
 ### `day3_lunch_rooftop_14`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -12033,19 +12038,19 @@ _캐릭터: `yuna_serious`_
 ### `day3_lunch_rooftop_15`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_scared`_
 
 **나**
 ```text
-*카메라를 내려놓지 못했다. 버튼을 거꾸로 눌러 첫 장부터 다시 넘겼다.*
+*카메라를 내려놓지 못한 채 버튼을 거꾸로 눌러 첫 장까지 훑었다.*
 
-잠깐만. 내가 잘못 본 거지.
+잠깐만. 방금 다 본 건데도 믿기지가 않아.
 ```
 
 ### `day3_lunch_rooftop_16`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_desperate`_
 
 **유나**
 ```text
@@ -12055,7 +12060,7 @@ _캐릭터: `yuna_serious`_
 ### `day3_lunch_rooftop_17`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_desperate`_
 
 **나**
 ```text
@@ -12065,7 +12070,7 @@ _캐릭터: `yuna_serious`_
 ### `day3_lunch_rooftop_18`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_determined`_
 
 **나**
 ```text
@@ -12115,7 +12120,7 @@ _캐릭터: `yuna_desperate`_
 
 **나**
 ```text
-*말이 첫 음절에서 막혔다. 화면에는 마지막 사진이 떠 있다.*
+*목이 막혀 말이 바로 나오지 않았다. 화면에는 마지막 사진이 떠 있다.*
 
 그 사람들은 다 어디 갔어?
 ```
@@ -12259,7 +12264,7 @@ _캐릭터: `yuna_scared`_
 ```text
 누구 없어요? 문 좀 열어 주세요!
 
-*철문을 손바닥이 얼얼할 때까지 두드렸다. 5분쯤 지나자 문고리 안쪽에서 달칵 소리가 나더니 문이 저절로 조금 열렸다.*
+*철문을 손바닥이 얼얼할 때까지 두드렸다. 5분쯤 지나자 문고리 안쪽에서 잠금쇠 풀리는 소리가 달칵 울렸다. 손잡이를 돌리자 문이 열렸다.*
 
 유나야, 열렸어. 나가자.
 ```
@@ -12271,7 +12276,7 @@ _캐릭터: `yuna_scared`_
 
 **나**
 ```text
-*굳어 있는 유나의 어깨를 잡아 달랬다. 5분쯤 지나자 잠겨 있던 문고리에서 달칵 소리가 나며 문틈이 벌어졌다.*
+*굳어 있는 유나의 어깨를 잡아 달랬다. 5분쯤 지나자 잠겨 있던 문고리에서 잠금쇠 풀리는 소리가 달칵 나며 문틈이 벌어졌다.*
 
 천천히 나와. 문 열렸어.
 ```
@@ -12322,9 +12327,9 @@ _캐릭터: `yuna_scared`_
 
 **유나**
 ```text
-*발걸음이 계단 끝에서 헛돌았다. 유나가 내 소매 끝을 짧게 붙잡았다.*
+*계단 끝에서 발을 헛디디며 속이 뒤집혔다. 유나가 한 발 먼저 내려가 내 팔을 받쳤다.*
 
-선배, 지금은 천천히 걸어요. 말 안 하셔도 돼요.
+선배, 천천히 걸어요. 말 안 하셔도 돼요.
 ```
 
 ### `day3_lunch_door_open_6`
@@ -12334,9 +12339,7 @@ _캐릭터: `yuna_scared`_
 
 **유나**
 ```text
-*계단 끝이 헛돌며 위가 뒤틀렸다. 허리를 숙이자 유나가 한 발 먼저 내려가 내 팔을 받치며 계단참 벽 쪽을 가리켰다.*
-
-선배, 여기 짚고 잠깐만 숨 골라요.
+*계단참 벽을 짚고 가쁜 숨을 내쉬었다. 유나가 물기 어린 눈으로 조용히 숨을 고를 때까지 기다려 줬다.*
 ```
 
 ### `day3_lunch_nametag_1`
@@ -12358,9 +12361,9 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 ```
 
 **선택지**
-1. 이름표를 다시 만진다
-2. 유나에게 확인한다
-3. 숨을 고르고 계속 걷는다
+1. 이름표를 다시 만져 본다
+2. 숨을 고르고 겉옷을 여민다
+3. 눈을 내리깔고 계속 걷는다
 
 ### `day3_lunch_door_open_7`
 
@@ -12410,7 +12413,7 @@ _캐릭터: `yuna_scared`_
 ```text
 선배, 이제 들어가요. 카드는 절대 잃어버리지 마시고요.
 
-*1층에서 갈라졌다. 유나는 돌아서기 전에 카메라를 꼭 안은 채 나를 한 번 봤다.*
+*1층에서 갈라져 혼자 3층 계단을 올랐다. 유나는 돌아서기 전에 카메라를 꼭 안은 채 나를 한 번 봤다.*
 ```
 
 ### `day3_lunch_door_open_12`
@@ -12439,7 +12442,7 @@ _배경: `cafeteria` / 캐릭터: `sea_smile`_
 
 **나**
 ```text
-*세아가 테이블 너머에서 손을 흔든다. 맞은편 자리는 미리 맡아 뒀는지 물컵까지 하나 더 놓여 있다.*
+*배식을 받고 돌아보니 세아가 테이블 너머에서 손을 흔든다. 맞은편 자리는 미리 맡아 뒀는지 물컵까지 하나 더 놓여 있다.*
 ```
 
 ### `day3_lunch_sea_3`
@@ -12459,7 +12462,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-오늘 식단 괜찮다. {name} 고등어 좋아하잖아.
+오늘 식단 괜찮다. {name}, 고등어 좋아하잖아.
 ```
 
 ### `day3_lunch_sea_5`
@@ -12483,8 +12486,8 @@ _캐릭터: `sea_smile`_
 ```
 
 **선택지**
-1. 직접 물어본다
-2. 농담으로 넘긴다
+1. 원래 알았냐고 되묻는다
+2. 배식판을 보며 어물쩍 넘긴다
 3. 세아의 표정을 살핀다
 
 ### `day3_lunch_sea_7`
@@ -12494,7 +12497,7 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-원래 좋아했잖아. 아, 아니… 그냥 아까 배식받을 때도 딱 그쪽만 먼저 보길래.
+그냥 아까 배식받을 때도 딱 그쪽만 먼저 보길래.
 ```
 
 ### `day3_lunch_sea_8`
@@ -12566,7 +12569,7 @@ _캐릭터: `sea_serious`_
 ### `day3_lunch_sea_14`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_stare`_
 
 **세아**
 ```text
@@ -12576,11 +12579,11 @@ _캐릭터: `sea_serious`_
 ### `day3_lunch_sea_15`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_dark`_
 
 **나**
 ```text
-*목소리가 낮아졌다. 젓가락 끝에 힘이 들어가더니 고등어 살이 반으로 뚝 갈라졌다.*
+*세아의 목소리가 낮아졌다. 세아가 쥔 젓가락 끝에 힘이 들어가더니 고등어 살이 반으로 뚝 갈라졌다.*
 
 무슨 말이야, 갑자기.
 ```
@@ -12598,7 +12601,7 @@ _캐릭터: `sea_smile`_
 ### `day3_lunch_sea_17`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_broken_smile`_
 
 **나**
 ```text
@@ -12626,6 +12629,8 @@ _캐릭터: `riin_smile`_
 
 **강리인**
 ```text
+*가운 왼쪽 명찰에 '보건교사 강리인'이라고 적혀 있다.*
+
 왜 그래, {name}. 안색이 별로네.
 ```
 
@@ -12684,7 +12689,7 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_6`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_neutral`_
 
 **나**
 ```text
@@ -12696,7 +12701,7 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_7`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_serious`_
 
 **리인**
 ```text
@@ -12706,7 +12711,7 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_8`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
@@ -12718,7 +12723,7 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_9`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **리인**
 ```text
@@ -12728,7 +12733,7 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_choice`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
@@ -12744,7 +12749,7 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_drink_1`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
@@ -12756,7 +12761,7 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_drink_2`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **리인**
 ```text
@@ -12770,13 +12775,13 @@ _캐릭터: `riin_pain`_
 
 **나**
 ```text
-*선생님이 마시다 만 컵을 거두어 싱크대로 돌아섰다. 액체를 쏟아 붓는 옆얼굴에서 입술을 세게 깨무는 게 보였다.*
+*남은 음료를 싱크대에 쏟아 붓던 선생님이 입술을 꾹 깨무는 옆모습이 보였다.*
 ```
 
 ### `day3_lunch_riin_refuse_1`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_startled`_
 
 **리인**
 ```text
@@ -12786,13 +12791,11 @@ _캐릭터: `riin_smile`_
 ### `day3_lunch_riin_refuse_2`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_relief`_
 
 **나**
 ```text
-*컵을 가져가 싱크대에 쏟았다. 수돗물이 닿자 보라색 액체가 순식간에 투명해졌다.*
-
-…물에 닿자마자 색이 빠지네요.
+*컵을 가져가 싱크대에 쏟자 수돗물 닿는 소리가 유난히 크게 울렸다.*
 ```
 
 ### `day3_lunch_alone_1`
@@ -12895,7 +12898,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
 *주머니에서 작은 플라스틱 케이스를 꺼내 뚜껑을 살짝 열었다.*
 ```
@@ -12904,7 +12907,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
 *SD카드 모서리에 유나가 손톱으로 그어 둔 작은 흠집이 있었다. 원본과 헷갈리지 않게 남겨 둔 표시였다.*
 ```
@@ -12922,7 +12925,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
 *입속으로 중얼거리자 내 목소리인데도 남의 말을 따라 읽는 기분이 들었다.*
 ```
@@ -12931,7 +12934,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
 *복도 게시판 앞으로 다가가 유리창 너머 학사일정표를 들여다봤다.*
 ```
@@ -12940,9 +12943,9 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
-*수요일 칸은 비어 있었는데 금요일 칸에만 빨간 사인펜으로 동그라미가 크게 그려져 있었다.*
+*수요일 칸은 비어 있었는데 금요일 칸에만 '전학생 적응 면담'이라고 작게 적혀 있었다.*
 ```
 
 ### `day3_lunch_yuna_pkt_7`
@@ -12951,32 +12954,32 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **나**
 ```text
-*유나가 길면 일주일이라고 했지. 금요일이면 딱 5일째다.*
+*유나가 길면 일주일이라고 했다. 오늘이 수요일이니 모레가 금요일이다.*
 ```
 
 ### `day3_lunch_yuna_pkt_8`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
-*이틀 남았다. 금요일이 지나면 열세 번째 사진도 이전 열두 장처럼 정리될 것이다.*
+*면담이라는 글자 위에 시선이 오래 머물렀다. 모레가 오기 전에 뭔가 알아내야 했다.*
 ```
 
 ### `day3_lunch_yuna_pkt_9`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
-*복도 끝 교무실 문이 열리는 소리에 가방을 고쳐 멨다.*
+*계단 쪽에서 누군가 올라오는 발소리가 들리자 주머니에서 손을 뺐다.*
 ```
 
 ### `day3_lunch_yuna_pkt_10`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
 *아무 일 없었던 사람처럼 걸음을 맞춰 교실 앞문으로 다가갔다.*
 ```
@@ -12985,7 +12988,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
 *문고리를 잡기 전, 손바닥의 땀을 바지 옆선에 한 번 닦아냈다.*
 ```
@@ -13011,17 +13014,19 @@ _캐릭터: `sea_normal`_
 
 **나**
 ```text
+*세아가 손으로 내 식판을 포개려 하자 손목이 닿기 전에 먼저 잡았다.*
+
 내 건 내가 들게. 반장한테 식판까지 맡기면 눈치 보여.
 ```
 
 ### `day3_lunch_sea_try_2`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_normal`_
 
-**지문**
+**나**
 ```text
-*세아가 손을 거두며 짧게 웃었다.*
+*세아가 손을 거두며 짧게 웃었지만 표정은 금세 굳었다.*
 ```
 
 ### `day3_lunch_sea_try_3`
@@ -13069,7 +13074,7 @@ _캐릭터: `sea_normal`_
 _source: `day3_2_lunch.js / day3_lunch.json`_
 _캐릭터: `sea_normal`_
 
-**지문**
+**나**
 ```text
 *세아가 빈 손으로 왼쪽 손목의 남색 고무줄을 한 번 만졌다.*
 ```
@@ -13077,7 +13082,7 @@ _캐릭터: `sea_normal`_
 ### `day3_lunch_sea_try_8`
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **세아**
 ```text
@@ -13108,7 +13113,7 @@ _캐릭터: `sea_serious`_
 
 _source: `day3_2_lunch.js / day3_lunch.json`_
 
-**지문**
+**나**
 ```text
 *퇴식구 레일 위에서 식판 두 개가 철컹 부딪혔다.*
 ```
@@ -13132,7 +13137,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **지문**
 ```text
-*싱크대 스테인리스 바닥 가장자리에 미처 씻기지 않은 옅은 자국이 고여 있었다.*
+*싱크대 스테인리스 바닥 가장자리에 씻기지 않은 연보라빛 자국이 고여 있었다.*
 ```
 
 ### `day3_lunch_riin_snk_2`
@@ -13150,7 +13155,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **나**
 ```text
-비타민 음료라기엔 물에 닿을 때 반응이 너무 빠르잖아.
+*비타민 음료라기엔 물에 닿자마자 색이 빠지는 반응이 이상했다.*
 ```
 
 ### `day3_lunch_riin_snk_4`
@@ -13207,7 +13212,7 @@ _캐릭터: `riin_gentle`_
 
 **나**
 ```text
-아니요, 이제 괜찮아요. 신발 끈이 느슨해서 잠깐 봤어요.
+아니요, 이제 괜찮아요. 잠깐 멍했어요.
 ```
 
 ### `day3_lunch_riin_snk_10`
@@ -13257,7 +13262,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **지문**
 ```text
-*손톱 끝에 거친 흠집이 걸렸다. 책상 위 글씨만큼 깊게 그어진 짧은 작대기 열두 개였다.*
+*손톱 끝에 거친 흠집이 걸렸다. 짧은 작대기 일곱 개. 일곱 번째 줄만 유독 깊게 패어 있다.*
 ```
 
 ### `day3_lunch_alone_chk_3`
@@ -13266,7 +13271,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **나**
 ```text
-열두 번. 서랍 안쪽에도 세어놨어.
+일곱 번째. 여기서 끊겨 있어.
 ```
 
 ### `day3_lunch_alone_chk_4`
@@ -13293,7 +13298,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **지문**
 ```text
-*'이설화' 세 글자 옆 출결 칸은 월요일부터 수요일까지 아무 기호도 없이 비어 있었다.*
+*맨 마지막 줄의 번호 옆 이름 칸은 수정 테이프와 지우개로 지워져 희미한 빈칸만 남아 있었다.*
 ```
 
 ### `day3_lunch_alone_chk_7`
@@ -13302,7 +13307,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **지문**
 ```text
-*결석이나 조퇴 표시조차 없는 완전한 공란이었다. 종이를 빛에 비춰보자 연필로 적었다가 지운 자국만 겹겹이 패어 있었다.*
+*종이를 빛에 비춰 보자 연필로 적었다가 지운 획이 겹쳐 보였고, 월요일부터 수요일 칸은 아예 비어 있었다.*
 ```
 
 ### `day3_lunch_alone_chk_8`
@@ -13311,7 +13316,7 @@ _source: `day3_2_lunch.js / day3_lunch.json`_
 
 **나**
 ```text
-출석부에서조차 지워놓고 아무도 말을 안 한다고?
+아예 출석부에서 지워졌어. 그런데 왜 책상은 그대로 둔 거지.
 ```
 
 ### `day3_lunch_alone_chk_9`
@@ -13359,7 +13364,7 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 
 **나**
 ```text
-*주머니 속 사진 조각 모서리가 손끝에 걸린다. 아침 골목에서 들은 말과 교실이 일제히 조용해진 순간이 번갈아 떠오른다.*
+*주머니 속 물건 모서리가 손끝에 걸린다. 아침부터 이어진 낯선 장면들이 머릿속에서 가시지 않는다.*
 ```
 
 ### `day3_after_start_3`
@@ -13444,7 +13449,7 @@ _배경: `nurse_office` / 캐릭터: `riin_neutral`_
 
 **나**
 ```text
-*문을 열었다. 리인 선생님이 싱크대 앞에 서 있다. 카운터 위엔 물기가 남아 있고 열린 캐비닛 문이 아주 조금 흔들린다.*
+*문을 열었다. 명찰에 '강리인'이라 적힌 보건 선생님이 싱크대 앞에 서 있다. 카운터 위엔 물기가 남아 있고 열린 캐비닛 문이 아주 조금 흔들린다.*
 
 뭐 정리하고 계셨어요?
 ```
@@ -13488,9 +13493,9 @@ _캐릭터: `riin_pain`_
 
 **나**
 ```text
-*캐비닛에서 작은 병을 꺼내 연보라색 액체를 따랐다. 컵을 건네는 손끝이 미세하게 떨렸다. 뒤쪽 싱크대 수도꼭지는 이미 반쯤 돌아가 있다.*
+*리인 선생님이 캐비닛에서 작은 병을 꺼내 연보라색 액체를 따랐다. 컵을 내미는 손끝이 미세하게 떨렸고, 뒤쪽 싱크대 수도꼭지는 이미 반쯤 돌아가 있다.*
 
-선생님, 손 떨려요. 컵은 제가 받을게요.
+선생님, 손 떨리시는데요.
 ```
 
 ### `day3_after_riin_choice`
@@ -13514,7 +13519,7 @@ _캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
-*한 모금 삼켰다. 혀끝에 쓴맛과 쇠 맛이 감돈다. 비타민이라기엔 너무 독하다.*
+*한 모금 삼켰다. 색은 옅은데 혀끝에 이상하게 쓴 쇠 맛이 감돈다.*
 ```
 
 ### `day3_after_riin_drink_2`
@@ -13561,12 +13566,14 @@ _캐릭터: `riin_pain`_
 *선생님이 남은 음료를 싱크대에 쏟았다. 돌아선 어깨가 굳어 있다.*
 
 …남은 건 그냥 버리시네요.
+
+*자리에서 일어나 인사를 남기고 밖으로 나왔다.*
 ```
 
 ### `day3_after_riin_refuse`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **리인**
 ```text
@@ -13580,7 +13587,7 @@ _캐릭터: `riin_pain`_
 
 **나**
 ```text
-*컵을 든 손이 멈추고 손가락에서 힘이 빠진다. 선생님이 컵을 가져가 싱크대에 내용물을 버린다. 물을 오래 틀어둔다.*
+*컵을 든 선생님의 손이 멈추고 손가락에서 힘이 빠진다. 선생님이 컵을 가져가 싱크대에 내용물을 버린다. 물을 오래 틀어둔다.*
 
 버리셔도 돼요? 괜히 준비하시게 해서 죄송해요.
 ```
@@ -13619,6 +13626,7 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 ### `day3_after_liin_sugar_2`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
+_배경: `closeup_m13_ampoule`_
 
 **나**
 ```text
@@ -13651,7 +13659,7 @@ _배경: `corridor` / BGM: `sea_theme.mp3` / 캐릭터: `sea_serious`_
 
 **나**
 ```text
-*교실을 나서자 세아가 벽에 기대 서 있다. 언제부터 기다렸는지 모르겠다.*
+*신발장 쪽 복도로 돌아서자 세아가 벽에 기대 서 있다. 언제부터 기다렸는지 모르겠다.*
 
 *형광등 아래로 세아의 그림자가 복도 바닥에 길게 늘어졌다. 손가락에는 학생회실 열쇠고리가 걸려 있다.*
 
@@ -13733,7 +13741,7 @@ _캐릭터: `sea_serious`_
 
 **세아**
 ```text
-교실에 안 보이던데 혼자 있었어?
+점심 종 치기 전엔 잠깐 복도에 나갔었지?
 ```
 
 ### `day3_after_sea_noyuna_0b`
@@ -13743,7 +13751,7 @@ _캐릭터: `sea_serious`_
 
 **나**
 ```text
-응, 잠깐 바람 좀 쐬고 쉬었어.
+응, 그냥 바람 좀 쐬러 잠깐.
 ```
 
 ### `day3_after_sea_noyuna_0c`
@@ -13791,7 +13799,7 @@ _캐릭터: `sea_serious`_
 ### `day3_after_sea_noyuna_4`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **세아**
 ```text
@@ -13801,7 +13809,7 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_noyuna_5`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_broken_smile`_
 
 **나**
 ```text
@@ -13813,7 +13821,6 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_noyuna_6`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
 
 **나**
 ```text
@@ -13833,7 +13840,7 @@ _캐릭터: `sea_serious`_
 ### `day3_after_sea_truth_2`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
@@ -13845,7 +13852,7 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_truth_3`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **세아**
 ```text
@@ -13855,7 +13862,7 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_truth_4`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_serious`_
 
 **나**
 ```text
@@ -13865,7 +13872,7 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_truth_5`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_cold`_
 
 **세아**
 ```text
@@ -13891,7 +13898,7 @@ _캐릭터: `sea_broken_smile`_
 ```text
 학교 사진.
 
-*되뇐다. 말끝이 낮아졌다.*
+*세아가 낮게 되뇌었다.*
 ```
 
 ### `day3_after_sea_truth_8`
@@ -13915,7 +13922,7 @@ _캐릭터: `sea_broken_smile`_
 ```text
 아무것도 아니야. 잊어.
 
-*돌아선다. 열쇠고리가 손바닥 안에서 한 번 눌렸다.*
+*세아가 등을 돌리며 손바닥 안 열쇠고리를 세게 쥐었다.*
 ```
 
 ### `day3_after_sea_lie`
@@ -13961,7 +13968,7 @@ _캐릭터: `sea_stare`_
 ### `day3_after_sea_lie_4`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_yandere`_
 
 **세아**
 ```text
@@ -13971,7 +13978,7 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_lie_4a`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_dark`_
 
 **나**
 ```text
@@ -13981,7 +13988,7 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_lie_5`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_broken_smile`_
 
 **세아**
 ```text
@@ -13991,7 +13998,7 @@ _캐릭터: `sea_smile`_
 ### `day3_after_sea_lie_5a`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_broken_smile`_
 
 **나**
 ```text
@@ -14027,7 +14034,7 @@ _캐릭터: `eunsu_writing`_
 
 **나**
 ```text
-*반쯤 열린 문틈에서도 노란 서류 상단의 굵은 글씨가 읽힌다. 표 위 제목은 **'피험자 관리 대장'**.*
+*반쯤 열린 문틈으로 노란 서류 상단의 빼곡한 표가 보였다. 번호와 날짜가 줄지어 적혀 있었다.*
 ```
 
 ### `day3_after_eunsu_4`
@@ -14047,7 +14054,7 @@ _배경: `closeup_subject_ledger`_
 
 **나**
 ```text
-*선생님이 전화를 받으러 복도로 나간 사이 책상 위에 서류가 펼쳐진 채 남아 있다.*
+*선생님이 전화를 받으러 복도로 나간 사이 책상 위에 서류가 펼쳐진 채 남아 있다. 표 맨 위 제목은 **'피험자 관리 대장'**이었다.*
 ```
 
 ### `day3_after_eunsu_choice`
@@ -14164,7 +14171,7 @@ _캐릭터: `eunsu_smile`_
 ### `day3_after_eunsu_peek_9`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `eunsu_smile`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
@@ -14176,17 +14183,17 @@ _캐릭터: `eunsu_smile`_
 ### `day3_after_eunsu_peek_10`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_cold`_
 
 **은수**
 ```text
-열심히 공부하는 거 보기 좋다. 적응도 잘 되고 있나 보네?
+학교 일에 관심이 많네. 적응도 잘 되고 있나 보네?
 ```
 
 ### `day3_after_eunsu_peek_11`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
@@ -14200,7 +14207,7 @@ _배경: `teacher_office`_
 
 **나**
 ```text
-*여기서 볼 게 아니다. 시선을 돌렸다. 발소리를 죽이며 물러났다.*
+*여기서 볼 게 아니다. 시선을 돌렸다. 마침 복도에서 들어온 선생님이 가볍게 손짓하며 먼저 가 보라고 했다.*
 ```
 
 ### `day3_after_alone`
@@ -14210,7 +14217,7 @@ _배경: `old_building_corridor` / BGM: `tension.mp3`_
 
 **나**
 ```text
-*집에 가려고 하는데 발걸음이 구관으로 향한다. 신발 끝이 복도 안쪽 선을 따라간다.*
+*집에 가려고 하는데 발걸음이 구관으로 향한다. 신발 끝이 복도 바닥의 낡은 선을 밟았다.*
 ```
 
 ### `day3_after_alone_2`
@@ -14237,11 +14244,11 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 
 **나**
 ```text
-*세 번째 교실 앞에서 발을 멈췄다.*
+*복도 끝 지하 계단으로 이어지는 철문 앞에서 발을 멈췄다.*
 
-*문 너머에서 '위이이이잉' 하는 낮은 기계음이 일정하게 이어진다.*
+*문 너머 아래쪽에서 '위이이이잉' 하는 낮은 기계음이 일정하게 울려 올라온다.*
 
-*문패 아래 먼지가 가늘게 떨리고 있다.*
+*문틀 아래 먼지가 가늘게 떨리고 있다.*
 ```
 
 ### `day3_after_alone_5`
@@ -14250,9 +14257,9 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 
 **나**
 ```text
-*문에 손을 대봤다. 미세한 진동이 손바닥을 친다. 잠겨 있다.*
+*철문에 손을 대봤다. 미세한 진동이 손바닥을 친다. 굳게 잠겨 있다.*
 
-*문 옆 유리창이 불투명하게 칠해져 있다. 안이 안 보인다.*
+*옆쪽 작은 환기창도 불투명하게 칠해져 안이 보이지 않았다.*
 ```
 
 ### `day3_after_alone_6`
@@ -14261,7 +14268,7 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 
 **나**
 ```text
-*무릎을 꿇고 문틈을 봤다. 안에서 희미한 초록색 불빛이 새어나온다. 형광등 색이 아니다.*
+*무릎을 꿇고 문 아래 틈을 봤다. 어두운 계단 너머에서 희미한 초록 불빛이 비친다. 형광등 색이 아니다.*
 
 *귀를 대봤다. 기계음 사이로 낮고 긴 삐 소리가 섞인다.*
 ```
@@ -14272,7 +14279,7 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 
 **나**
 ```text
-*몸을 일으키다 무릎이 벽에 스쳤다. 교실 문패는 비어 있고 그 아래 나사 구멍만 네 개 남아 있다.*
+*몸을 일으키다 무릎이 벽에 스쳤다. 철문 옆 비어 있는 안내판 틀에는 나사 구멍만 네 개 남아 있다.*
 ```
 
 ### `day3_after_alone_8`
@@ -14281,7 +14288,7 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 
 **나**
 ```text
-*일어섰다. 복도 끝 게시판에는 오래된 공지들이 붙어 있다. 그 아래, 벽에 긁힌 자국.*
+*복도 끝 게시판에는 오래된 공지들이 붙어 있다. 그 아래, 벽에 긁힌 자국.*
 ```
 
 ### `day3_after_alone_9`
@@ -14290,7 +14297,7 @@ _source: `day3_3_afterschool.js / day3_afterschool.json`_
 
 **나**
 ```text
-*벽에 이름표 크기의 네모가 여러 개 긁혀 있다. 네모마다 같은 높이에 못 자국이 두 개씩 남아 있다. 손가락으로 하나씩 짚어 세니 열두 개다. 세 번을 다시 세어도 열두 개였다.*
+*벽에 이름표 크기의 네모가 여러 개 긁혀 있다. 네모마다 양끝에 테이프 자국과 긁힌 홈이 남아 있다. 손가락으로 세니 열두 개였다.*
 ```
 
 ### `day3_after_alone_10`
@@ -14342,9 +14349,9 @@ _캐릭터: `yuna_cautious`_
 
 **나**
 ```text
-*유나가 다가와 주머니에서 여분의 마이크로 SD카드를 꺼낸다.*
+*유나가 다가와 주머니에서 작은 열쇠와 접은 쪽지를 꺼낸다.*
 
-아까 옥상에서 준 거랑 또 다른 거야?
+이건 뭐야?
 ```
 
 ### `day3_after_yuna_4`
@@ -14354,7 +14361,7 @@ _캐릭터: `yuna_serious`_
 
 **유나**
 ```text
-네, 아까 미처 못 옮긴 원본 백업이에요. 방과 후에 마저 담았으니까 이것도 선배가 갖고 계세요.
+아까 옥상에서 못 드린 구관 암실 열쇠랑 날짜 정리한 쪽지예요. 사본 카드랑 같이 꼭 갖고 계세요.
 ```
 
 ### `day3_after_yuna_5`
@@ -14364,13 +14371,13 @@ _캐릭터: `yuna_serious`_
 
 **나**
 ```text
-이거, 내가 맡아도 돼? 사진 사본이면 네가 보관하는 게 낫지 않아?
+열쇠까지 나한테 맡겨도 돼? 사진이랑 같이 네가 보관하는 게 낫지 않아?
 ```
 
 ### `day3_after_yuna_6`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_desperate`_
 
 **유나**
 ```text
@@ -14384,7 +14391,7 @@ _캐릭터: `yuna_serious`_
 
 **나**
 ```text
-*카드를 건네는 차가운 손끝이 닿았다.*
+*열쇠와 쪽지를 건네는 차가운 손끝이 닿았다.*
 
 손이 차네. 너도 조심해.
 ```
@@ -14392,7 +14399,7 @@ _캐릭터: `yuna_serious`_
 ### `day3_after_yuna_7`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_desperate`_
 
 **유나**
 ```text
@@ -14402,7 +14409,7 @@ _캐릭터: `yuna_serious`_
 ### `day3_after_yuna_8`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -14414,7 +14421,7 @@ _캐릭터: `yuna_serious`_
 ### `day3_after_yuna_9`
 
 _source: `day3_3_afterschool.js / day3_afterschool.json`_
-_캐릭터: `yuna_serious`_
+_캐릭터: `yuna_determined`_
 
 **유나**
 ```text
@@ -14430,9 +14437,9 @@ _배경: `closeup_sd_card`_
 ```text
 *유나는 빠른 걸음으로 화단 모퉁이를 돌아 사라진다.*
 
-*내 손에 남은 SD카드는 작고 가볍다. 이 안에 13장의 사진이 들어 있다.*
+*손에 남은 작은 열쇠와 쪽지는 차갑다. 아까 받은 SD카드 13장과 같은 날을 가리키고 있다.*
 
-*카드를 주머니 깊숙이 넣고 천 너머로 모서리를 꾹 눌렀다.*
+*주머니 깊숙이 넣고 천 너머로 꾹 눌렀다.*
 ```
 
 ### `day3_after_end`
@@ -14442,7 +14449,7 @@ _배경: `school_gate`_
 
 **나**
 ```text
-*학교를 나선다. 석양 아래 운동장이 빨갛다. 주머니 속 물건을 고쳐 쥔 손바닥에 단단한 모서리 자국이 남았다.*
+*학교를 나선다. 석양 아래 운동장이 빨갛다. 손바닥에 식은 땀이 밴 채 집 쪽으로 걸었다.*
 ```
 
 ### `day3_after_riin_closeness_high_1`
@@ -14512,7 +14519,7 @@ _캐릭터: `riin_gentle`_
 
 **리인**
 ```text
-아까 손끝이 차던데, 지금은 좀 괜찮아?
+오늘은 유난히 손끝이 차 보이네, 괜찮아?
 ```
 
 ### `day3_after_riin_closeness_high_8`
@@ -14542,7 +14549,7 @@ _캐릭터: `riin_normal`_
 
 **나**
 ```text
-*손을 내밀자 손등으로 짧게 온도를 쟀다. 그 뒤에는 맥박도 재지 않았다.*
+*테이블 위로 손을 내밀자 선생님이 내 손등으로 짧게 온도를 쟀다. 그 뒤에는 맥박도 재지 않았다.*
 ```
 
 ### `day3_after_riin_closeness_high_11`
@@ -14654,7 +14661,7 @@ _캐릭터: `sea_broken_smile`_
 
 **나**
 ```text
-*세아가 가방끈을 잡고 있던 손을 놓더니 손바닥에 남은 자국을 치마에 문질렀다.*
+*세아는 내 물음에 바로 답하지 않고 가방끈을 꽉 쥐었던 손에 힘을 뺐다. 손바닥 자국을 치마에 문질렀다.*
 ```
 
 ### `day3_after_sea_closeness_high_2`
@@ -14674,7 +14681,7 @@ _캐릭터: `sea_broken_smile`_
 
 **나**
 ```text
-*취미를 묻던 말들이 스쳤다. 좋아하는 반찬과 잠드는 시간, 어릴 때 살던 동네까지.*
+*취미를 묻던 말들이 스쳤다. 좋아하는 반찬과 우유, 노래 취향까지.*
 ```
 
 ### `day3_after_sea_closeness_high_4`
@@ -14794,7 +14801,7 @@ _캐릭터: `sea_broken_smile`_
 
 **세아**
 ```text
-오늘은 네가 골라. 내가 먼저 맞히려고 안 할게.
+오늘은 네 말부터 들을게. 아까 유나랑 무슨 얘기 했어?
 ```
 
 ### `day3_after_sea_closeness_low_1`
@@ -14804,7 +14811,7 @@ _캐릭터: `sea_serious`_
 
 **나**
 ```text
-*세아는 어깨에 멘 가방끈을 고쳐 잡았다. 창틀에 얹어 둔 내 유인물 쪽으로 눈짓만 던졌다.*
+*세아는 대답 대신 창틀에 얹어 둔 내 유인물 쪽으로 눈짓만 던졌다.*
 ```
 
 ### `day3_after_sea_closeness_low_2`
@@ -14884,7 +14891,7 @@ _캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*빈 의자를 내 쪽으로 돌려 주고 의자 등받이에 걸린 카디건을 자기 무릎으로 가져왔다.*
+*선생님이 빈 의자를 내 쪽으로 돌려 주고 등받이의 카디건을 자기 무릎으로 가져왔다.*
 ```
 
 ### `day3_after_eunsu_closeness_high_5`
@@ -14944,7 +14951,7 @@ _캐릭터: `eunsu_serious`_
 
 **나**
 ```text
-아프면 다른 반으로 가요?
+전학 가는 애들은 보통 왜 옮겨요?
 ```
 
 ### `day3_after_eunsu_closeness_high_11`
@@ -14964,7 +14971,7 @@ _캐릭터: `eunsu_serious`_
 
 **나**
 ```text
-*선생님의 손이 상담 의자 팔걸이 위로 왔다가 멎었다. 내 대답을 기다린 뒤에야 서류를 한 장 넘겼다.*
+*선생님의 손이 상담 의자 팔걸이를 짚으려다 멈췄다. 내 대답을 기다린 뒤에야 서류를 한 장 넘겼다.*
 ```
 
 ### `day3_after_eunsu_closeness_high_13`
@@ -15004,7 +15011,7 @@ _캐릭터: `eunsu_normal`_
 
 **나**
 ```text
-*선생님은 의자를 내주지 않고 문 옆을 가리켰다. 서류철 하나를 팔꿈치 아래로 넣었다.*
+*선생님은 의자를 내주지 않고 문 옆을 가리켰다. 서류철 한쪽을 팔꿈치로 살짝 눌렀다.*
 ```
 
 ### `day3_after_eunsu_closeness_low_2`
@@ -15034,7 +15041,7 @@ _캐릭터: `eunsu_normal`_
 
 **나**
 ```text
-*물어보려던 말을 짧게 바꿨다. 선생님은 대답을 적고 종이 아래쪽에 줄을 그었다.*
+*묻고 싶던 말을 삼키고 짧은 인사만 건넸다. 선생님은 종이 아래쪽에 줄을 그었다.*
 ```
 
 ### `day3_after_eunsu_closeness_low_5`
@@ -15054,7 +15061,7 @@ _캐릭터: `riin_pain`_
 
 **나**
 ```text
-*지난번 보건실에서 맡았던 차 향과 공기 냄새가 다르다고 말했다. 리인 선생님은 환기 중이라며 통 바닥의 날짜를 손으로 가렸다.*
+*지난번 보건실에서 맡았던 차 향과 공기 냄새가 다르다고 말했다. 리인 선생님은 환기 중이라며 약통 옆면 라벨의 날짜를 손으로 가렸다.*
 ```
 
 ### `day3_history_callback_16`
@@ -15064,7 +15071,7 @@ _캐릭터: `sea_broken_smile`_
 
 **나**
 ```text
-*앱을 끄던 날 알림을 봤냐고 묻자 세아의 손이 멎었다. 그때는 먼저 확인하고 싶었다고만 했다.*
+*첫날 밤 안전 앱이 다시 켜진 얘기를 꺼내자 세아의 손이 멎었다. 그때는 먼저 확인하고 싶었다고만 했다.*
 ```
 
 ### `day3_history_callback_17`
@@ -15074,7 +15081,7 @@ _캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*첫날 밤에 보낸 질문을 꺼내자 선생님은 메시지를 다시 열지 않고 내가 물은 항목을 순서대로 말했다.*
+*첫날 밤 안전 앱 권한을 묻던 얘기를 꺼내자 선생님은 메시지 창을 열지도 않고 그날 문장을 토씨 하나 안 틀리고 되짚었다.*
 ```
 
 ## Day 3 - 밤 (`day3_4_night.js`)
@@ -15226,7 +15233,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*창문. 답장 칸 위로 가던 엄지가 허공에서 멈췄다.*
+*창문. 화면을 쥔 엄지가 그대로 굳었다.*
 ```
 
 ### `day3_night_sea_msg_14`
@@ -15244,7 +15251,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*검은 창유리 위에 불 켜진 내 방 네모만 또렷하게 떠 있다. 밖에서 안이 훤히 들여다보일 거였다.*
+*어두운 창유리에 불 켜진 내 방이 그대로 비쳤다. 밖에서 보면 안쪽이 훤히 들여다보일 테다.*
 ```
 
 ### `day3_night_sea_msg_16`
@@ -15253,7 +15260,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*커튼을 닫고 휴대폰을 서랍에 넣은 뒤 끝까지 밀어 닫았다.*
+*창문을 걸어 잠그고 커튼을 끝까지 친 뒤 휴대폰을 서랍에 밀어 넣었다.*
 ```
 
 ### `day3_night_sea_msg_17`
@@ -15346,7 +15353,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*첫날의 복도. 발은 표지판보다 먼저 자판기 쪽으로 꺾였다.*
+*첫날 현관. 안내도를 보기도 전에 발이 오른쪽 복도로 꺾였다.*
 ```
 
 ### `day3_night_bleed_7`
@@ -15355,7 +15362,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*교무실 문패를 보기도 전에 발이 이미 오른쪽 복도로 들어서고 있었다.*
+*둘째 날 자판기. 묻기도 전에 몸이 먼저 1층 모퉁이로 돌았다.*
 ```
 
 ### `day3_night_bleed_7a`
@@ -15364,7 +15371,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*2층 계단참의 노란 미끄럼 방지 테이프. 그 색은 처음 본 날부터 익숙했다.*
+*이름 모를 복도 모퉁이와 손때 묻은 난간. 처음 밟는 발걸음마다 자꾸 한 박자 앞섰다.*
 ```
 
 ### `day3_night_bleed_8`
@@ -15401,7 +15408,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*민수의 말풍선은 맞춤법이 지나치게 반듯했다. 프로필 사진은 여전히 회색 기본 이미지다.*
+*민수의 말풍선은 맞춤법이 지나치게 반듯했다. 평소 쓰던 줄임말이 하나도 없었다.*
 ```
 
 ### `day3_night_bleed_11`
@@ -15464,7 +15471,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*세아가 먼저 짚어 낸 반찬. 은수 선생님의 차분한 말투. 리인 선생님이 건네던 컵의 가장자리.*
+*세아가 먼저 짚어 낸 반찬. 은수 선생님의 차분한 말투. 보건실 쪽에서 풍기던 옅은 약품 냄새.*
 ```
 
 ### `day3_night_stat_crack_3`
@@ -15552,6 +15559,7 @@ _source: `day3_4_night.js / day3_night.json`_
 ### `day3_night_wall_5`
 
 _source: `day3_4_night.js / day3_night.json`_
+_배경: `closeup_wall_scratches`_
 
 **나**
 ```text
@@ -15601,7 +15609,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*왼손잡이의 획이다. 글씨는 왼쪽에서 오른쪽으로 갈수록 조금씩 눌려 있다.*
+*왼손잡이의 획이다. 획 끝이 왼쪽으로 쏠려 있고, 글자 옆으로 손날에 쓸려 번진 흑연 자국이 길게 남아 있다.*
 ```
 
 ### `day3_night_wall_11`
@@ -15678,7 +15686,7 @@ _배경: `home`_
 
 **지문**
 ```text
-*눈을 뜨니 방이다. 꿈이었나.*
+*눈을 한 번 깜빡이자 다시 형광등 켜진 방이다. 손끝이 식어 있다.*
 ```
 
 ### `day3_night_seolhwa`
@@ -15718,7 +15726,7 @@ _캐릭터: `seolhwa_fading`_
 
 **나**
 ```text
-*창가에서 봤던 흑갈색 머리의 설화가 교복 차림으로 내 방 구석에 서 있다. 한밤중이고 문은 잠겨 있는데 현관 센서등도 켜지지 않았다.*
+*흑갈색 머리의 설화가 교복 차림으로 내 방 구석에 서 있다. 한밤중이고 문은 잠겨 있는데 현관 센서등도 켜지지 않았다.*
 ```
 
 ### `day3_night_seolhwa_4a`
@@ -15806,7 +15814,7 @@ _캐릭터: `seolhwa_warning`_
 ### `day3_night_seolhwa_9`
 
 _source: `day3_4_night.js / day3_night.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -15816,7 +15824,7 @@ _캐릭터: `seolhwa_normal`_
 ### `day3_night_seolhwa_10`
 
 _source: `day3_4_night.js / day3_night.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -15838,7 +15846,7 @@ _캐릭터: `seolhwa_fading`_
 ### `day3_night_seolhwa_11a`
 
 _source: `day3_4_night.js / day3_night.json`_
-_캐릭터: `seolhwa_fading`_
+_캐릭터: `seolhwa_wet`_
 
 **나**
 ```text
@@ -15863,7 +15871,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*눈을 한 번 깜빡이자 설화가 감쪽같이 사라졌다. 방금까지 서 있던 자리는 텅 비어 있다.*
+*눈을 한 번 깜빡이자 설화가 흔적도 없이 사라졌다. 방금까지 서 있던 자리는 텅 비어 있다.*
 ```
 
 ### `day3_night_seolhwa_14`
@@ -15930,7 +15938,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*눈을 감자마자 학교에서 마주친 긁힌 획들과 내 이름표가 차례로 떠올랐다. 손안의 휴대폰 화면이 아직 켜져 있다.*
+*휴대폰 화면을 켰다. 눈을 감았다 떠도 학교에서 마주친 긁힌 획들과 내 이름표가 차례로 떠올랐다.*
 ```
 
 ### `day3_night_investigate_2`
@@ -15948,7 +15956,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*전학 첫 주다. 피곤하면 벽 얼룩도 글씨처럼 보인다.*
+*전학 첫 주라 예민해졌을 뿐이다. 내가 잠결에 썼든 말든, 지금은 덮어두자.*
 ```
 
 ### `day3_night_deny_2`
@@ -15957,7 +15965,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*이불을 덮고 눈을 감았다. 벽의 글씨가 눈 뒤에 남아 있다.*
+*스탠드를 끄고 이불을 덮었다. 벽의 글씨가 눈 뒤에 남아 있다.*
 ```
 
 ### `day3_night_deny_3`
@@ -15985,7 +15993,7 @@ _배경: `black`_
 
 **지문**
 ```text
-*눈을 감았다. 낮에 본 장면들이 뒤섞여 떠오른다.*
+*결국 불을 끄지 못한 채 이불 위에 몸을 눕혔다. 눈을 감자 낮에 본 장면들이 뒤섞여 떠올랐다.*
 ```
 
 ### `day3_night_ft_nightmare_2`
@@ -16043,7 +16051,7 @@ _배경: `black`_
 _source: `day3_4_night.js / day3_night.json`_
 _배경: `black`_
 
-**나**
+**지문**
 ```text
 *— 3일차 종료 —*
 ```
@@ -16075,7 +16083,7 @@ _배경: `room_night`_
 
 **설화**
 ```text
-오늘 들은 건 적어 둬. 아침에 같은 말을 들어도 이번 게 먼저야.
+오늘 본 건 다 적어 둬. 내일 아침엔 또 아무 일 없던 얼굴을 할 테니까.
 ```
 
 ### `day3_night_pressure_seolhwa_4`
@@ -16095,7 +16103,7 @@ _배경: `room_night`_
 
 **설화**
 ```text
-누가 먼저 전화했는지도. 목소리 비슷하다고 같은 사람은 아니야.
+누가 네 이름을 먼저 불렀는지도. 친절하다고 같은 편은 아니야.
 ```
 
 ### `day3_night_pressure_seolhwa_6`
@@ -16105,7 +16113,7 @@ _배경: `room_night`_
 
 **나**
 ```text
-*현관 밖 발소리가 난 시각만 적고 그 아랫줄은 비워 뒀다.*
+*노트에 오늘 날짜와 세 사람의 이름만 적고 그 아랫줄은 비워 뒀다.*
 ```
 
 ### `day3_night_pressure_sea_1`
@@ -16115,7 +16123,7 @@ _배경: `room_night`_
 
 **나**
 ```text
-*휴대폰이 울리기 전에 복도에서 발소리가 멎었다. 화면에는 세아의 이름이 떠 있었다.*
+*휴대폰이 울리기 전에 복도에서 발소리가 멎었다. 화면에는 세아의 이름이 떠 있었다. 떨리는 손으로 통화 버튼을 눌렀다.*
 ```
 
 ### `day3_night_pressure_sea_2`
@@ -16185,7 +16193,7 @@ _배경: `room_night`_
 
 **세아**
 ```text
-현관등 꺼. 밖에서 다 보여.
+문틈으로 불빛 다 새어 나와. 불 꺼.
 ```
 
 ### `day3_night_pressure_sea_9`
@@ -16195,7 +16203,7 @@ _배경: `room_night`_
 
 **나**
 ```text
-*통화 종료를 누르자 문밖에서도 진동이 뚝 멎었다. 바로 문 너머에 서 있었다.*
+*통화 종료를 누르자 문 너머에서 짧은 종료음이 희미하게 들렸다. 바로 문밖에 서 있었다.*
 ```
 
 ### `day3_night_pressure_sea_10`
@@ -16275,7 +16283,7 @@ _배경: `room_night`_
 
 **은수**
 ```text
-내가 이름을 말하기 전에는 안 열면 돼. 목소리만 듣고 열지 말고.
+내가 직접 연락하기 전에는 누가 두드려도 열지 마. 학생이든 누구든.
 ```
 
 ### `day3_night_pressure_eunsu_6`
@@ -16365,7 +16373,7 @@ _배경: `room_night`_
 
 **나**
 ```text
-*오늘 보건실에서 있었던 일을 적으려다 손가락을 멈췄다. 답장 칸의 커서만 깜빡였다.*
+*보건실 번호로 답장을 적으려다 손가락을 멈췄다. 답장 칸의 커서만 깜빡였다.*
 ```
 
 ### `day3_night_pressure_riin_3`
@@ -16395,7 +16403,7 @@ _배경: `room_night`_
 
 **나**
 ```text
-선생님이 보내신 거 아니에요?
+*방금 보낸 건 선생님이 아니라는 건가.*
 ```
 
 ### `day3_night_pressure_riin_6`
@@ -16425,7 +16433,7 @@ _배경: `room_night`_
 
 **나**
 ```text
-*선생님은 증상 대신 오늘 낮에 어지럽진 않았는지, 지금 물컵이 옆에 있는지만 물었다.*
+*선생님은 다른 말 없이 오늘 낮에 어지럽진 않았는지, 지금 물컵이 옆에 있는지만 물었다.*
 ```
 
 ### `day3_night_pressure_riin_9`
@@ -16554,7 +16562,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*첫날 답하지 않은 메시지 밑에도 읽음 표시가 생겨 있었다. 세아는 그날 얘기를 먼저 꺼내지 않았다.*
+*방금 통화 너머로 첫날 답하지 않은 메시지 알림이 겹쳤다. 확인해 보니 세아가 보낸 창에 어느새 읽음 표시가 찍혀 있었다.*
 ```
 
 ### `day3_history_callback_19`
@@ -16563,7 +16571,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*앱을 종료하려 손가락을 옮겼다. 첫날 다시 켜지던 화면이 떠올라 이번에는 전원을 끄지 않았다.*
+*안전 앱 알림이 떴지만 첫날 다시 켜지던 화면이 떠올라 이번에는 그대로 두었다.*
 ```
 
 ### `day3_history_callback_20`
@@ -16581,7 +16589,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*구관 벽에 긁혀 있던 열두 개의 네모 자국을 노트에 그려 넣자 선생님은 종이 소리를 듣고 무엇을 보고 있냐고 물었다.*
+*구관 벽에 긁혀 있던 열두 개의 네모 자국을 노트에 그려 넣자 선생님은 종이 소리를 듣고 무엇을 보고 있냐고 물었다. 대답하지 않고 노트를 덮었다.*
 ```
 
 ### `day3_history_callback_22`
@@ -16608,7 +16616,7 @@ _source: `day3_4_night.js / day3_night.json`_
 
 **나**
 ```text
-*유나가 건넨 SD카드를 넣어 둔 주머니를 만졌다. 방금 받은 파일은 원래 이름 그대로 별도 폴더에 넣어 뒀다.*
+*책상 위 교복 주머니에 넣어 둔 SD카드 쪽으로 눈이 갔다. 방금 받은 파일은 원래 이름 그대로 별도 폴더에 옮겨 뒀다.*
 ```
 
 # DAY 4 — 실제 게임 대사/지문
@@ -16641,7 +16649,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*손가락 끝으로 글씨를 따라가 봤다. 벽지가 패일 만큼 홈이 깊다. 한 번에 긁은 자국이 아니다.*
+*손가락 끝으로 글씨를 따라가 봤다. 벽지가 파일 만큼 홈이 깊다. 한 번에 그은 자국이 아니었다.*
 ```
 
 ### `day4_morning_start_4`
@@ -16651,7 +16659,7 @@ _배경: `closeup_fingernails`_
 
 **나**
 ```text
-*내 손톱 밑 살이 까져 있다. 어젯밤까지는 없던 상처다.*
+*새벽에 깼을 땐 연필 가루뿐이었는데, 다시 잠든 사이 손톱 밑 살까지 까져 있다.*
 ```
 
 ### `day4_morning_start_5`
@@ -16670,7 +16678,7 @@ _배경: `room_morning`_
 
 **나**
 ```text
-*배터리 사용 기록을 보니 새벽 3시 12분에 화면이 한 번 켜져 있었다.*
+*배터리 사용 기록을 보니 새벽 3시 12분 사진 찍은 기록 뒤로, 4시 40분에 화면이 한 번 더 켜져 있었다.*
 ```
 
 ### `day4_morning_start_7`
@@ -16680,7 +16688,7 @@ _배경: `closeup_fogged_mirror`_
 
 **나**
 ```text
-*거울 앞에 섰다. 오늘도 김이 서려 있다. 닦으려다 손이 멈춘다.*
+*세면대 앞에서 뜨거운 물을 틀어 얼굴에 끼얹었다. 금세 거울에 김이 번진다.*
 ```
 
 ### `day4_morning_start_8`
@@ -16689,7 +16697,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*김이 서린 거울에 흐릿한 형체가 비친다. 내 어깨선보다 조금 늦게 움직인다.*
+*눈을 깜빡일 때마다 초점이 어긋나 윤곽이 두 겹으로 번졌다가 겨우 맞물린다.*
 ```
 
 ### `day4_morning_start_9`
@@ -16698,7 +16706,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*김 사이로 눈동자 두 쌍이 겹쳤다가 다시 하나로 붙는다.*
+*김 서린 유리 너머로 눈빛이 흔들렸다가, 한 박자 늦게 내 표정을 따라온다.*
 ```
 
 ### `day4_morning_start_10`
@@ -16707,7 +16715,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*닦지 않았다. 손바닥에 묻은 물이 세면대 안으로 떨어진다.*
+*물기를 닦아 낸 손끝이 세면대 가장자리에 차갑게 닿는다.*
 ```
 
 ### `day4_morning_start_11`
@@ -16745,7 +16753,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*커튼을 젖히자 아침 햇살이 쏟아졌다. 창 아래 인도에 선글라스를 낀 정장 차림의 사람이 팔짱을 낀 채 이쪽을 올려다보고 있다.*
+*커튼을 젖히자 아침 햇살이 쏟아졌다. 창 아래 인도에 회색 코트를 입은 남자가 전봇대 옆에 서서 2층 창문을 올려다보고 있다.*
 ```
 
 ### `day4_morning_start_15`
@@ -16754,7 +16762,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*눈을 한 번 깜빡였다. 2초도 안 지났는데 인도는 텅 비어 있다.*
+*커튼을 당겼다 다시 내다보니 골목 모퉁이로 검은 세단 뒤꽁무니만 막 돌아 나가고 있었다.*
 ```
 
 ### `day4_morning_start_16`
@@ -16763,7 +16771,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*양복 자락의 반듯한 선만 눈꺼풀 뒤에 남았다. 이 동네 등굣길에서는 본 적 없는 짙은 회색이다.*
+*눈꺼풀 뒤로 짙은 회색 코트 자락이 남는다. 학생들만 오가는 등굣길에선 눈에 띌 수밖에 없는 옷차림이다.*
 ```
 
 ### `day4_morning_start_16_yuna`
@@ -16772,7 +16780,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*유나가 말했었다. '이 학교 주변에 항상 같은 사람들이 있어요. 학부모도 아니고 주민도 아닌 사람들.'*
+*어제 유나가 사진 속 교문 밖 인물을 가리키며 멈췄던 순간이 겹쳐 떠올랐다.*
 ```
 
 ### `day4_morning_start_17`
@@ -16940,7 +16948,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*스쳐 지나가는 애들의 발소리와 떠드는 소리가 이어진다. 입은 먼저 벌어지는데 웃음소리는 반 박자 늦게 따라붙는다.*
+*스쳐 지나가는 애들의 발소리가 끊이지 않는다. 입이 움직이는 걸 먼저 보았는데 웃음소리는 반 박자 뒤에야 귀에 꽂혔다.*
 ```
 
 ### `day4_morning_gate`
@@ -16986,7 +16994,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*벌써 세 명째다. 교문 안쪽 그늘을 밟는 순간, 입꼬리가 자로 잰 듯 같은 각도로 올라간다.*
+*벌써 세 명째다. 교문 그늘에 들어서자마자 입꼬리가 똑같이 올라간다.*
 ```
 
 ### `day4_morning_gate_6`
@@ -17035,7 +17043,7 @@ _캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
-*은수 선생님의 손목시계 초침이 정문 스피커 잡음과 같은 박자로 움직인다.*
+*정문 스피커 잡음이 잦아들자 기둥에 기대선 은수 선생님이 손목시계를 한 번 확인했다.*
 ```
 
 ### `day4_morning_eunsu`
@@ -17061,17 +17069,17 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_morning_eunsu_3`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_close`_
 
 **나**
 ```text
-*은수 선생님이 팔짱을 낀 채 내 옆에 바짝 선다.*
+*은수 선생님이 팔짱을 낀 채 내 어깨가 닿을 듯 바짝 선다.*
 ```
 
 ### `day4_morning_eunsu_choice`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_close`_
 
 **나**
 ```text
@@ -17085,7 +17093,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_morning_eunsu_comply`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_배경: `corridor` / 캐릭터: `eunsu_smile`_
+_배경: `corridor` / 캐릭터: `eunsu_close`_
 
 **나**
 ```text
@@ -17095,7 +17103,7 @@ _배경: `corridor` / 캐릭터: `eunsu_smile`_
 ### `day4_morning_eunsu_refuse`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
@@ -17105,7 +17113,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_morning_eunsu_refuse_2`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_serious`_
 
 **은수**
 ```text
@@ -17115,7 +17123,7 @@ _캐릭터: `eunsu_cold`_
 ### `day4_morning_eunsu_refuse_3`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
@@ -17155,6 +17163,7 @@ _배경: `classroom`_
 ### `day4_morning_classroom_met`
 
 _source: `day4_1_morning.js / day4_morning.json`_
+_배경: `corridor`_
 
 **나**
 ```text
@@ -17164,6 +17173,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 ### `day4_morning_classroom_met_2`
 
 _source: `day4_1_morning.js / day4_morning.json`_
+_배경: `corridor`_
 
 **나**
 ```text
@@ -17173,6 +17183,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 ### `day4_morning_classroom_met_3`
 
 _source: `day4_1_morning.js / day4_morning.json`_
+_배경: `corridor`_
 
 **나**
 ```text
@@ -17182,11 +17193,11 @@ _source: `day4_1_morning.js / day4_morning.json`_
 ### `day4_morning_classroom_met_4`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_smile`_
+_배경: `classroom` / 캐릭터: `sea_smile`_
 
 **나**
 ```text
-*교실 안으로 들어가 자리에 앉자마자 세아 쪽으로 몸을 기울였다.*
+*자리에 앉기도 전부터 교실 공기가 무겁더니, 결국 잠잠히 앉아 있는 세아 쪽으로 몸을 기울였다.*
 
 세아야. 유나 어디 갔어? 1학년 교실 자리 비어 있던데.
 ```
@@ -17214,7 +17225,7 @@ _캐릭터: `sea_smile`_
 ### `day4_morning_sea_3`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **세아**
 ```text
@@ -17228,13 +17239,13 @@ _캐릭터: `sea_smile`_
 
 **세아**
 ```text
-어제 저녁에 단톡 올라왔는데. 못 봤어?
+어제 저녁에 단톡방에 올라왔는데. 못 봤어?
 ```
 
 ### `day4_morning_sea_3a_react`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_broken_smile`_
 
 **나**
 ```text
@@ -17249,7 +17260,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*가방 안 SD카드 케이스가 손끝에 닿는다. 어제 유나가 건넨 것 그대로다.*
+*가방 안 SD카드 케이스 모서리가 손끝에 닿는다.*
 ```
 
 ### `day4_morning_sea_5`
@@ -17350,7 +17361,7 @@ _캐릭터: `left: sea_smile`_
 ### `day4_morning_class_start`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `left: sea_smile`, `center: eunsu_gentle`_
+_캐릭터: `left: sea_stare`, `center: eunsu_gentle`_
 
 **은수**
 ```text
@@ -17360,7 +17371,7 @@ _캐릭터: `left: sea_smile`, `center: eunsu_gentle`_
 ### `day4_morning_class_2`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `left: sea_smile`, `center: eunsu_gentle`_
+_캐릭터: `left: sea_serious`, `center: eunsu_gentle`_
 
 **나**
 ```text
@@ -17374,7 +17385,7 @@ _배경: `closeup_attendance_book`_
 
 **나**
 ```text
-*교탁 위에 펼쳐진 전교 출석부 중간에 빈칸이 하나 눈에 띈다. 수정 테이프로 덧칠해 지운 자리다.*
+*앞자리에서 교탁 모서리의 출석부 쪽으로 고개를 돌렸다.*
 ```
 
 ### `day4_morning_class_3_met`
@@ -17384,7 +17395,7 @@ _배경: `closeup_attendance_book`_
 
 **나**
 ```text
-*1학년 명단 끝줄. 어제까지만 해도 최유나가 적혀 있던 자리다. 수정 테이프 위로 펜 자국 하나 남아 있지 않다.*
+*생활지도부 전교 명단 끝줄, 1학년 최유나 이름 자리가 수정 테이프로 하얗게 지워져 있었다.*
 ```
 
 ### `day4_morning_class_4`
@@ -17410,7 +17421,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_morning_class_6`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_serious`_
 
 **은수**
 ```text
@@ -17430,7 +17441,7 @@ _캐릭터: `eunsu_serious`_
 ### `day4_morning_class_8`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_serious`_
+_캐릭터: `eunsu_cold`_
 
 **은수**
 ```text
@@ -17440,7 +17451,7 @@ _캐릭터: `eunsu_serious`_
 ### `day4_morning_class_9`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_serious`_
+_캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
@@ -17455,7 +17466,7 @@ _캐릭터: `eunsu_serious`_
 ### `day4_morning_class_10`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_obsessed`_
 
 **나**
 ```text
@@ -17468,7 +17479,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*한쪽이 비어 있다. 아까 본 그 깨끗한 자리. 수정 테이프 냄새가 교탁 앞까지 번진다.*
+*복도 너머를 한 번 더 훑어보고 정면으로 돌아앉았다.*
 ```
 
 ### `day4_morning_class_11_met`
@@ -17477,7 +17488,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 
 **나**
 ```text
-*아까 복도에서 본 유나의 빈 책상이 눈앞에 겹쳤다. 교실 안 스물아홉 명의 시선이 한꺼번에 쏠렸다.*
+*교실 안 스물아홉 쌍의 시선이 일제히 쏠렸다. 그 너머로 아까 복도에서 본 1학년 교실의 빈 책상이 겹쳐 보였다.*
 ```
 
 ### `day4_morning_class_12`
@@ -17501,7 +17512,7 @@ _source: `day4_1_morning.js / day4_morning.json`_
 ### `day4_morning_sea_watch_high_1`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_stare`_
+_배경: `classroom` / 캐릭터: `sea_stare`_
 
 **나**
 ```text
@@ -17545,7 +17556,7 @@ _캐릭터: `sea_stare`_
 
 **나**
 ```text
-*세아가 휴대폰을 뒤집었다. 잠깐 보인 화면에는 내 이름과 밤 시간대 눈금이 떠 있었다.*
+*세아가 휴대폰을 뒤집었다. 잠깐 보인 화면에는 내 이름과 새벽 시간대 심박 그래프가 떠 있었다.*
 ```
 
 ### `day4_morning_sea_watch_high_6`
@@ -17565,7 +17576,7 @@ _캐릭터: `sea_stare`_
 
 **나**
 ```text
-*내가 등록했냐고 묻자 세아는 손목을 놓고 의자 등받이를 닦았다.*
+*내가 등록했냐고 묻자 세아는 손목을 놓고 손바닥으로 의자 등받이만 쓸어내렸다.*
 ```
 
 ### `day4_morning_sea_watch_high_8`
@@ -17621,7 +17632,7 @@ _캐릭터: `sea_stare`_
 ### `day4_morning_sea_watch_low_1`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_serious`_
+_배경: `classroom` / 캐릭터: `sea_serious`_
 
 **나**
 ```text
@@ -17635,7 +17646,7 @@ _캐릭터: `sea_serious`_
 
 **세아**
 ```text
-안전 앱 동기화가 밀렸대. 쉬는 시간에 선생님이 잠깐 보자셔.
+안전 앱 동기화가 밀렸대. 쉬는 시간에 선생님이 잠깐 보자고 하셨어.
 ```
 
 ### `day4_morning_sea_watch_low_3`
@@ -17704,11 +17715,11 @@ _캐릭터: `sea_broken_smile`_
 ### `day4_morning_sea_watch_remove_3`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_broken_smile`_
+_캐릭터: `sea_vulnerable`_
 
 **나**
 ```text
-*편집 칸은 세아 화면에서도 회색이었고 아래에 관리 권한 없음이라는 문구가 떴다.*
+*편집 칸은 세아 화면에서도 회색이었고 아래에 '관리 권한 없음'이라는 문구가 떴다.*
 ```
 
 ### `day4_morning_sea_watch_when_1`
@@ -17724,7 +17735,7 @@ _캐릭터: `sea_broken_smile`_
 ### `day4_morning_sea_watch_when_2`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_broken_smile`_
+_캐릭터: `sea_hurt`_
 
 **나**
 ```text
@@ -17734,7 +17745,7 @@ _캐릭터: `sea_broken_smile`_
 ### `day4_morning_sea_watch_when_3`
 
 _source: `day4_1_morning.js / day4_morning.json`_
-_캐릭터: `sea_broken_smile`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
@@ -17800,7 +17811,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 ### `day4_lunch_yuna_1`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_배경: `corridor` / BGM: `tension_low.mp3`_
+_배경: `old_building_corridor` / BGM: `tension_low.mp3`_
 
 **나**
 ```text
@@ -17869,7 +17880,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 
 **나**
 ```text
-*마지막 사진: 지하로 향하는 계단. 구석에 손으로 쓴 글씨: **'여기 아래 — 유'***
+*마지막 사진: 지하로 향하는 계단 입구. 구석에 손으로 적어 둔 포스트잇이 함께 찍혀 있다. **'여기 아래 — 유'***
 ```
 
 ### `day4_lunch_yuna_9`
@@ -18000,16 +18011,17 @@ _배경: `nurse_office` / BGM: `tension_low.mp3` / 캐릭터: `riin_syringe`_
 ### `day4_lunch_nurse_first`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_syringe`_
 
 **나**
 ```text
-*책상 위 명패가 먼저 보였다. '강리인, 보건교사'. 문틈으로 안쪽을 들여다보았다.*
+*선생님 뒤쪽 책상 모서리에 명패가 보였다. '강리인, 보건교사'.*
 ```
 
 ### `day4_lunch_nurse_2`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
+_배경: `closeup_m13_ampoule`_
 
 **나**
 ```text
@@ -18103,7 +18115,7 @@ _캐릭터: `riin_cold`_
 
 **리인**
 ```text
-왜 그렇게 쳐다봐? {name}, 오늘 점심 어디 갔다 왔어?
+왜 그렇게 쳐다봐? {name}, 방금 어디 갔다 왔어?
 ```
 
 ### `day4_lunch_nurse_9`
@@ -18113,8 +18125,6 @@ _캐릭터: `riin_cold`_
 
 **나**
 ```text
-*순간 차가워졌던 목소리가 금세 평소 톤으로 돌아온다.*
-
 유나 어디로 갔는지 아세요?
 ```
 
@@ -18151,7 +18161,7 @@ _캐릭터: `riin_strained_smile`_
 ### `day4_lunch_nurse_13`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_strained_smile`_
 
 **리인**
 ```text
@@ -18161,7 +18171,7 @@ _캐릭터: `riin_smile`_
 ### `day4_lunch_nurse_14`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_smile`_
+_캐릭터: `riin_syringe`_
 
 **리인**
 ```text
@@ -18175,7 +18185,7 @@ _캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
-*선생님은 웃고 있지만 한 손에는 아직 주사기를 쥐고 있다.*
+*선생님은 웃고 있지만 트레이 위 주사기 옆에 손끝을 올린 채 움직이지 않는다.*
 ```
 
 **선택지**
@@ -18206,6 +18216,7 @@ _배경: `rooftop` / BGM: `wind_ambient.mp3`_
 ### `day4_lunch_roof_2`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
+_배경: `closeup_rooftop_etching`_
 
 **나**
 ```text
@@ -18215,6 +18226,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 ### `day4_lunch_roof_3`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
+_배경: `closeup_rooftop_etching`_
 
 **나**
 ```text
@@ -18224,6 +18236,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 ### `day4_lunch_roof_4`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
+_배경: `closeup_rooftop_etching`_
 
 **나**
 ```text
@@ -18237,6 +18250,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 ### `day4_lunch_roof_5`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
+_배경: `rooftop`_
 
 **나**
 ```text
@@ -18289,6 +18303,8 @@ _캐릭터: `riin_strained_smile`_
 **리인**
 ```text
 영양제. 라벨 읽을 필요 없어. 그냥 누워.
+
+*눕지 않고 문 옆 빨간 감시등 불빛을 올려다봤다.*
 ```
 
 ### `day4_lunch_nurse_ask_yuna`
@@ -18318,7 +18334,7 @@ _배경: `corridor`_
 
 **나**
 ```text
-*대답을 듣지 않고 나왔다. 등 뒤에서 앰플이 트레이에 닿는 소리가 짧게 났다.*
+*열쇠가 들어 있는 주머니 위치만 머릿속에 남긴 채 복도로 나왔다. 등 뒤에서 앰플이 트레이에 닿는 소리가 짧게 났다.*
 ```
 
 ### `day4_lunch_nurse_leave_yuna`
@@ -18328,7 +18344,7 @@ _배경: `corridor`_
 
 **나**
 ```text
-*유나 이름을 꺼낸 뒤로는 더 묻지 못했다. 복도로 나오자 문틈으로 낮은 한숨이 새어 나왔다.*
+*기록장의 빈 퇴실 칸을 머릿속에 되새기며 복도로 나왔다. 닫히는 문틈으로 낮은 한숨이 새어 나왔다.*
 ```
 
 ### `day4_lunch_darkroom_1`
@@ -18348,7 +18364,7 @@ _배경: `photo_club_room`_
 
 **나**
 ```text
-*밀착 인화지가 망 위에 걸려 있었다. 같은 책상에 앉은 얼굴들이 작은 칸마다 이어졌다.*
+*붉은 안전등을 켜자 인화 망에 걸린 작은 사진 열두 장이 윤곽을 드러냈다.*
 ```
 
 ### `day4_lunch_darkroom_3`
@@ -18358,7 +18374,7 @@ _배경: `photo_club_room`_
 
 **나**
 ```text
-*손가락으로 칸을 세어 보니 열두 번째 칸만 가장자리의 물기가 아직 마르지 않았다.*
+*열두 장째 사진 모서리 위로 아직 덜 잠긴 수조 꼭지에서 물방울이 한 방울씩 떨어지고 있었다.*
 ```
 
 ### `day4_lunch_darkroom_4`
@@ -18368,7 +18384,7 @@ _배경: `photo_club_room`_
 
 **나**
 ```text
-*붉은 등을 켜자 필름 속 얼굴이 나타났다. 머리와 교복은 달랐지만 왼손을 쥔 모양은 같았다.*
+*불빛 아래로 훑어보니 머리색과 이름표, 계절 바뀐 교복 차림만 다를 뿐 왼손을 쥔 모양이 전부 같았다.*
 ```
 
 ### `day4_lunch_darkroom_5`
@@ -18398,7 +18414,7 @@ _배경: `photo_club_room`_
 
 **나**
 ```text
-*집게를 치우다 시선이 바닥으로 떨어졌다. 문 앞 타일에 젖은 신발 자국이 찍혀 있다. 유나가 급히 돌아나간 흔적이다.*
+*집게를 치우다 시선이 바닥으로 떨어졌다. 문 앞 타일에 젖은 신발 자국이 문 밖으로 이어져 있다. 유나가 급히 빠져나간 흔적이다.*
 ```
 
 ### `day4_lunch_darkroom_8`
@@ -18424,7 +18440,7 @@ _배경: `photo_club_room`_
 **선택지**
 1. 집게 위치까지 사진에 남긴다
 2. 문 쪽 발자국을 먼저 본다
-3. 물건을 건드리지 않고 기다린다
+3. 필름 봉투 안쪽만 먼저 확인한다
 
 ### `day4_lunch_darkroom_10`
 
@@ -18503,7 +18519,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 
 **선택지**
 1. 휴대폰을 옷으로 감싸고 움직이지 않는다
-2. 먼저 나와 길을 잃었다고 말한다
+2. 문을 밀고 나가 길을 잘못 들었다고 둘러댄다
 
 ### `day4_lunch_yuna_breath_safe_1`
 
@@ -18557,13 +18573,13 @@ _캐릭터: `eunsu_cold`_
 
 **나**
 ```text
-*도구함 문이 열렸다. 빛줄기 너머로 은수 선생님의 구두 끝이 멈춰 섰다.*
+*도구함 문이 열렸다. 빛줄기 너머로 은수 선생님의 구두 끝이 멈춰 섰다. 둘러대기도 전에 시선이 먼저 맞았다.*
 ```
 
 ### `day4_lunch_yuna_breath_fail_2`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
@@ -18616,7 +18632,7 @@ _배경: `closeup_m13_ampoule`_
 
 **나**
 ```text
-*리인 선생님이 서랍을 밀어 닫자 찢긴 종이 끝이 끼었다. 흰 가운으로 가리기 전에 작은 격자가 보였다.*
+*리인 선생님이 서랍을 밀어 닫자 찢긴 종이 끝이 끼었다. 흰 가운으로 가리기 전에 작은 표 칸이 보였다.*
 ```
 
 ### `day4_lunch_nurse_tray_3`
@@ -18646,7 +18662,7 @@ _배경: `closeup_m13_ampoule`_
 
 **나**
 ```text
-*캡이 닫힌 주사기는 아직 트레이에 놓여 있었다. 선생님은 주사기 대신 컵부터 씻었다.*
+*캡이 닫힌 주사기는 아직 트레이에 놓여 있었다. 선생님은 손으로 소독솜을 정리하며 곁눈질만 했다.*
 ```
 
 ### `day4_lunch_nurse_tray_6`
@@ -18676,7 +18692,7 @@ _배경: `closeup_m13_ampoule`_
 
 **나**
 ```text
-*종이 조각은 서랍 틈에 그대로 남아 있었다. 돌아서기 전에 눈으로 격자 수만 셌다.*
+*종이 조각은 서랍 틈에 그대로 남아 있었다. 돌아서기 전에 투약표 칸 수만 눈으로 셌다.*
 ```
 
 ### `day4_lunch_nurse_key_1`
@@ -18704,7 +18720,7 @@ _캐릭터: `riin_pain`_
 ### `day4_lunch_nurse_key_3`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_pain`_
+_캐릭터: `riin_cold`_
 
 **리인**
 ```text
@@ -18714,7 +18730,7 @@ _캐릭터: `riin_pain`_
 ### `day4_lunch_nurse_key_4`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_pain`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -18764,7 +18780,7 @@ _캐릭터: `riin_pain`_
 ### `day4_lunch_nurse_yuna_1`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_pain`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -18774,7 +18790,7 @@ _캐릭터: `riin_pain`_
 ### `day4_lunch_nurse_yuna_2`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_pain`_
+_캐릭터: `riin_serious`_
 
 **리인**
 ```text
@@ -18794,7 +18810,7 @@ _캐릭터: `riin_pain`_
 ### `day4_lunch_nurse_yuna_4`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `riin_pain`_
+_캐릭터: `riin_cold`_
 
 **리인**
 ```text
@@ -18873,7 +18889,7 @@ _배경: `closeup_rooftop_etching`_
 
 **나**
 ```text
-*내 왼손을 펴자 손바닥의 선이 같은 방향으로 접혔다. 손을 거둬도 손끝에 모래가 남았다.*
+*왼손을 쥐어 보니 긁힌 획의 기울기가 내 손목 각도와 딱 맞아떨어졌다. 손을 거둬도 손끝에 모래가 남았다.*
 ```
 
 ### `day4_lunch_roof_etch_6`
@@ -18976,7 +18992,7 @@ _캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
-구관 비상구는 손으로 열 수 있어. 밖에서 잠가도 안쪽 손잡이는 남아 있어.
+구관 3층 비상구는 밖에서 잠가도 일곱 번째 땐 안쪽 손잡이로 열렸어.
 ```
 
 ### `day4_lunch_roof_exit_1`
@@ -19026,7 +19042,7 @@ _캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
-자세한 건 거기 기록에 있어. 내 말만 듣고 다 기억난다고 하지 마.
+자세한 건 거기 기록에 있어. 네 눈으로 직접 봐야 해.
 ```
 
 ### `day4_lunch_roof_second_choice`
@@ -19045,11 +19061,11 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 ### `day4_lunch_roof_record_1`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `seolhwa_sad`_
+_캐릭터: `seolhwa_fade`_
 
 **설화**
 ```text
-그래. 기억났다고 맞춰 주지 않아도 돼. 종이는 네가 직접 봐.
+내 목소리만 믿지 마. 지하 기록을 네 눈으로 직접 확인해.
 ```
 
 ### `day4_lunch_roof_record_2`
@@ -19067,17 +19083,17 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 
 **나**
 ```text
-*사진을 저장한 뒤 다시 고개를 들자 계단 문이 닫히는 소리가 났다.*
+*사진을 저장하고 고개를 드니 바람이 멎으며 반쯤 열렸던 계단 문이 제 무게로 천천히 닫혔다.*
 ```
 
 ### `day4_lunch_roof_left_1`
 
 _source: `day4_2_lunch.js / day4_lunch.json`_
-_캐릭터: `seolhwa_sad`_
+_캐릭터: `seolhwa_fade`_
 
 **설화**
 ```text
-지하에서 왼쪽. 계단은 세지 말고 손잡이가 안으로 열리는 쪽을 찾아.
+구관 계단 끝, 3층 왼쪽 문. 계단은 세지 말고 안쪽 잠금부터 확인해.
 ```
 
 ### `day4_lunch_roof_left_2`
@@ -19104,7 +19120,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 
 **나**
 ```text
-*첫날 받았던 사진도 같은 방향으로 빛을 받았다. 유나가 종이를 접지 말라고 한 이유가 이제 눈에 들어왔다.*
+*첫날 유나가 준 폴라로이드 사진도 같은 오후 빛 각도였다. 남는 게 사진밖에 없다던 말이 이제야 겹쳐졌다.*
 ```
 
 ### `day4_history_callback_29`
@@ -19151,7 +19167,7 @@ _캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
-*주머니 속 종이 조각을 만졌다. 번져서 흐릿한 '옥' 자가 옥상을 뜻하는지는 아직 알 수 없었다.*
+*주머니 속 종이 조각이 손끝에 만져졌다. '옥' 자가 가리키던 난간을 확인하고 나니 심장이 가라앉질 않았다.*
 ```
 
 ### `day4_expansion_action_6_a`
@@ -19169,7 +19185,7 @@ _source: `day4_2_lunch.js / day4_lunch.json`_
 
 **나**
 ```text
-*문 앞 젖은 자국은 안으로 들어오는 쪽만 있었다. 나는 그 위를 밟지 않고 벽 쪽으로 걸었다.*
+*물 자국은 안쪽 수조에서 문 밖까지 한 줄로 이어져 있었다. 나는 그 위를 밟지 않고 벽 쪽으로 걸었다.*
 ```
 
 ### `day4_expansion_action_7_a`
@@ -19217,7 +19233,7 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
 **나**
 ```text
-*세아가 학생회실 쪽으로 걸어간다. 은수 선생님은 교무실에 있을 테고 리인 선생님은 보건실에 있겠지.*
+*세아가 학생회실 쪽으로 걸어간다. 교무실과 보건실에도 아직 불이 켜져 있다.*
 ```
 
 ### `day4_xover_yuna_1`
@@ -19235,7 +19251,7 @@ _배경: `corridor` / 캐릭터: `yuna_cautious`_
 ### `day4_xover_yuna_2`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_serious`_
 
 **유나**
 ```text
@@ -19245,7 +19261,7 @@ _캐릭터: `yuna_normal`_
 ### `day4_xover_yuna_3`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_serious`_
 
 **나**
 ```text
@@ -19255,7 +19271,7 @@ _캐릭터: `yuna_normal`_
 ### `day4_xover_yuna_4`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_serious`_
 
 **유나**
 ```text
@@ -19265,7 +19281,7 @@ _캐릭터: `yuna_normal`_
 ### `day4_xover_yuna_5`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_serious`_
 
 **유나**
 ```text
@@ -19275,9 +19291,9 @@ _캐릭터: `yuna_normal`_
 ### `day4_xover_yuna_6`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_scared`_
 
-**지문**
+**나**
 ```text
 *기억 속의 유나가 얇은 인화첩을 펼쳐 보인다.*
 ```
@@ -19318,7 +19334,7 @@ _캐릭터: `yuna_determined`_
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
-**지문**
+**나**
 ```text
 *눈을 깜빡이자 사진첩을 닫던 유나의 잔상이 석양빛 복도 끝으로 흩어졌다.*
 ```
@@ -19328,9 +19344,9 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
 _배경: `corridor`_
 
-**지문**
+**나**
 ```text
-*교실을 나서다 복도 끝을 돌아봤다. 사진부 쪽 복도는 텅 비어 있다.*
+*교실을 나서다 복도 끝을 돌아봤다.*
 ```
 
 ### `day4_xover_yuna_skip_met`
@@ -19338,9 +19354,9 @@ _배경: `corridor`_
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
 _배경: `corridor`_
 
-**지문**
+**나**
 ```text
-*교실 문밖에 섰지만 복도 끝은 잠잠하다. 유나가 서 있던 자판기 옆도 텅 비었다.*
+*유나가 자주 서 있던 자판기 옆도, 사진부 쪽 복도도 텅 비어 있었다.*
 ```
 
 ### `day4_xover_yuna_skip_2`
@@ -19349,14 +19365,14 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
 **나**
 ```text
-아니야. 지금은 다른 데부터 가 보자.
+*기다려 봐야 소용없다. 지금은 직접 찾아가는 수밖에.*
 ```
 
 ### `day4_xover_yuna_skip_3`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
-**지문**
+**나**
 ```text
 *발길을 돌렸다. 빈 복도에는 저녁 햇살만 길게 누워 있다.*
 ```
@@ -19388,7 +19404,7 @@ _배경: `student_council` / BGM: `sea_obsession.mp3` / 캐릭터: `sea_smile`_
 ### `day4_after_sea_2`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_stare`_
 
 **나**
 ```text
@@ -19398,7 +19414,7 @@ _캐릭터: `sea_smile`_
 ### `day4_after_sea_3`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_smile`_
+_캐릭터: `sea_broken_smile`_
 
 **세아**
 ```text
@@ -19422,7 +19438,7 @@ _캐릭터: `sea_sad`_
 
 **나**
 ```text
-*창밖 운동장에서 학생들이 돌아간다. 유리 너머 입 모양과 웃음소리의 박자가 반 박자씩 어긋난다.*
+*창밖 운동장으로 몇몇 학생들이 지나갔다. 웃음소리가 유리창에 막혀 웅웅 울렸다.*
 ```
 
 ### `day4_after_sea_6`
@@ -19496,8 +19512,8 @@ _캐릭터: `sea_serious`_
 ```
 
 **선택지**
-1. 더는 안 물을게
-2. 지금 다 말해줘
+1. 여기 있을게
+2. 지금 나가야 해
 
 ### `day4_after_sea_accept`
 
@@ -19512,7 +19528,7 @@ _캐릭터: `sea_serious`_
 ### `day4_after_sea_accept_2`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_yandere`_
 
 **세아**
 ```text
@@ -19522,7 +19538,7 @@ _캐릭터: `sea_serious`_
 ### `day4_after_sea_accept_3`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_dark`_
 
 **나**
 ```text
@@ -19546,7 +19562,7 @@ _캐릭터: `sea_sad`_
 
 **나**
 ```text
-열두 번이라니 무슨 말이야? 내가 기억 못 하는 걸 당연하게 말하지 마.
+열두 번이라니 무슨 말이야? 난 기억도 안 나는데 혼자 아는 얘기처럼 말하지 마.
 ```
 
 ### `day4_after_sea_confess_3`
@@ -19632,7 +19648,7 @@ _캐릭터: `sea_broken_smile`_
 ### `day4_after_sea_12loop`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_sad`_
+_캐릭터: `sea_vulnerable`_
 
 **나**
 ```text
@@ -19642,7 +19658,7 @@ _캐릭터: `sea_sad`_
 ### `day4_after_sea_12loop_2`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_sad`_
+_캐릭터: `sea_vulnerable`_
 
 **나**
 ```text
@@ -19652,7 +19668,7 @@ _캐릭터: `sea_sad`_
 ### `day4_after_sea_12loop_3`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_sad`_
+_캐릭터: `sea_yandere`_
 
 **세아**
 ```text
@@ -19662,7 +19678,7 @@ _캐릭터: `sea_sad`_
 ### `day4_after_sea_12loop_4`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_sad`_
+_캐릭터: `sea_hurt`_
 
 **나**
 ```text
@@ -19702,11 +19718,11 @@ _캐릭터: `sea_cry`_
 ### `day4_after_sea_12loop_8`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_cry`_
+_캐릭터: `sea_hurt`_
 
 **세아**
 ```text
-말할 게 아니야.
+꺼내면 안 되는 이름이야.
 ```
 
 ### `day4_after_sea_12loop_9`
@@ -19756,7 +19772,7 @@ _캐릭터: `sea_cry`_
 ### `day4_after_sea_12loop_13`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_cry`_
+_캐릭터: `sea_broken_smile`_
 
 **세아**
 ```text
@@ -19817,13 +19833,13 @@ _캐릭터: `sea_cry`_
 
 **세아**
 ```text
-13번 들었어, 그 말. 매번 진심이었던 거 알아.
+이걸로 열세 번째야, 그 말. 매번 진심이었던 거 알아.
 ```
 
 ### `day4_after_ft_sea_ask`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_cry`_
+_캐릭터: `sea_vulnerable`_
 
 **세아**
 ```text
@@ -19833,7 +19849,7 @@ _캐릭터: `sea_cry`_
 ### `day4_after_ft_sea_promise`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_cry`_
+_캐릭터: `sea_hurt`_
 
 **세아**
 ```text
@@ -19858,14 +19874,12 @@ _캐릭터: `sea_sad`_
 **나**
 ```text
 *세아가 겨우 손을 놓았다. 내 팔뚝에 손가락 자국이 남았다. 세아는 풀린 팔찌 매듭을 셔츠 끝으로 끌어 내려 가렸다.*
-
-소매로 가려도 이미 다 봤어.
 ```
 
 ### `day4_after_eunsu_route`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_배경: `teacher_office` / BGM: `eunsu_theme.mp3`_
+_배경: `faculty_office` / BGM: `eunsu_theme.mp3`_
 
 **나**
 ```text
@@ -19967,17 +19981,17 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_after_eunsu_10`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
-*책상 서랍이 반쯤 열려 있다. 안쪽 포스트잇 수십 장마다 글씨가 빼곡하다. 전부 이름이다. 다른 이름들. 취소선이 그어진 것도 있다.*
+*책상 서랍이 반쯤 열려 있다. 안쪽 포스트잇 열두 장이 겹쳐 붙어 있다. 장마다 다른 이름과 날짜가 적혀 있고, 전부 빨간 취소선이 그어져 있다.*
 ```
 
 ### `day4_after_eunsu_11`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_cold`_
 
 **나**
 ```text
@@ -19989,7 +20003,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_after_eunsu_12`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_dark`_
 
 **나**
 ```text
@@ -19999,7 +20013,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_after_eunsu_13`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_obsessed`_
 
 **은수**
 ```text
@@ -20009,7 +20023,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_after_eunsu_14`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_close`_
 
 **나**
 ```text
@@ -20019,7 +20033,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day4_after_eunsu_15`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_obsessed`_
 
 **나**
 ```text
@@ -20039,7 +20053,7 @@ _배경: `nurse_office` / BGM: `riin_theme.mp3`_
 ### `day4_after_riin_2`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_startled`_
 
 **나**
 ```text
@@ -20049,17 +20063,17 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_3`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_startled`_
 
 **리인**
 ```text
-뭐야. 인기척도 없이 놀래지 마.
+인기척 좀 내고 들어와. 놀랐잖아.
 ```
 
 ### `day4_after_riin_4`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
@@ -20069,7 +20083,7 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_5`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_strained_smile`_
 
 **나**
 ```text
@@ -20079,7 +20093,7 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_5a`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_strained_smile`_
 
 **리인**
 ```text
@@ -20089,7 +20103,7 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_5b`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -20099,7 +20113,7 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_6`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_serious`_
 
 **나**
 ```text
@@ -20109,7 +20123,7 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_7`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_serious`_
 
 **리인**
 ```text
@@ -20119,7 +20133,7 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_8`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_cold`_
 
 **나**
 ```text
@@ -20129,7 +20143,7 @@ _캐릭터: `riin_neutral`_
 ### `day4_after_riin_9`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_neutral`_
+_캐릭터: `riin_dark`_
 
 **리인**
 ```text
@@ -20179,7 +20193,7 @@ _캐릭터: `riin_cold`_
 ### `day4_after_riin_16`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_cold`_
+_캐릭터: `riin_pain`_
 
 **나**
 ```text
@@ -20189,7 +20203,7 @@ _캐릭터: `riin_cold`_
 ### `day4_after_riin_17`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_cold`_
+_캐릭터: `riin_pain`_
 
 **리인**
 ```text
@@ -20199,7 +20213,7 @@ _캐릭터: `riin_cold`_
 ### `day4_after_riin_18`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `riin_cold`_
+_캐릭터: `riin_pain`_
 
 **나**
 ```text
@@ -20324,11 +20338,11 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 ### `day4_after_eunsu_evidence_0_1`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
-*유나 카메라에서 찍어 온 사진을 켜서 탁자 위에 올려놓았다. 화면이 보이자 선생님의 손이 서류철 위에서 멎었다.*
+*암실에서 찍어 둔 사진을 휴대폰으로 띄워 탁자 위에 올려놓았다. 화면이 보이자 선생님의 손이 서류철 위에서 멎었다.*
 ```
 
 ### `day4_after_eunsu_evidence_0_2`
@@ -20358,7 +20372,7 @@ _캐릭터: `eunsu_cold`_
 
 **나**
 ```text
-*선생님은 사진에 손대지 않았다. 대신 모서리가 젖었는지 손끝으로 탁자만 문질렀다.*
+*선생님은 휴대폰에 손대지 않았다. 대신 화면 빛이 비치는 탁자 모서리만 손끝으로 천천히 문질렀다.*
 ```
 
 ### `day4_after_eunsu_evidence_0_5`
@@ -20378,7 +20392,7 @@ _캐릭터: `eunsu_cold`_
 
 **나**
 ```text
-*그 말이 끝나기 전에 사진을 주머니에 넣었다. 선생님은 돌려 달라는 말을 삼켰다.*
+*그 말이 끝나기 전에 화면을 끄고 주머니에 넣었다. 선생님은 더 잡지 않았다.*
 ```
 
 ### `day4_after_eunsu_evidence_1_1`
@@ -20424,7 +20438,7 @@ _캐릭터: `eunsu_cold`_
 ### `day4_after_eunsu_evidence_1_5`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
@@ -20454,7 +20468,7 @@ _캐릭터: `eunsu_cold`_
 ### `day4_after_eunsu_evidence_2_2`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_close`_
 
 **나**
 ```text
@@ -20512,8 +20526,8 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
 **선택지**
 1. 들은 내용을 수첩에 적는다
-2. 대답이 달라진 이유를 묻는다
-3. 대화를 끝내고 물러난다
+2. 왜 이름이 다른지 되묻는다
+3. 더 캐묻지 않고 숨을 고른다
 
 ### `day4_after_eunsu_followup_0_write_1`
 
@@ -20538,11 +20552,11 @@ _캐릭터: `eunsu_cold`_
 ### `day4_after_eunsu_followup_0_press_1`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
-교무실에서 하는 말이랑 보고서에 쓰는 문장은 달라. 어느 쪽 대답을 원하는지 먼저 정해.
+학생한테 일일이 확인시켜 줄 순 없어. 보고서 칸은 내가 관리해.
 ```
 
 ### `day4_after_eunsu_followup_0_press_2`
@@ -20566,8 +20580,8 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
 **선택지**
 1. 들은 내용을 수첩에 적는다
-2. 대답이 달라진 이유를 묻는다
-3. 대화를 끝내고 물러난다
+2. 비밀번호를 왜 바꿨는지 묻는다
+3. 더 캐묻지 않고 숨을 고른다
 
 ### `day4_after_eunsu_followup_1_write_1`
 
@@ -20592,11 +20606,11 @@ _캐릭터: `eunsu_cold`_
 ### `day4_after_eunsu_followup_1_press_1`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
-안전 수칙대로 답한 거랑 내가 따로 일러 주는 건 달라. 다 묻고 싶으면 시간을 봐가면서 해.
+규정대로 답할 테니까 더 이상 혼자 캐고 다니지 마.
 ```
 
 ### `day4_after_eunsu_followup_1_press_2`
@@ -20620,8 +20634,8 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
 **선택지**
 1. 들은 내용을 수첩에 적는다
-2. 대답이 달라진 이유를 묻는다
-3. 대화를 끝내고 물러난다
+2. 왜 매일 체크하는지 묻는다
+3. 더 캐묻지 않고 숨을 고른다
 
 ### `day4_after_eunsu_followup_2_write_1`
 
@@ -20646,11 +20660,11 @@ _캐릭터: `eunsu_cold`_
 ### `day4_after_eunsu_followup_2_press_1`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `eunsu_cold`_
+_캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
-담임으로서 해 줄 말과 기록 담당으로 남길 말은 달라. 오늘은 여기까지만 들어 둬.
+내가 지켜보는 게 불편해도 이번 주까진 어쩔 수 없어. 오늘은 여기까지 해.
 ```
 
 ### `day4_after_eunsu_followup_2_press_2`
@@ -20680,7 +20694,7 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 ### `day4_after_sea_evidence_0_1`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_angry`_
 
 **나**
 ```text
@@ -20710,27 +20724,27 @@ _캐릭터: `sea_serious`_
 ### `day4_after_sea_evidence_0_4`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_hurt`_
 
 **나**
 ```text
-*세아는 왼손을 뒤로 감추고 손가락에 낀 반지 자국을 엄지로 문질렀다.*
+*세아는 왼손을 뒤로 감추고 손목에 감긴 팔찌 매듭을 엄지로 문질렀다.*
 ```
 
 ### `day4_after_sea_evidence_0_5`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_broken_smile`_
 
 **세아**
 ```text
-설화 얘기는 어디서 들었어. 사진에는 이름도 안 나왔잖아.
+설화 얘기는 어디서 들었어? 네가 찍은 거면 날짜만 있거나 지워진 줄만 알았는데.
 ```
 
 ### `day4_after_sea_evidence_0_6`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_vulnerable`_
 
 **나**
 ```text
@@ -20750,7 +20764,7 @@ _캐릭터: `sea_serious`_
 ### `day4_after_sea_evidence_1_2`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_hurt`_
 
 **나**
 ```text
@@ -20790,7 +20804,7 @@ _캐릭터: `sea_serious`_
 ### `day4_after_sea_evidence_1_6`
 
 _source: `day4_3_afterschool.js / day4_afterschool.json`_
-_캐릭터: `sea_serious`_
+_캐릭터: `sea_vulnerable`_
 
 **세아**
 ```text
@@ -20808,8 +20822,8 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
 **선택지**
 1. 들은 내용을 수첩에 적는다
-2. 대답이 달라진 이유를 묻는다
-3. 대화를 끝내고 물러난다
+2. 방금 꺼낸 설화 이름을 되묻는다
+3. 더 캐묻지 않고 숨을 고른다
 
 ### `day4_after_sea_followup_0_write_1`
 
@@ -20862,8 +20876,8 @@ _source: `day4_3_afterschool.js / day4_afterschool.json`_
 
 **선택지**
 1. 들은 내용을 수첩에 적는다
-2. 대답이 달라진 이유를 묻는다
-3. 대화를 끝내고 물러난다
+2. 왜 나 몰래 등록됐는지 되묻는다
+3. 더 캐묻지 않고 숨을 고른다
 
 ### `day4_after_sea_followup_1_write_1`
 
@@ -20950,7 +20964,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **세아**
 ```text
-{name}, 집에 잘 들어갔어? 연락이 안 돼서 걱정했어
+{name}, 집에 잘 들어갔어? 답이 없어서 걱정했어
 ```
 
 ### `day4_night_phone_3`
@@ -21141,7 +21155,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*목록이 뜬다. 13개의 행.
+*목록이 뜬다. 13개의 행.*
 
 #01 김도진 — 종료
 #03 박서진 — 종료 / 4일차 정문 이탈 시도
@@ -21150,7 +21164,7 @@ _source: `day4_4_night.js / day4_night.json`_
 …
 #13 {name} — 진행 중
 
-나머지 행은 접힌 메뉴 안에 회색으로 가려져 있다.*
+*나머지 행에도 낯선 이름과 '종료'가 줄줄이 이어진다.*
 ```
 
 ### `day4_night_save_glitch_8`
@@ -21168,7 +21182,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*날짜 간격은 3개월, 4개월, 3개월로 일정하지 않다. 하지만 기간은 전부 같다. **5일.***
+*날짜 간격은 3개월, 4개월, 3개월로 일정하지 않다. 하지만 예외 둘을 빼면 배정 기간은 전부 같다. **5일.***
 ```
 
 ### `day4_night_save_glitch_10`
@@ -21295,7 +21309,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*거울. 김이 서려 있다.*
+*보일러 온수관 탓인지 욕실 공기가 눅눅하다. 김이 서린 거울엔 아직 한 번도 닦은 자국이 없다.*
 ```
 
 ### `day4_night_mirror_4`
@@ -21305,7 +21319,7 @@ _배경: `closeup_fogged_mirror`_
 
 **나**
 ```text
-*지금까지 한 번도 닦지 않았다. 손자국 없는 김이 거울을 덮고 있다.*
+*거울을 닦아 내려다 손끝이 유리 앞에서 멈췄다.*
 ```
 
 ### `day4_night_mirror_5`
@@ -21500,7 +21514,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 _source: `day4_4_night.js / day4_night.json`_
 
-**지문**
+**나**
 ```text
 *까진 검지 마디를 쥔 채 사물함 글씨의 꺾인 획과 아침 벽의 홈을 머릿속으로 나란히 그렸다.*
 ```
@@ -21513,7 +21527,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 _source: `day4_4_night.js / day4_night.json`_
 
-**지문**
+**나**
 ```text
 *왼손으로 그리자 획 끝이 같은 방향으로 꺾였다. 이름이 바뀌어도 쓰는 손은 그대로다.*
 ```
@@ -21522,7 +21536,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 _source: `day4_4_night.js / day4_night.json`_
 
-**지문**
+**나**
 ```text
 *이름표에는 손글씨 획이 없다. 왼손을 펴자 검지의 까진 자국이 물에 불어 하얗게 보였다. 아침 벽의 홈을 떠올리며 허공에 획을 그어 봤다.*
 ```
@@ -21531,20 +21545,20 @@ _source: `day4_4_night.js / day4_night.json`_
 
 _source: `day4_4_night.js / day4_night.json`_
 
-**지문**
+**나**
 ```text
 *방금 본 앱의 #07 행이 떠올랐다. '외부 접촉: 이설화'. 고개를 들면 설화가 서 있고 거울에는 수건걸이만 비친다.*
 ```
 
 **선택지**
 1. #07의 설화 기록과 빈 반사상을 대조한다
-2. 욕실 조명이 꺼졌는지 확인한다
+2. 거울 각도를 바꿔 다시 비춰 본다
 
 ### `day4_night_deduction_record_match`
 
 _source: `day4_4_night.js / day4_night.json`_
 
-**지문**
+**나**
 ```text
 *#07 옆에 적혀 있던 이름. 내 눈에는 선명한데, 지금 이 욕실 안에 진짜로 서 있는 게 아니다.*
 ```
@@ -21553,7 +21567,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 _source: `day4_4_night.js / day4_night.json`_
 
-**지문**
+**나**
 ```text
 *형광등도 수건걸이도 거울에 비친다. 빈 곳은 설화 자리뿐이다. #07 옆의 이름과 눈앞의 얼굴을 번갈아 봤다.*
 ```
@@ -21564,7 +21578,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*거울 속 형광등 아래에는 빈 타일만 이어진다.*
+*거울 속 형광등 아래에는 수건걸이와 빈 타일만 비친다.*
 ```
 
 ### `day4_night_mirror_hit1_9`
@@ -21632,7 +21646,7 @@ _캐릭터: `seolhwa_wet`_
 
 **나**
 ```text
-설화야. 나한테 하는 말이지?
+일곱 번째… 나한테 하는 말이야?
 ```
 
 ### `day4_night_mirror_hit2`
@@ -21650,7 +21664,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*4일 만에 처음으로 내 얼굴을 제대로 봤다. 턱 끝에서 물방울이 떨어지고 목에는 이름표 끈 자국만 남아 있다.*
+*4일 만에 처음으로 내 얼굴을 제대로 봤다. 턱 끝에서 물방울이 떨어지고 교복 칼라 깃에 쓸린 목선만 붉게 남아 있다.*
 ```
 
 ### `day4_night_mirror_hit2_3`
@@ -21686,7 +21700,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*#07. 김태호. 푹 팬 볼. 그런데 눈, 코, 입의 배치가 그대로다.*
+*#07. 김태호. 푹 팬 볼. 그런데 눈매와 입선이 그대로다.*
 ```
 
 ### `day4_night_mirror_hit2_7`
@@ -21695,7 +21709,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*머리색과 이름은 달라도 눈·코·입의 위치는 모두 같다.*
+*머리색과 이름만 바꾼 같은 얼굴이다.*
 ```
 
 ### `day4_night_mirror_hit2_8`
@@ -21713,7 +21727,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*우유 취향, 도시락 반찬, 빈 출석부 칸, 설화 기록까지 내 이름 아래에 정리돼 있었다.*
+*초코우유, 왼손 버릇, 빈 출석부 칸, 설화 기록까지 내 이름 아래에 정리돼 있었다.*
 ```
 
 ### `day4_night_mirror_collapse`
@@ -21767,7 +21781,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*세면대 아래로 흘러내린 물줄기가 젖은 손끝을 타고 팔목까지 적셨다.*
+*젖은 턱 끝에서 떨어진 물방울이 무릎 위 손등을 적셨다.*
 ```
 
 ### `day4_night_mirror_collapse_7`
@@ -21798,9 +21812,9 @@ _캐릭터: `seolhwa_wet`_
 
 **나**
 ```text
-*설화가 앉은 쪽 타일에 손을 댔다. 다른 곳보다 유독 차갑다.*
+*설화가 앉은 쪽 타일에 손을 댔다. 체온은 어디에도 없고, 다른 바닥과 똑같이 차갑다.*
 
-…타일은 이렇게 차가운데.
+…아무 온기도 없는데.
 ```
 
 ### `day4_night_plan`
@@ -21819,7 +21833,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*거울 속 얼굴은 눈이 부어 있고 코는 붉어져 있었다. 목에는 이름표 끈 자국이 남아 있다.*
+*거울 속 얼굴은 눈이 부어 있고 코는 붉어져 있었다. 교복 셔츠 단추 자국만 턱 밑에 남아 있다.*
 ```
 
 ### `day4_night_plan_3`
@@ -21847,7 +21861,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*둘. 은수 선생님은 문을 쥐고 있고, 리인 선생님은 약을 다룬다. 세아는 내 습관까지 외우고 있다.*
+*둘. 은수 선생님이 출입과 서류를 틀어쥐고 있고, 세아는 내 하루 일정을 꿰고 있다.*
 ```
 
 ### `day4_night_plan_6`
@@ -21865,7 +21879,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*넷. 교실의 지워진 이름과 구관 아래층이 같은 장부로 이어진다.*
+*넷. 출석부에서 지워진 이름과 닫힌 암실 문 안쪽 사진들이 같은 순서로 이어진다.*
 ```
 
 ### `day4_night_plan_8`
@@ -21874,7 +21888,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*다섯. 앞선 열두 건은 전부 닷새째 밤에 끝났다. 내일이 마지막 날이다.*
+*다섯. 예정 일정은 닷새째 밤까지다. 내일이 마지막 날이다.*
 ```
 
 ### `day4_night_plan_9`
@@ -21883,7 +21897,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*여섯. 정문 쪽은 막혀 있다. 빠져나갈 틈은 구관 바깥쪽뿐이다.*
+*여섯. 정문 쪽은 감시가 붙었다. 빠져나갈 틈은 구관 쪽밖에 없다.*
 ```
 
 ### `day4_night_plan_10`
@@ -21901,7 +21915,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*일곱. 리인 선생님도 은수 선생님도 저마다 숨기는 게 있다. 끝까지 누구 편에 설지는 알 수 없다.*
+*일곱. 학교 안 사람들이 전부 같은 쪽은 아니다. 내일 상황을 보고 움직여야 한다.*
 ```
 
 ### `day4_night_plan_12`
@@ -22041,7 +22055,7 @@ _배경: `room_night` / BGM: `complicit_cold_pulse.mp3`_
 ### `day4_night_truth_sea_2`
 
 _source: `day4_4_night.js / day4_night.json`_
-_배경: `room_night` / BGM: `complicit_cold_pulse.mp3`_
+_배경: `room_night`_
 
 **나**
 ```text
@@ -22056,7 +22070,7 @@ _배경: `room_night` / BGM: `complicit_cold_pulse.mp3`_
 ### `day4_night_truth_sea_3`
 
 _source: `day4_4_night.js / day4_night.json`_
-_배경: `room_night` / BGM: `complicit_cold_pulse.mp3`_
+_배경: `room_night`_
 
 **나**
 ```text
@@ -22066,7 +22080,7 @@ _배경: `room_night` / BGM: `complicit_cold_pulse.mp3`_
 ### `day4_night_truth_sea_4`
 
 _source: `day4_4_night.js / day4_night.json`_
-_배경: `room_night` / BGM: `complicit_cold_pulse.mp3`_
+_배경: `room_night`_
 
 **나**
 ```text
@@ -22162,7 +22176,7 @@ _source: `day4_4_night.js / day4_night.json`_
 **선택지**
 1. 재고 수량을 확인한다
 2. 투약량 서명을 대조한다
-3. 지금 띄운 화면을 먼저 캡처한다
+3. 별지 상단 메모부터 훑는다
 
 ### `day4_night_truth_riin_4`
 
@@ -22238,7 +22252,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*이사회 보고서의 유효 칸에 동그라미가 있었다. 내부 관찰 기록에는 같은 날 폐기 검토가 적혀 있었다.*
+*에디나 재단 보고서 양식 상단에 이사장 서동식 결재란이 찍혀 있다. 이사회 제출본 유효 칸엔 동그라미가, 내부 관찰 기록엔 같은 날 폐기 검토가 적혀 있었다.*
 ```
 
 ### `day4_night_truth_eunsu_2`
@@ -22390,7 +22404,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*보건실 주머니에 걸렸던 열쇠고리를 그렸다. 약을 줄인 손이 어느 문을 여는지도 확인해야 했다.*
+*리인 선생님 가운 주머니에 걸렸던 열쇠고리를 떠올렸다. 약을 줄인 손이 어느 문을 여는지도 확인해야 했다.*
 ```
 
 ### `day4_history_callback_36`
@@ -22399,7 +22413,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*내가 적어 둔 열쇠 메모를 보고서 화면 옆에 대 봤다. 문이 안에서 열린다는 대답도 날짜와 함께 수첩에 남겼다.*
+*열쇠 메모와 보고서 화면을 나란히 뒀다. 안쪽 잠금부터 보라는 말이 무슨 뜻인지 내일 직접 확인해야 했다.*
 ```
 
 ### `day4_expansion_action_8_a`
@@ -22417,7 +22431,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*처음 지운 답은 달걀을 좋아한다는 문장이었다. 정답을 적은 칸보다 지운 자리 주변에 연필 얼룩이 더 많이 남았다.*
+*처음 지운 답은 반숙 달걀을 좋아한다는 문장이었다. 정답을 적은 칸보다 지운 자리 주변에 연필 얼룩이 더 많이 남았다.*
 ```
 
 ### `day4_expansion_action_9_a`
@@ -22435,7 +22449,7 @@ _source: `day4_4_night.js / day4_night.json`_
 
 **나**
 ```text
-*서명 아래 날짜가 먼저 바뀌어 있었다. 리인 선생님은 다른 담당자보다 하루 앞서 용량 수치를 낮췄다.*
+*서명 아래 날짜가 먼저 바뀌어 있었다. 리인 선생님은 표준 투약 일정표보다 하루 앞서 용량 수치를 낮췄다.*
 ```
 
 # DAY 5 — 실제 게임 대사/지문
@@ -22730,9 +22744,9 @@ _캐릭터: `yuna_bound`_
 
 **나**
 ```text
-*유나가 침대에 묶여 있다. 눈은 떠 있지만 초점이 흔들린다. 손목에 감긴 가죽 끈에 피부가 빨갛게 쓸렸다.*
+*침대에 기대 주저앉은 유나의 손목이 붉게 쓸려 있다. 나는 느슨해진 가죽 끈부터 서둘러 풀어 내렸다.*
 
-유나야, 나 왔어. 끈부터 풀어줄게.
+유나야, 나 왔어. 많이 다친 데는 없어?
 ```
 
 ### `day5_morning_rescue_2_unknown`
@@ -22742,9 +22756,9 @@ _캐릭터: `yuna_bound`_
 
 **나**
 ```text
-*낯선 얼굴의 여학생이 침대에 묶여 있다. 눈은 떠 있지만 초점이 흔들린다. 손목에 감긴 가죽 끈에 피부가 빨갛게 쓸렸다.*
+*침대에 기대 주저앉은 여학생의 손목에 붉게 쓸린 자국이 선명하다. 느슨해진 가죽 끈을 서둘러 풀어 내렸다.*
 
-괜찮아요? 우선 끈부터 풀게요.
+괜찮으세요? 손목부터 확인해 볼게요.
 ```
 
 ### `day5_morning_rescue_3_unknown`
@@ -22754,7 +22768,7 @@ _캐릭터: `yuna_bound`_
 
 **미상**
 ```text
-누구예요? 학생이에요?
+누구예요? 학생이에요? 아… 2학년 선배셨군요.
 ```
 
 ### `day5_morning_rescue_4_unknown`
@@ -22764,9 +22778,9 @@ _캐릭터: `yuna_bound`_
 
 **나**
 ```text
-*침대 옆 바닥에 사진부 이름표가 달린 가방이 떨어져 있다. 가죽 끈부터 잡았다.*
+*침대 옆 바닥에 사진부 이름표가 달린 가방이 떨어져 있다. 풀린 끈을 옆으로 치웠다.*
 
-말은 나중에 해요. 손목에 힘 빼요.
+일단 움직일 수 있겠어요? 잠깐 숨 좀 돌려요.
 ```
 
 ### `day5_morning_rescue_5_unknown`
@@ -22776,7 +22790,7 @@ _캐릭터: `yuna_bound`_
 
 **미상**
 ```text
-최유나예요. 사진부. 침대 밑에 제 카메라부터 챙겨 주세요.
+최유나예요. 1학년 사진부요. 침대 밑에 제 카메라부터 챙겨 주세요.
 ```
 
 ### `day5_morning_rescue_3`
@@ -22786,25 +22800,25 @@ _캐릭터: `yuna_bound`_
 
 **나**
 ```text
-찾았어. 여기 있어.
+*침대 밑을 더듬어 카메라부터 꺼내 들며* 찾았어. 여기 있어.
 ```
 
 ### `day5_morning_rescue_4`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `yuna_bound`_
+_캐릭터: `yuna_weak`_
 
 **나**
 ```text
-*유나의 눈에 다시 초점이 잡힌다. 숨을 몰아쉬며 입을 연다.*
+*유나의 눈에 다시 초점이 잡힌다. 가쁜 숨을 몰아쉬며 막 풀린 손목을 주물렀다.*
 
-정신 들어? 먼저 끈 풀게. 어디가 제일 아파?
+정신 들어? 어디가 제일 아파?
 ```
 
 ### `day5_morning_rescue_5`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `yuna_bound`_
+_캐릭터: `yuna_weak`_
 
 **유나**
 ```text
@@ -22814,11 +22828,11 @@ _캐릭터: `yuna_bound`_
 ### `day5_morning_rescue_5a`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `yuna_bound`_
+_캐릭터: `yuna_weak`_
 
 **나**
 ```text
-*유나의 떨리는 손가락이 바닥에 흩어진 서류 더미를 가리킨다.*
+*유나가 방금 풀린 손을 들어 바닥에 흩어진 서류 더미를 가리켰다.*
 
 저 서류 더미? 알았어, 잠깐만 가만히 있어.
 ```
@@ -22826,23 +22840,23 @@ _캐릭터: `yuna_bound`_
 ### `day5_morning_rescue_6`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `yuna_bound`_
+_캐릭터: `yuna_weak`_
 
 **유나**
 ```text
-네. 끈부터 풀어 주세요.
+네. 카메라 옆에 같이 챙겨 가셔야 해요.
 ```
 
 ### `day5_morning_rescue_7`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `yuna_bound`_
+_캐릭터: `yuna_weak`_
 
 **나**
 ```text
-*단단한 가죽 매듭을 손톱 끝이 까지도록 당겨 풀었다. 묶여 있던 손목도 내 손도 차갑다.*
+*떨리는 손목을 한 번 더 살피고 바닥에 떨어진 가죽 끈을 발로 밀어 치웠다. 내 손도 차갑다.*
 
-됐어. 손 움직여봐. 아프면 말하고.
+손목은 좀 괜찮아? 아프면 말하고, 천천히 일어나 보자.
 ```
 
 ### `day5_morning_rescue_8`
@@ -22986,7 +23000,7 @@ _캐릭터: `yuna_weak`_
 
 **나**
 ```text
-*카메라 스트랩이 감긴 유나 손목에 빨간 자국이 파여 있다.*
+*가죽 끈에 쓸렸던 유나 손목 위로 붉은 자국이 선명하다. 유나는 그 위로 카메라 스트랩을 고쳐 쥐었다.*
 ```
 
 ### `day5_morning_rescue_22`
@@ -23037,21 +23051,21 @@ _배경: `old_stairway`_
 ### `day5_morning_escape_ally_riin`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_배경: `old_stairway` / 캐릭터: `riin_normal`_
+_배경: `old_stairway` / 캐릭터: `riin_casual_pain`_
 
 **리인**
 ```text
-서류 말고 정문 밖까지 빠져나갈 길이 하나 더 있어. 비상계단 열쇠 챙겼으니까 따라와.
+서류 말고 정문 밖까지 빠져나갈 길이 하나 더 있어. 비상계단 열쇠랑 보건실에 뒀던 현금 봉투, 수건, 처방전 사본까지 챙겨 나왔으니까 따라와.
 ```
 
 ### `day5_morning_escape_ally_sea`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_배경: `old_stairway` / 캐릭터: `sea_normal`_
+_배경: `old_stairway` / 캐릭터: `sea_serious`_
 
 **세아**
 ```text
-혼자 보내려고 기다린 거 아니야. 학생회 백업본도 챙겼어. 뒷문까진 같이 가.
+혼자 보내려고 기다린 거 아니야. 비상구 문에 끼울 쐐기랑 무전기까지 챙겼어. 추격자는 내가 따돌릴 테니 뒷문까진 같이 가.
 ```
 
 ### `day5_morning_escape_ally_alone`
@@ -23517,10 +23531,12 @@ _배경: `corridor_old` / 캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
 ### `day5_morning_true_exit_2`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
+_캐릭터: `left: yuna_weak`, `center: eunsu_serious`_
 
 **은수**
 ```text
+*마침 위층 쪽에서 셔터 내려가는 둔탁한 소리가 울렸다. 그 틈에 은수 선생님이 한 걸음 다가오며 내 손목을 잡았다.*
+
 {name}. 그 카메라, 어디서 났어?
 ```
 
@@ -23582,7 +23598,7 @@ _캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
 ### `day5_morning_true_post_ft_1`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
+_캐릭터: `left: yuna_weak`, `center: eunsu_cold`_
 
 **나**
 ```text
@@ -23594,7 +23610,7 @@ _캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
 ### `day5_morning_true_post_ft_2`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
+_캐릭터: `left: yuna_weak`, `center: eunsu_dark`_
 
 **나**
 ```text
@@ -23604,7 +23620,7 @@ _캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
 ### `day5_morning_true_post_ft_3`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `left: yuna_weak`, `center: eunsu_gentle`_
+_캐릭터: `left: yuna_weak`, `center: eunsu_dark`_
 
 **나**
 ```text
@@ -23977,7 +23993,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_13`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_serious`_
 
 **은수**
 ```text
@@ -23987,7 +24003,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_14`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
@@ -23999,7 +24015,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_15`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
@@ -24009,7 +24025,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_16`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_serious`_
 
 **나**
 ```text
@@ -24019,7 +24035,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_17`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_cold`_
 
 **나**
 ```text
@@ -24031,7 +24047,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_18`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_cold`_
 
 **나**
 ```text
@@ -24043,7 +24059,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_19`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_cold`_
 
 **나**
 ```text
@@ -24079,11 +24095,11 @@ _캐릭터: `eunsu_dark`_
 ### `day5_morning_grad_21a`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_dark`_
 
 **나**
 ```text
-*반쯤 열린 교탁 서랍 안쪽에 편지가 보인다. '선생님 덕분에 좋은 학교생활이었습니다.' 이름은 송예준. 날짜는 열 번째 시행의 5일째 밤.*
+*교탁 서랍 앞에 놓인 흰 봉투 안쪽으로 편지가 삐죽 나와 있었다. '선생님 덕분에 좋은 학교생활이었습니다.' 겉면 분류 라벨에는 '#10 — 송예준 (4/19, 5일차 야간)'이라 적혀 있었다.*
 
 고맙다고 써 놓고 그날 밤에 지워진 거예요?
 ```
@@ -24091,7 +24107,7 @@ _캐릭터: `eunsu_gentle`_
 ### `day5_morning_grad_22`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_gentle`_
+_캐릭터: `eunsu_dark`_
 
 **나**
 ```text
@@ -24316,7 +24332,7 @@ _캐릭터: `eunsu_shaking`_
 ### `day5_morning_proposal_4`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_crying`_
+_캐릭터: `eunsu_shaking`_
 
 **은수**
 ```text
@@ -24360,7 +24376,7 @@ _캐릭터: `eunsu_crying`_
 ### `day5_morning_proposal_8`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_crying`_
+_캐릭터: `eunsu_obsessed`_
 
 **나**
 ```text
@@ -24404,7 +24420,7 @@ _캐릭터: `eunsu_dark`_
 ### `day5_morning_proposal_12`
 
 _source: `day5_1_morning.js / day5_morning.json`_
-_캐릭터: `eunsu_dark`_
+_캐릭터: `eunsu_shaking`_
 
 **은수**
 ```text
@@ -24952,6 +24968,15 @@ _캐릭터: `left: yuna_weak`, `center: sea_cry`_
 2. 같이 가자.
 3. 비키지 마. 여기 있을게.
 
+### `day5_lunch_left_timeout`
+
+_source: `day5_2_lunch.js / day5_lunch.json`_
+
+**지문**
+```text
+*등 뒤에서 발소리가 겹쳐 오더니 순식간에 양팔이 꺾였다. 어깨가 벽에 부딪히며 시야가 꺼졌다.*
+```
+
 ### `day5_lunch_left_c1_1`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
@@ -25183,7 +25208,7 @@ _배경: `old_infirmary`_
 ### `day5_lunch_right_5`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **나**
 ```text
@@ -25247,7 +25272,7 @@ _캐릭터: `riin_casual_syringe`_
 ### `day5_lunch_right_11`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **리인**
 ```text
@@ -25257,7 +25282,7 @@ _캐릭터: `riin_casual`_
 ### `day5_lunch_right_12`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **나**
 ```text
@@ -25269,7 +25294,7 @@ _캐릭터: `riin_casual`_
 ### `day5_lunch_right_13`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **리인**
 ```text
@@ -25279,7 +25304,7 @@ _캐릭터: `riin_casual`_
 ### `day5_lunch_pills_0`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **리인**
 ```text
@@ -25363,11 +25388,11 @@ _배경: `old_infirmary`_
 ### `day5_lunch_pills_black_1`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_배경: `old_infirmary` / 캐릭터: `riin_casual`_
+_배경: `old_infirmary` / 캐릭터: `riin_casual_pain`_
 
 **나**
 ```text
-*검은 알약을 삼키자 목 안이 차가워진다. 리인 선생님이 손을 거두고 캐비닛 쪽으로 돌아선다.*
+*검은 알약을 삼키자 목 안이 차가워지고 귓속에서 날카로운 이명이 짧게 울렸다. 흐릿하던 시야가 오히려 서늘할 만큼 또렷해진다. 리인 선생님이 손을 거두고 캐비닛 쪽으로 돌아선다.*
 ```
 
 ### `day5_lunch_pills_black_ask`
@@ -25383,7 +25408,7 @@ _배경: `old_infirmary` / 캐릭터: `riin_casual`_
 ### `day5_lunch_right_14`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **나**
 ```text
@@ -25395,7 +25420,7 @@ _캐릭터: `riin_casual`_
 ### `day5_lunch_right_15`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **나**
 ```text
@@ -25588,7 +25613,7 @@ _캐릭터: `riin_casual_pain`_
 ### `day5_lunch_right_34`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **리인**
 ```text
@@ -25598,16 +25623,17 @@ _캐릭터: `riin_casual`_
 ### `day5_lunch_right_35`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **리인**
 ```text
-은수는 이 열쇠를 몰라. 일곱 번째 이후로 내가 자물쇠를 바꿨어.
+은수는 이 잠금을 못 열어. 일곱 번째 이후로 내가 전자 잠금 비상 키를 따로 바꿔 뒀어.
 ```
 
 ### `day5_lunch_right_36`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
+_캐릭터: `riin_casual_pain`_
 
 **나**
 ```text
@@ -25617,6 +25643,7 @@ _source: `day5_2_lunch.js / day5_lunch.json`_
 ### `day5_lunch_right_37`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
+_캐릭터: `riin_casual_pain`_
 
 **나**
 ```text
@@ -25626,7 +25653,7 @@ _source: `day5_2_lunch.js / day5_lunch.json`_
 ### `day5_lunch_right_38`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual`_
+_캐릭터: `riin_casual_pain`_
 
 **리인**
 ```text
@@ -25659,6 +25686,15 @@ _캐릭터: `riin_casual_pain`_
 1. 열쇠를 받는다
 2. 같이 가요.
 3. 이것도 절차예요?
+
+### `day5_lunch_right_timeout`
+
+_source: `day5_2_lunch.js / day5_lunch.json`_
+
+**지문**
+```text
+*셔터 틈이 벌어지며 찬 바람이 들이쳤다. 등 뒤에서 팔이 잡히자마자 목덜미가 서늘하게 따끔거렸다.*
+```
 
 ### `day5_lunch_right_c1_1`
 
@@ -25693,7 +25729,7 @@ _source: `day5_2_lunch.js / day5_lunch.json`_
 ### `day5_lunch_right_c3_2`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `riin_casual_pain`_
+_캐릭터: `riin_casual_syringe`_
 
 **나**
 ```text
@@ -25731,13 +25767,13 @@ _캐릭터: `riin_casual_relief`_
 ```text
 *리인이 잠깐 웃고 열쇠를 내게 넘겼다.*
 
-열쇠는 받을게요. 고맙다는 말은 나가서 할게요.
+…일단 받을게요. 진짜인지 아닌지는 문 앞에 가서 확인하죠.
 ```
 
 ### `day5_lunch_seolhwa_1`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_배경: `hidden_service_passage` / BGM: `chase.mp3` / 캐릭터: `left: yuna_weak`, `center: seolhwa_ghost`_
+_배경: `old_corridor_dark` / BGM: `chase.mp3` / 캐릭터: `left: yuna_weak`, `center: seolhwa_ghost`_
 
 **나**
 ```text
@@ -25767,7 +25803,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_ghost`_
 ### `day5_lunch_seolhwa_4`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_sad`_
 
 **설화**
 ```text
@@ -25827,7 +25863,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_10`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_sad`_
 
 **나**
 ```text
@@ -25837,7 +25873,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_11`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_sad`_
 
 **설화**
 ```text
@@ -25847,7 +25883,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_12`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_warning`_
 
 **나**
 ```text
@@ -25857,7 +25893,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_13`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_warning`_
 
 **나**
 ```text
@@ -25889,7 +25925,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_sad`_
 ### `day5_lunch_seolhwa_16`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_quiet`_
 
 **나**
 ```text
@@ -25899,7 +25935,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_17`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_quiet`_
 
 **설화**
 ```text
@@ -25909,7 +25945,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_18`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_quiet`_
 
 **설화**
 ```text
@@ -25983,7 +26019,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 
 **설화**
 ```text
-이설화. 그 이름만 틀리지 마.
+이름만은 틀리지 마. 내 이름.
 ```
 
 ### `day5_lunch_seolhwa_26`
@@ -25995,7 +26031,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ```text
 *형광등 아래서 설화의 윤곽이 미세하게 흔들렸다.*
 
-그 이름, 이제 안 틀려. 문밖으로 나가서도 잊지 않을게.
+잊지 않을게. 문밖으로 나가서도 꼭 기억할게.
 ```
 
 ### `day5_lunch_seolhwa_27`
@@ -26075,7 +26111,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_sad`_
 ### `day5_lunch_seolhwa_c2_1`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_sad`_
 
 **설화**
 ```text
@@ -26095,7 +26131,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_fading`_
 ### `day5_lunch_seolhwa_c2_3`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_warning`_
 
 **설화**
 ```text
@@ -26105,7 +26141,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_c2_4`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_sad`_
 
 **설화**
 ```text
@@ -26125,7 +26161,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_smile`_
 ### `day5_lunch_seolhwa_c2_6`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_캐릭터: `left: yuna_weak`, `center: seolhwa_fading`_
 
 **설화**
 ```text
@@ -26135,7 +26171,7 @@ _캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
 ### `day5_lunch_seolhwa_guide_1`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_배경: `old_corridor_dark` / 캐릭터: `left: yuna_weak`, `center: seolhwa_normal`_
+_배경: `old_corridor_dark` / 캐릭터: `left: yuna_weak`, `center: seolhwa_warning`_
 
 **설화**
 ```text
@@ -26261,7 +26297,7 @@ _캐릭터: `left: yuna_weak`_
 
 **나**
 ```text
-*설화가 서 있던 벽면을 내 손으로 더듬었다. 페인트 밑 패널 가장자리가 손끝에 걸렸다. 뜯어 올리자 녹슨 회로가 드러났고 레버를 내리자 스파크와 함께 경보가 터졌다.*
+*설화가 서 있던 벽면을 내 손으로 더듬었다. 페인트 밑 비상 회로 패널 가장자리가 손끝에 걸렸다. 뜯어 올려 레버를 내리자 보조 잠금이 풀리며 경보가 울렸다.*
 ```
 
 ### `day5_lunch_seolhwa_guide_14`
@@ -26306,7 +26342,7 @@ _source: `day5_2_lunch.js / day5_lunch.json`_
 ### `day5_lunch_complicit_1`
 
 _source: `day5_2_lunch.js / day5_lunch.json`_
-_배경: `faculty_office` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_normal`_
+_배경: `faculty_office` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_cold`_
 
 **은수**
 ```text
@@ -26385,11 +26421,11 @@ _캐릭터: `eunsu_obsessed`_
 ### `day5_after_cage_6`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `left: sea_smile`, `center: eunsu_gentle`, `right: riin_smile`_
+_캐릭터: `left: sea_smile`, `center: eunsu_gentle`, `right: riin_strained_smile`_
 
 **세아**
 ```text
-*자리에 앉자 세아가 옆으로 다가와 찻잔을 밀어 준다. 리인 선생님도, 은수 선생님도 웃고 있다.*
+*자리에 앉자 세아가 옆으로 다가와 찻잔을 밀어 준다. 은수 선생님이 조용히 미소 짓고, 리인 선생님도 굳은 입꼬리를 애써 올려 보였다.*
 
 차 마셔. 여기 그대로 있으면 돼. 네 자리는 안 바뀌었잖아.
 ```
@@ -26416,11 +26452,11 @@ _source: `day5_3_afterschool.js / day5_afterschool.json`_
 ### `day5_after_cage_9`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `left: sea_smile`, `center: eunsu_gentle`, `right: riin_smile`_
+_캐릭터: `left: sea_smile`, `center: eunsu_gentle`, `right: riin_pain`_
 
 **나**
 ```text
-*모두가 거의 동시에 웃는다. 낯선 광경인데도 컵을 쥔 손에서는 힘이 빠진다.*
+*세아와 은수 선생님이 나란히 웃는다. 한 박자 늦게 찻잔을 내려놓는 리인 선생님의 시선만 바닥으로 떨어졌다.*
 ```
 
 ### `day5_after_cage_10`
@@ -26549,7 +26585,7 @@ _source: `day5_3_afterschool.js / day5_afterschool.json`_
 
 **나**
 ```text
-*전기가 끊기자 형광등이 꺼졌다.*
+*문 옆 차단기 앞에 서 있던 리인 선생님이 레버를 내리자 전기가 끊기며 형광등이 한꺼번에 꺼졌다. 몸부림치던 틈에 손목 끈이 한결 느슨해졌다.*
 ```
 
 ### `day5_after_caught_resist_5`
@@ -26707,7 +26743,7 @@ _캐릭터: `eunsu_serious`_
 
 **은수**
 ```text
-첫 번째에는 화가 났어. 두 번째에는 원인을 찾으려고 했고.
+첫 번째엔 소리부터 질렀어. 두 번째엔 원인을 찾으려고 했고.
 ```
 
 ### `day5_after_confront_10`
@@ -26775,6 +26811,7 @@ _캐릭터: `eunsu_serious`_
 ### `day5_after_confront_16`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
+_캐릭터: `eunsu_obsessed`_
 
 **나**
 ```text
@@ -26830,13 +26867,7 @@ _캐릭터: `center: eunsu_crying`, `right: seolhwa_fading`_
 
 **나**
 ```text
-*시야 가장자리가 붉게 번진다. 벽시계는 22:58. 23시 초기화까지 2분 남았다.*
-
-*글자가 번져 가운데 한 줄만 또렷하다.*
-
-***'지워주세요.'***
-
-*위아래 두 줄은 끝내 흐릿하다.*
+*시야 가장자리가 붉게 번진다. 귓속에 은수 선생님의 목소리만 또렷하게 울린다. '다 잊으면 편해져.'*
 ```
 
 **선택지**
@@ -26943,13 +26974,13 @@ _캐릭터: `seolhwa_smile`_
 
 **나**
 ```text
-*웃는 얼굴을 비상등 빛이 통과해 뒤쪽 타일까지 비춘다.*
+*비상등 불빛 아래 설화의 윤곽이 미세하게 흔들렸다. 눈을 한 번 깜빡이자 빈 복도 타일이 겹쳐 보였다.*
 ```
 
 ### `day5_after_true_10`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
@@ -26959,7 +26990,7 @@ _캐릭터: `seolhwa_normal`_
 ### `day5_after_true_11`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_fading`_
 
 **설화**
 ```text
@@ -26992,7 +27023,9 @@ _캐릭터: `center: eunsu_obsessed`, `right: seolhwa_fading`_
 
 **나**
 ```text
-지워주세요.
+*눈을 감았다 떴다. 교실 앞 교탁 위 서류 사이로 은수 선생님의 목소리만 남았다.*
+
+…지워주세요.
 ```
 
 ### `day5_after_forget_2`
@@ -27248,7 +27281,7 @@ _source: `day5_3_afterschool.js / day5_afterschool.json`_
 
 **나**
 ```text
-알아요.
+그렇게까지 해야 했던 거잖아요.
 ```
 
 ### `day5_after_resist_13c`
@@ -27366,7 +27399,7 @@ _source: `day5_3_afterschool.js / day5_afterschool.json`_
 ### `day5_after_ghost_5`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_warning`_
 
 **설화**
 ```text
@@ -27376,7 +27409,7 @@ _캐릭터: `seolhwa_normal`_
 ### `day5_after_ghost_6`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_warning`_
 
 **설화**
 ```text
@@ -27386,7 +27419,7 @@ _캐릭터: `seolhwa_normal`_
 ### `day5_after_ghost_7`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -27398,7 +27431,7 @@ _캐릭터: `seolhwa_normal`_
 ### `day5_after_ghost_8`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
@@ -27430,7 +27463,7 @@ _배경: `emergency_stair_night` / 캐릭터: `seolhwa_smile`_
 ### `day5_after_ghost_11`
 
 _source: `day5_3_afterschool.js / day5_afterschool.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_fading`_
 
 **설화**
 ```text
@@ -27671,7 +27704,7 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_true_10`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
@@ -27685,13 +27718,13 @@ _캐릭터: `seolhwa_smile`_
 
 **지문**
 ```text
-*설화가 웃는다. 비상등 빛이 얼굴을 통과해 뒤쪽 타일까지 비춘다.*
+*설화가 웃는다. 비상등 불빛 아래 윤곽이 흔들리더니 깜빡이는 사이 뒤쪽 타일이 겹쳐 보였다.*
 ```
 
 ### `day5_ending_true_12`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
@@ -27701,7 +27734,7 @@ _캐릭터: `seolhwa_normal`_
 ### `day5_ending_true_13`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
@@ -27749,7 +27782,7 @@ _캐릭터: `seolhwa_sad`_
 ### `day5_ending_true_16`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_smile`_
 
 **설화**
 ```text
@@ -27814,7 +27847,7 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_true_22`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_weak`_
 
 **나**
 ```text
@@ -27826,7 +27859,7 @@ _캐릭터: `yuna_normal`_
 ### `day5_ending_true_23`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_weak`_
 
 **유나**
 ```text
@@ -27836,7 +27869,7 @@ _캐릭터: `yuna_normal`_
 ### `day5_ending_true_24`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `emergency_stair_night` / 캐릭터: `yuna_normal`_
+_배경: `emergency_stair_night` / 캐릭터: `yuna_injured_determined`_
 
 **나**
 ```text
@@ -27848,7 +27881,7 @@ _배경: `emergency_stair_night` / 캐릭터: `yuna_normal`_
 ### `day5_ending_true_25`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `emergency_stair_night` / 캐릭터: `yuna_normal`_
+_배경: `emergency_stair_night` / 캐릭터: `yuna_determined`_
 
 **유나**
 ```text
@@ -28074,7 +28107,7 @@ _source: `day5_4_night.js / day5_night.json`_
 
 **미상**
 ```text
-13번 건은 현장 책임자 선에서 끝냅니다. 재단 이름은 남기지 마세요.
+13번 건은 현장 책임자 선에서 마무리합니다. 이사회 쪽 질의가 들어오더라도 재단 책임은 남기지 마세요.
 ```
 
 ### `day5_postcredit_5`
@@ -28258,11 +28291,11 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_escape_1`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `school_fence_dawn` / BGM: `ending_melancholy.mp3` / 캐릭터: `yuna_normal`_
+_배경: `school_fence_dawn` / BGM: `ending_melancholy.mp3` / 캐릭터: `yuna_weak`_
 
 **지문**
 ```text
-*유나와 함께 달려 학교를 빠져나왔다.*
+*가랑비가 내리는 어두운 새벽, 유나와 함께 달려 학교를 빠져나왔다.*
 ```
 
 ### `day5_ending_escape_2`
@@ -28280,13 +28313,13 @@ _source: `day5_4_night.js / day5_night.json`_
 
 **지문**
 ```text
-*교문 밖으로 나온 뒤에도 한동안 달리기를 멈출 수 없었다.*
+*학교 뒤편 담장 너머로 나온 뒤에도 젖은 아스팔트 위를 한동안 멈추지 못하고 달렸다.*
 ```
 
 ### `day5_ending_escape_4`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `yuna_normal`_
+_캐릭터: `yuna_scared`_
 
 **유나**
 ```text
@@ -28400,7 +28433,7 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_resist_1`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor_emergency` / BGM: `ending_bittersweet.mp3` / 캐릭터: `eunsu_normal`_
+_배경: `corridor_emergency` / BGM: `ending_bittersweet.mp3` / 캐릭터: `eunsu_shocked`_
 
 **은수**
 ```text
@@ -28685,7 +28718,7 @@ _배경: `faculty_office`_
 ### `day5_ending_cage_eunsu_1`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_normal`_
+_배경: `classroom` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_gentle`_
 
 **나**
 ```text
@@ -28697,7 +28730,7 @@ _배경: `classroom` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_normal`_
 ### `day5_ending_cage_eunsu_2`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_close`_
 
 **은수**
 ```text
@@ -28730,7 +28763,7 @@ _source: `day5_4_night.js / day5_night.json`_
 
 **지문**
 ```text
-*교실 문이 부드럽게 닫혔다. 잠그지 않았다는 걸 알면서도 나는 자리에서 일어나지 않았다.*
+*교실 문이 부드럽게 닫혔다. 밖으로 나간다 해도 더는 돌아갈 데가 없다는 걸 알고 있었기에 자리에서 일어나지 않았다.*
 ```
 
 ### `day5_ending_cage_eunsu_6`
@@ -28776,7 +28809,7 @@ _source: `day5_4_night.js / day5_night.json`_
 
 **지문**
 ```text
-*교실 문은 잠기지 않았다.*
+*문 너머 복도에서는 발소리 하나 들리지 않았다.*
 ```
 
 ### `day5_ending_cage_eunsu_11`
@@ -28785,13 +28818,13 @@ _source: `day5_4_night.js / day5_night.json`_
 
 **지문**
 ```text
-*언제든 걸어 나갈 수 있는데도 의자에서 일어나지 않는다. 해 질 녘 창빛이 책상 모서리를 데우는 동안, 이 교실 바깥의 계절은 내 것과 상관없이 지나갔다.*
+*자리를 뜰 힘도, 갈 곳도 없었다. 해 질 녘 창빛이 책상 모서리를 데우는 동안, 이 교실 바깥의 계절은 내 것과 상관없이 지나갔다.*
 ```
 
 ### `day5_ending_cage_sea_1`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / BGM: `ending_dark.mp3` / 캐릭터: `sea_normal`_
+_배경: `corridor` / BGM: `ending_dark.mp3` / 캐릭터: `sea_vulnerable`_
 
 **지문**
 ```text
@@ -28801,17 +28834,17 @@ _배경: `corridor` / BGM: `ending_dark.mp3` / 캐릭터: `sea_normal`_
 ### `day5_ending_cage_sea_2`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_hurt`_
 
 **세아**
 ```text
-응.
+*세아의 숨소리가 내 어깨 위에서 떨렸다.*
 ```
 
 ### `day5_ending_cage_sea_3`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `sea_normal`_
+_캐릭터: `sea_broken_smile`_
 
 **세아**
 ```text
@@ -28828,6 +28861,15 @@ _캐릭터: `sea_cry`_
 *고개를 끄덕이자 세아가 내 어깨에 이마를 묻고 길게 숨을 내쉬었다.*
 
 응. 오늘만 여기 있을게.
+```
+
+### `day5_ending_cage_sea_5`
+
+_source: `day5_4_night.js / day5_night.json`_
+
+**지문**
+```text
+*현관 쪽 소리마저 멀어지고 학생회실 안에는 둘만 남았다.*
 ```
 
 ### `day5_ending_cage_sea_6`
@@ -28883,7 +28925,7 @@ _배경: `emergency_exit`_
 ### `day5_ending_forget_2`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_syringe`_
 
 **지문**
 ```text
@@ -28893,7 +28935,7 @@ _캐릭터: `eunsu_normal`_
 ### `day5_ending_forget_3`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_cold`_
 
 **은수**
 ```text
@@ -29241,7 +29283,7 @@ _배경: `emergency_stair_night` / 캐릭터: `seolhwa_smile`_
 
 **지문**
 ```text
-*비상구를 나서 돌아보니 문 안쪽에서 웃는 설화 너머로 벽이 비쳐 보인다.*
+*비상구를 나서 돌아보니 문 안쪽에서 웃는 설화의 윤곽이 어둠 속으로 흐려졌다.*
 ```
 
 ### `day5_ending_ghost_14`
@@ -29331,7 +29373,7 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_complicit_1`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `office` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_normal`_
+_배경: `office` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_cold`_
 
 **지문**
 ```text
@@ -29341,7 +29383,7 @@ _배경: `office` / BGM: `ending_dark.mp3` / 캐릭터: `eunsu_normal`_
 ### `day5_ending_complicit_2`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_cold`_
 
 **은수**
 ```text
@@ -29351,7 +29393,7 @@ _캐릭터: `eunsu_normal`_
 ### `day5_ending_complicit_3`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_cold`_
 
 **은수**
 ```text
@@ -29379,7 +29421,7 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_complicit_6`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_dark`_
 
 **나**
 ```text
@@ -29389,7 +29431,7 @@ _캐릭터: `eunsu_normal`_
 ### `day5_ending_complicit_7`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `eunsu_normal`_
+_캐릭터: `eunsu_smile`_
 
 **은수**
 ```text
@@ -29476,7 +29518,7 @@ _source: `day5_4_night.js / day5_night.json`_
 
 **지문**
 ```text
-*머리색만 다르다. 가방끈을 쥐는 버릇은 같다.*
+*얼굴도 이름도 낯선 애였다. 그런데 교문 앞에서 가방끈을 고쳐 쥐는 동작만은 이상할 만큼 눈에 익었다.*
 ```
 
 ### `day5_ending_complicit_14`
@@ -29509,7 +29551,7 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_complicit_17`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / 캐릭터: `left: eunsu_normal`, `right: seolhwa_quiet`_
+_배경: `corridor` / 캐릭터: `eunsu_obsessed` / 캐릭터: `left: eunsu_normal`, `right: seolhwa_quiet`_
 
 **지문**
 ```text
@@ -29537,7 +29579,7 @@ _source: `day5_4_night.js / day5_night.json`_
 ### `day5_ending_true_16_clear`
 
 _source: `day5_4_night.js / day5_night.json`_
-_캐릭터: `seolhwa_normal`_
+_캐릭터: `seolhwa_smile`_
 
 **설화**
 ```text
@@ -29559,7 +29601,7 @@ _source: `day5_4_night.js / day5_night.json`_
 
 **지문**
 ```text
-*투약 날짜 옆마다 본부 승인 번호가 남아 있었다. 현장 책임자 개인의 일탈로 덮으려던 초기 해명 기사는 반나절 만에 내려갔다.*
+*투약 날짜 옆마다 본부 승인 번호가 남아 있었다. 현장 책임자 선에서 덮으려던 초기 해명 기사는 반나절 만에 내려갔다.*
 ```
 
 ### `day5_ending_true_27_sea`
@@ -29616,7 +29658,7 @@ _배경: `ending_cage_sea`_
 
 **나**
 ```text
-*첫 주가 지나자 교실 달력을 뜯어야 했다. 세아는 새 장을 넘기지 않고 모서리만 잘랐다.*
+*첫 주가 지나자 학생회실 달력을 뜯어야 했다. 세아는 새 장을 넘기지 않고 모서리만 잘랐다.*
 ```
 
 ### `day5_ending_cage_sea_epilogue_2`
@@ -29636,7 +29678,7 @@ _배경: `ending_cage_sea`_
 
 **나**
 ```text
-*창문 너머 나무에서는 잎이 자랐다. 교실 창가에는 철사로 묶은 벚꽃이 계속 걸려 있었다.*
+*창문 너머 나무에서는 잎이 자랐다. 학생회실 창가에는 철사로 묶은 벚꽃이 계속 걸려 있었다.*
 ```
 
 ### `day5_ending_cage_sea_epilogue_4`
@@ -29706,7 +29748,7 @@ _배경: `ending_cage_sea`_
 
 **나**
 ```text
-*교실 뒤편 서랍에는 내 공책이 쌓였다. 첫 장마다 날짜를 쓰다가 어느 날부터 날씨만 적었다.*
+*학생회실 뒤편 서랍에는 내 공책이 쌓였다. 첫 장마다 날짜를 쓰다가 어느 날부터 날씨만 적었다.*
 ```
 
 ### `day5_ending_cage_sea_epilogue_11`
@@ -29870,13 +29912,13 @@ _배경: `ending_cage_sea`_
 
 **나**
 ```text
-*교실 불이 꺼졌다. 복도 쪽 문고리는 아무도 건드리지 않았고, 어둠 속에서 세아의 의자만 내 책상 옆으로 가까이 다가왔다.*
+*학생회실 불이 꺼졌다. 복도 쪽 문고리는 아무도 건드리지 않았고, 어둠 속에서 세아의 의자만 내 책상 옆으로 가까이 다가왔다.*
 ```
 
 ### `day5_ending_cage_eunsu_epilogue_1`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom_afternoon` / 캐릭터: `eunsu_gentle`_
+_배경: `classroom_afternoon` / 캐릭터: `eunsu_obsessed`_
 
 **나**
 ```text
@@ -29886,7 +29928,7 @@ _배경: `classroom_afternoon` / 캐릭터: `eunsu_gentle`_
 ### `day5_ending_cage_eunsu_epilogue_2`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom_afternoon` / 캐릭터: `eunsu_gentle`_
+_배경: `classroom_afternoon` / 캐릭터: `eunsu_obsessed`_
 
 **나**
 ```text
@@ -29896,7 +29938,7 @@ _배경: `classroom_afternoon` / 캐릭터: `eunsu_gentle`_
 ### `day5_ending_cage_eunsu_epilogue_3`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom_afternoon` / 캐릭터: `eunsu_gentle`_
+_배경: `classroom_afternoon` / 캐릭터: `eunsu_obsessed`_
 
 **은수**
 ```text
@@ -29916,7 +29958,7 @@ _배경: `classroom_afternoon` / 캐릭터: `eunsu_gentle`_
 ### `day5_ending_cage_eunsu_epilogue_5`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom_afternoon` / 캐릭터: `eunsu_normal`_
+_배경: `classroom_afternoon` / 캐릭터: `eunsu_dark`_
 
 **나**
 ```text
@@ -29926,7 +29968,7 @@ _배경: `classroom_afternoon` / 캐릭터: `eunsu_normal`_
 ### `day5_ending_cage_eunsu_epilogue_6`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom_afternoon` / 캐릭터: `eunsu_normal`_
+_배경: `classroom_afternoon` / 캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
@@ -29936,7 +29978,7 @@ _배경: `classroom_afternoon` / 캐릭터: `eunsu_normal`_
 ### `day5_ending_cage_eunsu_epilogue_7`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom_afternoon` / 캐릭터: `eunsu_normal`_
+_배경: `classroom_afternoon` / 캐릭터: `eunsu_dark`_
 
 **나**
 ```text
@@ -29946,7 +29988,7 @@ _배경: `classroom_afternoon` / 캐릭터: `eunsu_normal`_
 ### `day5_ending_cage_eunsu_epilogue_8`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `classroom_afternoon` / 캐릭터: `eunsu_normal`_
+_배경: `classroom_afternoon` / 캐릭터: `eunsu_dark`_
 
 **은수**
 ```text
@@ -30176,7 +30218,7 @@ _배경: `street` / 캐릭터: `yuna_weak`_
 ### `day5_ending_escape_epilogue_4`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `street` / 캐릭터: `yuna_normal`_
+_배경: `street` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -30186,7 +30228,7 @@ _배경: `street` / 캐릭터: `yuna_normal`_
 ### `day5_ending_escape_epilogue_5`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `street` / 캐릭터: `yuna_normal`_
+_배경: `street` / 캐릭터: `yuna_serious`_
 
 **유나**
 ```text
@@ -30216,7 +30258,7 @@ _배경: `apartment_entry_morning` / 캐릭터: `yuna_normal`_
 ### `day5_ending_escape_epilogue_8`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `apartment_entry_morning` / 캐릭터: `yuna_normal`_
+_배경: `apartment_entry_morning` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -30300,7 +30342,7 @@ _배경: `home` / 캐릭터: `yuna_normal`_
 
 **나**
 ```text
-*전화할 번호를 적다가 지웠다. 누구에게 설명하든 내 이름부터 확인할 것이었다.*
+*전화할 번호를 적다가 지웠다. 누구한테 설명하든 내 이름부터 물을 게 뻔했다.*
 ```
 
 ### `day5_ending_escape_epilogue_17`
@@ -30677,7 +30719,7 @@ _배경: `dawn_road` / 캐릭터: `eunsu_crying`_
 
 **은수**
 ```text
-세 번째였어. 그때 네가 나한테 밥 먹었냐고 물었거든.
+세 번째였어. 그때 네가 나한테 진로 상담해 달라고 했거든.
 ```
 
 ### `day5_ending_resist_epilogue_8`
@@ -30917,7 +30959,7 @@ _배경: `hallway` / 캐릭터: `sea_smile`_
 
 **나**
 ```text
-*세아가 왼쪽으로 손을 뻗자 나도 모르게 주머니 속에서 주먹을 꽉 쥐었다.*
+*나란히 복도를 걷던 세아가 왼쪽으로 손을 뻗자 나도 모르게 주머니 속에서 주먹을 꽉 쥐었다.*
 ```
 
 ### `day5_ending_forget_epilogue_6`
@@ -30933,17 +30975,17 @@ _배경: `hallway` / 캐릭터: `sea_smile`_
 ### `day5_ending_forget_epilogue_7`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / 캐릭터: `yuna_normal`_
+_배경: `corridor` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
-*복도 창가에는 카메라를 든 학생이 있었다. 내가 지나가자 렌즈 캡을 닫았다.*
+*복도 창가에는 손목 아대를 두른 채 카메라를 든 학생이 있었다. 내가 지나가자 렌즈 캡을 닫았다.*
 ```
 
 ### `day5_ending_forget_epilogue_8`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / 캐릭터: `yuna_normal`_
+_배경: `corridor` / 캐릭터: `yuna_serious`_
 
 **유나**
 ```text
@@ -30953,7 +30995,7 @@ _배경: `corridor` / 캐릭터: `yuna_normal`_
 ### `day5_ending_forget_epilogue_9`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / 캐릭터: `yuna_normal`_
+_배경: `corridor` / 캐릭터: `yuna_serious`_
 
 **나**
 ```text
@@ -30963,7 +31005,7 @@ _배경: `corridor` / 캐릭터: `yuna_normal`_
 ### `day5_ending_forget_epilogue_10`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / 캐릭터: `riin_normal`_
+_배경: `corridor` / 캐릭터: `riin_startled`_
 
 **나**
 ```text
@@ -30973,7 +31015,7 @@ _배경: `corridor` / 캐릭터: `riin_normal`_
 ### `day5_ending_forget_epilogue_11`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / 캐릭터: `riin_normal`_
+_배경: `corridor` / 캐릭터: `riin_pain`_
 
 **리인**
 ```text
@@ -30983,7 +31025,7 @@ _배경: `corridor` / 캐릭터: `riin_normal`_
 ### `day5_ending_forget_epilogue_12`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `corridor` / 캐릭터: `riin_normal`_
+_배경: `corridor` / 캐릭터: `riin_pain`_
 
 **나**
 ```text
@@ -31167,7 +31209,7 @@ _배경: `emergency_stair_night` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 
 **나**
 ```text
-*설화가 한 계단을 내려오자 난간을 잡은 손끝부터 뒤쪽 벽의 페인트 색이 비쳤다.*
+*설화가 한 계단을 내려오자 손끝부터 시야에서 흐려지며 난간 색만 뚜렷해졌다.*
 ```
 
 ### `day5_ending_ghost_epilogue_6`
@@ -31257,7 +31299,7 @@ _배경: `emergency_stair_night` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 
 **나**
 ```text
-*설화가 웃었다. 얼굴보다 문 옆의 하얀 벽이 먼저 보이기 시작했다.*
+*설화가 웃었다. 시야가 번지며 눈을 한 번 깜빡이자 문 옆의 하얀 벽만 남아 있었다.*
 ```
 
 ### `day5_ending_ghost_epilogue_15`
@@ -31828,7 +31870,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_13`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -31838,7 +31880,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_14`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -31848,7 +31890,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_15`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -31858,7 +31900,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_16`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -31868,7 +31910,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_17`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **설화**
 ```text
@@ -31878,7 +31920,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_18`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -31888,7 +31930,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_19`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_sad`_
 
 **김태호**
 ```text
@@ -31898,7 +31940,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_20`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -31908,7 +31950,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_21`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -31918,7 +31960,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_22`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -31928,7 +31970,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_23`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_sad`_
 
 **나**
 ```text
@@ -31938,7 +31980,7 @@ _배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhw
 ### `day5_archive_cycle07_24`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_normal`_
+_배경: `basement_records_room` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_sad`_
 
 **설화**
 ```text
@@ -32032,7 +32074,7 @@ _배경: `old_stairway` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning
 
 **나**
 ```text
-*우리는 신발을 손에 들고 계단을 내려갔다. 벽에는 학교 안내도 대신 배관 번호가 붙어 있었다.*
+*우리는 신발을 손에 들고 지하 계단을 뛰어 올라갔다. 벽에는 학교 안내도 대신 배관 번호가 붙어 있었다.*
 ```
 
 ### `day5_archive_cycle07_34`
@@ -32042,23 +32084,23 @@ _배경: `old_stairway` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning
 
 **나**
 ```text
-*아래층 문에는 비상구 표시가 있었다. 설화가 손전등을 끄고 손잡이에 손을 댔다.*
+*지상 뒤편으로 이어진 1층 비상구 표시가 보였다. 설화가 손전등을 끄고 손잡이에 손을 댔다.*
 ```
 
 ### `day5_archive_cycle07_35`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_wet`_
+_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
-*문은 잠겨 있지 않았다. 바깥에서 빗물이 문턱을 넘어 안쪽으로 흘렀다.*
+*문은 잠겨 있지 않았다. 문틈 아래로 바깥 빗물 냄새가 스며들었다.*
 ```
 
 ### `day5_archive_cycle07_36`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_wet`_
+_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **김태호**
 ```text
@@ -32068,7 +32110,7 @@ _배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_wet`_
 ### `day5_archive_cycle07_37`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_wet`_
+_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **설화**
 ```text
@@ -32078,7 +32120,7 @@ _배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_wet`_
 ### `day5_archive_cycle07_38`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_wet`_
+_배경: `emergency_exit` / BGM: `cycle07_elegy.mp3` / 캐릭터: `seolhwa_warning`_
 
 **나**
 ```text
@@ -32568,7 +32610,7 @@ _배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_normal`_
 ### `day5_archive_cycle12_12`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_normal`_
+_배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_serious`_
 
 **나**
 ```text
@@ -32578,17 +32620,17 @@ _배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_normal`_
 ### `day5_archive_cycle12_13`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_normal`_
+_배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_serious`_
 
 **나**
 ```text
-*며칠 뒤 암실 서랍을 정리하다 낯선 학생이 찍힌 사진을 발견했다. 뒤집으니 오래된 날짜와 내 필적이 나왔다.*
+*며칠 뒤 암실 서랍을 정리하다 유나가 숨겨 둔 예전 기록 사진 묶음을 찾아냈다. 뒷면에는 낡은 날짜와 내 것과 닮은 꺾인 획이 적혀 있었다.*
 ```
 
 ### `day5_archive_cycle12_14`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_normal`_
+_배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_serious`_
 
 **나**
 ```text
@@ -32612,7 +32654,7 @@ _배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_scared`_
 
 **유나**
 ```text
-동아리방 서랍에 쌓여 있던 예전 사진들, 거기 찍힌 사람도 다 선배였던 거예요?
+어쩔 수 없었어요. 여덟 번째 때부터 계속 찍어 두고 있었어요. 거기 찍힌 사람도 다 선배였던 걸요.
 ```
 
 ### `day5_archive_cycle12_17`
@@ -32622,7 +32664,7 @@ _배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
-*사진을 책상 위에 내려놓았다. 대답 대신 고개를 끄덕이자 유나가 다음 장을 마저 꺼냈다.*
+*유나가 끝내 털어놓으며 고개를 숙였다. 서랍 맨 아래에서 봉투 묶음이 마저 나왔다.*
 ```
 
 ### `day5_archive_cycle12_18`
@@ -32632,7 +32674,7 @@ _배경: `photo_club_room` / BGM: `yuna_theme.mp3` / 캐릭터: `yuna_serious`_
 
 **나**
 ```text
-*서랍에서 첫 번째부터 열한 번째까지 봉투를 찾았다. 이름은 모두 달랐고 서명은 닮아 있었다.*
+*유나가 암실에서 몰래 빼내 모아 둔 첫 번째부터 열한 번째까지의 기록 사본이었다. 이름은 모두 달랐고 서명은 닮아 있었다.*
 ```
 
 ### `day5_archive_cycle12_19`
@@ -32832,7 +32874,7 @@ _배경: `nurse_office` / BGM: `tension_night.mp3` / 캐릭터: `riin_pain`_
 
 **리인**
 ```text
-이따가 걷게 되면 벽 짚고 가. 뛰지 말고.
+이번엔 위에서 개봉 검사를 해서 진정제를 반만 뺐어. 이따가 걸을 때 벽 짚고 가, 뛰지 말고.
 ```
 
 ### `day5_archive_cycle12_39`
@@ -32858,7 +32900,7 @@ _배경: `corridor_old` / BGM: `tension_night.mp3`_
 ### `day5_archive_cycle12_41`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -32868,7 +32910,7 @@ _배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scare
 ### `day5_archive_cycle12_42`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
 
 **유나**
 ```text
@@ -32878,7 +32920,7 @@ _배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scare
 ### `day5_archive_cycle12_43`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -32888,7 +32930,7 @@ _배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scare
 ### `day5_archive_cycle12_44`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `yuna_scared`_
 
 **나**
 ```text
@@ -33148,7 +33190,7 @@ _배경: `cg_cycle12_yuna` / BGM: `tension_night.mp3`_
 ### `day5_archive_cycle12_70`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
 
 **나**
 ```text
@@ -33158,7 +33200,7 @@ _배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold
 ### `day5_archive_cycle12_71`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
 
 **은수**
 ```text
@@ -33168,7 +33210,7 @@ _배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold
 ### `day5_archive_cycle12_72`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
 
 **나**
 ```text
@@ -33178,7 +33220,7 @@ _배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold
 ### `day5_archive_cycle12_73`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold`_
 
 **나**
 ```text
@@ -33188,7 +33230,7 @@ _배경: `old_basement_door` / BGM: `tension_night.mp3` / 캐릭터: `eunsu_cold
 ### `day5_archive_cycle12_74`
 
 _source: `day5_4_night.js / day5_night.json`_
-_배경: `old_basement_door` / BGM: `tension_night.mp3`_
+_배경: `corridor_dark` / BGM: `tension_night.mp3`_
 
 **나**
 ```text
@@ -33222,7 +33264,7 @@ _배경: `home` / 캐릭터: `yuna_normal`_
 
 **나**
 ```text
-*젖었던 종이 조각도 가방 안에 있었다. 읽히지 않는 글자까지 버리지 않고 처방전과 떨어뜨려 넣었다.*
+*젖었던 종이 조각도 가방 안에 있었다. 읽히지 않는 글자까지 버리지 않고 사진 파일들과 떨어뜨려 넣어 뒀다.*
 ```
 
 ### `day5_history_callback_38`
@@ -33274,7 +33316,7 @@ _source: `day1_night.json`_
 
 **지문**
 ```text
-위탁교육 생활지도 표준 프로토콜 동작 중
+[해돋이 학교] 학사 알림 서비스 유지 중
 ```
 
 ### `day3_after_riin_flicker`
@@ -33346,7 +33388,7 @@ _source: `day5_night.json`_
 
 **지문**
 ```text
-도주 ─ 기억 없는 탈출.
+도주 ─ 증거 없는 탈출.
 ```
 
 ### `day5_ending_forget_subtitle`
@@ -33386,7 +33428,7 @@ _source: `day5_night.json`_
 ```
 
 <!--
-sync-stats: {"sceneFiles":21,"scenarioScenes":3342,"i18nEntries":3355,"displayedText":3291,"choices":282,"i18nOnly":13}
+sync-stats: {"sceneFiles":21,"scenarioScenes":3342,"i18nEntries":3355,"displayedText":3297,"choices":282,"i18nOnly":13}
 -->
 
 <!-- END NEVERGRAD KO DISPLAY SYNC -->
@@ -33747,10 +33789,10 @@ Day별 수치 범위:
 |--------|----------|----------|
 | Day 1~3 도중 종료 | `은수 선생님: 어디 갔어요? 수업 시간이에요 :)` | 2회차 전용 / 종료 후 30분 |
 | Day 4 도중 종료 | `한세아: ...왜 안 와?` | 2회차 전용 / 종료 후 15분 |
-| Day 4 도중 종료 (2회차) | `[한울 스마트 캠퍼스] 피험자 #13 이탈 감지. 위치 추적 중.` | 2회차 전용 / 종료 후 10분 |
-| Day 5 미완료 24시간 방치 | `[한울 스마트 캠퍼스] 제13차 주기 시간 초과. 재투입 준비.` | 2회차 전용 / 24시간 후 |
+| Day 4 도중 종료 (2회차) | `[해돋이 스마트 캠퍼스] 피험자 #13 이탈 감지. 위치 추적 중.` | 2회차 전용 / 종료 후 10분 |
+| Day 5 미완료 24시간 방치 | `[해돋이 스마트 캠퍼스] 제13차 주기 시간 초과. 재투입 준비.` | 2회차 전용 / 24시간 후 |
 | 1회차 클리어 후 미접속 3일 | `강리인: ...괜찮아요?` | 72시간 후 |
-| COMPLICIT 클리어 후 미접속 | `[한울 스마트 캠퍼스] #14 투입 대기 중. 담당자 확인 요망.` | 48시간 후 |
+| COMPLICIT 클리어 후 미접속 | `[해돋이 스마트 캠퍼스] #14 투입 대기 중. 담당자 확인 요망.` | 48시간 후 |
 
 > **제한**: 최대 1회 발송. 동일 트리거 반복 발송 안 함. 유저가 알림 OFF 시 존중 — 강제 알림은 공포가 아니라 스팸이다.
 

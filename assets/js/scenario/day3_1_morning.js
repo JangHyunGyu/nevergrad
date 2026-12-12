@@ -216,18 +216,19 @@ Object.assign(SCENARIO[3], {
         ]
     },
     "day3_morning_seolhwa_6": {
-        character: "seolhwa_sad",
-        charOpacity: 0.78,
+        character: "seolhwa_warning",
+        charOpacity: 0.95,
         typingSpeed: 120,
         next: "day3_morning_seolhwa_7"
     },
     "day3_morning_seolhwa_7": {
-        character: "seolhwa_sad",
-        charOpacity: 0.78,
+        character: "seolhwa_warning",
+        charOpacity: 0.95,
         next: "day3_morning_seolhwa_8"
     },
     "day3_morning_seolhwa_8": {
-        character: null,
+        charOpacity: 0.95,
+        character: "seolhwa_fade",
         next: "day3_morning_seolhwa_9"
     },
     "day3_morning_seolhwa_9": {
@@ -264,7 +265,7 @@ Object.assign(SCENARIO[3], {
         next: "day3_morning_sea_1a"
     },
     "day3_morning_sea_1a": {
-        character: "sea_smile",
+        character: "sea_stare",
         next: "day3_morning_sea_2"
     },
     "day3_morning_sea_2": {
@@ -458,8 +459,8 @@ Object.assign(SCENARIO[3], {
         "next": "day3_morning_photo_1"
     },
     "day3_morning_class_silence_1": {
+        "character": null,
         "background": "classroom",
-        "character": "sea_stare",
         "next": "day3_morning_class_silence_2",
         "glitch": {
             "silence": true,
@@ -467,13 +468,13 @@ Object.assign(SCENARIO[3], {
         }
     },
     "day3_morning_class_silence_2": {
+        "character": null,
         "background": "classroom",
-        "character": "sea_stare",
         "next": "day3_morning_class_silence_3"
     },
     "day3_morning_class_silence_3": {
+        "character": null,
         "background": "classroom",
-        "character": "sea_stare",
         "next": "day3_morning_class_silence_4"
     },
     "day3_morning_class_silence_4": {
@@ -554,14 +555,8 @@ Object.assign(SCENARIO[3], {
     },
     "day3_morning_class_ask_6": {
         "character": null,
-        "next": "day3_morning_class_ask_7",
-        "glitch": {
-            "memoryFlash": {
-                "background": "cg_cycle07_seolhwa",
-                "duration": 450
-            }
-        }
-    },
+        "next": "day3_morning_class_ask_7"
+},
     "day3_morning_class_ask_7": {
         "character": "sea_stare",
         "next": "day3_morning_class_ask_8"
@@ -581,7 +576,7 @@ Object.assign(SCENARIO[3], {
         "next": "day3_morning_class_resume_1"
     },
     "day3_morning_class_sea_1": {
-        "character": "sea_smile",
+        "character": "sea_serious",
         "next": "day3_morning_class_sea_2",
         "glitch": {
             "expressionFlash": "assets/images/characters/sea_yandere.webp",
@@ -605,21 +600,15 @@ Object.assign(SCENARIO[3], {
         "next": "day3_morning_class_sea_6"
     },
     "day3_morning_class_sea_6": {
-        "character": "sea_smile",
-        "next": "day3_morning_class_sea_7",
-        "glitch": {
-            "memoryFlash": {
-                "background": "cg_cycle12_yuna",
-                "duration": 450
-            }
-        }
-    },
+        "character": "sea_stare",
+        "next": "day3_morning_class_sea_7"
+},
     "day3_morning_class_sea_7": {
-        "character": "sea_smile",
+        "character": "sea_stare",
         "next": "day3_morning_class_sea_8"
     },
     "day3_morning_class_sea_8": {
-        "character": "sea_smile",
+        "character": "sea_stare",
         "next": "day3_morning_class_sea_9",
         "branches": [
             {
@@ -649,7 +638,7 @@ Object.assign(SCENARIO[3], {
         "next": "day3_morning_class_book_5"
     },
     "day3_morning_class_book_5": {
-        "character": "sea_normal",
+        "character": null,
         "next": "day3_morning_class_book_6",
         "branches": [
             {
@@ -659,11 +648,11 @@ Object.assign(SCENARIO[3], {
         ]
     },
     "day3_morning_class_book_6": {
-        "character": "sea_normal",
+        "character": null,
         "next": "day3_morning_class_book_7"
     },
     "day3_morning_class_book_7": {
-        "character": "sea_normal",
+        "character": null,
         "next": "day3_morning_class_resume_1"
     },
     "day3_morning_class_resume_1": {
@@ -675,7 +664,7 @@ Object.assign(SCENARIO[3], {
         "next": "day3_morning_class_resume_3"
     },
     "day3_morning_class_resume_3": {
-        "character": "eunsu_normal",
+        "character": "eunsu_serious",
         "next": "day3_morning_class_resume_4"
     },
     "day3_morning_class_resume_4": {
@@ -695,11 +684,11 @@ Object.assign(SCENARIO[3], {
         "next": "day3_morning_class_ask_9"
     },
     "day3_history_callback_13": {
-        "character": "sea_smile",
+        "character": "sea_stare",
         "next": "day3_morning_class_sea_9"
     },
     "day3_history_callback_14": {
-        "character": "sea_normal",
+        "character": null,
         "next": "day3_morning_class_book_6"
     },
     "day3_expansion_action_4_a": {

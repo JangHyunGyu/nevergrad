@@ -75,7 +75,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_morning_gate_3"
     },
     "day2_morning_gate_3": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day2_morning_gate_4"
     },
     "day2_morning_gate_4": {
@@ -105,15 +105,15 @@ Object.assign(SCENARIO[2], {
         next: "day2_morning_walk_5"
     },
     "day2_morning_walk_5": {
-        character: "sea_normal",
+        character: "sea_serious",
         next: "day2_morning_walk_6"
     },
     "day2_morning_walk_6": {
-        character: "sea_normal",
+        character: "sea_serious",
         next: "day2_morning_walk_7"
     },
     "day2_morning_walk_7": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day2_morning_walk_8"
     },
     "day2_morning_walk_8": {
@@ -121,11 +121,11 @@ Object.assign(SCENARIO[2], {
         next: "day2_morning_walk_9"
     },
     "day2_morning_walk_9": {
-        character: "sea_normal",
+        character: "sea_shy",
         next: "day2_morning_walk_10"
     },
     "day2_morning_walk_10": {
-        character: "sea_normal",
+        character: "sea_shy",
         next: "day2_morning_walk_11"
     },
     "day2_morning_walk_11": {
@@ -137,11 +137,11 @@ Object.assign(SCENARIO[2], {
         next: "day2_morning_walk_13"
     },
     "day2_morning_walk_13": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day2_morning_walk_14"
     },
     "day2_morning_walk_14": {
-        character: "sea_normal",
+        character: "sea_smile",
         next: "day2_morning_walk_15"
     },
     "day2_morning_walk_15": {
@@ -155,11 +155,11 @@ Object.assign(SCENARIO[2], {
 
     // ===== 데자뷔 핀 #4 — 자판기 =====
     "day2_morning_walk_17": {
-        character: "sea_normal",
+        character: "sea_stare",
         next: "day2_morning_deja4_1"
     },
     "day2_morning_deja4_1": {
-        background: "hallway",
+        background: "corridor",
         character: "sea_normal",
         next: "day2_morning_deja4_2"
     },
@@ -194,7 +194,7 @@ Object.assign(SCENARIO[2], {
 
     // ===== 세아 반응 (아직 복도) =====
     "day2_morning_class_1": {
-        character: "sea_normal",
+        character: "sea_serious",
         next: "day2_morning_class_2"
     },
     "day2_morning_class_2": {
@@ -297,11 +297,11 @@ Object.assign(SCENARIO[2], {
         next: "day2_morning_deja5_6"
     },
     "day2_morning_deja5_6": {
-        character: "eunsu_warm",
+        character: "eunsu_close",
         next: "day2_morning_deja5_7"
     },
     "day2_morning_deja5_7": {
-        character: "eunsu_warm",
+        character: "eunsu_close",
         next: "day2_morning_deja5_10"
     },
     "day2_morning_deja5_10": {
@@ -309,7 +309,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_morning_deja5_11"
     },
     "day2_morning_deja5_11": {
-        character: "eunsu_warm",
+        character: "eunsu_smile",
         next: "day2_morning_seolhwa_2"
     },
 
@@ -323,7 +323,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_morning_seolhwa_4"
     },
     "day2_morning_seolhwa_4": {
-        character: "seolhwa_quiet",
+        character: "seolhwa_sad",
         next: "day2_morning_seolhwa_5",
         glitch: { silence: true, silenceDuration: 2000 }
     },
@@ -369,7 +369,7 @@ Object.assign(SCENARIO[2], {
         next: "day2_broadcast_6"
     },
     "day2_broadcast_6": {
-        character: "seolhwa_quiet",
+        character: "seolhwa_warning",
         next: "day2_broadcast_7"
     },
     "day2_broadcast_7": {
@@ -386,7 +386,7 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_2"
     },
     "day2_morning_pen_2": {
-        "character": "sea_normal",
+        character: "sea_smile",
         "next": "day2_morning_pen_3"
     },
     "day2_morning_pen_3": {
@@ -412,7 +412,7 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_6"
     },
     "day2_morning_pen_6": {
-        "character": "sea_normal",
+        character: "sea_shy",
         "next": "day2_morning_pen_7"
     },
     "day2_morning_pen_7": {
@@ -464,7 +464,7 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_left_3"
     },
     "day2_morning_pen_left_3": {
-        "character": "sea_normal",
+        character: "sea_stare",
         "next": "day2_morning_pen_left_4"
     },
     "day2_morning_pen_left_4": {
@@ -472,7 +472,7 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_corridor_branch"
     },
     "day2_morning_pen_tease_1": {
-        "character": "sea_smile",
+        character: "sea_normal",
         "next": "day2_morning_pen_tease_2"
     },
     "day2_morning_pen_tease_2": {
@@ -492,7 +492,7 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_right_2"
     },
     "day2_morning_pen_right_2": {
-        "character": "sea_normal",
+        character: "sea_smile",
         "next": "day2_morning_pen_right_3"
     },
     "day2_morning_pen_right_3": {
@@ -514,8 +514,8 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_yuna_2"
     },
     "day2_morning_pen_yuna_2": {
+        character: "yuna_smile",
         "background": "corridor",
-        "character": "yuna_normal",
         "next": "day2_morning_pen_yuna_3"
     },
     "day2_morning_pen_yuna_3": {
@@ -524,13 +524,13 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_yuna_4"
     },
     "day2_morning_pen_yuna_4": {
+        character: "yuna_scared",
         "background": "corridor",
-        "character": "yuna_normal",
         "next": "day2_morning_pen_yuna_5"
     },
     "day2_morning_pen_yuna_5": {
+        character: "yuna_shy",
         "background": "corridor",
-        "character": "yuna_normal",
         "next": "day2_morning_pen_yuna_6"
     },
     "day2_morning_pen_yuna_6": {
@@ -550,8 +550,8 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_yuna_8"
     },
     "day2_morning_pen_yuna_8": {
+        character: "yuna_smile",
         "background": "corridor",
-        "character": "yuna_normal",
         "next": "day2_morning_class_3"
     },
     "day2_morning_pen_eunsu_1": {
@@ -560,8 +560,8 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_eunsu_2"
     },
     "day2_morning_pen_eunsu_2": {
+        character: "eunsu_warm",
         "background": "corridor",
-        "character": "eunsu_gentle",
         "next": "day2_morning_pen_eunsu_3"
     },
     "day2_morning_pen_eunsu_3": {
@@ -570,8 +570,8 @@ Object.assign(SCENARIO[2], {
         "next": "day2_morning_pen_eunsu_4"
     },
     "day2_morning_pen_eunsu_4": {
+        character: "eunsu_normal",
         "background": "corridor",
-        "character": "eunsu_gentle",
         "next": "day2_morning_pen_eunsu_5"
     },
     "day2_morning_pen_eunsu_5": {

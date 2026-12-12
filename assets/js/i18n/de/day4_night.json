@@ -12,7 +12,7 @@
         "text": "*Mein Handy klingelt. Es ist Sea.*"
     },
     "day4_night_phone_2": {
-        "text": "{name}, bist du gut nach Hause gekommen? Ich hab mir Sorgen gemacht, weil du nicht zu erreichen warst"
+        "text": "{name}, bist du gut zu Hause angekommen? Ich hab mir Sorgen gemacht, weil keine Antwort kam"
     },
     "day4_night_phone_3": {
         "text": "Gehen wir morgen auch zusammen hin"
@@ -72,13 +72,13 @@
         "text": "***Oben auf dem Bildschirm: ‚NEVERGRAD — Probandenverwaltungssystem v4.7‘***"
     },
     "day4_night_save_glitch_7": {
-        "text": "*Eine Liste erscheint. 13 Zeilen.\n\n#01 Kim Dojin — Beendet\n#03 Park Seojin — Beendet / Tag 4 Ausbruchsversuch am Haupttor\n#07 Kim Taeho — Anomale Reaktion / Externer Kontakt: Lee Seolhwa\n#09 Han Jiho — Beendet / Tag 3 frühzeitige Entdeckung\n…\n#13 {name} — Laufend\n\nDie übrigen Zeilen sind ausgegraut in einem eingeklappten Menü verborgen.*"
+        "text": "*Eine Liste erscheint. 13 Zeilen.*\n\n#01 Kim Dojin — Beendet\n#03 Park Seojin — Beendet / Tag 4 Ausbruchsversuch am Haupttor\n#07 Kim Taeho — Anomale Reaktion / Externer Kontakt: Lee Seolhwa\n#09 Han Jiho — Beendet / Tag 3 frühzeitige Entdeckung\n…\n#13 {name} — Laufend\n\n*Auch in den übrigen Zeilen reihen sich fremde Namen und ‚Beendet‘ aneinander.*"
     },
     "day4_night_save_glitch_8": {
         "text": "*Ich fahre alle dreizehn Zeilen von oben nach unten ab; neben elf der zwölf anderen steht ‚Beendet‘.*"
     },
     "day4_night_save_glitch_9": {
-        "text": "*Die Abstände zwischen den Daten — drei Monate, vier Monate, drei Monate — sind unregelmäßig. Doch die Dauer ist immer gleich: **5 Tage.***"
+        "text": "*Die Datumsabstände sind mit drei Monaten, vier Monaten, drei Monaten nicht gleichmäßig. Doch abgesehen von zwei Ausnahmen ist die Zuteilungsdauer jedes Mal dieselbe. **5 Tage.***"
     },
     "day4_night_save_glitch_10": {
         "text": "*Nur #07 weicht ab: 'Anomale Reaktion'. Externer Kontakt: Lee Seolhwa. Mein Finger, der über den Bildschirm scrollt, bleibt beim Namen Seolhwa stehen.*"
@@ -120,10 +120,10 @@
         "text": "*Selbst nachdem ich mir noch zweimal kaltes Wasser ins Gesicht spritze, kann ich die Hand nicht vom Rand des Waschbeckens nehmen.*"
     },
     "day4_night_mirror_3": {
-        "text": "*Der Spiegel. Er ist beschlagen.*"
+        "text": "*Vielleicht wegen des Warmwasserrohrs der Heizung ist die Luft im Bad feucht. Auf dem beschlagenen Spiegel ist noch keine einzige Spur vom Abwischen.*"
     },
     "day4_night_mirror_4": {
-        "text": "*Bis jetzt habe ich ihn kein einziges Mal abgewischt. Noch immer liegt unberührter Dampf auf dem Spiegel.*"
+        "text": "*Als ich den Spiegel abwischen will, halten meine Fingerspitzen vor dem Glas inne.*"
     },
     "day4_night_mirror_5": {
         "text": "*Wassertropfen rinnen über den Beschlag hinab, und zuerst wird nur der Bereich auf Augenhöhe sichtbar.*"
@@ -186,7 +186,7 @@
         "text": "*Schaue ich nach hinten, ist Seolhwa da. Blicke ich in den Spiegel, ist sie fort. Drehe ich mich wieder um, steht sie dort – und im Spiegel fehlt sie.*"
     },
     "day4_night_mirror_hit1_8": {
-        "text": "*Unter der Leuchtstofflampe im Spiegel liegen nur nackte Fliesen.*"
+        "text": "*Unter der Leuchtstofflampe im Spiegel sind nur der Handtuchhalter und leere Fliesen zu sehen.*"
     },
     "day4_night_mirror_hit1_9": {
         "text": "*Nur der Handtuchhalter an der Stelle, an der Seolhwa stand, spiegelt sich weiß.*"
@@ -207,13 +207,13 @@
         "text": "Es tut mir leid."
     },
     "day4_night_mirror_hit1_15": {
-        "text": "Seolhwa. Du sprichst doch mit mir, oder?"
+        "text": "Der Siebte… sprichst du da gerade mit mir?"
     },
     "day4_night_mirror_hit2": {
         "text": "*Ich wende den Blick nicht vom Spiegel ab.*"
     },
     "day4_night_mirror_hit2_2": {
-        "text": "*Zum ersten Mal seit vier Tagen sehe ich mir richtig ins Gesicht. Vom Kinn tropft Wasser, und am Hals zeichnet sich noch der Abdruck der Ausweisschnur ab.*"
+        "text": "*Zum ersten Mal seit 4 Tagen sehe ich mir richtig ins Gesicht. Vom Kinn tropft Wasser, und um den Hals zeichnet sich nur eine rote Stelle ab, wo der Hemdkragen gescheuert hat.*"
     },
     "day4_night_mirror_hit2_3": {
         "text": "*Die Gesichter, die eben über das Spiegelglas huschten, schieben sich Schicht für Schicht über mein Spiegelbild.*"
@@ -225,16 +225,16 @@
         "text": "*#03. Park Seojin. Braunes Haar. Derselbe Zug am Mundwinkel.*"
     },
     "day4_night_mirror_hit2_6": {
-        "text": "*#07. Kim Taeho. Eingefallene Wangen – aber Augen, Nase und Mund liegen an genau derselben Stelle.*"
+        "text": "*#07. Kim Taeho. Tief eingefallene Wangen. Doch die Augenpartie und die Linie des Mundes sind genau dieselben.*"
     },
     "day4_night_mirror_hit2_7": {
-        "text": "*Andere Haarfarben, andere Namen — doch die Lage von Augen, Nase und Mund ist bei allen identisch.*"
+        "text": "*Es ist dasselbe Gesicht, nur mit geänderter Haarfarbe und anderem Namen.*"
     },
     "day4_night_mirror_hit2_8": {
         "text": "*Mein Namensschild steht in der letzten Zeile.*"
     },
     "day4_night_mirror_hit2_9": {
-        "text": "*Milchvorlieben, Lieblingsbeilagen, das leere Feld im Klassenbuch, bis hin zu den Einträgen über Seolhwa – alles stand sauber geordnet unter meinem Namen.*"
+        "text": "*Schokomilch, meine Angewohnheit mit der linken Hand, das leere Feld im Klassenbuch, bis hin zu den Einträgen über Seolhwa – alles stand geordnet unter meinem Namen.*"
     },
     "day4_night_mirror_overlay": {
         "text": ""
@@ -255,7 +255,7 @@
         "text": "*Eine Weile bringe ich kein Wort heraus.*"
     },
     "day4_night_mirror_collapse_6": {
-        "text": "*Vom Waschbecken rinnt Wasser an meinen nassen Fingern entlang bis hinab zum Handgelenk.*"
+        "text": "*Ein Wassertropfen, der von meinem nassen Kinn fiel, benetzte den Handrücken auf meinem Knie.*"
     },
     "day4_night_mirror_collapse_7": {
         "text": "*Selbst durch die Tür dringt das Ticken der Wanduhr von draußen herein.*"
@@ -264,13 +264,13 @@
         "text": "*Obwohl Seolhwa neben mir sitzt, spiegle nur ich mich im Glas.*\n\nDu musst nichts sagen. Bleib einfach neben mir."
     },
     "day4_night_mirror_collapse_9": {
-        "text": "*Ich lege meine Hand auf die Fliese an der Stelle, wo Seolhwa sitzt. Sie ist spürbar kälter als überall sonst.*\n\n…Dabei sind die Fliesen so kalt."
+        "text": "*Ich legte die Hand auf die Fliesen an der Stelle, wo Seolhwa saß. Nirgendwo ist Körperwärme, es ist genauso kalt wie der übrige Boden.*\n\n…Da ist überhaupt keine Wärme."
     },
     "day4_night_plan": {
         "text": "*Ich bleibe sitzen, bis meine Knie fast taub sind, und stehe erst dann auf.*"
     },
     "day4_night_plan_2": {
-        "text": "*Im Spiegel sind meine Augen geschwollen und meine Nase rot. Am Hals ist noch immer der Abdruck der Ausweisschnur zu sehen.*"
+        "text": "*Im Spiegel waren die Augen des Gesichts geschwollen und die Nase gerötet. Nur der Abdruck der Hemdknöpfe war unter dem Kinn zurückgeblieben.*"
     },
     "day4_night_plan_3": {
         "text": "*Ich schlage das Notizbuch auf und schreibe mit der linken Hand. Die Schrift wird krakelig, und jeder Strich hinterlässt tiefes Graphit.*"
@@ -279,25 +279,25 @@
         "text": "*Eins. Dasselbe Gesicht, der dreizehnte Name. In den zwölf Feldern davor steht „Beendet“.*"
     },
     "day4_night_plan_5": {
-        "text": "*Zwei. Frau Eunsu hat die Schlüssel, Frau Riin das Mittel, und Sea kennt selbst meine kleinsten Gewohnheiten.*"
+        "text": "*Zweitens: Frau Eunsu hat Zutritt und Unterlagen fest im Griff, und Sea kennt meinen ganzen Tagesablauf in- und auswendig.*"
     },
     "day4_night_plan_6": {
         "text": "*Drei. Neben #07 stand Seolhwas Eintrag. Im Spiegel erschien sie nicht, und die Schrift in die Morgenwand geritzt hatte meine linke Hand.*"
     },
     "day4_night_plan_7": {
-        "text": "*Vier. Die gestrichenen Namen im Klassenraum und das Untergeschoss des Altbaus führen in dasselbe Verzeichnis.*"
+        "text": "*Viertens: Der aus dem Klassenbuch gestrichene Name und die Fotos hinter der verschlossenen Tür der Dunkelkammer führen in derselben Reihenfolge weiter.*"
     },
     "day4_night_plan_8": {
-        "text": "*Fünf. Alle zwölf früheren Fälle endeten in der fünften Nacht. Morgen ist der letzte Tag.*"
+        "text": "*Fünftens: Der geplante Zeitplan reicht bis in die fünfte Nacht. Morgen ist der letzte Tag.*"
     },
     "day4_night_plan_9": {
-        "text": "*Sechs. Am Haupttor ist der Weg versperrt. Eine Lücke gibt es nur hinten am Altbau.*"
+        "text": "*Sechstens: Das Haupttor steht unter Beobachtung. Eine Lücke zum Entkommen gibt es nur auf der Seite des Altbaus.*"
     },
     "day4_night_plan_10": {
         "text": "*Die Stiftspitze hielt kurz über dem Papier inne. Ich holte Luft und schrieb die nächste Zeile weiter.*"
     },
     "day4_night_plan_11": {
-        "text": "*Sieben. Sowohl Frau Riin als auch Frau Eunsu verbergen etwas. Auf wessen Seite sie bis zuletzt stehen, ist ungewiss.*"
+        "text": "*Siebtens: Nicht alle in der Schule stehen auf derselben Seite. Morgen muss ich die Lage beobachten und danach handeln.*"
     },
     "day4_night_plan_12": {
         "text": "*Acht. #03 wurde am Haupttor beendet. Denselben Weg darf ich nicht nehmen.*"
@@ -357,10 +357,10 @@
         "text": "*Auf dem Namensschild gab es keine handschriftlichen Striche. Als ich meine linke Hand öffnete, schimmerte die abgeschürfte Stelle am Zeigefinger weiß aufgeweicht vom Wasser. Ich dachte an die Rillen in der Wand heute Morgen und zog die Striche in der Luft nach.*"
     },
     "day4_night_deduction_seolhwa": {
-        "text": "*Mir fiel Zeile #07 aus der App von eben ein: ‚Externer Kontakt: Lee Seolhwa‘. Hebe ich den Blick, steht Seolhwa vor mir – doch im Spiegel ist nur der Handtuchhalter zu sehen.*",
+        "text": "*Mir fiel Zeile #07 aus der App von eben ein: ‚Externer Kontakt: Lee Seolhwa‘. Hebe ich den Kopf, steht Seolhwa dort, doch im Spiegel spiegelt sich nur der Handtuchhalter.*",
         "choices": [
-            "Den Kontakt von #07 mit dem fehlenden Spiegelbild abgleichen",
-            "Prüfen, ob das Licht ausgegangen ist"
+            "Seolhwas Eintrag bei #07 mit dem leeren Spiegelbild abgleichen",
+            "Den Winkel des Spiegels ändern und noch einmal hineinleuchten"
         ]
     },
     "day4_night_deduction_record_match": {
@@ -416,11 +416,11 @@
         "text": "*Als ich das Datum, an dem Seolhwas Name verschwand, neben das Datum ihrer ersten Dosisreduktion legte, lag nur ein einziger Tag dazwischen.*"
     },
     "day4_night_truth_riin_3": {
-        "text": "*Neben dem Scan des Medikationsprotokolls hing noch eine ungeöffnete Zusatzdatei an.*",
+        "text": "*Neben dem Scan des Medikationsprotokolls hing noch eine ungeöffnete Beiblatt-Datei an.*",
         "choices": [
             "Den Lagerbestand prüfen",
             "Die Unterschriften bei der Dosierung abgleichen",
-            "Zuerst ein Bildschirmfoto der aktuellen Ansicht speichern"
+            "Zuerst die Notiz oben auf dem Beiblatt überfliegen"
         ]
     },
     "day4_night_truth_riin_4": {
@@ -450,7 +450,7 @@
         "text": "*Auch ein Dokument zum Abbruch des Experiments gab es nicht. Jemand hatte während des laufenden Betriebs nur die Dosis geändert.*"
     },
     "day4_night_truth_eunsu_1": {
-        "text": "*Im Vorstandsbericht war die Spalte ‚Gültig‘ eingekreist. In den internen Beobachtungsprotokollen stand für genau denselben Tag ‚Prüfung der Ausmusterung‘.*"
+        "text": "*Oben auf dem Berichtsformular der Edina-Stiftung steht das Unterschriftsfeld des Vorstandsvorsitzenden Seo Dongsik. Im Exemplar für den Vorstand war die Spalte ‚Gültig‘ eingekreist, während in den internen Beobachtungsprotokollen für genau denselben Tag ‚Prüfung der Ausmusterung‘ stand.*"
     },
     "day4_night_truth_eunsu_2": {
         "text": "*Beide tragen Frau Eunsus Unterschrift. Keine fehlerhaften Entwürfe, sondern doppelte Berichte – je nachdem, wer sie bekommt.*"
@@ -506,21 +506,21 @@
         "text": "*Ich suchte im Notizbuch nach dem, was Sea mir selbst gesagt hatte, und notierte getrennt, ob die Empfängerin der Meldung und die Person, die die Berechtigungen geändert hatte, dieselbe war.*"
     },
     "day4_history_callback_35": {
-        "text": "*Ich skizzierte den Schlüsselring, der im Krankenzimmer an ihrer Kitteltasche gehangen hatte. Ich musste noch herausfinden, welche Tür die Hand, die die Dosis gesenkt hatte, damit aufschloss.*"
+        "text": "*Ich erinnerte mich an den Schlüsselring, der an der Kitteltasche von Frau Riin gehangen hatte. Es galt auch noch herauszufinden, welche Tür die Hand, die die Medikation gesenkt hatte, damit aufschloss.*"
     },
     "day4_history_callback_36": {
-        "text": "*Ich hielt meine Notiz über den Schlüssel neben den Bericht auf dem Bildschirm. Auch die Aussage, dass die Tür von innen aufgeht, trug ich samt Datum ins Notizbuch ein.*"
+        "text": "*Ich legte meine Schlüssel-Notiz und den Bericht auf dem Bildschirm nebeneinander. Was es bedeutete, zuerst die Verriegelung innen zu prüfen, musste ich morgen mit eigenen Augen nachsehen.*"
     },
     "day4_expansion_action_8_a": {
         "text": "*Beim Heranzoomen an die Knickfalten fällt auf, dass Sea Jahr für Jahr exakt dieselben Fragen in derselben Reihenfolge stellte.*"
     },
     "day4_expansion_action_8_b": {
-        "text": "*Die erste ausradierte Antwort war der Satz, dass ich Eier möge. Rund um die radierte Stelle klebten deutlich mehr Bleistiftspuren als im Feld mit der richtigen Antwort.*"
+        "text": "*Die erste ausradierte Antwort war der Satz, dass ich weichgekochte Eier mag. Rund um die ausradierte Stelle klebten mehr Graphitflecken als in dem Feld mit der richtigen Antwort.*"
     },
     "day4_expansion_action_9_a": {
         "text": "*Als ich die eingegangenen Mengen zusammenrechnete, ging der Restbestand genau auf. Meine Dosis war also nicht wegen knapper Vorräte gesenkt worden.*"
     },
     "day4_expansion_action_9_b": {
-        "text": "*Das Datum unter der Unterschrift war zuerst geändert worden. Frau Riin hatte den Dosiswert einen Tag vor den anderen Zuständigen herabgesetzt.*"
+        "text": "*Das Datum unter der Unterschrift war zuerst geändert worden. Frau Riin hatte den Dosiswert einen Tag früher als im Standard-Medikationsplan festgelegt gesenkt.*"
     }
 }

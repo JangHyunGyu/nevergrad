@@ -162,7 +162,7 @@ class MetaHorrorSystem {
             { title: '한세아', body: '보고 있어.' },
             { title: '한세아', body: '{name}, 왜 안 돌아와?' },
             { title: '박은수', body: '수업 중인데 어디 갔어?' },
-            { title: '한울 스마트 캠퍼스', body: '비정상 이탈 감지. 위치 확인 중…' }
+            { title: '해돋이 스마트 캠퍼스', body: '비정상 이탈 감지. 위치 확인 중…' }
         ];
 
         /** @type {Function|null} blur 기반 안티캡처 핸들러 */
@@ -446,49 +446,49 @@ class MetaHorrorSystem {
                 { title: 'Han Sea', body: "...I'm watching." },
                 { title: 'Han Sea', body: "{name}, why aren't you coming back?" },
                 { title: 'Park Eunsu', body: 'Class is still in session. Where did you go?' },
-                { title: 'Hanul Smart Campus', body: 'Abnormal exit detected. Checking location...' }
+                { title: 'Haedoji Smart Campus', body: 'Abnormal exit detected. Checking location...' }
             ],
             ja: [
                 { title: 'ハン・セア', body: 'どこへ行くの？ 戻ってきて。' },
                 { title: 'ハン・セア', body: '...見てるよ。' },
                 { title: 'ハン・セア', body: '{name}、どうして戻ってこないの？' },
                 { title: 'パク・ウンス', body: '授業中ですよ。どこへ行ったの？' },
-                { title: 'ハヌルスマートキャンパス', body: '異常離脱を検知。位置を確認中...' }
+                { title: 'ヘドジスマートキャンパス', body: '異常離脱を検知。位置を確認中...' }
             ],
             es: [
                 { title: 'Han Sea', body: '¿A dónde vas? Vuelve.' },
                 { title: 'Han Sea', body: '...Te estoy mirando.' },
                 { title: 'Han Sea', body: '{name}, ¿por qué no vuelves?' },
                 { title: 'Park Eunsu', body: 'La clase sigue. ¿A dónde fuiste?' },
-                { title: 'Hanul Smart Campus', body: 'Salida anormal detectada. Verificando ubicación...' }
+                { title: 'Haedoji Smart Campus', body: 'Salida anormal detectada. Verificando ubicación...' }
             ],
             fr: [
                 { title: 'Han Sea', body: 'Où vas-tu ? Reviens.' },
                 { title: 'Han Sea', body: '...Je te regarde.' },
                 { title: 'Han Sea', body: '{name}, pourquoi ne reviens-tu pas ?' },
                 { title: 'Park Eunsu', body: 'Le cours continue. Où es-tu parti ?' },
-                { title: 'Hanul Smart Campus', body: 'Sortie anormale détectée. Vérification de la position...' }
+                { title: 'Haedoji Smart Campus', body: 'Sortie anormale détectée. Vérification de la position...' }
             ],
             de: [
                 { title: 'Han Sea', body: 'Wohin gehst du? Komm zurück.' },
                 { title: 'Han Sea', body: '...Ich sehe dich.' },
                 { title: 'Han Sea', body: '{name}, warum kommst du nicht zurück?' },
                 { title: 'Park Eunsu', body: 'Der Unterricht läuft noch. Wohin bist du gegangen?' },
-                { title: 'Hanul Smart Campus', body: 'Ungewöhnliches Verlassen erkannt. Standort wird geprüft...' }
+                { title: 'Haedoji Smart Campus', body: 'Ungewöhnliches Verlassen erkannt. Standort wird geprüft...' }
             ],
             pt: [
                 { title: 'Han Sea', body: 'Para onde você vai? Volte.' },
                 { title: 'Han Sea', body: '...Estou olhando.' },
                 { title: 'Han Sea', body: '{name}, por que você não volta?' },
                 { title: 'Park Eunsu', body: 'A aula ainda está acontecendo. Para onde você foi?' },
-                { title: 'Hanul Smart Campus', body: 'Saída anormal detectada. Verificando localização...' }
+                { title: 'Haedoji Smart Campus', body: 'Saída anormal detectada. Verificando localização...' }
             ],
             zh: [
                 { title: '世雅', body: '你要去哪儿？回来。' },
                 { title: '世雅', body: '……我在看着你。' },
                 { title: '世雅', body: '{name}，为什么不回来？' },
                 { title: '恩秀老师', body: '还在上课呢。你去哪儿了？' },
-                { title: '哈努尔智慧校园', body: '检测到异常离开。正在确认位置……' }
+                { title: '日出智慧校园', body: '检测到异常离开。正在确认位置……' }
             ]
         ,
             'zh-tw': [
@@ -496,7 +496,7 @@ class MetaHorrorSystem {
                 { title: '世雅', body: '……我在看著你。' },
                 { title: '世雅', body: '{name}，為什麼不回來？' },
                 { title: '恩秀老師', body: '還在上課呢。你去哪裡了？' },
-                { title: '哈努爾智慧校園', body: '檢測到異常離開。正在確認位置……' }
+                { title: '日出智慧校園', body: '檢測到異常離開。正在確認位置……' }
             ]
         });
     }
@@ -619,7 +619,7 @@ class MetaHorrorSystem {
                 eunsuBody: 'Where did you go? Class is still in session :)',
                 seaTitle: 'Han Sea',
                 seaBody: "...Why aren't you coming?",
-                appTitle: 'Hanul Safety App',
+                appTitle: 'Haedoji Safety App',
                 ngBody: 'Subject #13 exit detected. Tracking location.',
                 day5Body: 'Cycle #13 time limit exceeded. Preparing reinsertion.'
             },
@@ -628,7 +628,7 @@ class MetaHorrorSystem {
                 eunsuBody: 'どこへ行ったの？ 授業中ですよ :)',
                 seaTitle: 'ハン・セア',
                 seaBody: '...どうして来ないの？',
-                appTitle: 'ハヌル安全アプリ',
+                appTitle: 'ヘドジ安全アプリ',
                 ngBody: '被験者 #13 の離脱を検知。位置を追跡中。',
                 day5Body: '第13周期の制限時間超過。再投入準備中。'
             },
@@ -637,7 +637,7 @@ class MetaHorrorSystem {
                 eunsuBody: '¿A dónde fuiste? La clase sigue :)',
                 seaTitle: 'Han Sea',
                 seaBody: '...¿Por qué no vienes?',
-                appTitle: 'App de Seguridad Hanul',
+                appTitle: 'App de Seguridad Haedoji',
                 ngBody: 'Salida del sujeto #13 detectada. Rastreando ubicación.',
                 day5Body: 'Límite del ciclo #13 superado. Preparando reinserción.'
             },
@@ -646,7 +646,7 @@ class MetaHorrorSystem {
                 eunsuBody: 'Où es-tu parti ? Le cours continue :)',
                 seaTitle: 'Han Sea',
                 seaBody: '...Pourquoi tu ne viens pas ?',
-                appTitle: 'App Sécurité Hanul',
+                appTitle: 'App Sécurité Haedoji',
                 ngBody: 'Sortie du sujet #13 détectée. Localisation en cours.',
                 day5Body: 'Limite du cycle #13 dépassée. Préparation de la réinsertion.'
             },
@@ -655,7 +655,7 @@ class MetaHorrorSystem {
                 eunsuBody: 'Wohin bist du gegangen? Der Unterricht läuft noch :)',
                 seaTitle: 'Han Sea',
                 seaBody: '...Warum kommst du nicht?',
-                appTitle: 'Hanul Sicherheits-App',
+                appTitle: 'Haedoji Sicherheits-App',
                 ngBody: 'Austritt von Subjekt #13 erkannt. Standortverfolgung läuft.',
                 day5Body: 'Zeitlimit von Zyklus #13 überschritten. Wiedereinsetzung wird vorbereitet.'
             },
@@ -664,7 +664,7 @@ class MetaHorrorSystem {
                 eunsuBody: 'Para onde você foi? A aula ainda está acontecendo :)',
                 seaTitle: 'Han Sea',
                 seaBody: '...Por que você não vem?',
-                appTitle: 'App de Segurança Hanul',
+                appTitle: 'App de Segurança Haedoji',
                 ngBody: 'Saída do sujeito #13 detectada. Rastreando localização.',
                 day5Body: 'Limite do ciclo #13 excedido. Preparando reinserção.'
             },

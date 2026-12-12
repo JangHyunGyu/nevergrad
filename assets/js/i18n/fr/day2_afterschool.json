@@ -3,13 +3,13 @@
         "text": "*À la fin du dernier cours, alors que je m'apprête à ranger mon sac, Mme Eunsu s'approche de ma table.*"
     },
     "day2_after_eunsu_1": {
-        "text": "Tu as une minute après les cours ? À partir de demain, les QR codes de la cantine changent."
+        "text": "Tu as un moment après les cours ? À partir de demain, le QR code de la cantine change."
     },
     "day2_after_eunsu_2": {
         "text": "C'est la dernière étape de ton inscription officielle comme élève transféré. Il faut aussi installer le module Smart Campus pour que ton QR passe dès demain."
     },
     "day2_after_eunsu_3": {
-        "text": "*« Hanul Smart Campus », noté 4,8 étoiles dans la boutique d'applis.*\n\nDonc ça vient s'ajouter à l'appli de sécurité installée provisoirement hier. C'est bien celle-ci ?"
+        "text": "*Sur la boutique d'applis apparaît « Haedoji Smart Campus », notée 4,8 étoiles.*\n\nDonc elle fusionne avec l'application de sécurité que j'ai préinstallée hier. C'est bien celle-ci ?"
     },
     "day2_after_eunsu_4": {
         "text": "*J'appuie sur Mettre à jour et j'ouvre le champ du numéro d'élève.*\n\nOù est-ce que je trouve mon numéro d'élève ?"
@@ -18,16 +18,16 @@
         "text": "Ton numéro est juste là. C'est le même que celui collé sur ta table."
     },
     "day2_after_eunsu_6": {
-        "text": "*Sur le Post-it que me tend Mme Eunsu, une petite coche est déjà tracée sous le numéro à six chiffres. Je le saisis dans l'application.*\n\nC'est fait. J'appuie où maintenant ?"
+        "text": "*Sur le Post-it que me remet la professeure figure déjà une petite coche sous le numéro à six chiffres. Dès que je le saisis, Mme Eunsu pointe du doigt le bas de l'écran.*"
     },
     "day2_after_eunsu_7": {
-        "text": "*Dès que je valide mon numéro d'élève, les demandes d'autorisation s'enchaînent à l'écran.*\n\nIl faut tout activer, même la localisation et les notifications, pour que le QR de la carte d'élève s'active."
+        "text": "*En saisissant mon numéro d'élève, des demandes d'autorisation s'enchaînent. Il est indiqué qu'il faut activer la localisation et les notifications pour que le QR code de la carte d'élève soit activé.*"
     },
     "day2_after_eunsu_8": {
-        "text": "*Une barre de défilement grise reste visible sous les autorisations.*\n\nIl y en a encore en dessous. Je dois vraiment tout cocher ?"
+        "text": "*Une barre de défilement grise reste visible en bas de la fenêtre.*\n\nIl y a encore des rubriques en dessous : il faut vraiment tout activer ?"
     },
     "day2_after_eunsu_choice": {
-        "text": "",
+        "text": "*La fenêtre de demande d'autorisations est ouverte. Comment la configurer ?*",
         "choices": [
             "Autoriser toutes les permissions",
             "Régler la localisation sur « Uniquement lorsque l'appli est active »"
@@ -52,7 +52,7 @@
         "text": "C'est comme ça depuis l'an dernier. Le texte de l'alerte date aussi de cette mise à jour."
     },
     "day2_after_limit_5": {
-        "text": "*Je finis par appuyer sur « Toujours autoriser ». Dès que l'interrupteur gris passe au bleu, le voyant « État de sécurité » en bas de l'application vire aussitôt au vert.*"
+        "text": "*Finalement, j'ai choisi « Uniquement lorsque l'appli est active ». Mme Eunsu n'a pas insisté et s'est contentée de hocher la tête, tandis qu'un badge « Inscription confirmée » apparaissait en haut de l'écran.*"
     },
     "day2_after_sea_start": {
         "text": "*Après avoir terminé l'enregistrement avec Mme Eunsu, je me dirige vers la salle du conseil des élèves. Pendant la récréation, Sea m'a laissé un petit mot pour me demander de l'aider à trier des formulaires.*"
@@ -70,7 +70,7 @@
         "text": "*Sea sourit en poussant la pile de papiers vers moi. Ce n'est qu'à ce moment-là que ses doigts crispés sur la liasse se relâchent.*"
     },
     "day2_after_sea_5": {
-        "text": "*Une haute pile de feuilles s'entasse sur le bureau.*\n\nTout ça, c'est pour la fête du sport ? Il y en a beaucoup plus que je ne l'imaginais."
+        "text": "*Une haute pile de feuilles s'entasse sur le bureau.*\n\nTout ça, ce sont les formulaires de chaque classe ? Il y en a bien plus que je ne le pensais."
     },
     "day2_after_sea_6": {
         "text": "La fête du sport est la semaine prochaine. Il faut trier le programme et les fiches d'inscription de chaque classe."
@@ -79,10 +79,10 @@
         "text": "Passe-moi d'abord le plus simple. Je vais m'en occuper vite fait."
     },
     "day2_after_sea_8": {
-        "text": "Vraiment ? Tu peux classer les formulaires par date ?"
+        "text": "C'est vrai ? Tu peux classer les formulaires par épreuve ?"
     },
     "day2_after_sea_9": {
-        "text": "*Sea s'occupe du programme des épreuves pendant que je trie les fiches d'inscription. Le froissement des pages tournées rythme calmement notre travail.*\n\nJe trie juste par date, c'est ça ? Je regroupe celles du même jour."
+        "text": "*Sea s'est occupée du programme de l'événement et j'ai trié les fiches d'inscription. Le bruit des pages qu'on tourne s'est poursuivi à un rythme régulier entre nous.*\n\nIl suffit de les séparer par épreuve, c'est ça ? Je regroupe celles de la même discipline."
     },
     "day2_after_sea_10": {
         "text": "Regarde, la classe 2 s'est inscrite au tir à la corde et au relais. Ils ne manquent pas d'enthousiasme."
@@ -100,7 +100,7 @@
         "text": "Il aurait fallu que j'en aie au moins la moitié aujourd'hui."
     },
     "day2_after_sea_15": {
-        "text": "*Sea pose les fiches de côté et met une musique douce sur son téléphone. La voix grave du chanteur m'est familière.*\n\nC'est le groupe qu'on écoutait ce matin."
+        "text": "*Sea pose les fiches de côté et lance une musique à faible volume sur son téléphone. La voix grave du chanteur m'est familière.*\n\nC'est un morceau du groupe dont on a parlé ce matin."
     },
     "day2_after_sea_16": {
         "text": "Quand il n'y a pas un bruit, on n'entend plus que le papier."
@@ -115,13 +115,13 @@
         "text": "Il n'y avait pas déjà une chaise en plus ici ?"
     },
     "day2_after_sea_20": {
-        "text": "*Sea regarde par la fenêtre. La lueur du soir éclaire la moitié de son visage. Une seule marque de tasse reste visible au bord du bureau.*\n\nIl n'y a qu'une seule trace de tasse. Les autres membres du conseil s'assoient ici parfois ?"
+        "text": "*Sea regarde par la fenêtre. La lueur du couchant éclaire la moitié de son visage. Une seule trace de tasse subsiste au bord du bureau.*"
     },
     "day2_after_sea_21": {
         "text": "Il y en avait bien, mais personne ne restait jamais longtemps."
     },
     "day2_after_sea_22": {
-        "text": "*Sea tente un sourire et corne sans le vouloir le coin d'une feuille.*\n\nLe coin s'est plié. On n'a qu'à le lisser, ce n'est rien."
+        "text": "*Sea tente un sourire et froisse légèrement le coin d'une fiche d'inscription.*"
     },
     "day2_after_sea_choice": {
         "text": "*Que répondre ?*",
@@ -153,7 +153,7 @@
         "text": "Ça irait plus vite si les autres du conseil venaient aider aussi, non ?"
     },
     "day2_after_sea_invite_2": {
-        "text": "Tout faire seule, c'est dur. Mais si ça te gêne, je n'appelle personne."
+        "text": "*La main de Sea s'immobilise sur les feuilles. Son regard se pose un instant sur moi.*\n\nTout faire seule, c'est fatigant. Mais si ça te gêne, pas besoin de les appeler."
     },
     "day2_after_sea_invite_3": {
         "text": "Aujourd'hui, on peut très bien le faire tous les deux. Je mets ta part de côté."
@@ -177,13 +177,13 @@
         "text": "Hé, {name} ! Qu'est-ce que tu fais par là ?"
     },
     "day2_after_hallway_3": {
-        "text": "J'aidais Sea au local du conseil des élèves."
+        "text": "J'étais au local du conseil des élèves pour donner un coup de main à Sea."
     },
     "day2_after_hallway_4": {
-        "text": "Tu aides déjà Sea ? Ça ne fait que deux jours que tu es arrivé."
+        "text": "Tu aides déjà Sea ? Ça fait à peine deux jours que tu es arrivé !"
     },
     "day2_after_hallway_5": {
-        "text": "Une fois que la déléguée te met le grappin dessus pour un truc, tu finis toujours par revenir aider."
+        "text": "Une fois que la déléguée te met le grappin dessus, tu n'as plus fini de te faire appeler."
     },
     "day2_after_hallway_6": {
         "text": "J'ai juste aidé à trier quelques papiers."
@@ -195,13 +195,13 @@
         "text": "Non merci, ça va aller. On se connaît à peine, ça me gênerait."
     },
     "day2_after_hallway_9": {
-        "text": "Allez, c'est ta première semaine. Prends-en une."
+        "text": "*À ces mots, un garçon à côté me tend une des canettes qu'il tient à la main.*\n\nAllez, c'est ta première semaine. J'en ai pris deux, prends-la."
     },
     "day2_after_hallway_10": {
         "text": "Merci, c'est gentil. Au fait, il y a un bon coin où manger dans le quartier ?\n\n*Une canette fraîche de café au lait à la main, on papote un moment des petites gargotes du coin, des t-shirts de classe pour la fête du sport, et des habitudes d'évaluation de Mme Eunsu.*"
     },
     "day2_after_hallway_11": {
-        "text": "*Je décapsule la canette et en prends une gorgée. Un café au lait bien frais et sucré. C'est pourtant la première fois que j'achète cette canette, et son arrière-goût m'est étrangement familier.*"
+        "text": "*J'ai ouvert la canette et pris une gorgée. Tandis que le café au lait frais et sucré me rafraîchissait la gorge, j'ai senti la fatigue accumulée jusqu'ici s'atténuer un peu.*"
     },
     "day2_after_seolhwa_start": {
         "text": ""
@@ -255,11 +255,11 @@
         "text": "Tant mieux. Allez, finissons l'installation ici ensemble. S'il y a une case que tu ne comprends pas, ne la passe pas et demande-moi."
     },
     "day2_after_detour_choice": {
-        "text": "*En sortant du conseil des élèves, le couloir baigné par le couchant se sépare en trois directions.*",
+        "text": "*En sortant du local du conseil des élèves, le couloir étiré sous la lumière du soir se divisait en trois directions.*",
         "choices": [
             "Rejoindre directement le couloir central où se trouve le distributeur",
-            "Passer devant le tableau d'affichage de la bibliothèque vers l'ancien bâtiment",
-            "Vérifier la fenêtre du couloir devant l'infirmerie au premier étage"
+            "Passer devant le panneau d'affichage de la bibliothèque au troisième étage",
+            "Descendre vers le hall d'entrée en passant devant l'infirmerie au premier étage"
         ]
     },
     "day2_after_detour_hall_1": {
@@ -272,7 +272,7 @@
         "text": "*Dans ma poche, mon téléphone vibre brièvement.*"
     },
     "day2_after_detour_hall_4": {
-        "text": "*Je le sors : en haut de l'application « Hanul Smart Campus » que je viens d'installer, une bannière « Présence en salle du conseil confirmée » apparaît puis s'efface aussitôt.*"
+        "text": "*En le sortant, tout en haut de l'appli « Haedoji Smart Campus » que je venais d'installer, une bannière « Présence en salle du conseil confirmée » est apparue puis a aussitôt disparu.*"
     },
     "day2_after_detour_hall_5": {
         "text": "Je n'ai même pas scanné de QR code en entrant, et ça détecte jusqu'à la salle exacte."
@@ -281,22 +281,22 @@
         "text": "*Ma batterie a déjà perdu 4 % depuis tout à l'heure.*"
     },
     "day2_after_detour_hall_7": {
-        "text": "*J'ouvre les paramètres de l'application pour forcer l'arrêt, mais le bouton est grisé et reste bloqué.*"
+        "text": "*J'ai ouvert les paramètres de l'appli pour couper les notifications, mais elles étaient bloquées sous « Réception obligatoire des avis scolaires » et impossibles à désactiver.*"
     },
     "day2_after_detour_hall_8": {
-        "text": "*J'éteins l'écran et remets le téléphone en poche. Au détour du couloir, des voix familières me parviennent du côté du distributeur.*"
+        "text": "*J'ai éteint l'écran du téléphone et l'ai glissé dans ma poche. Au détour du couloir, trois ou quatre camarades de classe riaient ensemble près du distributeur.*"
     },
     "day2_after_detour_hall_9": {
-        "text": "*Sous les néons du couloir, trois ou quatre élèves de ma classe rient ensemble.*"
+        "text": "*De la bouche d'aération soufflait un air tiède accompagné d'un bourdonnement continu.*"
     },
     "day2_after_detour_hall_10": {
-        "text": "*La bouche d'aération au-dessus du distributeur ronronne en soufflant un air tiède.*"
+        "text": "*Une canette a chuté dans le distributeur avec un bruit sourd.*"
     },
     "day2_after_detour_hall_11": {
-        "text": "*Une canette tombe dans le bac du distributeur avec un bruit sourd.*"
+        "text": "*J'ai réajusté la bretelle de mon sac et marché dans leur direction.*"
     },
     "day2_after_detour_hall_12": {
-        "text": "*Je détends mon visage crispé et m'avance vers eux.*"
+        "text": "*Sous la lumière des tubes fluorescents, quelqu'un m'a repéré le premier et m'a fait un signe de la main.*"
     },
     "day2_after_detour_lib_1": {
         "text": "*Sur le tableau d'affichage devant la bibliothèque sont punaisées les lectures recommandées du mois et une annonce d'exposition du club photo.*"
@@ -362,10 +362,10 @@
         "text": "Je descends juste du conseil des élèves. Vous étiez au téléphone avec qui ?"
     },
     "day2_after_detour_nur_8": {
-        "text": "Oh, le grossiste en pharmacie. Avec le printemps, de plus en plus d'élèves se plaignent d'anémie ou de vertiges, alors j'ai recommandé des compléments."
+        "text": "Oui, le grossiste pharmaceutique. Comme c'est le printemps, de plus en plus d'élèves disent avoir des vertiges, alors j'ai commandé un supplément de vitamines."
     },
     "day2_after_detour_nur_9": {
-        "text": "*Son explication est fluide, pourtant le téléphone dans sa main n'affiche que l'application Notes.*"
+        "text": "*L'explication de Mme Riin était fluide, mais en haut de l'écran du téléphone qu'elle tenait en main, j'ai entrevu la bannière d'appel « Poste 04 — Bâtiment administratif » en train de disparaître.*"
     },
     "day2_after_detour_nur_10": {
         "text": "Toi aussi, si tu as la tête lourde demain en journée, ne prends pas sur toi et passe me voir. Je te préparerai quelque chose d'avance."
@@ -390,19 +390,19 @@
         ]
     },
     "day2_after_seolhwa_trc_1": {
-        "text": "*Je marche jusqu'aux pavés sous le ginkgo où Seolhwa se tenait et baisse les yeux.*"
+        "text": "*J'ai marché jusqu'aux pavés sous le cerisier où se tenait Seolhwa et j'ai baissé les yeux.*"
     },
     "day2_after_seolhwa_trc_2": {
-        "text": "*Dans une fissure entre les pavés secs gît un morceau de craie blanche à moitié cassé.*"
+        "text": "*Les pétales de cerisier emportés par le vent jonchaient abondamment les pavés.*"
     },
     "day2_after_seolhwa_trc_3": {
-        "text": "*Lorsque je le ramasse, une fine poudre blanche tache le bout de mes doigts. C'est exactement la même craie que celle posée près du tableau de notre classe.*"
+        "text": "*Chose étrange, à l'endroit précis où quelqu'un s'était tenu, aucun pétale n'était ni écrasé ni déplacé.*"
     },
     "day2_after_seolhwa_trc_4": {
         "text": "Le mouvement de ses lèvres tout à l'heure… Je suis sûr qu'elle a prononcé mon nom."
     },
     "day2_after_seolhwa_trc_5": {
-        "text": "*Mais la dernière syllabe étirait ses lèvres plus largement sur les côtés que mon prénom. Peut-être « Ne pars pas ». Je glisse le bout de craie tout au fond de ma poche.*"
+        "text": "*Le dernier mouvement de ses lèvres s'est étiré plus largement sur les côtés que lorsqu'elle avait prononcé mon prénom. C'était peut-être « Ne pars pas ». Entre les pétales sans aucune trace de pas n'a soufflé qu'un vent froid.*"
     },
     "day2_after_seolhwa_trc_6": {
         "text": "*Je lève les yeux vers la fenêtre tout à gauche du troisième étage du bâtiment principal.*"

@@ -686,7 +686,7 @@ function structuredData(langData, page, lang) {
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
         url: SITE,
         inLanguage: tagOf(lang),
-        image: `${SITE}/nevergrad_link.png`,
+        image: `${SITE}/assets/images/social/nevergrad-representative.png`,
         author: { '@type': 'Organization', name: 'Archerlab' }
       },
       {
@@ -724,13 +724,13 @@ ${buildAlternates(cluster, lang)}
   <meta property="og:description" content="${escapeHtml(page.meta)}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="${SITE}/nevergrad_link.png">
+  <meta property="og:image" content="${SITE}/assets/images/social/nevergrad-representative.png">
   <meta property="og:site_name" content="Nevergrad">
   <meta property="og:locale" content="${OG_LOCALES[lang]}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(page.title)}">
   <meta name="twitter:description" content="${escapeHtml(page.meta)}">
-  <meta name="twitter:image" content="${SITE}/nevergrad_link.png">
+  <meta name="twitter:image" content="${SITE}/assets/images/social/nevergrad-representative.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PT92D5P8E7"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PT92D5P8E7');</script>

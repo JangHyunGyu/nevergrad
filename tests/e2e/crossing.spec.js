@@ -59,7 +59,7 @@ test('departure waits, cancels safely, and reports failed saves before navigatin
   await boot(page);await page.keyboard.press('Escape');
   await page.evaluate(cupid=>{
     window.CrossWorld.show({world:cupid?'nevergrad':'cupid',lang:'ko',departure:true,
-      image:cupid?'assets/images/background/riin_lab_pills.jpg':'assets/images/background/cg_gate_bloom.jpg',
+      image:cupid?'assets/images/background/riin_lab_pills.jpg':'assets/images/background/cg_gate_bloom.webp',
       url:'https://example.invalid/',save:()=>false});
   },cupid);
   await page.locator('#cross-world .cw-primary').click();
@@ -85,7 +85,7 @@ test('async save settles before departure and reports rejection with usable cont
   await page.evaluate(cupid => {
     window.crossingSaves = 0;
     window.CrossWorld.show({world: cupid ? 'nevergrad' : 'cupid', lang:'ko', departure:true,
-      image: cupid ? 'assets/images/background/riin_lab_pills.jpg' : 'assets/images/background/cg_gate_bloom.jpg',
+      image: cupid ? 'assets/images/background/riin_lab_pills.jpg' : 'assets/images/background/cg_gate_bloom.webp',
       url:'http://[', save:() => { window.crossingSaves++; return new Promise((resolve,reject) => { window.rejectCrossingSave = reject; }); }});
     const button = document.querySelector('#cross-world .cw-primary');
     button.click(); button.click();
@@ -104,7 +104,7 @@ test('failed navigation restores sound and focus without exposing the old screen
   await page.evaluate(cupid => {
     window.crossingReturnCount = 0;
     window.CrossWorld.show({world:cupid ? 'nevergrad' : 'cupid', lang:'ko', departure:true,
-      image:cupid ? 'assets/images/background/riin_lab_pills.jpg' : 'assets/images/background/cg_gate_bloom.jpg',
+      image:cupid ? 'assets/images/background/riin_lab_pills.jpg' : 'assets/images/background/cg_gate_bloom.webp',
       url:'http://[', save:() => true, onReturn:() => window.crossingReturnCount++});
   },cupid);
   await page.locator('#cross-world .cw-primary').click();
@@ -120,7 +120,7 @@ test('closing a pending departure prevents later save completion from navigating
   await page.evaluate(cupid => {
     window.crossingLeft = false;
     window.CrossWorld.show({world:cupid ? 'nevergrad' : 'cupid', lang:'ko', departure:true,
-      image:cupid ? 'assets/images/background/riin_lab_pills.jpg' : 'assets/images/background/cg_gate_bloom.jpg',
+      image:cupid ? 'assets/images/background/riin_lab_pills.jpg' : 'assets/images/background/cg_gate_bloom.webp',
       url:'https://example.invalid/', save:() => new Promise(resolve => window.finishCrossingSave = resolve),
       onLeave:() => window.crossingLeft = true});
   },cupid);

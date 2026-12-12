@@ -239,9 +239,17 @@ function initializeTitleLineup() {
         img.decoding = 'async';
         img.fetchPriority = char.name === 'eunsu' ? 'high' : 'auto';
         img.dataset.titleCharacter = char.name;
-        img.dataset.src = getNevergradAssetPath(char.src);
-        img.dataset.default = getNevergradAssetPath(char.src);
-        if (char.ngp) img.dataset.ngp = getNevergradAssetPath(char.ngp);
+        const versionSuffix = (typeof CONFIG !== 'undefined' && CONFIG.VERSION)
+            ? `?v=${encodeURIComponent(CONFIG.VERSION)}`
+            : '';
+        const versionedPath = (rawPath) => (rawPath && versionSuffix && !/[?#]/.test(rawPath))
+            ? `${rawPath}${versionSuffix}`
+            : rawPath;
+        const resolvedSrc = versionedPath(char.src);
+        const resolvedNgp = versionedPath(char.ngp);
+        img.dataset.src = getNevergradAssetPath(resolvedSrc);
+        img.dataset.default = getNevergradAssetPath(resolvedSrc);
+        if (resolvedNgp) img.dataset.ngp = getNevergradAssetPath(resolvedNgp);
         const order = (((__oc7 = introOrder[char.name]) !== null && __oc7 !== void 0 ? __oc7 : index));
         img.dataset.titleIntroOrder = String(order + 1);
         img.style.setProperty('--title-intro-delay', `${introBaseDelay + order * introStepDelay}ms`);

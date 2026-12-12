@@ -206,23 +206,48 @@
 }
 
 .gallery-grid-endings .gallery-card[data-ending="TRUE END"]::before {
-    background-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)), url('../images/cg/ending_true_dawn_gate.png');
+    background-image:
+        linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)),
+        image-set(
+            url('../images/cg/ending_true_dawn_gate.webp') type('image/webp'),
+            url('../images/cg/ending_true_dawn_gate.png') type('image/png')
+        );
 }
 
 .gallery-grid-endings .gallery-card[data-ending="FORGET END"]::before {
-    background-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)), url('../images/cg/ending_forget_empty_seat.png');
+    background-image:
+        linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)),
+        image-set(
+            url('../images/cg/ending_forget_empty_seat.webp') type('image/webp'),
+            url('../images/cg/ending_forget_empty_seat.png') type('image/png')
+        );
 }
 
 .gallery-grid-endings .gallery-card[data-ending="CAGE END"]::before {
-    background-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)), url('../images/cg/ending_cage_classroom.png');
+    background-image:
+        linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)),
+        image-set(
+            url('../images/cg/ending_cage_classroom.webp') type('image/webp'),
+            url('../images/cg/ending_cage_classroom.png') type('image/png')
+        );
 }
 
 .gallery-grid-endings .gallery-card[data-ending="GHOST END"]::before {
-    background-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)), url('../images/cg/ending_ghost_classroom.png');
+    background-image:
+        linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)),
+        image-set(
+            url('../images/cg/ending_ghost_classroom.webp') type('image/webp'),
+            url('../images/cg/ending_ghost_classroom.png') type('image/png')
+        );
 }
 
 .gallery-grid-endings .gallery-card[data-ending="ESCAPE END"]::before {
-    background-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)), url('../images/cg/ending_escape_rain.png');
+    background-image:
+        linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.2)),
+        image-set(
+            url('../images/cg/ending_escape_rain.webp') type('image/webp'),
+            url('../images/cg/ending_escape_rain.png') type('image/png')
+        );
 }
 
 .gallery-grid-endings .gallery-card[data-ending="RESIST END"]::before {

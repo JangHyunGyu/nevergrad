@@ -288,7 +288,7 @@ const CONFIG = {
     // ===== 게임 기본 설정 =====
     TITLE: "졸업하지 못한 교실",
     SUBTITLE: "5일의 기록",
-    VERSION: "0.1.5",
+    VERSION: "0.1.6",
 
     // Save migration for the retired duplicate Day 5 confrontation.
     SCENE_ALIASES: {
@@ -487,7 +487,6 @@ const CONFIG = {
         nurse_office: "assets/images/background/nurse_office.webp",
         teacher_office: "assets/images/background/teacher_office.webp",
         faculty_office: "assets/images/background/faculty_office.webp",
-        gym: "assets/images/background/gym.webp",
         library: "assets/images/background/library.webp",
         old_building: "assets/images/background/old_building.webp",
         basement: "assets/images/background/basement.webp",
@@ -496,17 +495,12 @@ const CONFIG = {
         room_morning: "assets/images/background/room_morning.webp",
         school_gate_evening: "assets/images/background/school_gate.webp", // school_gate + sunset
         // 학교 외부 (구도가 고유한 것)
-        garden: "assets/images/background/garden.webp",
         school_gate: "assets/images/background/school_gate.webp",
         school_night: "assets/images/background/school_night.webp",      // 외부에서 본 밤 학교 (고유)
-        school_dark: "assets/images/background/school_dark.webp",        // 내부 칠흑 복도 (고유)
         school_dawn: "assets/images/background/school_dawn.webp",        // 새벽 안개 속 학교 (고유)
         sunset_outside: "assets/images/background/sunset_outside.webp",  // 언덕 파노라마 (고유)
         street: "assets/images/background/street.webp",
-        outside_school: "assets/images/background/outside_school.webp",
-        exit_door: "assets/images/background/exit_door.webp",
         cherry_blossom: "assets/images/background/cherry_blossom.webp",
-        night_rain: "assets/images/background/night_rain.webp",          // 도시 거리 비 (고유)
         // 자취방
         home: "assets/images/background/home.webp",
         room_night: "assets/images/background/room_night.webp",        // 스탠드+폰빛 고유 구도
@@ -557,7 +551,6 @@ const CONFIG = {
         emergency_exit: "assets/images/background/emergency_exit.webp",
         emergency_stair_night: "assets/images/background/emergency_stair_night.webp",
         classroom_afternoon: "assets/images/background/classroom_afternoon.webp",
-        new_classroom: "assets/images/background/new_classroom.webp",
         news_article: "assets/images/background/news_article.webp",
         dawn_road: "assets/images/background/dawn_road.webp",
         new_place: "assets/images/background/new_place.webp",

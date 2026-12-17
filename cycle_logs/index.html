@@ -30,7 +30,9 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            overflow: hidden;
+            overflow-x: hidden;
+            overflow-y: auto;
+            padding: max(62px, calc(env(safe-area-inset-top) + 54px)) 12px 24px;
         }
 
         .terminal {
@@ -75,6 +77,9 @@
             color: #1a5a1a;
             font-size: 12px;
             margin-bottom: 16px;
+            max-width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
         }
 
         .log-list {
@@ -153,6 +158,53 @@
             0% { opacity: 0.02; }
             50% { opacity: 0; }
             100% { opacity: 0.02; }
+        }
+
+        @media (max-width: 480px) {
+            .terminal {
+                width: 100%;
+                padding: 22px 16px;
+            }
+        }
+
+        archerlab-account-badge[data-account-theme="nevergrad"] {
+            --al-min-height: 34px;
+            --al-compact-size: 34px;
+            --al-font-size: 12px;
+            --al-bg: rgba(7, 17, 7, 0.94);
+            --al-bg-hover: rgba(14, 34, 14, 0.96);
+            --al-text: #66ff66;
+            --al-muted: #589c58;
+            --al-border: #236423;
+            --al-border-hover: #33ff33;
+            --al-accent: #33ff33;
+            --al-avatar-bg: rgba(51, 255, 51, 0.16);
+            --al-avatar-text: #9bff9b;
+            --al-dot: #33ff33;
+            --al-menu-bg: #081108;
+            --al-card-bg: #0e1d0e;
+            --al-line: rgba(51, 255, 51, 0.22);
+            --al-input-bg: #040a04;
+            --al-btn-fg: #041004;
+            --al-radius: 2px;
+        }
+
+        archerlab-account-badge[data-account-theme="nevergrad"]::part(trigger) {
+            font-family: 'Courier New', 'Consolas', monospace;
+            border-radius: 2px;
+            background: rgba(7, 17, 7, 0.94);
+            border: 1px solid #236423;
+            color: #33ff33;
+            letter-spacing: 0.04em;
+            box-shadow: 0 0 10px rgba(51, 255, 51, 0.16);
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+        }
+
+        archerlab-account-badge[data-account-theme="nevergrad"]::part(trigger):hover {
+            border-color: #33ff33;
+            background: rgba(14, 34, 14, 0.96);
+            box-shadow: 0 0 14px rgba(51, 255, 51, 0.28);
         }
     </style>
 <script src="../assets/js/ga-engagement.js?v=20260618-engagement" defer></script>

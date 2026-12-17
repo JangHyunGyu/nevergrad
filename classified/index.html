@@ -30,7 +30,9 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            overflow: hidden;
+            overflow-x: hidden;
+            overflow-y: auto;
+            padding: max(62px, calc(env(safe-area-inset-top) + 54px)) 12px 24px;
         }
 
         .terminal {
@@ -127,6 +129,52 @@
             0% { opacity: 0.02; }
             50% { opacity: 0; }
             100% { opacity: 0.02; }
+        }
+
+        @media (max-width: 480px) {
+            .terminal {
+                width: 100%;
+                padding: 22px 16px;
+            }
+        }
+
+        archerlab-account-badge[data-account-theme="nevergrad"] {
+            --al-min-height: 34px;
+            --al-compact-size: 34px;
+            --al-font-size: 12px;
+            --al-bg: rgba(20, 6, 6, 0.94);
+            --al-bg-hover: rgba(34, 10, 10, 0.96);
+            --al-text: #ff6666;
+            --al-muted: #9a5252;
+            --al-border: #6e1f1f;
+            --al-border-hover: #ff3333;
+            --al-accent: #ff3333;
+            --al-avatar-bg: rgba(255, 51, 51, 0.16);
+            --al-avatar-text: #ffb3b3;
+            --al-dot: #ff3333;
+            --al-menu-bg: #120606;
+            --al-card-bg: #1e0b0b;
+            --al-line: rgba(255, 51, 51, 0.24);
+            --al-input-bg: #0c0404;
+            --al-btn-fg: #180404;
+            --al-radius: 2px;
+        }
+
+        archerlab-account-badge[data-account-theme="nevergrad"]::part(trigger) {
+            font-family: 'Courier New', 'Consolas', monospace;
+            border-radius: 2px;
+            background: rgba(20, 6, 6, 0.94);
+            border: 1px solid #6e1f1f;
+            color: #ff5555;
+            letter-spacing: 0.04em;
+            box-shadow: 0 0 10px rgba(255, 51, 51, 0.18);
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+        }
+
+        archerlab-account-badge[data-account-theme="nevergrad"]::part(trigger):hover {
+            border-color: #ff3333;
+            background: rgba(34, 10, 10, 0.96);
         }
     </style>
 <script src="../assets/js/ga-engagement.js?v=20260618-engagement" defer></script>

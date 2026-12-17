@@ -107,7 +107,7 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
 #title-screen #btn-new-game { background: linear-gradient(135deg, rgba(138, 76, 88, 0.86), rgba(76, 44, 58, 0.84)); }
 #title-screen .title-footer { bottom: max(12px, env(safe-area-inset-bottom)); }
 #title-screen :is(.archerlab-link, .lang-switcher) {
-  min-height: 44px;
+  min-height: 40px;
   box-sizing: border-box;
   top: max(10px, env(safe-area-inset-top));
   margin: 0;
@@ -121,6 +121,41 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
 #title-screen .lang-switcher { right: max(12px, env(safe-area-inset-right)); max-width: calc(100% - 148px); }
 /* Leave room for the top-right account badge placed beside the language switcher. */
 #title-screen .lang-switcher { max-width: min(calc(100% - 148px), calc(100% - max(12px, env(safe-area-inset-right)) - var(--account-clear-left, 0px))); }
+@media (max-width: 520px) {
+  #title-screen :is(.archerlab-link, .lang-switcher) {
+    min-height: 36px;
+    padding-block: 4px;
+    font-size: 0.78rem;
+  }
+  #title-screen .archerlab-link {
+    padding-inline: 10px;
+  }
+  #title-screen .lang-switcher {
+    max-width: calc(100% - 92px);
+  }
+}
+@media (max-width: 420px) {
+  #title-screen .archerlab-link {
+    left: max(8px, env(safe-area-inset-left));
+    padding-inline: 8px;
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+    min-height: 34px;
+  }
+  #title-screen .archerlab-link::after {
+    display: none;
+  }
+  #title-screen .lang-switcher {
+    right: max(8px, env(safe-area-inset-right));
+    min-width: 0;
+    width: auto;
+    max-width: 108px;
+    padding: 4px 20px 4px 8px;
+    background-position: right 6px center;
+    font-size: 0.72rem;
+    min-height: 34px;
+  }
+}
 @media (orientation: portrait) {
   #title-screen .title-char-lineup { height: min(94svh, 1100px); }
   #title-screen .title-content { width: calc(100% - 24px); padding: 0; }
@@ -148,19 +183,26 @@ body :is(button, input[type='button'], input[type='submit'], input[type='reset']
 }
 
 /* Account trigger matches Nevergrad translucent obsidian frosted-glass controls. */
+archerlab-account-badge {
+  --al-bg: rgba(20, 17, 26, 0.68);
+  --al-border: rgba(246, 224, 210, 0.32);
+  --al-text: var(--button-ink);
+  --al-min-height: 40px;
+  --al-compact-size: 36px;
+}
 archerlab-account-badge::part(trigger) {
-  min-height: 44px;
-  padding: 6px 14px 6px 11px;
-  border-style: solid;
-  border-width: 1px;
-  border-color: rgba(246, 224, 210, 0.28);
-  border-radius: 6px;
-  background: rgba(20, 17, 26, 0.62);
   color: var(--button-ink);
   text-shadow: 0 1px 3px rgba(10, 8, 16, 0.85);
   box-shadow: 0 6px 18px rgba(8, 6, 12, 0.24);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+}
+@media (min-width: 521px) {
+  archerlab-account-badge::part(trigger) {
+    min-height: 40px;
+    padding: 5px 12px 5px 10px;
+    border-radius: 6px;
+  }
 }
 @media (hover: hover) and (pointer: fine) {
   archerlab-account-badge::part(trigger):hover {

@@ -187,21 +187,25 @@ archerlab-account-badge {
   --al-bg: rgba(20, 17, 26, 0.68);
   --al-border: rgba(246, 224, 210, 0.32);
   --al-text: var(--button-ink);
+  --al-dot: #e0be9c;
   --al-min-height: 40px;
   --al-compact-size: 36px;
 }
 archerlab-account-badge::part(trigger) {
   color: var(--button-ink);
+  border-radius: 6px;
   text-shadow: 0 1px 3px rgba(10, 8, 16, 0.85);
   box-shadow: 0 6px 18px rgba(8, 6, 12, 0.24);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }
+archerlab-account-badge::part(avatar) {
+  border-radius: 4px;
+}
 @media (min-width: 521px) {
   archerlab-account-badge::part(trigger) {
     min-height: 40px;
     padding: 5px 12px 5px 10px;
-    border-radius: 6px;
   }
 }
 @media (hover: hover) and (pointer: fine) {

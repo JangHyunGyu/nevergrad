@@ -80,6 +80,10 @@ class SceneRenderer {
 
     _applyBackground(src) { var __oc0, __oc1;
         if (!this.bgLayer || !src) return;
+        this.bgLayer.querySelectorAll('.ng-gsap-bg-fade').forEach(el => {
+            if (window.gsap && typeof window.gsap.killTweensOf === 'function') window.gsap.killTweensOf(el);
+            el.remove();
+        });
         const absoluteSrc = this._getAssetUrl(src);
         const newBg = `url("${absoluteSrc}")`;
         const currentBg = this.bgLayer.style.backgroundImage;
@@ -125,6 +129,12 @@ class SceneRenderer {
             if (requestId !== this._backgroundRequestId) return;
             (((__oc4 = this.cgTransition) === null || __oc4 === void 0 ? void 0 : __oc4.commit(key, isCG)));
             if (instant) {
+                this.bgLayer.classList.remove('bg-crossfade', 'bg-crossfade-long');
+                this.bgLayer.style.removeProperty('--bg-next');
+                this.bgLayer.querySelectorAll('.ng-gsap-bg-fade').forEach(el => {
+                    if (window.gsap && typeof window.gsap.killTweensOf === 'function') window.gsap.killTweensOf(el);
+                    el.remove();
+                });
                 this.bgLayer.style.backgroundImage = `url("${this._getAssetUrl(resolvedSrc)}")`;
             } else this._applyBackground(resolvedSrc);
         };
@@ -464,6 +474,10 @@ class SceneRenderer {
         // 같은 이미지 + 같은 opacity면 아무것도 안 함 (깜빡임 방지)
         const prevSrc = el.getAttribute('src');
         if ((prevSrc === webpSrc || prevSrc === pngSrc) && el.style.opacity === targetOpacity) {
+            if (window.NevergradMotion && typeof window.NevergradMotion.kill === 'function') {
+                window.NevergradMotion.kill(el);
+            }
+            el.style.visibility = '';
             applyCharacterData();
             return;
         }

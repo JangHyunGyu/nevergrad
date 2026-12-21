@@ -139,6 +139,20 @@
             }
         };
 
+        let doneTimer1 = null;
+        let doneTimer2 = null;
+        const endStroke = () => { drawing = false; };
+        const cleanupListeners = () => {
+            if (doneTimer1) { clearTimeout(doneTimer1); doneTimer1 = null; }
+            if (doneTimer2) { clearTimeout(doneTimer2); doneTimer2 = null; }
+            window.removeEventListener('resize', resize);
+            window.removeEventListener('mouseup', endStroke);
+            window.removeEventListener('touchend', endStroke);
+            container.remove();
+            if (this._signaturePadCleanup === cleanupListeners) this._signaturePadCleanup = null;
+        };
+        this._signaturePadCleanup = cleanupListeners;
+
         const beginStroke = (x, y) => {
             drawing = true;
             last = { x, y };
@@ -156,19 +170,15 @@
             if (drawnPixels > threshold && !completed) {
                 completed = true;
                 hint.textContent = pText.ok;
-                setTimeout(() => {
+                doneTimer1 = setTimeout(() => {
                     container.classList.add('signature-pad-done');
-                    setTimeout(() => {
-                        window.removeEventListener('resize', resize);
-                        window.removeEventListener('mouseup', endStroke);
-                        window.removeEventListener('touchend', endStroke);
-                        container.remove();
+                    doneTimer2 = setTimeout(() => {
+                        cleanupListeners();
                         if (onComplete) onComplete();
                     }, 400);
                 }, 180);
             }
         };
-        const endStroke = () => { drawing = false; };
 
         canvas.addEventListener('mousedown', (e) => {
             const p = toLocal(e.clientX, e.clientY);

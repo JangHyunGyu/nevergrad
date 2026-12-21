@@ -586,7 +586,7 @@ class GlitchSystem {
         this.stopTabGimmick();
         (((__oc16 = this.overlay) === null || __oc16 === void 0 ? void 0 : __oc16.classList.add('hidden')));
         (((__oc17 = this.overlay) === null || __oc17 === void 0 ? void 0 : __oc17.classList.remove('noise')));
-        document.querySelectorAll('.glitch-ghost, .fake-permission-modal, .screen-noise-overlay')
+        document.querySelectorAll('.glitch-ghost, .fake-permission-modal, .screen-noise-overlay, .early-escape-white, .skip-dejavu-text, #ng-plus-empty-frame')
             .forEach(element => element.remove());
         this.active = false;
     }

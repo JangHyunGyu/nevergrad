@@ -173,17 +173,27 @@
                 return { clearRatio, spanRatio };
             };
 
+            let finishTimer = null;
+            let delayTimer = null;
+            const cleanupListeners = () => {
+                if (delayTimer) { clearTimeout(delayTimer); delayTimer = null; }
+                if (finishTimer) { clearTimeout(finishTimer); finishTimer = null; }
+                window.removeEventListener('resize', resize);
+                window.removeEventListener('mouseup', stopDrawing);
+                window.removeEventListener('touchend', stopDrawing);
+                container.remove();
+                if (this._mirrorWipeCleanup === cleanupListeners) this._mirrorWipeCleanup = null;
+            };
+            this._mirrorWipeCleanup = cleanupListeners;
+
             const finish = () => {
                 if (completed) return;
                 completed = true;
                 hint.remove();
                 canvas.style.transition = 'opacity 0.5s ease';
                 canvas.style.opacity = '0';
-                setTimeout(() => {
-                    window.removeEventListener('resize', resize);
-                    window.removeEventListener('mouseup', stopDrawing);
-                    window.removeEventListener('touchend', stopDrawing);
-                    container.remove();
+                finishTimer = setTimeout(() => {
+                    cleanupListeners();
                     if (onComplete) onComplete();
                     resolve();
                 }, 500);
@@ -199,8 +209,8 @@
                 const { clearRatio, spanRatio } = markCleared(x, y);
                 updateHintProgress(clearRatio, spanRatio);
 
-                if (clearRatio >= completeThreshold && spanRatio >= requiredSpan) {
-                    setTimeout(finish, 220);
+                if (clearRatio >= completeThreshold && spanRatio >= requiredSpan && !delayTimer && !completed) {
+                    delayTimer = setTimeout(finish, 220);
                 }
             };
 

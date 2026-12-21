@@ -588,6 +588,42 @@ function buildPage(lang, data) {
     }
     html = html.replace(/(<script id="riin-wake-boot">[\s\S]*?url\(")assets\//, '$1../assets/');
 
+    // <noscript> 본문 언어별 교체
+    const noscriptJsNote = {
+        en: 'Enable JavaScript to play the game.',
+        ja: 'ゲーム画面を表示するにはJavaScriptを有効にしてください。',
+        es: 'Activa JavaScript para abrir la pantalla del juego.',
+        fr: 'Activez JavaScript pour lancer le jeu.',
+        de: 'Aktiviere JavaScript, um das Spiel zu starten.',
+        pt: 'Ative o JavaScript para abrir a tela do jogo.',
+        zh: '请启用 JavaScript 以打开游戏画面。',
+        'zh-tw': '請啟用 JavaScript 以開啟遊戲畫面。'
+    };
+    const noscriptAboutLabel = {
+        en: 'About Nevergrad',
+        ja: 'Nevergrad サービス案内',
+        es: 'Acerca de Nevergrad',
+        fr: 'À propos de Nevergrad',
+        de: 'Über Nevergrad',
+        pt: 'Sobre Nevergrad',
+        zh: 'Nevergrad 介绍',
+        'zh-tw': 'Nevergrad 介紹'
+    };
+    const noscriptArcherLabel = {
+        en: 'ArcherLab Overview',
+        ja: 'ArcherLab サービス一覧',
+        es: 'Servicios de ArcherLab',
+        fr: 'Services ArcherLab',
+        de: 'ArcherLab Übersicht',
+        pt: 'Visão geral do ArcherLab',
+        zh: 'ArcherLab 服务总览',
+        'zh-tw': 'ArcherLab 服務總覽'
+    };
+    html = html.replace(
+        /<noscript><main style="max-width:720px;margin:0 auto;padding:24px;font-family:sans-serif;line-height:1\.7">[\s\S]*?<\/main><\/noscript>/,
+        `<noscript><main style="max-width:720px;margin:0 auto;padding:24px;font-family:sans-serif;line-height:1.7"><h1>${data.schemaName}</h1><p>${data.metaDesc} ${noscriptJsNote[lang] || noscriptJsNote.en}</p><ul><li><a href="/seo/nevergrad-about">${noscriptAboutLabel[lang] || noscriptAboutLabel.en}</a></li><li><a href="/">한국어</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="https://archerlab.dev/seo/archerlab-about">${noscriptArcherLabel[lang] || noscriptArcherLabel.en}</a></li></ul></main></noscript>`
+    );
+
     // 상대 경로를 한 단계 위로 (언어별 페이지는 /en/ 같은 하위 경로에 생성됨)
     html = html.replace(/\b(href|src|data-src|data-default|data-ngp)="assets\//g, '$1="../assets/');
     html = html.replace(/\bhref="(?:\.\/)?favicon\.svg"/g, 'href="../favicon.svg"');

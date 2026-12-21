@@ -142,7 +142,12 @@
 
             const newBg = `url('${absoluteSrc}')`;
             const currentBg = bgLayer.style.backgroundImage;
-            if (!currentBg || currentBg === 'none' || currentBg === newBg) {
+            const normBg = (s) => String(s || '').replace(/"/g, "'");
+            bgLayer.querySelectorAll('.ng-gsap-bg-fade').forEach((node) => {
+                gsap.killTweensOf(node);
+                node.remove();
+            });
+            if (!currentBg || currentBg === 'none' || normBg(currentBg) === newBg) {
                 bgLayer.style.backgroundImage = newBg;
                 gsap.fromTo(bgLayer, { scale: 1.012 }, { scale: 1, duration: 0.7, ease: 'power2.out' });
                 return true;

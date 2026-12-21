@@ -20,9 +20,11 @@
       clearTimeout(el._charTimer);
       el._charTimer = null;
     }
+    if (window.gsap && typeof window.gsap.killTweensOf === 'function') window.gsap.killTweensOf(el);
     el.onerror = null;
     el.src = '';
     el.style.opacity = '';
+    el.style.visibility = '';
     delete el.dataset.characterId;
     delete el.dataset.characterPosition;
     el.classList.remove('char-fade-out', 'char-fade-in');

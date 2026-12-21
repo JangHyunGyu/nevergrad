@@ -184,8 +184,13 @@ function playArrivalCrackle() {
 }
 
 function playRiinArrival(game) {
+    if (!window.CrossWorld || typeof window.CrossWorld.takeArrival !== 'function') return;
     const arrival = window.CrossWorld.takeArrival('nevergrad');
-    if (!arrival) return;
+    if (!arrival) {
+        document.documentElement.classList.remove('riin-wake');
+        document.body.style.background = '';
+        return;
+    }
     game._crossingName = arrival.name;
     document.documentElement.dataset.crossingArrival = 'riin';
     document.documentElement.classList.remove('riin-wake');

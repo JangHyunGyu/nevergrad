@@ -23,6 +23,7 @@ class AudioManager {
     constructor(lifecycle = null) {
         this.lifecycle = lifecycle || new LifecycleManager('audio');
         this.effectLifecycle = this.lifecycle.createScope('effects');
+        this.loaderLifecycle = this.lifecycle.createScope('loader');
         /** @type {AudioContext|null} */
         this.ctx = null;
 
@@ -233,7 +234,7 @@ class AudioManager {
                 const canRetry = attempt === 0
                     && (typeof navigator === 'undefined' || navigator.onLine !== false);
                 if (!canRetry) break;
-                await new Promise(resolve => this._later(resolve, 250));
+                await new Promise(resolve => this.loaderLifecycle.timeout(resolve, 250));
             }
         }
 
@@ -559,6 +560,7 @@ class AudioManager {
 
         // 기존 환경음 페이드아웃
         if (this.ambSource) {
+            this.ambGain.gain.cancelScheduledValues(now);
             this.ambGain.gain.setValueAtTime(this.ambGain.gain.value, now);
             this.ambGain.gain.linearRampToValueAtTime(0, now + 1.0);
             const oldSource = this.ambSource;
@@ -566,6 +568,7 @@ class AudioManager {
         }
 
         this.ambSource = this._createLoopSource(buffer, this.ambGain);
+        this.ambGain.gain.cancelScheduledValues(now);
         this.ambGain.gain.setValueAtTime(0, now);
         this.ambGain.gain.linearRampToValueAtTime(this.volumes.ambient, now + fadeIn);
         this.ambSource.start(0);
@@ -751,7 +754,7 @@ class AudioManager {
 
         switch (channel) {
             case 'master':
-                this.masterGain.gain.setValueAtTime(value, this.ctx.currentTime);
+                this.masterGain.gain.setValueAtTime(this._muted ? 0 : value, this.ctx.currentTime);
                 break;
             case 'bgm':
                 // 활성 슬롯만 볼륨 갱신 (_activeSlotA=true → A가 재생 중)
@@ -1758,11 +1761,20 @@ class AudioManager {
     resetSession() { var __oc38, __oc39;
         (((__oc39 = (__oc38 = this.effectLifecycle) === null || __oc38 === void 0 ? void 0 : __oc38.dispose) === null || __oc39 === void 0 ? void 0 : __oc39.call(__oc38)));
         this.effectLifecycle = this.lifecycle.createScope('effects');
+        this.loaderLifecycle = this.lifecycle.createScope('loader');
         this._bgmRequestId += 1;
         this._pendingBGM = null;
         this.stopBGM(0);
         this.stopSFX(null, 0);
         this.stopAmbient(0);
+        if (this.ctx) {
+            const now = this.ctx.currentTime;
+            if (this.masterGain) { this.masterGain.gain.cancelScheduledValues(now); this.masterGain.gain.setValueAtTime(this._muted ? 0 : this.volumes.master, now); }
+            if (this.bgmGainA) { this.bgmGainA.gain.cancelScheduledValues(now); this.bgmGainA.gain.setValueAtTime(this.volumes.bgm, now); }
+            if (this.bgmGainB) { this.bgmGainB.gain.cancelScheduledValues(now); this.bgmGainB.gain.setValueAtTime(this.volumes.bgm, now); }
+            if (this.sfxGain) { this.sfxGain.gain.cancelScheduledValues(now); this.sfxGain.gain.setValueAtTime(this.volumes.sfx, now); }
+            if (this.ambGain) { this.ambGain.gain.cancelScheduledValues(now); this.ambGain.gain.setValueAtTime(this.volumes.ambient, now); }
+        }
     }
 
     dispose() { var __oc40, __oc41;

@@ -458,10 +458,10 @@ class ChoiceSystemAdvanced {
             btn.style.animationDelay = `${i * 0.3}s`;
         });
 
-        // 텍스트 위장 (danger >= 40인 캐릭터가 있을 때)
-        const hasDanger40 = Object.values(state.stats).some(s => s.danger >= 40);
+        // 텍스트 위장 (affinity >= 40인 캐릭터가 있을 때)
+        const hasAffinity40 = Object.values(state.stats || {}).some(s => s && s.affinity >= 40);
 
-        if (hasDanger40 && choiceEls.length >= 2) {
+        if (hasAffinity40 && choiceEls.length >= 2) {
             // 2초 후 랜덤 선택지 텍스트를 다른 선택지 텍스트로 순간 교체
             this._setTimeout(() => {
                 if (this._selected) return;

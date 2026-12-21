@@ -18,11 +18,23 @@
             const duration = Math.max(1400, Math.min(2200, Number(revealDuration) || 1600));
 
             statEl.classList.remove('hidden', 'stat-hidden');
-            if (!statEl.textContent.trim()) {
-                const last = (((__oc1 = (__oc0 = this.engine) === null || __oc0 === void 0 ? void 0 : __oc0.state) === null || __oc1 === void 0 ? void 0 : __oc1._lastCharLabel));
-                const aff = (((__oc2 = this.engine) === null || __oc2 === void 0 ? void 0 : __oc2.state)) ? (((__oc4 = (__oc3 = this.engine.state).getDisplayAffinity) === null || __oc4 === void 0 ? void 0 : __oc4.call(__oc3, 'sea'))) : 0;
-                const romance = (((__oc5 = this._localizedRomanceLabel) === null || __oc5 === void 0 ? void 0 : __oc5.call(this))) || '호감도';
-                statEl.textContent = ((last === null || last === void 0 ? void 0 : last.text)) || `♡ ${romance} ${((aff !== null && aff !== void 0 ? aff : ''))}`.trim();
+            // Always peel top threat (Sea or Eunsu), never Seolhwa's previous hallucination label
+            const state = this.engine && this.engine.state;
+            const threatId = state && state.getDisplayAffinity
+                ? (state.getDisplayAffinity('eunsu') > state.getDisplayAffinity('sea') ? 'eunsu' : 'sea')
+                : 'sea';
+            const threatAff = state && state.getDisplayAffinity ? state.getDisplayAffinity(threatId) : 0;
+            const romLabel = state && this.engine.i18n && this.engine.i18n.getStatLabel
+                ? this.engine.i18n.getStatLabel('romance', threatId)
+                : null;
+            const seedText = (romLabel && romLabel.primary)
+                ? `${romLabel.icon} ${romLabel.primary} ${threatAff}`
+                : `♡ ${(((__oc5 = this._localizedRomanceLabel) === null || __oc5 === void 0 ? void 0 : __oc5.call(this))) || '호감도'} ${threatAff}`;
+            if (!statEl.textContent.trim() || /seolhwa|설화|ソルファ|雪花|☆/i.test(statEl.textContent)) {
+                statEl.textContent = seedText;
+            }
+            if (state && state.currentScene === 'day3_night_stat_crack_4') {
+                statEl.textContent = seedText;
             }
 
             const original = (statEl.textContent || '').trim();
@@ -39,7 +51,10 @@
                     'stat-genre-flip',
                     'stat-genre-noise-burst'
                 );
-                (((__oc9 = (__oc8 = this.overlay) === null || __oc8 === void 0 ? void 0 : __oc8.classList) === null || __oc9 === void 0 ? void 0 : __oc9.add('noise', 'rgb-split', 'scanlines')));
+                if (this.overlay && this.overlay.classList) {
+                    this.overlay.classList.remove('hidden');
+                    this.overlay.classList.add('noise', 'rgb-split', 'scanlines');
+                }
             }
 
             try {
@@ -96,7 +111,10 @@
                     'stat-genre-noise-burst',
                     'stat-genre-tear'
                 );
-                (((__oc14 = (__oc13 = this.overlay) === null || __oc13 === void 0 ? void 0 : __oc13.classList) === null || __oc14 === void 0 ? void 0 : __oc14.remove('noise', 'rgb-split', 'scanlines')));
+                if (this.overlay && this.overlay.classList) {
+                    this.overlay.classList.remove('noise', 'rgb-split', 'scanlines');
+                    this.overlay.classList.add('hidden');
+                }
                 await sleep(220);
                 gameScreen.classList.remove('stat-genre-flip');
                 gameScreen.classList.add('stat-genre-settled');
@@ -105,6 +123,9 @@
             statEl.textContent = revealed;
             statEl.classList.remove('stat-peeling');
             statEl.classList.add('stat-revealed');
+            if (this.engine && this.engine.state) {
+                this.engine.state._dangerStatsRevealed = true;
+            }
             if ((((__oc15 = this.engine) === null || __oc15 === void 0 ? void 0 : __oc15.state))) {
                 this.engine.state._lastCharLabel = { text: revealed };
             }

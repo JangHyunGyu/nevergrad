@@ -1258,7 +1258,7 @@ class GlitchSystemAdvanced {
             const charId = el.dataset.charId;
             if (charId && (((__oc36 = this.engine) === null || __oc36 === void 0 ? void 0 : __oc36.state))) {
                 const stats = this.engine.state.getRealStats(charId);
-                el.textContent = stats.danger;
+                el.textContent = stats && stats.affinity != null ? stats.affinity : '';
                 el.classList.add('stat-revealed');
             }
         });
@@ -2255,7 +2255,7 @@ class GlitchSystemAdvanced {
         // 3. [새 게임] 버튼 엔딩별 깜빡임
         const newGameBtn = document.getElementById('btn-new-game');
         if (newGameBtn && meta.lastEnding) {
-            this._setupNewGameFlicker(newGameBtn, meta.lastEnding);
+            this._setupNewGameFlicker(newGameBtn, meta.lastEnding, saveManager);
         }
     }
 
@@ -2263,10 +2263,25 @@ class GlitchSystemAdvanced {
      * [새 게임] 버튼에 엔딩별 깜빡임 적용
      * @param {HTMLElement} btn
      * @param {string} lastEnding
+     * @param {object} [saveManager]
      * @private
      */
-    _setupNewGameFlicker(btn, lastEnding) { var __oc66, __oc67;
-        const playerName = (((__oc67 = (__oc66 = this.engine) === null || __oc66 === void 0 ? void 0 : __oc66.state) === null || __oc67 === void 0 ? void 0 : __oc67.playerName)) || '{name}';
+    _setupNewGameFlicker(btn, lastEnding, saveManager) { var __oc66, __oc67;
+        const lang = this._getLang();
+        let savedName = '';
+        if (saveManager && typeof saveManager.getSlotInfo === 'function') {
+            for (let i = 0; i <= 5; i++) {
+                try {
+                    const info = saveManager.getSlotInfo(i);
+                    if (info && info.playerName && String(info.playerName).trim()) {
+                        savedName = String(info.playerName).trim();
+                        break;
+                    }
+                } catch (_) {}
+            }
+        }
+        const defaultName = (typeof I18nManager !== 'undefined' && I18nManager.DEFAULT_PLAYER_NAME && (I18nManager.DEFAULT_PLAYER_NAME[lang] || I18nManager.DEFAULT_PLAYER_NAME.ko)) || '';
+        const playerName = (((__oc67 = (__oc66 = this.engine) === null || __oc66 === void 0 ? void 0 : __oc66.state) === null || __oc67 === void 0 ? void 0 : __oc67.playerName)) || savedName || defaultName || '#13';
 
         const flickerTexts = {
             FORGET: this._pickLocalized({
@@ -3296,6 +3311,11 @@ class GlitchSystemAdvanced {
     }
 
     hideSignaturePad() { var __oc76;
+        if (typeof this._signaturePadCleanup === 'function') {
+            const fn = this._signaturePadCleanup;
+            this._signaturePadCleanup = null;
+            fn();
+        }
         (((__oc76 = document.querySelector('.signature-pad-container')) === null || __oc76 === void 0 ? void 0 : __oc76.remove()));
     }
 
@@ -3377,6 +3397,11 @@ class GlitchSystemAdvanced {
     }
 
     _teardownMirrorWipe() { var __oc81, __oc82;
+        if (typeof this._mirrorWipeCleanup === 'function') {
+            const fn = this._mirrorWipeCleanup;
+            this._mirrorWipeCleanup = null;
+            fn();
+        }
         (((__oc81 = document.querySelector('.mirror-swipe-container')) === null || __oc81 === void 0 ? void 0 : __oc81.remove()));
         (((__oc82 = document.getElementById('mirror-player-reflection')) === null || __oc82 === void 0 ? void 0 : __oc82.remove()));
     }
@@ -3710,11 +3735,27 @@ class GlitchSystemAdvanced {
             this.overlay.className = 'glitch-overlay hidden';
         }
 
-        // 화면 흔들림 제거
+        // 화면 흔들림 및 장르 전환 잔여 클래스 정리
         const gameScreen = document.getElementById('game-screen');
         if (gameScreen) {
-            gameScreen.classList.remove('screen-shake');
+            gameScreen.classList.remove(
+                'screen-shake',
+                'screen-shake-mobile',
+                'vfx-shake-heavy',
+                'stat-genre-flip',
+                'stat-genre-noise-burst',
+                'stat-genre-tear',
+                'stat-genre-settled',
+                'temperature-drop'
+            );
         }
+        this._dangerStatsRevealed = false;
+        if (this.engine && this.engine.state) {
+            this.engine.state._dangerStatsRevealed = false;
+        }
+        document.querySelectorAll('.early-escape-white, .skip-dejavu-text, #ng-plus-empty-frame').forEach(el => el.remove());
+        const saveSlotOverlay = document.getElementById('save-slot-overlay');
+        if (saveSlotOverlay) saveSlotOverlay.classList.add('hidden');
 
         // 유령 텍스트 정리
         this.ghostTextQueue.forEach(g => {
@@ -3747,6 +3788,7 @@ class GlitchSystemAdvanced {
 
         // 인터랙티브 연출 정리
         this._teardownMirrorWipe();
+        this.hideSignaturePad();
         this.hideMirrorReflection();
         this.hidePhotoOverlay();
         this.hidePhotoDeck();

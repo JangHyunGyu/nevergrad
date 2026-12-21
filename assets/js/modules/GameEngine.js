@@ -402,6 +402,7 @@ class GameEngine {
             return;
         }
         const crossingBGM = (((__oc7 = (__oc6 = this.audio) === null || __oc6 === void 0 ? void 0 : __oc6.getCurrentBGM) === null || __oc7 === void 0 ? void 0 : __oc7.call(__oc6)));
+        if (!window.CrossWorld || typeof window.CrossWorld.show !== 'function') return;
         window.CrossWorld.show({
             departure: true, world: 'cupid', lang,
             image: resolveNevergradAssetUrl('assets/images/background/cg_gate_bloom.webp'),
@@ -820,7 +821,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
         // Retired duplicate scenes remain valid save locations, but resume the canonical scene.
         sceneId = (((__oc108 = CONFIG.SCENE_ALIASES) === null || __oc108 === void 0 ? void 0 : __oc108[sceneId])) || sceneId;
         if ((sceneId === 'day5_lunch_pills_2' || /^day5_lunch_pills_pink_/.test(sceneId))
-            && ((this.state && typeof this.state.getFlag === 'function' && this.state.getFlag('crossed_to_cupid'))
+            && ((this.state && typeof this.state.hasFlag === 'function' && this.state.hasFlag('crossed_to_cupid'))
                 || (window.CrossWorld && typeof window.CrossWorld.hasRecentDeparture === 'function' && window.CrossWorld.hasRecentDeparture('cupid')))) {
             sceneId = 'day5_lunch_end';
         }
@@ -2386,7 +2387,13 @@ this._handleTimedResult(
 
         // ── Day 4 밤: BGM까지 완전 음소거 (거울 스와이프 직전)
         if (g.silenceAll) {
-            if ((((__oc201 = this.audio) === null || __oc201 === void 0 ? void 0 : __oc201.ctx))) this.audio.silenceDrop(g.silenceDuration || 0);
+            if ((((__oc201 = this.audio) === null || __oc201 === void 0 ? void 0 : __oc201.ctx))) {
+                if ((g.silenceDuration || 0) > 0) this.audio.silenceDrop(g.silenceDuration);
+                else {
+                    if (typeof this.audio.stopBGM === 'function') this.audio.stopBGM(0);
+                    if (typeof this.audio.stopAmbient === 'function') this.audio.stopAmbient(0);
+                }
+            }
             if ((((__oc202 = this.renderer) === null || __oc202 === void 0 ? void 0 : __oc202.bgmAudio))) {
                 try { this.renderer.bgmAudio.pause(); } catch (_) {}
             }
@@ -3433,12 +3440,18 @@ this._handleTimedResult(
         // 닫기 버튼
         const closeBtn = document.getElementById('sl-close');
         if (closeBtn) {
-            const handler = () => { var __oc276;
+            if (this._slCloseHandler) {
+                closeBtn.removeEventListener('click', this._slCloseHandler);
+            }
+            this._slCloseHandler = () => { var __oc276;
                 (((__oc276 = this.audio) === null || __oc276 === void 0 ? void 0 : __oc276.playUIMenuClose()));
                 this._hideOverlay('sl-overlay');
-                closeBtn.removeEventListener('click', handler);
+                if (this._slCloseHandler) {
+                    closeBtn.removeEventListener('click', this._slCloseHandler);
+                    this._slCloseHandler = null;
+                }
             };
-            closeBtn.addEventListener('click', handler);
+            closeBtn.addEventListener('click', this._slCloseHandler);
         }
 
         this._showOverlay('sl-overlay', 'qm-menu');

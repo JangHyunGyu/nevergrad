@@ -7,7 +7,7 @@
 // _routes.json keeps /assets/* (images, audio, JS, CSS, i18n) off this Function.
 
 const BLOCKED_DIRS = [
-  '.git', '.github', '.wrangler', 'docs', 'model_adapters', 'scripts', 'tests',
+  '.git', '.github', '.wrangler', '_workspace', 'docs', 'model_adapters', 'scripts', 'tests',
   'tmp', 'node_modules', 'test-results', 'playwright-report', 'functions',
 ];
 

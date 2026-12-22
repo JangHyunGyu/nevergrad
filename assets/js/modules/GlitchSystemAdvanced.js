@@ -401,7 +401,7 @@ class GlitchSystemAdvanced {
                 previous: '이전 사진',
                 next: '다음 사진',
                 photo: '사진',
-                photoHint: '사진을 누르거나 좌우로 넘겨 전부 보세요. 마지막 장을 보기 전에는 카메라를 내려놓을 수 없어요.',
+                photoHint: '사진을 누르거나 좌우로 넘겨 끝까지 보세요. 마지막 장까지 봐야 카메라를 내려놓을 수 있어요.',
                 photoDoneHint: '사진을 다 봤어요.',
                 photoComplete: '카메라를 내려놓는다',
                 lockerTitle: '유나의 사물함',
@@ -673,14 +673,14 @@ class GlitchSystemAdvanced {
                     '안경. 같은 자세.',
                     '갈색 머리. 같은 눈.',
                     '머리색만 다르다.',
-                    '입꼬리의 흉터 위치가 같다.',
+                    '입꼬리 흉터 위치가 같다.',
                     '이름표만 바뀌었다.',
                     '피곤한 얼굴. 눈 밑이 꺼져 있다.',
                     '뒷주머니에 접힌 메모.',
                     '카메라를 알아본 표정.',
                     'CCTV를 보고 있다.',
                     '웃고 있지만 손은 굳어 있다.',
-                    '교복 깃의 접힌 자국까지 같다.'
+                    '교복 깃 접힌 자국까지 같다.'
                 ]
             },
             en: {
@@ -2752,7 +2752,7 @@ class GlitchSystemAdvanced {
             hint.className = 'mirror-swipe-hint';
             const lang = this._lang();
             const hintTexts = {
-                ko: '\u2191 \uC704\uC5D0\uC11C \uC544\uB798\uB85C \uB2E6\uC73C\uC138\uC694',
+                ko: '\u2193 \uC704\uC5D0\uC11C \uC544\uB798\uB85C \uB2E6\uC73C\uC138\uC694',
                 en: '\u2191 Swipe down to wipe',
                 ja: '\u2191 \u4E0A\u304B\u3089\u4E0B\u3078\u62ED\u3044\u3066\u304F\u3060\u3055\u3044',
                 es: '\u2191 Desliza hacia abajo',

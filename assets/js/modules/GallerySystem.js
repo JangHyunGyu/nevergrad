@@ -920,7 +920,7 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             'zh-tw': '和恩秀老師一起走出舊館安全出口，交出了記錄。'
         },
         'FORGET END': {
-            ko: '모든 것을 잊고 열네 번째 등교를 시작했다.',
+            ko: '다 잊고 열네 번째 등교를 시작했다.',
             en: 'You forgot everything and returned to ordinary days.',
             ja: 'すべてを忘れ、普通の日々へ戻った。',
             es: 'Lo olvidaste todo y volviste a la rutina.',
@@ -956,7 +956,7 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             'zh-tw': '你離開了學校，但教室裡留下了什麼。'
         },
         'ESCAPE END': {
-            ko: '탈출했지만 증거는 충분하지 않았다.',
+            ko: '탈출했지만 증거가 부족했다.',
             en: 'You escaped, but without enough evidence.',
             ja: '脱出したが、証拠は十分ではなかった。',
             es: 'Escapaste, pero sin pruebas suficientes.',
@@ -968,7 +968,7 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             'zh-tw': '逃出來了，但證據並不充分。'
         },
         'COMPLICIT END': {
-            ko: '공범이 되었다.',
+            ko: '공범이 됐다.',
             en: 'You became an accomplice.',
             ja: '共犯者になった。',
             es: 'Te convertiste en cómplice.',
@@ -992,9 +992,9 @@ GallerySystem.LABELS = {
                 "characters": "캐릭터"
             },
             "locked": "미해금",
-            "lockedEnding": "아직 도달하지 못한 결말",
+            "lockedEnding": "아직 보지 못한 결말",
             "lockedCg": "게임에서 이 이벤트 CG를 보면 해금됩니다.",
-            "lockedMusic": "게임에서 이 BGM이 재생되면 해금됩니다.",
+            "lockedMusic": "게임에서 이 BGM을 들으면 해금됩니다.",
             "lockedCharacter": "게임에서 이 인물을 만나면 해금됩니다.",
             "lockedExpression": "게임에서 이 표정을 보면 해금됩니다.",
             "play": "재생",
@@ -1186,7 +1186,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "ending_cage_eunsu": [
                 "CAGE END: 은수의 교실",
-                "은색 밴드와 영구히 유예된 졸업"
+                "은색 밴드와 기약 없이 미뤄진 졸업"
             ],
             "ending_complicit_monitors": [
                 "COMPLICIT END: 관제실",
@@ -1198,11 +1198,11 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "ending_escape": [
                 "ESCAPE END: 빗속의 탈출로",
-                "충분한 증거 없이 학교 담장을 넘어 빠져나온 새벽"
+                "증거도 부족한 채 학교 담장을 넘어 빠져나온 새벽"
             ],
             "ending_cage": [
                 "CAGE END: 영원한 교실",
-                "끝내 졸업할 수 없는 교실에 남아 맞이하는 오후"
+                "끝내 졸업하지 못하는 교실에 남아 맞는 오후"
             ],
             "ending_ghost": [
                 "GHOST END: 빈자리의 흔적",
@@ -1218,7 +1218,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "ending_complicit": [
                 "COMPLICIT END: 서명된 각서",
-                "시스템의 일부가 되기로 서명한 마지막 페이지"
+                "관리자 쪽에 서기로 서명한 마지막 페이지"
             ],
             "ending_cage_sea": [
                 "CAGE END: 세아의 학생회실",
@@ -1226,7 +1226,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ],
             "closeup_m13_ampoule_tray": [
                 "단서: M-13 앰플 트레이",
-                "1번부터 12번까지 비어 있고 13번 자리만 채워진 금속 트레이"
+                "1번부터 12번까지 비어 있고 13번 자리만 찬 금속 트레이"
             ],
             "closeup_rooftop_etching": [
                 "단서: 옥상 난간의 칼자국",
@@ -1760,7 +1760,7 @@ GallerySystem.BGM_TITLES_KO = {
         "ending_ghost": "결말: 창가의 잔상",
         "ending_hope": "결말: 졸업식 아침",
         "ending_melancholy": "결말: 젖은 아스팔트",
-        "ending_bittersweet": "결말: 남겨진 필름",
+        "ending_bittersweet": "결말: 남은 필름",
         "morning_peaceful": "아무 일 없던 아침",
         "chase": "비상계단 추격"
     };
@@ -1788,7 +1788,7 @@ GallerySystem.EXPRESSION_TITLES_KO = {
         "cry": "오열",
         "yandere": "광기",
         "vulnerable": "위태로움",
-        "broken_smile": "부서진 미소",
+        "broken_smile": "무너진 미소",
         "scared": "공포",
         "desperate": "절박함",
         "weak": "수척함",
@@ -1826,7 +1826,7 @@ GallerySystem.BGM_TITLES_LOCALIZED = {
             "ending_ghost": "결말: 창가의 잔상",
             "ending_hope": "결말: 졸업식 아침",
             "ending_melancholy": "결말: 젖은 아스팔트",
-            "ending_bittersweet": "결말: 남겨진 필름",
+            "ending_bittersweet": "결말: 남은 필름",
             "morning_peaceful": "아무 일 없던 아침",
             "chase": "비상계단 추격"
         },
@@ -2113,7 +2113,7 @@ GallerySystem.EXPRESSION_TITLES_LOCALIZED = {
             "cry": "오열",
             "yandere": "광기",
             "vulnerable": "위태로움",
-            "broken_smile": "부서진 미소",
+            "broken_smile": "무너진 미소",
             "scared": "공포",
             "desperate": "절박함",
             "weak": "수척함",

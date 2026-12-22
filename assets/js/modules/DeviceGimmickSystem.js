@@ -583,7 +583,7 @@ class DeviceGimmickSystem {
                 mid: `\ubc30\ud130\ub9ac ${level}%. \uc544\uc9c1 \uc2dc\uac04\uc740 \uc788\uc5b4. \uc544\ub9c8\ub3c4.`,
                 full: `\ubc30\ud130\ub9ac ${level}%. \ucda9\uc804\ud574 \ub193\uace0 \uc654\uad6c\ub098. \uc624\ub798 \uc788\uc744 \uc0dd\uac01\uc774\uc57c?`,
                 high: `\ubc30\ud130\ub9ac ${level}%. \uc5ec\uc720 \uc788\ub124. \ucc9c\ucc9c\ud788 \ud574\ub3c4 \ub3fc.`,
-                default: `\ubc30\ud130\ub9ac ${level}%. \ub124 \ud734\ub300\ud3f0 \uc0c1\ud0dc\ub294 \uc54c\uace0 \uc788\uc5b4.`
+                default: `\ubc30\ud130\ub9ac ${level}%. \ub124 \ud734\ub300\ud3f0 \uc0c1\ud0dc\ub3c4 \ub2e4 \ubcf4\uace0 \uc788\uc5b4.`
             },
             en: {
                 critical: `Battery ${level}%... it will shut off soon. Will I disappear too?`,
@@ -885,7 +885,7 @@ class DeviceGimmickSystem {
      */
     flashPhoneNotification(text = null, duration = 300) {
         const displayText = text || this._pickLocalized({
-            ko: "[\ud574\ub3cb\uc774 \uc548\uc804 \uc571] \ubaa8\ub2c8\ud130\ub9c1 \ud65c\uc131\ud654 \uc911\u2026",
+            ko: "[\ud574\ub3cb\uc774 \uc548\uc804 \uc571] \ubaa8\ub2c8\ud130\ub9c1 \uc2dc\uc791 \uc911\u2026",
             en: "[Haedoji Safety App] Monitoring active...",
             ja: "[\u30d8\u30c9\u30b8\u5b89\u5168\u30a2\u30d7\u30ea] \u30e2\u30cb\u30bf\u30ea\u30f3\u30b0\u6709\u52b9\u5316\u4e2d\u2026\u2026",
             es: "[App de Seguridad Haedoji] Monitoreo activo...",
@@ -1129,7 +1129,7 @@ class DeviceGimmickSystem {
                 'zh-tw': "你在看哪裡？<br>重新拿穩。"
             });
             const seaText = this._pickLocalized({
-                ko: "\ub3c4\ub9dd\uce58\ub824\uace0?<br>\ub098\ub97c \ub450\uace0?",
+                ko: "\ub3c4\ub9dd\uce58\ub824\uace0?<br>\ub098 \ub450\uace0?",
                 en: "Trying to run?<br>Leaving me behind?",
                 ja: "\u9003\u3052\u308b\u3064\u3082\u308a?<br>\u79c1\u3092\u7f6e\u3044\u3066?",
                 es: "¿Intentas huir?<br>¿Dejándome atrás?",

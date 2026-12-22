@@ -21,7 +21,7 @@
             const rawLang = String(document.documentElement.lang || 'ko').trim().toLowerCase().replace(/_/g, '-');
             const lang = /^zh-(?:tw|hk|mo|hant)\b/.test(rawLang) ? 'zh-tw' : rawLang.startsWith('pt') ? 'pt' : rawLang.slice(0, 2);
             const hintTexts = {
-                ko: '손가락이나 마우스로 거울을 닦아 주세요 (어느 방향이든)',
+                ko: '손가락이나 마우스로 거울을 자유롭게 닦아 주세요',
                 en: 'Wipe the fog with finger or mouse (any direction)',
                 ja: '指やマウスで鏡を拭いてください（どの方向でも）',
                 es: 'Limpia el vapor con el dedo o el ratón (cualquier dirección)',
@@ -108,7 +108,7 @@
             const stopDrawing = () => { isDrawing = false; };
 
             const progressTexts = {
-                ko: { wiping: (p) => `닦는 중… ${p}%`, almost: (p) => `거의 다 닦였다… ${p}%`, more: '조금만 더…' },
+                ko: { wiping: (p) => `닦는 중… ${p}%`, almost: (p) => `거의 다 닦였어요… ${p}%`, more: '조금만 더…' },
                 en: { wiping: (p) => `Wiping… ${p}%`, almost: (p) => `Almost clear… ${p}%`, more: 'Just a bit more…' },
                 ja: { wiping: (p) => `拭いています… ${p}%`, almost: (p) => `もう少しでクリア… ${p}%`, more: 'あと少し…' },
                 es: { wiping: (p) => `Limpiando… ${p}%`, almost: (p) => `Casi despejado… ${p}%`, more: 'Un poco más…' },

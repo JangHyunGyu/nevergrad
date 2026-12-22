@@ -318,12 +318,12 @@ I18nManager.LANGUAGES = {
     };
 I18nManager.UI = {
         ko: {
-            invalidPlayerName: "이름에는 특수문자나 한글 낱자 자음·모음을 사용할 수 없어요.",
+            invalidPlayerName: "이름에는 특수문자나 자음·모음 낱자를 쓸 수 없어요.",
             saveTemporary: '이 탭에만 저장했어요. 새로고침하거나 탭을 닫으면 사라져요.',
             saveFailed: '저장하지 못했어요. 다시 시도해 주세요.',
             title: "졸업하지 못한 교실", subtitle: "5일의 기록",
             metaTitle: "Nevergrad: 졸업하지 못한 교실 | 무료 웹 비주얼 노벨",
-            metaDesc: "다운로드 없이 브라우저에서 바로 하는 무료 학원 미스터리 비주얼 노벨입니다. 5일 동안의 선택에 따라 다섯 히로인과의 관계와 일곱 가지 결말이 갈립니다. 9개 언어로 플레이할 수 있습니다.",
+            metaDesc: "다운로드 없이 브라우저에서 바로 즐기는 무료 학원 미스터리 비주얼 노벨입니다. 5일 동안의 선택에 따라 다섯 히로인과의 관계와 일곱 가지 결말이 갈리며 9개 언어를 지원합니다.",
             newGame: "새 게임", continue: "이어하기", gallery: "갤러리", archiveServer: "연구소 서버",
             namePrompt: "이름은?", namePlaceholder: "이름을 입력하세요", start: "시작",
             save: "저장", load: "불러오기", settings: "설정", toTitle: "타이틀 화면", resume: "게임으로 돌아가기",
@@ -333,10 +333,10 @@ I18nManager.UI = {
             ftPlaceholder: "대화를 입력하세요…", ftSend: "전송",
             dayFormat: "{day}일차 - {slot}",
             slots: { morning: "아침", lunch: "점심", afterschool: "방과 후", night: "밤" },
-            galleryTitle: "엔딩 갤러리", galleryBack: "돌아가기", galleryProgress: "달성률",
-            saveComplete: "저장 완료", loadFailed: "저장 데이터를 불러오지 못했어요.",
-            slotAuto: "AUTO", slotEmpty: "빈 슬롯", slotOldFormat: "이전 저장",
-            slotOverwrite: "덮어쓰시겠습니까?", slotYes: "예", slotNo: "아니오",
+            galleryTitle: "갤러리", galleryBack: "돌아가기", galleryProgress: "해금률",
+            saveComplete: "저장 완료", loadFailed: "저장 기록을 불러오지 못했어요.",
+            slotAuto: "자동", slotEmpty: "빈 슬롯", slotOldFormat: "이전 저장",
+            slotOverwrite: "덮어쓸까요?", slotYes: "예", slotNo: "아니오",
             binauralActivated: "🎧 바이노럴 모드 — 이어폰 권장",
             latenightAlone: "이 시간에 깨어 있는 건 나뿐일까.",
             headphoneHint: "이어폰을 끼면 더 잘 들릴 텐데.",
@@ -348,8 +348,8 @@ I18nManager.UI = {
                 noon:        "{time}. 점심시간이네. 밥은 먹었어?",
                 afternoon:   "{time}. 오후네. 방과 후까지 얼마 안 남았어.",
                 sunset:      "{time}. 해가 지고 있어. 학교에 남아 있을 거야?",
-                evening:     "{time}. 밤이 됐네. 학교가 조용해지겠네.",
-                night:       "{time}. 늦었네. 여기 혼자 남아 있을 거야?"
+                evening:     "{time}. 밤이 됐네. 이제 학교도 조용해지겠다.",
+                night:       "{time}. 늦었네. 이 시간까지 혼자 있을 거야?"
             }
         },
         en: {

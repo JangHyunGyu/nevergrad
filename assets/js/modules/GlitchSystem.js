@@ -410,9 +410,9 @@ class GlitchSystem {
     showFakePermissionModal(appName = null) {
         const copy = this._pickLocalized({
             ko: {
-                appName: '학생 안전',
+                appName: '해돋이 안전 앱',
                 title: '"{appName}" 앱이 기기의 위치 정보에 접근하도록 허용하시겠습니까?',
-                desc: '이 앱은 사용하지 않는 동안에도 위치 정보를 사용합니다.',
+                desc: '앱을 사용하지 않을 때도 위치 정보에 접근합니다.',
                 allow: '항상 허용',
                 whileUsing: '앱 사용 중에만 허용',
                 deny: '허용 안 함'
@@ -525,7 +525,7 @@ class GlitchSystem {
         this._tabGimmickActive = true;
         this._originalTitle = document.title;
         this._tabMessages = this._pickLocalized({
-            ko: ['어디 가?', '보고 있어.', '{name}, 돌아와.', '도망칠 수 없어.', '나를 두고 가지 마.', '왜 자꾸 다른 데 봐?'],
+            ko: ['어디 가?', '보고 있어.', '{name}, 돌아와.', '도망칠 수 없어.', '나 두고 가지 마.', '왜 자꾸 다른 데 봐?'],
             en: ['Where are you going?', "...I'm watching.", '{name}, come back.', "You can't run.", "Don't leave me here.", 'Why do you keep looking away?'],
             ja: ['どこへ行くの？', '...見てるよ。', '{name}、戻ってきて。', '逃げられないよ。', '私を置いていかないで。', 'どうして何度もよそを見るの？'],
             es: ['¿A dónde vas?', '...Te estoy mirando.', '{name}, vuelve.', 'No puedes escapar.', 'No me dejes aquí.', '¿Por qué sigues mirando a otro lado?'],

@@ -1343,7 +1343,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 newsBadges: ['비인가 시설', '임상시험', '기억장애'],
                 org: 'EDINA FOUNDATION', stamp: '대외비', fileId: 'NVG-13 / FINAL',
                 reportTitle: '프로젝트 네버그라드 최종 보고서', sideLabel: '피험자 신원 자료',
-                note: '관찰 기록과 투약 기록을 대조 중', footer: '스캔 판독 신뢰도',
+                note: '관찰 기록과 투약 기록 대조 중', footer: '스캔 판독 신뢰도',
                 cycle: '주기', subject1: '김도진', subject7: '김태호', done: '처리 완료',
                 anomaly: '이설화 접촉 / 탈출 공모', active: '진행 중',
                 saAppTitle: '해돋이 스마트 캠퍼스 · 안전 앱', saLogTitle: '알림 기록',
@@ -1351,7 +1351,7 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
                 saHiddenProfile: '숨김 관리자 프로필', saDeletePrompt: '앱을 삭제하시겠습니까?',
                 saPermissionDenied: '권한이 없습니다.', saAdminPanel: '관리자 패널 · 열람 전용',
                 saSeaAttachment: '스캔 첨부 · 한세아 메모', saEditHistory: '취향 항목 · 수정 12회',
-                saUnknownMark: '[모름 / 공란]', saStatusActive: '프로필 활성'
+                saUnknownMark: '[모름 / 공란]', saStatusActive: '프로필 사용 중'
             },
             en: {
                 newsSource: 'NEVERGRAD TIMES', newsMeta: '3 months later · Society', live: 'LIVE',
@@ -2696,7 +2696,7 @@ this._handleTimedResult(
         };
         const epigraphs = {
             'true': {
-                ko: '열세 번의 봄 끝에, 마침내 학교를 걸어 나왔다.',
+                ko: '열세 번의 봄 끝에 마침내 학교를 걸어 나왔다.',
                 en: 'After thirteen springs suspended in glass, I finally walked out of the school.',
                 ja: '十三度目の春の果てに、ようやく学校の外へ踏み出した。',
                 es: 'Tras trece primaveras detenidas, al fin salí de la escuela.',
@@ -2719,7 +2719,7 @@ this._handleTimedResult(
                 'zh-tw': '穿過雨幕後，陌生而清冽的黎明空氣第一次湧入胸腔。'
             },
             'resist': {
-                ko: '타다 남은 기록 속에서도 끝내 지워지지 않은 이름들이 숨 쉰다.',
+                ko: '타다 남은 기록 속에서도 끝내 지워지지 않은 이름들이 남아 있다.',
                 en: 'Even among the scorched files, the names they tried to erase refuse to fade.',
                 ja: '焼け残った記録の奥で、消されたはずの名前がいまも息をしている。',
                 es: 'Incluso entre los archivos calcinados, los nombres borrados siguen respirando.',
@@ -2743,7 +2743,7 @@ this._handleTimedResult(
                 'zh-tw': '完美的春日午後，被永遠定格在緊閉窗戶的教室裡。'
             },
             'forget': {
-                ko: '빈자리의 온기만 희미하게 남은 채, 아무 일도 없었다는 듯 종이 울렸다.',
+                ko: '빈자리의 온기만 희미하게 남은 채 아무 일도 없었다는 듯 종이 울렸다.',
                 en: 'Only the faint warmth of an empty desk lingers as the bell rings like nothing happened.',
                 ja: '空席のぬくもりだけをかすかに残し、何もなかったかのようにチャイムが鳴った。',
                 es: 'Solo queda la tibia huella de un pupitre vacío mientras el timbre suena como si nada.',
@@ -2755,7 +2755,7 @@ this._handleTimedResult(
                 'zh-tw': '只剩空座上一絲微弱的餘溫，下課鈴卻像什麼都沒發生過一樣響了起來。'
             },
             'ghost': {
-                ko: '거울 너머에 남겨진 그림자가 아직도 빈 복도를 서성인다.',
+                ko: '거울 너머에 남은 그림자가 아직도 빈 복도를 서성인다.',
                 en: 'The shadow left behind the glass still wanders the empty corridor long after curfew.',
                 ja: '鏡の向こうに取り残された影が、いまも人気のない廊下をさまよっている。',
                 es: 'La sombra atrapada detrás del espejo sigue rondando el pasillo vacío.',
@@ -2767,7 +2767,7 @@ this._handleTimedResult(
                 'zh-tw': '留在鏡面彼端的影子，至今仍在空無一人的走廊盡頭徘徊。'
             },
             'complicit': {
-                ko: '모니터 불빛 아래, 다음 전학생의 이름이 명단 맨 아랫줄에 적혔다.',
+                ko: '모니터 불빛 아래 다음 전학생의 이름이 명단 맨 아랫줄에 적혔다.',
                 en: 'Beneath the monitor glow, the next transfer student’s name takes the bottom line.',
                 ja: 'モニターの明かりの下、次の転校生の名前が名簿の一番下に書き加えられた。',
                 es: 'Bajo la luz del monitor, el nombre del próximo estudiante queda inscrito en la última fila.',

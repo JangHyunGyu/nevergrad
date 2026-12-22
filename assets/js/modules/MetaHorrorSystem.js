@@ -40,7 +40,7 @@ class MetaHorrorSystem {
             '보고 있어.',
             '{name}, 돌아와.',
             '도망칠 수 없어.',
-            '나를 두고 가지 마.',
+            '나 두고 가지 마.',
             '왜 자꾸 다른 데 봐?'
         ];
 
@@ -355,7 +355,7 @@ class MetaHorrorSystem {
         return this._pickLocalized({
             ko: {
                 found: '나를 찾았구나.',
-                exit: '구관 3층, 비상구 앞에서 기다릴게.',
+                exit: '구관 3층 비상구 앞에서 기다릴게.',
                 thanks: '고마워. 꼭 나가.',
                 memoTitle: '=== 이설화의 메모 ===',
                 memo1: '피험자 기록은 관리자 폴더에 있어.',
@@ -610,7 +610,7 @@ class MetaHorrorSystem {
                 eunsuBody: '\uC5B4\uB514 \uAC14\uC5B4? \uC544\uC9C1 \uC218\uC5C5 \uC911\uC774\uC57C. :)',
                 seaTitle: '\uD55C\uC138\uC544',
                 seaBody: '\uC65C \uC548 \uC640?',
-                appTitle: '\uD55C\uC6B8 \uC548\uC804 \uC571',
+                appTitle: '\uD574\uB3CB\uC774 \uC548\uC804 \uC571',
                 ngBody: '\uD53C\uD5D8\uC790 #13 \uC774\uD0C8 \uAC10\uC9C0. \uC704\uCE58 \uCD94\uC801 \uC911.',
                 day5Body: '\uC81C13\uCC28 \uC8FC\uAE30 \uC2DC\uAC04 \uCD08\uACFC. \uC7AC\uD22C\uC785 \uC900\uBE44.'
             },

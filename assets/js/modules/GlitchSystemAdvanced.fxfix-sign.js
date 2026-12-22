@@ -111,7 +111,7 @@
         };
 
         const progressTexts = {
-            ko: { signing: (p) => `서명 중… ${p}%`, almost: '거의 끝…', ok: '확인' },
+            ko: { signing: (p) => `서명 중… ${p}%`, almost: '거의 완료…', ok: '확인' },
             en: { signing: (p) => `Signing… ${p}%`, almost: 'Almost done…', ok: 'OK' },
             ja: { signing: (p) => `署名中… ${p}%`, almost: 'もう少し…', ok: '確認' },
             es: { signing: (p) => `Firmando… ${p}%`, almost: 'Casi listo…', ok: 'Listo' },

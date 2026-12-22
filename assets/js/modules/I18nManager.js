@@ -443,7 +443,7 @@ I18nManager.UI = {
             slotAuto: "AUTO", slotEmpty: "Vacío", slotOldFormat: "Guardado anterior",
             slotOverwrite: "¿Sobrescribir?", slotYes: "Sí", slotNo: "No",
             binauralActivated: "🎧 Modo binaural — auriculares recomendados",
-            latenightAlone: "...¿seré la única despierta a estas horas?",
+            latenightAlone: "...¿seré el único despierto a estas horas?",
             headphoneHint: "...se oiría mejor con auriculares.",
             timeDialogue: {
                 lateNight:   "Son las {time}... ¿todavía despierto a esta hora?",
@@ -489,7 +489,7 @@ I18nManager.UI = {
                 afternoon:   "{time}... déjà l'après-midi. Les cours finissent bientôt.",
                 sunset:      "{time}. Le soleil se couche... tu restes à l'école ?",
                 evening:     "{time}... il commence à faire nuit. L'école devient silencieuse.",
-                night:       "{time}... il est tard. Tu n'as pas peur d'être seule ici ?"
+                night:       "{time}... il est tard. Tu n'as pas peur d'être seul ici ?"
             }
         },
         de: {
@@ -513,7 +513,7 @@ I18nManager.UI = {
             slotAuto: "AUTO", slotEmpty: "Leer", slotOldFormat: "Alter Speicherstand",
             slotOverwrite: "Überschreiben?", slotYes: "Ja", slotNo: "Nein",
             binauralActivated: "🎧 Binauraler Modus — Kopfhörer empfohlen",
-            latenightAlone: "...bin ich um diese Zeit als einzige wach.",
+            latenightAlone: "...bin ich um diese Zeit als Einziger wach?",
             headphoneHint: "...mit Kopfhörern würde es klarer klingen.",
             timeDialogue: {
                 lateNight:   "Es ist {time}... noch wach um diese Zeit?",
@@ -548,7 +548,7 @@ I18nManager.UI = {
             slotAuto: "AUTO", slotEmpty: "Slot vazio", slotOldFormat: "Save antigo",
             slotOverwrite: "Sobrescrever?", slotYes: "Sim", slotNo: "Não",
             binauralActivated: "🎧 Modo Binaural — Fones Recomendados",
-            latenightAlone: "...será que sou a única pessoa acordada a esta hora.",
+            latenightAlone: "...será que sou a única pessoa acordada a esta hora?",
             headphoneHint: "...ficaria mais claro com fones de ouvido.",
             timeDialogue: {
                 lateNight:   "Já são {time}... você ainda está acordado a esta hora?",

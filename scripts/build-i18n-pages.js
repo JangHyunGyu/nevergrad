@@ -191,7 +191,7 @@ const LANGS = {
         backlogTitle: 'Histórico de Diálogos',
         slotTitle: 'Salvar',
         loadingText: 'Carregando...',
-        rotateText: 'Gire a tela para o modo paisagem<br>Please rotate your device',
+        rotateText: 'Gire a tela para<br>o modo paisagem',
         languageLabel: 'Idioma', menuLabel: 'Menu', closeLabel: 'Fechar', advanceDialogue: 'Avançar diálogo',
         archerlabLabel: 'Página inicial da ArcherLab',
         koOptionLabel: 'Coreano',
@@ -621,7 +621,7 @@ function buildPage(lang, data) {
     };
     html = html.replace(
         /<noscript><main style="max-width:720px;margin:0 auto;padding:24px;font-family:sans-serif;line-height:1\.7">[\s\S]*?<\/main><\/noscript>/,
-        `<noscript><main style="max-width:720px;margin:0 auto;padding:24px;font-family:sans-serif;line-height:1.7"><h1>${data.schemaName}</h1><p>${data.metaDesc} ${noscriptJsNote[lang] || noscriptJsNote.en}</p><ul><li><a href="/seo/nevergrad-about">${noscriptAboutLabel[lang] || noscriptAboutLabel.en}</a></li><li><a href="/">한국어</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="https://archerlab.dev/seo/archerlab-about">${noscriptArcherLabel[lang] || noscriptArcherLabel.en}</a></li></ul></main></noscript>`
+        `<noscript><main style="max-width:720px;margin:0 auto;padding:24px;font-family:sans-serif;line-height:1.7"><h1>${data.schemaName}</h1><p>${data.metaDesc} ${noscriptJsNote[lang] || noscriptJsNote.en}</p><ul><li><a href="${lang === 'en' ? '/seo/nevergrad-about-en' : '/seo/nevergrad-about'}">${noscriptAboutLabel[lang] || noscriptAboutLabel.en}</a></li><li><a href="/">한국어</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="https://archerlab.dev/seo/archerlab-about">${noscriptArcherLabel[lang] || noscriptArcherLabel.en}</a></li></ul></main></noscript>`
     );
 
     // 상대 경로를 한 단계 위로 (언어별 페이지는 /en/ 같은 하위 경로에 생성됨)

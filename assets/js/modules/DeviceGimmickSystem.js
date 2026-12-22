@@ -1104,7 +1104,7 @@ class DeviceGimmickSystem {
             ja: "\u753b\u9762\u3092\u6a2a\u5411\u304d\u306b\u3057\u3066\u304f\u3060\u3055\u3044",
             es: "Gira tu dispositivo",
             fr: "Tournez votre appareil",
-            de: "Bitte drehe dein Gerat",
+            de: "Bitte drehe dein Gerät",
             pt: "Gire seu dispositivo",
             zh: "请将屏幕横过来"
         ,
@@ -1119,11 +1119,11 @@ class DeviceGimmickSystem {
             const eunsuText = this._pickLocalized({
                 ko: "\uc5b4\ub51c \ubcf4\ub294 \uac70\uc57c?<br>\ub2e4\uc2dc \ub611\ubc14\ub85c \ub4e4\uc5b4.",
                 en: "Where are you looking?<br>Hold it properly again.",
-                ja: "\u3069\u3053\u3092\u898b\u3066\u3044\u308b\u306e?<br>\u3082\u3046\u4e00\u5ea6\u307e\u3063\u3059\u3050\u6301\u3063\u3066.",
+                ja: "\u3069\u3053\u3092\u898b\u3066\u3044\u308b\u306e\uff1f<br>\u3082\u3046\u4e00\u5ea6\u307e\u3063\u3059\u3050\u6301\u3063\u3066\u3002",
                 es: "¿Adónde miras?<br>Sujétalo bien otra vez.",
-                fr: "Ou regardes-tu ?<br>Tiens-le droit.",
+                fr: "Où regardes-tu ?<br>Tiens-le droit.",
                 de: "Wohin schaust du?<br>Halte es wieder gerade.",
-                pt: "Para onde voce esta olhando?<br>Segure direito de novo.",
+                pt: "Para onde você está olhando?<br>Segure direito de novo.",
                 zh: "你在看哪儿？<br>重新拿稳。"
             ,
                 'zh-tw': "你在看哪裡？<br>重新拿穩。"
@@ -1135,7 +1135,7 @@ class DeviceGimmickSystem {
                 es: "¿Intentas huir?<br>¿Dejándome atrás?",
                 fr: "Tu essaies de fuir ?<br>En me laissant ?",
                 de: "Willst du weglaufen?<br>Ohne mich?",
-                pt: "Tentando fugir?<br>Me deixando para tras?",
+                pt: "Tentando fugir?<br>Me deixando para trás?",
                 zh: "想逃？<br>丢下我吗？"
             ,
                 'zh-tw': "想逃？<br>丟下我嗎？"

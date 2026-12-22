@@ -901,9 +901,9 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             en: 'Faced the truth, and chose to graduate.',
             ja: '真実と向き合い、卒業を選んだ。',
             es: 'Enfrentaste la verdad y elegiste graduarte.',
-            fr: 'Tu as fait face a la verite et choisi de partir.',
-            de: 'Du hast die Wahrheit erkannt und den Abschluss gewaehlt.',
-            pt: 'Voce encarou a verdade e escolheu se formar.',
+            fr: 'Tu as fait face à la vérité et choisi de partir.',
+            de: 'Du hast die Wahrheit erkannt und den Abschluss gewählt.',
+            pt: 'Você encarou a verdade e escolheu se formar.',
             zh: '直面真相之后，毕业了。'
         ,
             'zh-tw': '直面真相之後，畢業了。'
@@ -924,9 +924,9 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             en: 'You forgot everything and returned to ordinary days.',
             ja: 'すべてを忘れ、普通の日々へ戻った。',
             es: 'Lo olvidaste todo y volviste a la rutina.',
-            fr: 'Tu as tout oublie et tu es retourne a ta vie ordinaire.',
-            de: 'Du hast alles vergessen und bist in den Alltag zurueckgekehrt.',
-            pt: 'Voce esqueceu tudo e voltou aos dias comuns.',
+            fr: 'Tu as tout oublié et tu es retourné à ta vie ordinaire.',
+            de: 'Du hast alles vergessen und bist in den Alltag zurückgekehrt.',
+            pt: 'Você esqueceu tudo e voltou aos dias comuns.',
             zh: '忘记了一切，开始了第十四次上学。'
         ,
             'zh-tw': '忘記了一切，開始了第十四次上學。'
@@ -2389,6 +2389,6 @@ GallerySystem.EXPRESSION_TITLES_LOCALIZED = {
         }
     };
 (function () {
-        const replays = {"ko":"장면 회상","en":"Replay Scene","ja":"シーン回想","es":"Reproducir escena","fr":"Rejouer la scène","de":"Szene wiederholen","pt":"Cena de repetição","zh":"场景回顾", "zh-tw":"場景回顧"};
+        const replays = {"ko":"장면 회상","en":"Replay Scene","ja":"シーン回想","es":"Reproducir escena","fr":"Rejouer la scène","de":"Szene wiederholen","pt":"Rever cena","zh":"场景回顾", "zh-tw":"場景回顧"};
         for (const [lang, label] of Object.entries(replays)) GallerySystem.LABELS[lang].replay = label;
     })();

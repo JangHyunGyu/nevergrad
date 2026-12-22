@@ -4186,7 +4186,7 @@ this._handleTimedResult(
         const map = {
             ko: ['여기서 나가.', '이건 진짜가 아니야.', '기억해. 너는 열세 번째야.', '눈을 떠.', '나 기억나?'],
             en: ['...Get out of here.', 'This isn\'t real.', 'Remember. You are the 13th.', 'Open your eyes.', '...Do you remember me?'],
-            ja: ['...ここから出て.', 'これは本物じゃない.', '思い出して。あなたは13番目.', '目を覚まして.', '...私を覚えてる？'],
+            ja: ['…ここから出て。', 'これは本物じゃない。', '思い出して。あなたは13番目。', '目を覚まして。', '…私を覚えてる？'],
             es: ['...Sal de aquí.', 'Esto no es real.', 'Recuerda. Eres el 13°.', 'Abre los ojos.', '...¿Me recuerdas?'],
             fr: ['...Sors d\'ici.', 'Ce n\'est pas réel.', 'Souviens-toi. Tu es le 13e.', 'Ouvre les yeux.', '...Tu te souviens de moi ?'],
             de: ['...Geh hier raus.', 'Das ist nicht echt.', 'Erinnere dich. Du bist der 13.', 'Öffne die Augen.', '...Erinnerst du dich an mich?'],

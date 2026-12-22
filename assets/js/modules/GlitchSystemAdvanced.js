@@ -749,8 +749,8 @@ class GlitchSystemAdvanced {
             fr: {
                 titleYuna: 'YUNA_CAM / ELEVES_TRANSFERES',
                 titleDefault: 'Pellicule',
-                gate: "Portail de l'ecole",
-                currentTag: "Premier matin / Portail de l'ecole",
+                gate: "Portail de l'école",
+                currentTag: "Premier matin / Portail de l'école",
                 currentNote: 'Actuellement sous observation.',
                 notes: [
                     'Cheveux noirs courts. Nouvel uniforme.',
@@ -758,7 +758,7 @@ class GlitchSystemAdvanced {
                     'Cheveux bruns. Même regard.',
                     'Seule la couleur des cheveux change.',
                     'La cicatrice au coin de la bouche est au même endroit.',
-                    "Seule l'etiquette du nom a change.",
+                    "Seule l'étiquette du nom a changé.",
                     'Visage fatigué. Cernes creusés.',
                     'Note pliée dans la poche arrière.',
                     'Il semble avoir remarqué la caméra.',
@@ -2753,15 +2753,15 @@ class GlitchSystemAdvanced {
             const lang = this._lang();
             const hintTexts = {
                 ko: '\u2193 \uC704\uC5D0\uC11C \uC544\uB798\uB85C \uB2E6\uC73C\uC138\uC694',
-                en: '\u2191 Swipe down to wipe',
-                ja: '\u2191 \u4E0A\u304B\u3089\u4E0B\u3078\u62ED\u3044\u3066\u304F\u3060\u3055\u3044',
-                es: '\u2191 Desliza hacia abajo',
-                fr: '\u2191 Glissez vers le bas',
-                de: '\u2191 Nach unten wischen',
-                pt: '\u2191 Deslize para baixo',
-                zh: '\u2191 请从上往下擦拭'
+                en: '\u2193 Swipe down to wipe',
+                ja: '\u2193 \u4E0A\u304B\u3089\u4E0B\u3078\u62ED\u3044\u3066\u304F\u3060\u3055\u3044',
+                es: '\u2193 Desliza hacia abajo',
+                fr: '\u2193 Glissez vers le bas',
+                de: '\u2193 Nach unten wischen',
+                pt: '\u2193 Deslize para baixo',
+                zh: '\u2193 请从上往下擦拭'
             ,
-                'zh-tw': '↑ 請從上往下擦拭'
+                'zh-tw': '↓ 請從上往下擦拭'
             };
             hint.textContent = hintTexts[lang] || hintTexts.en;
             container.appendChild(hint);

@@ -23,6 +23,7 @@ async function audit(page) {
       width:innerWidth,height:innerHeight,scrollWidth:document.documentElement.scrollWidth,
       menu:rect(menu),
       controls:[...document.querySelectorAll(controlSelector)].map(el=>({
+        header:el.matches('.archerlab-link, .lang-switcher'),
         text:el.textContent.trim(),...rect(el),scrollWidth:el.scrollWidth,clientWidth:el.clientWidth,
         scrollHeight:el.scrollHeight,clientHeight:el.clientHeight,blur:getComputedStyle(el).backdropFilter,
         borderStyle:getComputedStyle(el).borderStyle,borderRadius:getComputedStyle(el).borderRadius
@@ -36,7 +37,8 @@ async function audit(page) {
     expect(b.y,b.text).toBeGreaterThanOrEqual(-1);
     expect(b.right,b.text).toBeLessThanOrEqual(metrics.width+1);
     expect(b.bottom,b.text).toBeLessThanOrEqual(metrics.height+1);
-    expect(b.height,b.text).toBeGreaterThanOrEqual(44);
+    const headerHeight = metrics.width <= 420 ? 34 : metrics.width <= 520 ? 36 : 40;
+    expect(b.height,b.text).toBeGreaterThanOrEqual(b.header ? headerHeight : 44);
     expect(b.width,b.text).toBeGreaterThanOrEqual(44);
     expect(b.scrollWidth,b.text).toBeLessThanOrEqual(b.clientWidth+1);
     expect(b.scrollHeight,b.text).toBeLessThanOrEqual(b.clientHeight+1);

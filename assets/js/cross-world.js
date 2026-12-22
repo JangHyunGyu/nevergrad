@@ -356,6 +356,15 @@
         #cross-world .cw-seq-frame{max-height:74dvh}
         #cross-world .cw-seq-caption{bottom:max(14px,env(safe-area-inset-bottom));padding:9px 14px;font-size:14px}
     }
+    @media(max-height:380px) and (orientation:landscape){
+        #cross-world .cw-layout{padding:max(6px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));grid-template-columns:1.35fr .65fr;gap:12px}
+        #cross-world .cw-eyebrow{display:none}
+        #cross-world h2{font-size:clamp(18px,2.8vw,22px);line-height:1.18;margin-bottom:4px}
+        #cross-world .cw-story{font-size:11.5px;line-height:1.4;margin-bottom:6px}
+        #cross-world .cw-note{font-size:10.5px;line-height:1.35;margin-bottom:6px}
+        #cross-world .cw-actions{gap:6px 8px}
+        #cross-world .cw-foot{margin-top:4px;font-size:8.5px}
+    }
     @media(max-height:650px){#cross-world .cw-route{display:none}}
     #cross-world.cw-image-error .cw-art img{visibility:hidden}#cross-world.cw-image-error .cw-art{background:radial-gradient(ellipse at 50% 30%,#a8d6c222,transparent 70%)}
     @media(prefers-reduced-motion:reduce){#cross-world,#cross-world *,#cross-world:before,#cross-world:after{animation:none!important;transition:none!important}#cross-world .cw-art img,#cross-world .cw-seq-frame{transform:none!important;filter:none!important}}

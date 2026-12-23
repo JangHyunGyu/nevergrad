@@ -2,8 +2,8 @@
  * style.css — Nevergrad (local parts; no CDN)
  */
 @import url("./style-part1.css?v=20261120-art-refresh");
-@import url("./style-part2.css?v=20261015-dialogue-read");
-@import url("./style-part3.css?v=20261124-audit-polish");
+@import url("./style-part2.css?v=20261223-bugfix");
+@import url("./style-part3.css?v=20261223-bugfix");
 @import url("./style-part4.css?v=20261213-cg-overhaul");
 
 .choice-panel { z-index: 60 !important; }

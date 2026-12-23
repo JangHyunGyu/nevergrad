@@ -1079,3 +1079,17 @@ img[src*="/eunsu_obsessed."] {
     font-size: clamp(1.05rem, 0.9rem + 0.5vw, 1.3rem);
     color: #ffe9ef;
 }
+
+/* 낮은 가로 화면의 시간제한 선택지: 대사를 가리지 않게 위쪽 정렬 */
+@media (max-height: 500px) and (orientation: landscape) {
+    .choice-panel.timed-choice {
+        justify-content: flex-start;
+        padding-top: 6px;
+        gap: 3px;
+    }
+    .choice-panel.timed-choice .timer-bar-wrapper {
+        margin: 0;
+        width: 80%;
+        max-width: 500px;
+    }
+}

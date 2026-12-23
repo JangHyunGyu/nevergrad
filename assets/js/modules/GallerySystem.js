@@ -730,7 +730,7 @@ class GallerySystem {
                 const seenPaths = new Set();
                 const items = [];
                 for (const [exprId, file] of Object.entries(expressions)) {
-                    if (!file) continue;
+                    if (!file || GallerySystem.UNUSED_EXPRESSIONS.has(`${charId}_${exprId}`)) continue;
                     const normalized = this._normalizeAsset(file);
                     if (seenPaths.has(normalized)) continue;
                     seenPaths.add(normalized);
@@ -1699,6 +1699,9 @@ GallerySystem.EXPANSION_CG_LABELS = {
             ]
         }
     };
+// 어떤 장면에도 나오지 않아 해금할 수 없는 표정
+GallerySystem.UNUSED_EXPRESSIONS = new Set(['eunsu_angry', 'eunsu_shy', 'riin_seductive']);
+
 GallerySystem.EXPRESSION_TITLES = {
         normal: 'Normal',
         smile: 'Smile',

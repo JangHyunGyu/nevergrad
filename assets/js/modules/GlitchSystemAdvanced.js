@@ -225,15 +225,22 @@ class GlitchSystemAdvanced {
 
         prev.addEventListener('click', () => advance(-1));
         next.addEventListener('click', () => advance(1));
-        card.addEventListener('click', () => advance(1));
+
+        // 드래그로 사진을 넘긴 직후 따라오는 카드 클릭 무시용
+        let dragged = false;
+        card.addEventListener('click', () => {
+            if (dragged) { dragged = false; return; }
+            advance(1);
+        });
 
         let dragStartX = null;
-        const startDrag = (x) => { dragStartX = x; };
+        const startDrag = (x) => { dragStartX = x; dragged = false; };
         const endDrag = (x) => {
             if (dragStartX == null) return;
             const diff = x - dragStartX;
             dragStartX = null;
             if (Math.abs(diff) < 36) return;
+            dragged = true;
             advance(diff < 0 ? 1 : -1);
         };
 

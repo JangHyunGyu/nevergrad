@@ -978,6 +978,7 @@
     cursor: pointer;
     transition: background 0.2s, border-color 0.2s;
     min-height: 3rem;
+    flex-shrink: 0;
 }
 
 .sl-slot:hover {

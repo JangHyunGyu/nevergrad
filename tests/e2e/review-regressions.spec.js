@@ -92,7 +92,6 @@ test('ending controls reach postcredits and cage loop, with one completion recor
         if (kind === 'true') {
             await page.evaluate(() => game._loadScene('day5_postcredit_end'));
             await page.waitForFunction(() => !game.dialogue.isTyping);
-            await page.locator('#dialogue-box').click();
             await expect(page.locator('.ending-return-btn')).toBeVisible();
             await page.locator('.ending-return-btn').click();
             await expect(page.locator('#title-screen')).toHaveClass(/active/);
@@ -183,4 +182,68 @@ test('reduced motion opens the title menu without the intro wait', async ({ page
     });
     expect(menu.opacity).toBeGreaterThan(0.9);
     expect(menu.pointer).not.toBe('none');
+});
+
+test('dragging the photo deck moves one photo and a plain click still advances', async ({ page }) => {
+    await boot(page);
+    await page.evaluate(() => { game._showScreen('game-screen'); game.glitchAdvanced.showPhotoDeck({ deck: 'yuna_13' }); });
+    const counter = page.locator('.photo-deck-counter');
+    const card = page.locator('.photo-deck-card');
+    await expect(counter).toHaveText('1 / 13');
+    const drag = async dx => {
+        const box = await card.boundingBox();
+        const x = box.x + box.width / 2, y = box.y + box.height / 2;
+        await page.mouse.move(x, y); await page.mouse.down();
+        await page.mouse.move(x + dx, y, { steps: 5 }); await page.mouse.up();
+    };
+    await drag(-80); await expect(counter).toHaveText('2 / 13');
+    await drag(80); await expect(counter).toHaveText('1 / 13');
+    await card.click(); await expect(counter).toHaveText('2 / 13');
+});
+
+test('filled save slots keep both text lines inside on a landscape phone', async ({ page }) => {
+    await page.setViewportSize({ width: 812, height: 375 });
+    await boot(page);
+    await page.evaluate(() => {
+        game._showScreen('game-screen'); game._loadScene('day1_gate_1');
+        for (let i = 1; i < 10; i++) game.save.saveToSlot(i);
+        game._openSlotSelector('load');
+    });
+    await expect(page.locator('.sl-slot').first()).toBeVisible();
+    const slots = await page.locator('.sl-slot:not(.sl-empty)').evaluateAll(els => els.map(el => [el.scrollHeight, el.offsetHeight]));
+    expect(slots.length).toBeGreaterThan(8);
+    for (const [content, height] of slots) expect(content).toBeLessThanOrEqual(height);
+});
+
+for (const [path, width, height] of [['/', 812, 375], ['/de/', 812, 375], ['/fr/', 667, 375]]) {
+    test(`timed lunch choice leaves the dialogue readable at ${path} ${width}px`, async ({ page }) => {
+        await page.setViewportSize({ width, height });
+        await boot(page, path);
+        await page.evaluate(() => {
+            game._showScreen('game-screen'); game.state.currentDay = 5;
+            SCENARIO[5].day5_lunch_left_choice.timedChoice = 30000;
+            game._loadScene('day5_lunch_left_choice');
+        });
+        await expect(page.locator('.choice-panel.timed-choice .choice-btn').last()).toBeVisible();
+        const overlap = await page.evaluate(() => {
+            const range = document.createRange();
+            range.selectNodeContents(document.querySelector('#dialogue-text'));
+            const textTop = Math.min(...[...range.getClientRects()].filter(r => r.width && r.height).map(r => r.top));
+            const bottom = Math.max(...[...document.querySelectorAll('.choice-panel .choice-btn')].map(b => b.getBoundingClientRect().bottom));
+            return bottom - textTop;
+        });
+        expect(overlap).toBeLessThanOrEqual(2);
+    });
+}
+
+test('every character expression listed in the gallery can be unlocked by a scene', async ({ page }) => {
+    await boot(page);
+    const locked = await page.evaluate(() => {
+        const gallery = game.gallery;
+        for (const day of Object.values(SCENARIO)) for (const scene of Object.values(day || {})) {
+            for (const key of [scene.character, ...Object.values(scene.characters || {})]) if (key) gallery.unlockCharacterExpression(key);
+        }
+        return gallery._getCharacterItems().flatMap(c => c.expressions.filter(e => !gallery.data.characters[c.id]?.expressions?.[e.id]?.unlocked).map(e => `${c.id}_${e.id}`));
+    });
+    expect(locked).toEqual([]);
 });

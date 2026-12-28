@@ -487,14 +487,20 @@ class GlitchSystem {
         const modal = document.createElement('div');
         modal.className = 'fake-permission-modal';
         modal.innerHTML = `
-            <div class="modal-title">${copy.title.replace('{appName}', displayName)}</div>
-            <div class="modal-desc">${copy.desc}</div>
+            <div class="modal-title"></div>
+            <div class="modal-desc"></div>
             <div class="modal-buttons">
-                <button class="modal-btn allow">${copy.allow}</button>
-                <button class="modal-btn deny">${copy.whileUsing}</button>
-                <button class="modal-btn deny">${copy.deny}</button>
+                <button class="modal-btn allow"></button>
+                <button class="modal-btn deny"></button>
+                <button class="modal-btn deny"></button>
             </div>
         `;
+        modal.querySelector('.modal-title').textContent = String(copy.title.replace('{appName}', displayName));
+        modal.querySelector('.modal-desc').textContent = String(copy.desc);
+        const btns = modal.querySelectorAll('.modal-btn');
+        if (btns[0]) btns[0].textContent = String(copy.allow);
+        if (btns[1]) btns[1].textContent = String(copy.whileUsing);
+        if (btns[2]) btns[2].textContent = String(copy.deny);
 
         document.body.appendChild(modal);
 

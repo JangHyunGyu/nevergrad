@@ -25,7 +25,7 @@ if not API_KEY:
     print("❌ GEMINI_API_KEY가 없습니다.")
     print("   .env 파일에 GEMINI_API_KEY=your_key 형태로 추가해주세요.")
     exit(1)
-API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict?key={API_KEY}"
+API_URL = "https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict"
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "assets/images/background")
 
 # All backgrounds with English translations of the Korean prompts
@@ -193,7 +193,7 @@ def generate_image(prompt, negative_prompt, output_path):
     req = urllib.request.Request(
         API_URL,
         data=data,
-        headers={"Content-Type": "application/json"},
+        headers={"Content-Type": "application/json", "x-goog-api-key": API_KEY},
         method="POST"
     )
 

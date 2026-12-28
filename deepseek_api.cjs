@@ -19,7 +19,6 @@ const OFFICIAL_DEEPSEEK_ENDPOINT = 'https://api.deepseek.com/chat/completions';
 const DEFAULT_TEXT_MODEL_ROUTES = `openrouter:${OPENROUTER_MODEL}`;
 const ENV_FILES = [
   path.join(__dirname, '.env'),
-  path.join(__dirname, '..', '.env.txt'),
 ];
 
 function readOptionalApiKey(name) {

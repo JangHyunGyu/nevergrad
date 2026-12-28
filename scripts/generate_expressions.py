@@ -26,7 +26,7 @@ API_KEY = os.environ.get('GEMINI_API_KEY')
 if not API_KEY:
     print('ERROR: GEMINI_API_KEY not set in .env')
     sys.exit(1)
-URL = f'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-image-preview:generateContent?key={API_KEY}'
+URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-image-preview:generateContent'
 
 CHARACTERS = {
     'eunsu': {
@@ -134,7 +134,7 @@ def generate_expression(char_name, ref_path, base_desc, expr_name, expr_desc):
         'generationConfig': {'responseModalities': ['IMAGE', 'TEXT']}
     }).encode()
 
-    req = urllib.request.Request(URL, data=payload, headers={'Content-Type': 'application/json'}, method='POST')
+    req = urllib.request.Request(URL, data=payload, headers={'Content-Type': 'application/json', 'x-goog-api-key': API_KEY}, method='POST')
 
     for attempt in range(3):
         try:

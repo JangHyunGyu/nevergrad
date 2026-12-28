@@ -13,7 +13,17 @@ const types = {
 };
 
 http.createServer((request, response) => {
-    const pathname = decodeURIComponent(new URL(request.url, `http://${request.headers.host}`).pathname);
+    let pathname;
+    try {
+        pathname = decodeURIComponent(new URL(request.url, `http://${request.headers.host}`).pathname);
+    } catch {
+        response.writeHead(400).end('Bad Request');
+        return;
+    }
+    if (pathname.split('/').some(seg => seg.startsWith('.') && seg !== '.well-known')) {
+        response.writeHead(403).end('Forbidden');
+        return;
+    }
     const relative = pathname.endsWith('/') ? `${pathname}index.html` : pathname;
     const target = path.resolve(root, `.${relative}`);
     if (target !== root && !target.startsWith(`${root}${path.sep}`)) {

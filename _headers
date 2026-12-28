@@ -63,6 +63,9 @@ https://:version.:project.pages.dev/*
 /*
   Content-Security-Policy: frame-ancestors 'self' https://*.archerlab.dev https://archerlab.dev https://noadsgames.org https://*.noadsgames.org
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
 
 # Art and audio are large and rarely change. Give returning players a one-day
 # cache and let the browser refresh stale copies in the background. JS, CSS and

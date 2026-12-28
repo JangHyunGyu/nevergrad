@@ -790,15 +790,14 @@ class DeviceGimmickSystem {
                     display:flex; align-items:center; justify-content:center;
                     font-size:16px; font-weight:bold; color:#fff;
                 ">!</div>
-                <div style="font-weight:600; font-size:0.9rem;">
-                    ${isIOS ? labels.ios : labels.android}
-                </div>
-                <div style="margin-left:auto; font-size:0.75rem; color:#888;">${labels.now}</div>
+                <div class="alert-label-text" style="font-weight:600; font-size:0.9rem;"></div>
+                <div class="alert-now-text" style="margin-left:auto; font-size:0.75rem; color:#888;"></div>
             </div>
-            <div style="font-size:0.85rem; line-height:1.4; color:#ddd;">
-                ${message}
-            </div>
+            <div class="alert-message-text" style="font-size:0.85rem; line-height:1.4; color:#ddd;"></div>
         `;
+        alert.querySelector('.alert-label-text').textContent = isIOS ? labels.ios : labels.android;
+        alert.querySelector('.alert-now-text').textContent = labels.now;
+        alert.querySelector('.alert-message-text').textContent = String(message ?? '');
 
         document.body.appendChild(alert);
 
@@ -920,9 +919,10 @@ class DeviceGimmickSystem {
         el.innerHTML = `
             <div style="display:flex; align-items:center; gap:8px;">
                 <div style="width:16px;height:16px;border-radius:4px;background:#902020;"></div>
-                <span style="font-weight:600;">${displayText}</span>
+                <span class="banner-display-text" style="font-weight:600;"></span>
             </div>
         `;
+        el.querySelector('.banner-display-text').textContent = String(displayText ?? '');
         document.body.appendChild(el);
 
         requestAnimationFrame(() => {
@@ -1152,20 +1152,23 @@ class DeviceGimmickSystem {
                 prompt.classList.add('orientation-hijack', 'normal');
                 prompt.innerHTML = `
                     <div class="orient-icon"></div>
-                    <div class="orient-text">${normalText}</div>
+                    <div class="orient-text"></div>
                 `;
+                prompt.querySelector('.orient-text').textContent = String(normalText ?? '');
             } else if (this._orientationHijackDay === 4) {
                 prompt.classList.add('orientation-hijack', 'hijack-eunsu');
                 prompt.innerHTML = `
                     <div class="hijack-face">👁️</div>
-                    <div class="hijack-text">${eunsuText}</div>
+                    <div class="hijack-text"></div>
                 `;
+                prompt.querySelector('.hijack-text').textContent = String(eunsuText ?? '');
             } else {
                 prompt.classList.add('orientation-hijack', 'hijack-sea');
                 prompt.innerHTML = `
                     <div class="hijack-face">🖤</div>
-                    <div class="hijack-text">${seaText}</div>
+                    <div class="hijack-text"></div>
                 `;
+                prompt.querySelector('.hijack-text').textContent = String(seaText ?? '');
                 if (!this._orientationPromptVisible) {
                     this.vibrate([500]);
                 }
@@ -1187,8 +1190,9 @@ class DeviceGimmickSystem {
                 prompt.className = 'rotate-prompt';
                 prompt.innerHTML = `
                     <div class="rotate-icon">📱</div>
-                    <div class="rotate-text">${getNormalText()}</div>
+                    <div class="rotate-text"></div>
                 `;
+                prompt.querySelector('.rotate-text').textContent = String(getNormalText() ?? '');
                 this._orientationHijackBound = false;
                 this._orientationHijackHandler = null;
                 this._orientationPromptVisible = false;

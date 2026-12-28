@@ -1,4 +1,4 @@
-/* In-app browser handoff. Keep this standalone file synchronized across sites. */
+﻿/* In-app browser handoff. Keep this standalone file synchronized across sites. */
 (function () {
     'use strict';
     if (window.__archerInAppBrowser) return;
@@ -42,7 +42,7 @@
         externalUrl = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(targetUrl);
     } else if (isAndroid) {
         // Preserve the original scheme, query and fragment, including room links.
-        externalUrl = 'intent://' + targetUrl.slice(current.protocol.length + 2) +
+        externalUrl = 'intent://' + current.host + current.pathname + current.search +
             '#Intent;scheme=' + current.protocol.slice(0, -1) +
             ';package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(fallback.href) + ';end';
     }

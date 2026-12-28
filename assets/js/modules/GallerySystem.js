@@ -39,7 +39,8 @@ class GallerySystem {
         this.activeTab = 'endings';
         this.playingBgmId = null;
         this.data = this._load();
-        this.isAdmin = new URLSearchParams(window.location.search).has('admin');
+        this.isAdmin = ['localhost', '127.0.0.1', '[::1]'].includes(String(window.location.hostname || '').toLowerCase())
+            && new URLSearchParams(window.location.search).has('admin');
         this._bound = false;
         this._tabsBound = false;
     }

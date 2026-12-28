@@ -342,7 +342,8 @@ class StateManager {
         data.currentTheme = data.mode === CONFIG.STAT_MODES.THRILLER && data.currentTheme === 'romance'
             ? 'thriller' : (CONFIG.THEMES[data.currentTheme] ? data.currentTheme : data.mode);
         data.currentSlot = ['morning', 'lunch', 'afterschool', 'night'].includes(data.currentSlot) ? data.currentSlot : 'morning';
-        this.playerName = data.nameRaw ? (data.playerName || "") : StateManager.decodeLegacyName(data.playerName);
+        const rawPlayerName = data.nameRaw ? (data.playerName || "") : StateManager.decodeLegacyName(data.playerName);
+        this.playerName = String(rawPlayerName || '').replace(/[\u0000-\u001f\u007f<>"'&]/g, '').trim().slice(0, 40);
         this.currentDay = data.currentDay || 1;
         this.currentSlot = data.currentSlot || "morning";
         this.currentScene = data.currentScene || "";

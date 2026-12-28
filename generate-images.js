@@ -43,8 +43,8 @@ if (!API_KEY) {
 // 모델: _normal/배경 → Imagen 4, 표정 변형 → Gemini 3.1 Flash
 const FLASH_MODEL = 'gemini-3.1-flash-image-preview';
 const IMAGEN_MODEL = 'imagen-4.0-generate-001';
-const FLASH_URL = `https://generativelanguage.googleapis.com/v1beta/models/${FLASH_MODEL}:generateContent?key=${API_KEY}`;
-const IMAGEN_URL = `https://generativelanguage.googleapis.com/v1beta/models/${IMAGEN_MODEL}:predict?key=${API_KEY}`;
+const FLASH_URL = `https://generativelanguage.googleapis.com/v1beta/models/${FLASH_MODEL}:generateContent`;
+const IMAGEN_URL = `https://generativelanguage.googleapis.com/v1beta/models/${IMAGEN_MODEL}:predict`;
 const DELAY_MS = 5000; // API 호출 간 딜레이 (rate limit 대비)
 const MAX_RETRIES = 3;
 
@@ -196,7 +196,7 @@ async function generateImage(prompt, negative, aspectRatio, imageSize, refImageP
 
     const res = await fetch(API_URL, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': API_KEY },
         body: JSON.stringify(body)
     });
 

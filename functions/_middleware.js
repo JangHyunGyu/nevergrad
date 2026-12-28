@@ -7,7 +7,7 @@
 // _routes.json keeps /assets/* (images, audio, JS, CSS, i18n) off this Function.
 
 const BLOCKED_DIRS = [
-  '.git', '.github', '.wrangler', '_workspace', 'docs', 'model_adapters', 'scripts', 'tests',
+  '.git', '.github', '.wrangler', '_workspace', '_legacy_json', 'docs', 'model_adapters', 'scripts', 'tests',
   'tmp', 'node_modules', 'test-results', 'playwright-report', 'functions',
 ];
 
@@ -18,7 +18,7 @@ const BLOCKED_FILES = new Set([
   '_routes.json', '_worker.js',
 ]);
 
-const BLOCKED_EXTENSIONS = ['.md', '.cjs', '.mjs', '.py', '.sh', '.log', '.bak', '.map', '.env', '.yml', '.yaml'];
+const BLOCKED_EXTENSIONS = ['.md', '.cjs', '.mjs', '.py', '.sh', '.log', '.bak', '.map', '.env', '.yml', '.yaml', '.toml', '.sql', '.db', '.sqlite', '.ps1', '.pem', '.key'];
 
 function normalize(pathname) {
   let p = pathname;

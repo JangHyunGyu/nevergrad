@@ -56,8 +56,8 @@ const CHARACTER_PROMPTS = {
 // =============================================================================
 
 /**
- * 플레이어 행동 플래그를 AI 메모리로 변환하는 매핑 테이블.
- * generateNightmare()에서 활성 플래그만 필터링하여 악몽 개인화에 사용됩니다.
+ * 플레이어 행동 플래그를 AI 메모리로 변환하는 매핑 테이블
+ * generateNightmare()에서 활성 플래그만 추려 악몽 개인화에 사용
  *
  * @type {Array<{flag: string, char: string|null, text: string}>}
  */
@@ -65,7 +65,7 @@ const FLAG_MEMORIES = [
     // ===== Day 1 =====
     { flag: "met_eunsu", char: "eunsu", text: "담임 박은수 선생님과 첫 만남. 환하게 웃으며 맞이해줌." },
     { flag: "met_sea", char: "sea", text: "반장 한세아가 학교를 안내해줌. 처음 만났는데도 취향과 동선을 정확히 맞힘." },
-    { flag: "sea_choco_milk", char: "sea", text: "세아가 초코우유를 좋아하냐고 물었지만 말한 적 없는 정보." },
+    { flag: "sea_choco_milk", char: "sea", text: "세아가 초코우유를 좋아하냐고 물음. 말한 적 없는 정보였음." },
     { flag: "met_riin", char: "riin", text: "보건실에서 강리인을 만남. 맥박과 컨디션을 확인함." },
     { flag: "met_yuna", char: "yuna", text: "복도에서 카메라를 든 최유나와 마주침." },
     { flag: "met_seolhwa", char: "seolhwa", text: "뒷자리의 이설화를 인지함. 다른 학생들은 반응이 없었음." },
@@ -99,7 +99,7 @@ const FLAG_MEMORIES = [
 // =============================================================================
 
 /**
- * 3가지 AI 인터랙션 모드에 사용되는 프롬프트 템플릿.
+ * 3가지 AI 인터랙션 모드에 사용되는 프롬프트 템플릿
  *
  * - interrogation: 자유 입력 가스라이팅 (은수 / 세아)
  * - messenger: AI 페르소나 메신저 (민수)
@@ -191,9 +191,9 @@ const AI_PROMPTS = {
 // =============================================================================
 
 /**
- * API 호출 실패 시 사용되는 하드코딩 폴백 응답.
- * 각 모드별로 턴 수에 맞는 응답을 순서대로 사용합니다.
- * {name}은 런타임에 플레이어 이름으로 치환됩니다.
+ * API 호출 실패 시 사용하는 하드코딩 폴백 응답
+ * 각 모드별 턴 수에 맞는 응답을 순서대로 반환
+ * {name}은 런타임에 플레이어 이름으로 치환
  *
  * @type {{
  *   interrogation: Object<string, Array<{text: string, emotion: string, danger_delta: number}>>,

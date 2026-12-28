@@ -897,7 +897,7 @@ GallerySystem.REPLAY_SCENES = {
     };
 GallerySystem.ENDING_DESCRIPTIONS = {
         'TRUE END': {
-            ko: '진실을 마주한 끝에 졸업했다.',
+            ko: '모든 진실을 밝혀내고 졸업했다.',
             en: 'Faced the truth, and chose to graduate.',
             ja: '真実と向き合い、卒業を選んだ。',
             es: 'Enfrentaste la verdad y elegiste graduarte.',
@@ -944,7 +944,7 @@ GallerySystem.ENDING_DESCRIPTIONS = {
             'zh-tw': '幸福的教室。永遠。'
         },
         'GHOST END': {
-            ko: '학교를 빠져나왔지만 교실에는 무언가 남았다.',
+            ko: '학교를 빠져나왔지만 창가 빈자리에는 아직 기척이 남아 있다.',
             en: 'You left, but something stayed behind in the classroom.',
             ja: '学校を去ったあとも、教室に何かが残った。',
             es: 'Te fuiste, pero algo se quedó en el aula.',
@@ -1217,7 +1217,7 @@ GallerySystem.EXPANSION_CG_LABELS = {
                 "은수와 함께 들고 나온 열두 번의 실험 기록"
             ],
             "ending_complicit": [
-                "COMPLICIT END: 서명된 각서",
+                "COMPLICIT END: 서명한 각서",
                 "관리자 쪽에 서기로 서명한 마지막 페이지"
             ],
             "ending_cage_sea": [

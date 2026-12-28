@@ -57,7 +57,7 @@
         ]
     },
     "day4_after_sea_accept": {
-        "text": "*Malgré ma réponse, Sea ne bouge pas d'un pouce devant la porte verrouillée.*"
+        "text": "*Les mots sont sortis de ma bouche mais ma voix m’a semblé étrangère. Sea ne s’est toujours pas écartée de la porte fermée.*"
     },
     "day4_after_sea_accept_2": {
         "text": "Aujourd'hui, ne sors pas d'ici."
@@ -248,7 +248,7 @@
         "text": "Qu'as-tu vu dans le lycée ?"
     },
     "day4_after_riin_10": {
-        "text": "Le dossier S-13 que vous venez de cacher. Et les noms effacés sur le registre d'appel."
+        "text": "Le dossier S-13 que vous venez de refermer. Et les étiquettes des ampoules à l’infirmerie."
     },
     "day4_after_riin_11": {
         "text": "*Mme Riin a gardé le silence jusqu'à ce que l'écran du thermomètre sur le bureau s'éteigne.*"
@@ -299,7 +299,7 @@
         "text": "*Le soleil se couche et les fenêtres des salles de classe s'éteignent une à une. Demain sera le cinquième jour.*"
     },
     "day4_xover_yuna_1": {
-        "text": "*À l'angle du couloir désert, le souvenir exact du moment où Yuna m'a interpellé hier me revient d'un bloc.*\n\nYuna ? On peut parler ici ?"
+        "text": "*Arrêté à l’angle du couloir vide, l’image de Yuna m’interpellant s’est superposée comme l’écho d’un autre cycle.*\n\nYuna ? On peut parler ici ?"
     },
     "day4_xover_yuna_2": {
         "text": "Sunbae, le nom de Lee Junho vous dit quelque chose ?"
@@ -332,10 +332,10 @@
         "text": "*En sortant de classe, j'ai jeté un coup d'œil vers le bout du couloir.*"
     },
     "day4_xover_yuna_skip_met": {
-        "text": "*Aussi bien près du distributeur où Yuna se tenait souvent que dans le couloir menant au club photo, tout était désert.*"
+        "text": "*La cour vue par la fenêtre comme le palier étaient complètement déserts.*"
     },
     "day4_xover_yuna_skip_2": {
-        "text": "*Inutile d'attendre ici. Pour l'instant, il ne me reste plus qu'à aller voir sur place.*"
+        "text": "*Inutile de rester planté dans le couloir. Il faut vérifier les autres pistes d’abord.*"
     },
     "day4_xover_yuna_skip_3": {
         "text": "*J'ai tourné les talons. Dans le couloir vide, seule la lumière rasante du soir s'allongeait sur le sol.*"
@@ -395,7 +395,7 @@
         "text": "Pour les médicaments, demande à Mme Riin."
     },
     "day4_after_eunsu_evidence_2_4": {
-        "text": "Si c'est vous qui m'y avez envoyé, c'est bien à vous que je dois poser la question."
+        "text": "Les dossiers de l’infirmerie finissent quand même sur votre bureau, non ?"
     },
     "day4_after_eunsu_evidence_2_5": {
         "text": "*Lorsque Mme Eunsu a refermé le dossier, seul l'onglet portant mon nom en a dépassé.*"
@@ -424,11 +424,11 @@
         "text": "*Mme Eunsu a poussé un stylo vers moi sur le bureau. Sans le prendre, je l'ai repoussé au centre de la table.*"
     },
     "day4_after_eunsu_followup_1": {
-        "text": "*Une fois le cordon de la clé disparu sous son col, j'ai repris la parole.*",
+        "text": "*Tandis que la professeure rentrait le cordon de la clé sous son col, j’ai pris la parole le premier.*",
         "choices": [
-            "Noter ses propos dans mon carnet",
-            "Demander pourquoi le code a été changé",
-            "Ne pas insister davantage et reprendre mon souffle"
+            "Noter ce qu’elle a dit dans mon carnet",
+            "Demander pourquoi le cadenas du sous-sol a été changé",
+            "Reprendre mon souffle sans insister"
         ]
     },
     "day4_after_eunsu_followup_1_write_1": {
@@ -472,7 +472,7 @@
         ]
     },
     "day4_after_sea_evidence_0_1": {
-        "text": "*Dès que j'ai affiché la photo de la gravure sous le grillage, Sea a tenté de m'arracher le téléphone des mains. J'ai éteint l'écran avant qu'elle n'y arrive.*"
+        "text": "*Quand j’ai affiché la photo recadrée sur les seuls traits sous le grillage — sans le nom — Sea a tenté de m’arracher le téléphone. J’ai éteint l’écran avant.*"
     },
     "day4_after_sea_evidence_0_2": {
         "text": "Tu es monté sur le toit ? Je t'avais pourtant dit de ne pas t'approcher de la rambarde."
@@ -484,7 +484,7 @@
         "text": "*Sea a caché sa main gauche derrière son dos et a frotté du pouce le nœud du bracelet enroulé autour de son poignet.*"
     },
     "day4_after_sea_evidence_0_5": {
-        "text": "Où as-tu entendu parler de Seolhwa ? Si c'est toi qui as pris cette photo, je croyais qu'il n'y avait que la date ou qu'elle avait été effacée."
+        "text": "Où as-tu entendu le nom de Seolhwa ? Si c’est toi qui l’as prise, il ne devrait rester que des rayures."
     },
     "day4_after_sea_evidence_0_6": {
         "text": "*Sea a compris avec un temps de retard que je n'avais pas encore prononcé le nom de Seolhwa. Sa chaise a raclé le sol tandis qu'elle reculait.*"
@@ -530,16 +530,16 @@
     "day4_after_sea_followup_1": {
         "text": "*J'ai repris la parole face à Sea, qui gardait les yeux baissés sur son téléphone redevenu silencieux.*",
         "choices": [
-            "Noter ses propos dans mon carnet",
-            "Lui demander pourquoi elle s'est inscrite dans mon dos",
-            "Ne pas insister davantage et reprendre mon souffle"
+            "Noter ce qu’elle a dit dans mon carnet",
+            "Demander pourquoi elle regardait même les alertes de mon appli",
+            "Reprendre mon souffle sans insister"
         ]
     },
     "day4_after_sea_followup_1_write_1": {
         "text": "*J'ai inscrit que les alertes de coupure de l'appli parvenaient aussi à Sea. Ses yeux ont légèrement vacillé en suivant la pointe de mon stylo.*"
     },
     "day4_after_sea_followup_1_write_2": {
-        "text": "*J'ai glissé le carnet dans la poche avant de mon sac. Après s'être contredite jusque sur les alertes de tuteur, elle ne pouvait plus faire semblant de rien.*"
+        "text": "*J’ai rangé le carnet dans la poche avant du sac. Prétendre ignorer ces alertes ne tenait déjà plus debout.*"
     },
     "day4_after_sea_followup_1_press_1": {
         "text": "Je ne pouvais pas te dire la vérité dès le début. Moi aussi, je n'avais pas d'autre choix que de faire mon rapport comme on me l'exigeait."

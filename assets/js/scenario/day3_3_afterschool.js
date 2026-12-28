@@ -28,7 +28,7 @@ Object.assign(SCENARIO[3], {
     "day3_after_choice": {
         character: null,
         choices: [
-            { next: "day3_after_riin", stats: { riin: { affinity: 5 } } },
+            { next: "day3_after_riin", excludeCondition: "visited_riin_day3_lunch", stats: { riin: { affinity: 5 } } },
             { next: "day3_after_sea", stats: { sea: { affinity: 5 } } },
             { next: "day3_after_eunsu", stats: { eunsu: { affinity: 5 } } },
             { next: "day3_after_alone", stats: { seolhwa: { affinity: 5 }, sea: { affinity: -3 }, eunsu: { affinity: -3 } } }

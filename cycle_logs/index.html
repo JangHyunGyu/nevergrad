@@ -222,7 +222,7 @@
             <li><span class="log-name">cycle_04.zip</span><span class="log-status corrupted">[손상됨]</span></li>
             <li><span class="log-name">cycle_05.zip</span><span class="log-status corrupted">[손상됨]</span></li>
             <li><span class="log-name">cycle_06.zip</span><span class="log-status corrupted">[손상됨]</span></li>
-            <li><span class="log-name">cycle_07.zip</span><span class="log-status corrupted">[손상됨]</span></li>
+            <li><span class="log-name">cycle_07.zip</span><span class="log-status normal">[부분 복구]</span></li>
             <li><span class="log-name">cycle_08.zip</span><span class="log-status corrupted">[손상됨]</span></li>
             <li><span class="log-name">cycle_09.zip</span><span class="log-status corrupted">[손상됨]</span></li>
             <li><span class="log-name">cycle_10.zip</span><span class="log-status corrupted">[손상됨]</span></li>
@@ -232,13 +232,16 @@
         </ul>
 
         <div class="footer">
-            총 13개 주기 | 복구 가능: <span id="cycle-recoverable">1</span>개 | 진행 중: 1개<br>
+            총 13개 주기 | 복구 가능: <span id="cycle-recoverable">2</span>개 | 진행 중: 1개<br>
             <span class="cursor-blink"></span>
         </div>
     </div>
     <script>
         (function () {
             var played = /(?:^|; )cupid_cycle_01=complete(?:;|$)/.test(document.cookie);
+            if (!played) {
+                try { played = localStorage.getItem('cupid_cycle_01') === 'complete'; } catch (_) {}
+            }
             if (!played) return;
             var status = document.querySelector('.log-list li .log-status');
             if (!status) return;
@@ -246,7 +249,7 @@
             status.classList.remove('corrupted');
             status.classList.add('normal');
             var count = document.getElementById('cycle-recoverable');
-            if (count) count.textContent = '2';
+            if (count) count.textContent = '3';
         })();
     </script>
 </body>

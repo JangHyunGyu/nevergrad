@@ -213,7 +213,7 @@ Object.assign(SCENARIO[5], {
     },
     "day5_morning_rescue_5_unknown": {
         timeOfDay: null,
-        character: "yuna_bound",
+        character: "yuna_weak",
         unskippable: true,
         next: "day5_morning_rescue_5"
     },
@@ -369,7 +369,7 @@ Object.assign(SCENARIO[5], {
         background: "old_stairway",
         character: null,
         choices: [
-            { next: "day5_morning_escape_ally_riin", setFlags: ["riin_companion", "emergency_key"], stats: { riin: { affinity: 8 } } },
+            { next: "day5_morning_escape_ally_riin", condition: "met_riin", setFlags: ["riin_companion", "emergency_key"], stats: { riin: { affinity: 8 } } },
             { next: "day5_morning_escape_ally_sea", setFlags: ["sea_companion"], stats: { sea: { affinity: 8 } } },
             { next: "day5_morning_escape_ally_alone" }
         ]

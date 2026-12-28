@@ -862,7 +862,7 @@ class GlitchSystemAdvanced {
         };
         const names = namesByLang[lang] || namesByLang.en;
         const copy = copyByLang[lang] || copyByLang.en;
-        const dates = ['2021.09.04', '2021.11.18', '2022.04.12', '2022.06.27', '2022.09.15', '2022.11.21', '2023.04.19', '2023.07.08', '2023.09.22', '2023.11.14', '2024.02.05', '2024.04.01'];
+        const dates = ['2020.04.13', '2020.09.14', '2021.03.15', '2021.07.12', '2021.11.08', '2022.02.14', '2022.04.18', '2022.09.19', '2023.04.10', '2024.04.15', '2025.02.24', '2025.04.07'];
         const photos = dates.map((date, index) => { var __oc28; return (
 ({
             slot: index + 1,
@@ -2597,19 +2597,7 @@ class GlitchSystemAdvanced {
 
         // 씬별 깜빡임 단어 매핑 (SCENARIO.md 5497-5500, 실제 씬 ID)
         const flashWords = {
-            'day1_eunsu_1': this._pickLocalized({
-                ko: '또',
-                en: 'Again',
-                ja: 'また',
-                es: 'Otra vez',
-                fr: 'Encore',
-                de: 'Wieder',
-                pt: 'De novo',
-                zh: '又'
-            ,
-                'zh-tw': '又'
-            }),
-            'day1_eunsu_2': this._pickLocalized({
+            'day1_eunsu_6': this._pickLocalized({
                 ko: '또',
                 en: 'Again',
                 ja: 'また',
@@ -3022,7 +3010,7 @@ class GlitchSystemAdvanced {
             ,
                 'zh-tw': '明明是第一次來這所學校，這條路怎麼會這麼眼熟？大概是累了吧。'
             }),
-            'day1_hallway_1': this._pickLocalized({
+            'day1_eunsu_7': this._pickLocalized({
                 ko: '저 웃음, 어디서 본 것 같은데. 아닌가.',
                 en: "That smile. I've seen it somewhere before. ...Haven't I?",
                 ja: '……あの笑顔。どこかで見たことがある。……いや、気のせいか。',

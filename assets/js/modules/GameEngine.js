@@ -1626,6 +1626,11 @@ crossingBGM ? (((__oc11 = (__oc10 = this.audio) === null || __oc10 === void 0 ? 
             items = [
                 { time: '23:41', label: copy.saNoRecord, muted: true }
             ];
+        } else if (sceneId === 'day4_night_save_glitch_5') {
+            variant = 'night-glitch';
+            statusTone = 'danger';
+            badge = 'NEVERGRAD';
+            alertBody = this._stripVNMarkup(resolvedText);
         } else {
             variant = 'admin-panel';
             statusTone = 'danger';
@@ -2719,16 +2724,16 @@ this._handleTimedResult(
                 'zh-tw': '穿過雨幕後，陌生而清冽的黎明空氣第一次湧入胸腔。'
             },
             'resist': {
-                ko: '타다 남은 기록 속에서도 끝내 지워지지 않은 이름들이 남아 있다.',
-                en: 'Even among the scorched files, the names they tried to erase refuse to fade.',
-                ja: '焼け残った記録の奥で、消されたはずの名前がいまも息をしている。',
-                es: 'Incluso entre los archivos calcinados, los nombres borrados siguen respirando.',
-                fr: 'Même parmi les dossiers calcinés, les noms effacés continuent de vivre.',
-                de: 'Selbst in den versengten Akten atmen die getilgten Namen weiter.',
-                pt: 'Mesmo entre os registros chamuscados, os nomes apagados continuam vivos.',
-                zh: '在烧残的档案之间，那些曾被抹去的名字依然没有消失。'
+                ko: '서명이 남은 기록 위에서도 끝내 지워지지 않은 이름들이 있었다.',
+                en: 'Even over the signed records, there were names that refused to be erased.',
+                ja: '署名が残された記録の上にも、最後まで消されなかった名前があった。',
+                es: 'Incluso sobre los registros firmados, hubo nombres que se negaron a borrarse.',
+                fr: 'Même par-dessus les dossiers signés, des noms ont refusé d\'être effacés.',
+                de: 'Selbst über den unterzeichneten Akten blieben Namen bestehen, die sich nicht löschen ließen.',
+                pt: 'Mesmo sobre os registros assinados, havia nomes que se recusaram a ser apagados.',
+                zh: '即便在留有签名的档案之上，仍有一些名字始终未被抹去。'
             ,
-                'zh-tw': '在燒殘的檔案之間，那些曾被抹去的名字依然沒有消失。'
+                'zh-tw': '即便在留有簽名的檔案之上，仍有一些名字始終未被抹去。'
             },
             'cage': {
                 ko: '완벽한 봄날은 창문을 닫아 둔 교실 안에서 영원히 멈춰 있다.',
@@ -2755,16 +2760,16 @@ this._handleTimedResult(
                 'zh-tw': '只剩空座上一絲微弱的餘溫，下課鈴卻像什麼都沒發生過一樣響了起來。'
             },
             'ghost': {
-                ko: '거울 너머에 남은 그림자가 아직도 빈 복도를 서성인다.',
-                en: 'The shadow left behind the glass still wanders the empty corridor long after curfew.',
-                ja: '鏡の向こうに取り残された影が、いまも人気のない廊下をさまよっている。',
-                es: 'La sombra atrapada detrás del espejo sigue rondando el pasillo vacío.',
-                fr: 'L\'ombre abandonnée derrière le miroir erre encore dans le couloir désert.',
-                de: 'Der Schatten hinter dem Spiegel streift noch immer durch den leeren Flur.',
-                pt: 'A sombra deixada atrás do espelho ainda vaga pelo corredor vazio.',
-                zh: '留在镜面彼端的影子，至今仍在空无一人的走廊尽头徘徊。'
+                ko: '이름은 흐려졌어도 왼손이 기억한 길 끝에는 바깥 공기가 있었다.',
+                en: 'Even as the name faded, the air outside waited at the end of the path my left hand remembered.',
+                ja: '名前は薄れても、左手が覚えている道の先には外の空気があった。',
+                es: 'Aunque el nombre se desvaneció, al final del camino que recordaba mi mano izquierda estaba el aire libre.',
+                fr: 'Même si le nom s\'effaçait, l\'air du dehors attendait au bout du chemin que ma main gauche connaissait.',
+                de: 'Selbst als der Name verblasste, wartete am Ende des Weges, den meine linke Hand kannte, die Luft draußen.',
+                pt: 'Mesmo com o nome desbotando, o ar de fora esperava no fim do caminho que minha mão esquerda lembrava.',
+                zh: '即便名字逐渐模糊，左手记得的那条路尽头，依然有外面的空气。'
             ,
-                'zh-tw': '留在鏡面彼端的影子，至今仍在空無一人的走廊盡頭徘徊。'
+                'zh-tw': '即便名字逐漸模糊，左手記得的那條路盡頭，依然有外面的空氣。'
             },
             'complicit': {
                 ko: '모니터 불빛 아래 다음 전학생의 이름이 명단 맨 아랫줄에 적혔다.',
@@ -3986,8 +3991,9 @@ this._handleTimedResult(
 
     _applyCageRepeatEffects(count) { var __oc311, __oc312, __oc313, __oc314, __oc315, __oc316, __oc317;
         const isSeaCage = Boolean(this.state && typeof this.state.hasFlag === 'function' && this.state.hasFlag('stayed_with_sea'));
-        const effect = (((__oc311 = this._cageRepeatEffects) === null || __oc311 === void 0 ? void 0 : __oc311[count]));
-        const seaVariant = isSeaCage ? (((__oc312 = this._cageSeaVariants) === null || __oc312 === void 0 ? void 0 : __oc312[count])) : null;
+        const cycle = count >= 10 && count % 10 === 0 ? Math.floor(count / 10) : 0;
+        const effect = cycle ? (((__oc311 = this._cageRepeatEffects) === null || __oc311 === void 0 ? void 0 : __oc311[cycle])) : null;
+        const seaVariant = (isSeaCage && cycle) ? (((__oc312 = this._cageSeaVariants) === null || __oc312 === void 0 ? void 0 : __oc312[cycle])) : null;
         const degradeSeaLunchbox = isSeaCage && (((__oc313 = this._cageSeaVariants) === null || __oc313 === void 0 ? void 0 : __oc313.lunchboxDegrade)) && count > 1 && count % 10 === 0;
 
         if (!effect && !seaVariant && !degradeSeaLunchbox) return false;
@@ -4010,7 +4016,7 @@ this._handleTimedResult(
             });
         }
 
-        if (((effect === null || effect === void 0 ? void 0 : effect.eunsuBreaksFourthWall))) {
+        if (((effect === null || effect === void 0 ? void 0 : effect.eunsuBreaksFourthWall)) && !isSeaCage) {
             const img = (((__oc316 = CONFIG.EXPRESSIONS.eunsu) === null || __oc316 === void 0 ? void 0 : __oc316.obsessed)) || (((__oc317 = CONFIG.EXPRESSIONS.eunsu) === null || __oc317 === void 0 ? void 0 : __oc317.normal));
             if (img) this.renderer.setCharacter('center', img);
 
@@ -4200,16 +4206,16 @@ this._handleTimedResult(
 
     _getCageSeolhwaFinal() {
         const map = {
-            ko: '화면 오른쪽 위를 봐. 내가 길을 열어 뒀어.',
-            en: '...Look at the top right of the screen. I opened a way out.',
-            ja: '...画面の右上を見て。道を開けておいたから。',
-            es: '...Mira la esquina superior derecha. Abrí una salida.',
-            fr: '...Regarde en haut à droite. J\'ai ouvert un passage.',
-            de: '...Schau oben rechts. Ich habe einen Weg geöffnet.',
-            pt: '...Olhe no canto superior direito. Eu abri uma saída.',
-            zh: '看屏幕右上角。我给你留了一条路。'
+            ko: '시야 오른쪽 위를 봐. 아직 닫히지 않은 틈이 있어.',
+            en: 'Look to the top right of your vision. There’s a gap that hasn’t closed yet.',
+            ja: '視界の右上を見て。まだ閉じていない隙間がある。',
+            es: 'Mira arriba a la derecha de tu vista. Queda una rendija sin cerrar.',
+            fr: 'Regarde en haut à droite de ton champ de vision. Il reste une faille ouverte.',
+            de: 'Schau oben rechts in dein Blickfeld. Dort ist noch ein Spalt offen.',
+            pt: 'Olhe no canto superior direito da sua visão. Ainda há uma fresta aberta.',
+            zh: '看视野的右上角。那里还有一道没关上的缝隙。'
         ,
-            'zh-tw': '看螢幕右上角。我給你留了一條路。'
+            'zh-tw': '看視野的右上角。那裡還有一道沒關上的縫隙。'
         };
         return map[this.i18n.currentLang] || map.en;
     }

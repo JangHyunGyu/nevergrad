@@ -57,7 +57,7 @@
         ]
     },
     "day4_after_sea_accept": {
-        "text": "*Selbst nach meinen Worten rührt sich Sea nicht von der verschlossenen Tür weg.*"
+        "text": "*Die Worte kamen aus meinem eigenen Mund, klangen mir aber fremd. Sea trat trotzdem nicht von der verschlossenen Tür zurück.*"
     },
     "day4_after_sea_accept_2": {
         "text": "Geh heute nirgendwo mehr hin."
@@ -248,7 +248,7 @@
         "text": "Was hast du in der Schule gesehen?"
     },
     "day4_after_riin_10": {
-        "text": "Das S-13-Protokoll, das Sie gerade verdeckt haben. Und den Namen, der aus dem Klassenbuch gestrichen wurde."
+        "text": "Die S-13-Akte, die Sie gerade zugeklappt haben. Und die Ampullenetiketten im Krankenzimmer."
     },
     "day4_after_riin_11": {
         "text": "*Frau Riin sagte kein einziges Wort, bis die Anzeigeleuchte des Thermometers auf dem Schreibtisch erlosch.*"
@@ -299,7 +299,7 @@
         "text": "*Die Sonne geht unter, und in den Klassenfenstern erlöschen nacheinander die Lichter. Morgen ist der fünfte Tag.*"
     },
     "day4_xover_yuna_1": {
-        "text": "*An dieser leeren Flurecke kehrte die Erinnerung daran, wie Yuna mich gestern genau hier aufgehalten hatte, vollständig zurück.*\n\nYuna? Können wir hier reden?"
+        "text": "*Als ich an der leeren Flurecke stand, schob sich wie ein Nachbild aus einem anderen Durchlauf die Erinnerung darüber, wie Yuna mich aufhielt.*\n\nYuna? Können wir hier reden?"
     },
     "day4_xover_yuna_2": {
         "text": "Sunbae, kennst du den Namen Lee Junho?"
@@ -332,10 +332,10 @@
         "text": "*Als ich aus dem Klassenzimmer trat, sah ich zum Ende des Flurs zurück.*"
     },
     "day4_xover_yuna_skip_met": {
-        "text": "*Sowohl am Getränkeautomaten, wo Yuna oft gestanden hatte, als auch im Flur Richtung Fotoclub war alles vollkommen leer.*"
+        "text": "*Sowohl der Innenhof unter dem Flurfenster als auch der Treppenabsatz waren völlig menschenleer.*"
     },
     "day4_xover_yuna_skip_2": {
-        "text": "*Warten bringt hier nichts. Jetzt bleibt mir nichts anderes übrig, als selbst nach ihr zu suchen.*"
+        "text": "*Es hat keinen Sinn, im Flur herumzustehen. Ich muss erst die anderen Hinweise prüfen.*"
     },
     "day4_xover_yuna_skip_3": {
         "text": "*Ich wandte mich ab. Im leeren Flur liegt nur lang gestreckt das Abendlicht.*"
@@ -395,7 +395,7 @@
         "text": "Frag wegen der Medikamente Frau Riin."
     },
     "day4_after_eunsu_evidence_2_4": {
-        "text": "Wenn Sie diejenige waren, die sie geschickt hat, muss ich eben Sie fragen."
+        "text": "Die Krankenblatt-Einträge landen doch auch alle auf Ihrem Schreibtisch, oder?"
     },
     "day4_after_eunsu_evidence_2_5": {
         "text": "*Als die Lehrerin den Ordner schloss, ragte nur der Reiter mit meinem Namen hervor.*"
@@ -424,11 +424,11 @@
         "text": "*Die Lehrerin schob den Stift auf dem Schreibtisch zu mir herüber. Ich nahm ihn nicht an, sondern legte ihn zurück in die Tischmitte.*"
     },
     "day4_after_eunsu_followup_1": {
-        "text": "*Nachdem die Schlüsselkette unter ihrem Kragen verschwunden war, öffnete ich wieder den Mund.*",
+        "text": "*Während die Lehrerin das Schlüsselband zurück unter ihren Kragen schob, sprach ich sie zuerst an.*",
         "choices": [
-            "Das Gehörte im Notizbuch festhalten",
-            "Fragen, warum sie das Passwort geändert hat",
-            "Nicht weiter nachbohren und durchatmen"
+            "Ihre Worte im Notizbuch festhalten",
+            "Fragen, warum das Schloss an der Kellertür ausgetauscht wurde",
+            "Durchatmen, ohne weiter nachzubohren"
         ]
     },
     "day4_after_eunsu_followup_1_write_1": {
@@ -472,7 +472,7 @@
         ]
     },
     "day4_after_sea_evidence_0_1": {
-        "text": "*Als ich das Foto der Einritzung unter dem Maschendraht aufrufe, will Sea mir das Handy entreißen. Ich schalte das Display rechtzeitig aus.*"
+        "text": "*Als ich die Vergrößerung öffnete, die nur die Kratzer unterm Gitter zeigte – ohne den Namen –, griff Sea nach meinem Handy. Ich schaltete den Bildschirm noch rechtzeitig aus.*"
     },
     "day4_after_sea_evidence_0_2": {
         "text": "Warst du auf dem Dach? Ich habe dir gesagt, dass du das Geländer dort nicht berühren sollst."
@@ -484,7 +484,7 @@
         "text": "*Sea versteckte ihre linke Hand hinter dem Rücken und rieb mit dem Daumen über den Knoten des Armbands um ihr Handgelenk.*"
     },
     "day4_after_sea_evidence_0_5": {
-        "text": "Woher hast du das über Seolhwa gehört? Wenn du es selbst fotografiert hättest, hätte ich gedacht, es stünde nur das Datum drauf oder wäre schon gelöscht."
+        "text": "Woher kennst du Seolhwas Namen? Wenn du es fotografiert hast, sollten eigentlich nur Kratzer zu sehen sein."
     },
     "day4_after_sea_evidence_0_6": {
         "text": "*Auch Sea begriff mit einem Mal, dass ich den Namen Seolhwa noch gar nicht ausgesprochen hatte. Ihr Stuhl scharrte über den Boden und rückte ein Stück zurück.*"
@@ -530,16 +530,16 @@
     "day4_after_sea_followup_1": {
         "text": "*Ich sprach Sea erneut an, die auf das Handy hinabblickte, dessen Vibrieren eben geendet hatte.*",
         "choices": [
-            "Das Gehörte im Notizbuch festhalten",
-            "Nachfragen, warum ich ohne mein Wissen registriert wurde",
-            "Nicht weiter nachbohren und durchatmen"
+            "Ihre Worte im Notizbuch festhalten",
+            "Nachhaken, warum sie überhaupt meine App-Meldungen geprüft hat",
+            "Durchatmen, ohne weiter nachzubohren"
         ]
     },
     "day4_after_sea_followup_1_write_1": {
         "text": "*Ich schrieb auf, dass die Meldung beim Schließen der App auch an Sea geht. Seas Pupillen zitterten leicht, während sie meiner Stiftspitze folgten.*"
     },
     "day4_after_sea_followup_1_write_2": {
-        "text": "*Ich stecke das Heft zurück; bei den Notfallkontakt-Meldungen hat sie sich längst in Widersprüche verstrickt.*"
+        "text": "*Ich steckte das Notizbuch ins vordere Fach meiner Tasche. Dass Sea nichts von den App-Benachrichtigungen gewusst haben wollte, passte jetzt schon hinten und vorne nicht.*"
     },
     "day4_after_sea_followup_1_press_1": {
         "text": "Ich konnte dir nicht von Anfang an die Wahrheit sagen. Ich musste schließlich auch genau so Bericht erstatten, wie man es mir aufgetragen hat."

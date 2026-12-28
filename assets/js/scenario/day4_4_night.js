@@ -185,7 +185,7 @@ Object.assign(SCENARIO[4], {
             subjects: [
                 { id: 1,  name: "김도진", status: "종료" },
                 { id: 2,  name: "이준서", status: "종료" },
-                { id: 3,  name: "박서진", status: "종료", note: "Day 4 이탈 시도" },
+                { id: 3,  name: "박서진", status: "종료", note: "Day 4 정문 이탈 시도" },
                 { id: 4,  name: "정하율", status: "종료" },
                 { id: 5,  name: "강민혁", status: "종료" },
                 { id: 6,  name: "윤재원", status: "종료" },
@@ -777,6 +777,7 @@ Object.assign(SCENARIO[4], {
     // ── 최종 계획 선택지 ──
     "day4_night_plan_choice": {
         background: "room_night",
+        bgm: "tension_night.mp3",
         character: null,
         choices: [
             {

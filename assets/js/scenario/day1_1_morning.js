@@ -130,8 +130,9 @@ Object.assign(SCENARIO[1], {
     },
     "day1_gate_ngp_teacher_2": {
         character: null,
-        // 주인공은 즉시 자기부정 (SCENARIO.md 5532-5534) 후 복도에서 세아와 조우
-        next: "day1_sea_meet_1"
+        setFlags: ["met_sea", "met_eunsu"],
+        // 주인공은 즉시 자기부정 (SCENARIO.md 5532-5534) 후 교실 내 자리에서 진행
+        next: "day1_seolhwa_1"
     },
 
     // ── 미세 공포 핀: CCTV (위화감 0%, 주인공은 전혀 의식하지 않음) ──

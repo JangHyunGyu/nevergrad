@@ -563,7 +563,7 @@ Object.assign(SCENARIO[5], {
         glitch: { noise: true, noiseDuration: 500 },
         unskippable: true,
         setFlags: ["xover_preview_played"],
-        next: "day5_xover_server_end"
+        next: "day5_xover_server_preview_choice"
     },
     "day5_xover_server_end": {
         background: "black",

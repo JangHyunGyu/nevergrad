@@ -290,15 +290,15 @@ Object.assign(SCENARIO[3], {
     },
     "day3_morning_sea_6b": {
         character: "sea_serious",
-        next: "day3_morning_sea_7"
+        next: "day3_morning_sea_6a"
     },
     "day3_morning_sea_7": {
         character: "sea_serious",
-        next: "day3_morning_sea_6a"
+        next: "day3_morning_sea_8"
     },
     "day3_morning_sea_6a": {
         character: "sea_stare",
-        next: "day3_morning_sea_8"
+        next: "day3_morning_sea_7"
     },
     "day3_morning_sea_8": {
         character: "sea_cold",

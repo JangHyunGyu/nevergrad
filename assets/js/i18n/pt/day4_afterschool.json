@@ -57,7 +57,7 @@
         ]
     },
     "day4_after_sea_accept": {
-        "text": "*Mesmo ouvindo isso, Sea não sai da frente da porta trancada.*"
+        "text": "*A voz saiu da minha própria boca, mas soou estranha. Mesmo assim, Sea não saiu da frente da porta trancada.*"
     },
     "day4_after_sea_accept_2": {
         "text": "Hoje não sai daqui."
@@ -248,7 +248,7 @@
         "text": "O que você viu dentro da escola?"
     },
     "day4_after_riin_10": {
-        "text": "O registro S-13 que a senhora acabou de cobrir. E até o nome apagado da lista de chamada."
+        "text": "O arquivo S-13 que a senhora acabou de fechar. E os rótulos das ampolas na enfermaria."
     },
     "day4_after_riin_11": {
         "text": "*A enfermeira Riin não disse nada até a luz do termômetro sobre a mesa se apagar.*"
@@ -299,7 +299,7 @@
         "text": "*O sol se põe e as luzes das janelas da sala de aula se apagam uma a uma. Amanhã será o quinto dia.*"
     },
     "day4_xover_yuna_1": {
-        "text": "*Naquela esquina vazia do corredor, a lembrança de ontem com a Yuna me chamando ali voltou inteira.*\n\nYuna? Tudo bem conversar aqui?"
+        "text": "*Parado na esquina vazia do corredor, a lembrança de Yuna me parando se sobrepõe como imagem residual de outro ciclo.*\n\nYuna? É seguro falar aqui?"
     },
     "day4_xover_yuna_2": {
         "text": "Sunbae, você conhece o nome Lee Junho?"
@@ -332,10 +332,10 @@
         "text": "*Ao sair da sala, olhei para trás, na direção do fim do corredor.*"
     },
     "day4_xover_yuna_skip_met": {
-        "text": "*Tanto perto da máquina de bebidas onde Yuna costumava ficar quanto no corredor do clube de fotografia, não havia ninguém.*"
+        "text": "*Tanto o pátio lá embaixo da janela quanto o patamar da escada estavam completamente vazios.*"
     },
     "day4_xover_yuna_skip_2": {
-        "text": "*Não adianta ficar esperando. Agora o jeito é ir procurar por conta própria.*"
+        "text": "*Não adianta ficar parado no corredor. Preciso terminar de conferir as outras pistas primeiro.*"
     },
     "day4_xover_yuna_skip_3": {
         "text": "*Dei meia-volta. No corredor vazio, só a luz comprida do entardecer se estende pelo chão.*"
@@ -395,7 +395,7 @@
         "text": "Sobre o remédio, pergunte para a enfermeira Riin."
     },
     "day4_after_eunsu_evidence_2_4": {
-        "text": "Se foi a senhora quem mandou, tenho que perguntar é aqui."
+        "text": "Os registros da enfermaria acabam chegando na sua mesa, não chegam?"
     },
     "day4_after_eunsu_evidence_2_5": {
         "text": "*Quando a professora fechou a pasta, só a aba com o meu nome ficou à mostra.*"
@@ -424,11 +424,11 @@
         "text": "*A professora empurrou a caneta de cima da mesa na minha direção. Sem pegá-la, devolvi-a bem para o meio da mesa.*"
     },
     "day4_after_eunsu_followup_1": {
-        "text": "*Depois que o cordão da chave sumiu por dentro da gola dela, voltei a falar.*",
+        "text": "*Enquanto a professora enfiava o cordão da chave de volta sob a gola, fui eu quem falou primeiro.*",
         "choices": [
-            "Anotar o que ouvi no caderno",
-            "Perguntar por que ela trocou a senha",
-            "Não insistir mais e recuperar o fôlego"
+            "Anotar o que ela disse no caderno",
+            "Perguntar por que trocaram o cadeado do subsolo",
+            "Respirar fundo sem insistir mais"
         ]
     },
     "day4_after_eunsu_followup_1_write_1": {
@@ -472,7 +472,7 @@
         ]
     },
     "day4_after_sea_evidence_0_1": {
-        "text": "*Quando abri a foto das letras gravadas sob a tela de arame, Sea tentou arrancar o celular da minha mão. Fui mais rápido e apaguei a tela.*"
+        "text": "*Quando abri a foto ampliada só dos riscos sob a tela — com o nome recortado —, Sea avançou para pegar meu celular. Apaguei a tela antes.*"
     },
     "day4_after_sea_evidence_0_2": {
         "text": "Você foi até o terraço? Eu falei pra não mexer naquela grade."
@@ -484,7 +484,7 @@
         "text": "*Sea escondeu a mão esquerda atrás das costas e esfregou com o polegar o nó da pulseira enrolada no pulso.*"
     },
     "day4_after_sea_evidence_0_5": {
-        "text": "Onde você ouviu falar de Seolhwa? Se fosse foto tirada por você, achei que teria só a data ou que já tivesse sido apagada."
+        "text": "Onde você ouviu o nome da Seolhwa? Se foi foto sua, achei que só iam sobrar os riscos."
     },
     "day4_after_sea_evidence_0_6": {
         "text": "*Sea também percebeu tarde demais que eu ainda não tinha falado o nome Seolhwa. A cadeira raspou no chão ao ser empurrada para trás.*"
@@ -530,16 +530,16 @@
     "day4_after_sea_followup_1": {
         "text": "*Voltei a falar com Sea, que olhava para o celular que havia acabado de parar de vibrar.*",
         "choices": [
-            "Anotar o que ouvi no caderno",
-            "Perguntar por que fui cadastrado sem saber",
-            "Não insistir mais e recuperar o fôlego"
+            "Anotar o que ela disse no caderno",
+            "Perguntar por que ela verificou as notificações do meu app",
+            "Respirar fundo sem insistir mais"
         ]
     },
     "day4_after_sea_followup_1_write_1": {
         "text": "*Escrevi que a notificação de encerramento do app também vai para a Sea. Os olhos dela tremeram de leve acompanhando a ponta da minha caneta.*"
     },
     "day4_after_sea_followup_1_write_2": {
-        "text": "*Guardo o caderno no bolso da frente da mochila. Depois de se entregar com o aviso de responsável, já não dá mais para fingir.*"
+        "text": "*Guardei o caderno no bolso da frente da mochila. A história de Sea dizendo que não sabia daqueles avisos do app já não fechava.*"
     },
     "day4_after_sea_followup_1_press_1": {
         "text": "Eu não podia falar a verdade desde o começo. Eu também era obrigada a relatar tudo do jeito que mandavam."

@@ -289,7 +289,7 @@ Object.assign(SCENARIO[1], {
         "next": "day1_night_app_12",
         "branches": [
             {
-                "condition": "yuna_route_started",
+                "condition": "heard_yuna_darkroom_keys",
                 "next": "day1_history_callback_3"
             }
         ]

@@ -1,4 +1,4 @@
-﻿/* In-app browser handoff. Keep this standalone file synchronized across sites. */
+/* In-app browser handoff. Keep this standalone file synchronized across sites. */
 (function () {
     'use strict';
     if (window.__archerInAppBrowser) return;
@@ -41,8 +41,10 @@
         // Official KakaoTalk scheme: opens the default external browser on both iOS and Android.
         externalUrl = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(targetUrl);
     } else if (isAndroid) {
-        // Preserve the original scheme, query and fragment, including room links.
-        externalUrl = 'intent://' + current.host + current.pathname + current.search +
+        // 일반 해시(#join 등)는 유지하되 #Intent 옵션 주입 해시는 제거
+        var safeHash = /(?:#|%23)intent/i.test(current.hash) ? '' : current.hash;
+        var intentTarget = current.host + current.pathname + current.search + safeHash;
+        externalUrl = 'intent://' + intentTarget +
             '#Intent;scheme=' + current.protocol.slice(0, -1) +
             ';package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(fallback.href) + ';end';
     }

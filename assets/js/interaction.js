@@ -43,10 +43,12 @@
     active.set(id, { effect, x, y });
   }
 
+  // The account badge and its menu live in separate open shadow roots.
+  const source = event => event.composedPath ? event.composedPath()[0] : event.target;
   const listen = (name, fn) => window.addEventListener(name, fn, { capture: true, passive: true });
   listen('pointerdown', e => {
     if (e.button !== 0) return;
-    press(e.pointerId, e.target, e.clientX, e.clientY);
+    press(e.pointerId, source(e), e.clientX, e.clientY);
   });
   listen('pointermove', e => {
     const p = active.get(e.pointerId);
@@ -56,8 +58,9 @@
   listen('pointercancel', e => release(e.pointerId, true));
   listen('keydown', e => {
     if (e.repeat || e.altKey || e.ctrlKey || e.metaKey || !['Enter', ' '].includes(e.key)) return;
-    if (e.target instanceof Element && e.target.matches('button,a[href],[role=button],[role=tab],[role=menuitem],input:is([type=submit],[type=button],[type=checkbox],[type=radio])')) {
-      if (e.key !== ' ' || !e.target.matches('a')) press(e.key, e.target);
+    const node = source(e);
+    if (node instanceof Element && node.matches('button,a[href],[role=button],[role=tab],[role=menuitem],input:is([type=submit],[type=button],[type=checkbox],[type=radio])')) {
+      if (e.key !== ' ' || !node.matches('a')) press(e.key, node);
     }
   });
   listen('keyup', e => release(e.key));

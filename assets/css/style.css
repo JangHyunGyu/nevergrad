@@ -18,3 +18,43 @@
 @media (max-width: 650px) and (max-height: 650px) and (orientation: portrait) {
     body #cross-world .cw-art { height: 17dvh; min-height: 82px; }
 }
+
+/* Keep the gallery exit reachable while the collection scrolls. */
+#gallery-screen {
+    --gallery-bar-height: calc(64px + env(safe-area-inset-top, 0px));
+    padding-top: 0;
+    scroll-padding-top: var(--gallery-bar-height);
+}
+.gallery-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    flex: 0 0 var(--gallery-bar-height);
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    padding: env(safe-area-inset-top, 0px) 0 0 env(safe-area-inset-left, 0px);
+    background: linear-gradient(#080007 74%, transparent);
+}
+.gallery-toolbar #gallery-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 6px 16px;
+    letter-spacing: .04em;
+}
+.gallery-toolbar #gallery-back::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border: solid currentColor;
+    border-width: 0 0 2px 2px;
+    transform: rotate(45deg);
+}
+#gallery-screen .gallery-container { flex-shrink: 0; }
+.gallery-locked .gallery-card-desc { color: rgba(255, 238, 230, .72); }
+.gallery-header { flex-wrap: wrap; gap: 8px; }

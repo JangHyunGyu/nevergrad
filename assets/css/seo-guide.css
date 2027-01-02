@@ -260,3 +260,16 @@ footer a:hover { text-decoration: underline; }
   dl.facts dd { margin-bottom: 10px; }
   .seo-visual img { max-height: 220px; }
 }
+
+/* Press feedback */
+:root { --press-rgb: 202, 71, 78; }
+:is(a[href], button, summary, input, textarea, select, [tabindex], [role=button]):focus-visible {
+  outline: 2px solid rgb(var(--press-rgb));
+  outline-offset: 2px;
+}
+@media (forced-colors: active) {
+  :focus-visible { outline-color: Highlight; }
+}
+a[href]:active, button:enabled:active, summary:active {
+  box-shadow: inset 0 0 0 2px rgb(var(--press-rgb)), inset 0 0 0 100vmax rgba(var(--press-rgb), .18);
+}

@@ -1,0 +1,12 @@
+:root { --press-rgb: 202, 71, 78; }
+:is(a[href], button, summary, input, textarea, select, [tabindex], [role=button]):focus-visible {
+  outline: 2px solid rgb(var(--press-rgb));
+  outline-offset: 2px;
+}
+@media (forced-colors: active) {
+  :focus-visible { outline-color: Highlight; }
+}
+
+@media (any-pointer: coarse) {
+  #title-screen a.archerlab-link, #title-screen select.lang-switcher { min-height: 44px; }
+}
